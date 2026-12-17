@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { TreeArt } from './elementArt';
-import { palette, shade } from './theme';
+import { BuildingArt, TrafficConeArt } from './sceneryArt';
+import { palette } from './theme';
 
 export function Tree({ x, y, size = 1 }: { x: number; y: number; size?: number }): ReactNode {
   return (
@@ -18,13 +19,20 @@ export interface BuildingProps {
   readonly color?: string;
 }
 
-/** Roof seen from above: flat shadow, roof, ridge line. */
+/** Roof seen from above (drawn in Figma): soft shadow, two slopes, tile lines, ridge, vent. Bounding box unchanged. */
 export function Building({ x, y, width, height, color = palette.roof }: BuildingProps): ReactNode {
   return (
     <g data-testid="building">
-      <rect x={x + 3} y={y + 3} width={width} height={height} rx={3} fill="#000" opacity={0.12} />
-      <rect x={x} y={y} width={width} height={height} rx={3} fill={color} stroke={shade(color, 0.2)} strokeWidth={1.5} />
-      <line x1={x + 4} y1={y + height / 2} x2={x + width - 4} y2={y + height / 2} stroke={shade(color, 0.18)} strokeWidth={2} />
+      <BuildingArt x={x} y={y} width={width} height={height} color={color} />
+    </g>
+  );
+}
+
+/** Traffic cone seen from above (about 10 x 10), centred on (x, y). */
+export function TrafficCone({ x, y, size = 1 }: { x: number; y: number; size?: number }): ReactNode {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${size})`} data-testid="traffic-cone">
+      <TrafficConeArt />
     </g>
   );
 }

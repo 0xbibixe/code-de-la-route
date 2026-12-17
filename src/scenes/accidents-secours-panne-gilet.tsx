@@ -1,4 +1,4 @@
-import { Actor, blink, drive, fade, NumberArrow, palette, par, Pedestrian, polyline, Road, SceneFrame, seq, set, startPose, Tree, useTimeline, useValue, Vehicle, wait } from './kit';
+import { Actor, blink, drive, fade, NumberArrow, palette, par, Pedestrian, polyline, Road, SceneFrame, seq, set, startPose, Tree, useTimeline, useValue, Vehicle, VestArt, wait } from './kit';
 import { Caption, Door, DriverIcon, Fade, Shoulder, pose } from './accidents-secours-parts';
 import type { SceneProps } from './types';
 
@@ -20,9 +20,8 @@ const exitPath = polyline([[CAR_X - 4, CAR_Y + 6], [CAR_X - 14, CAR_Y + 38]]);
 
 function Vest() {
   return (
-    <g data-testid="vest">
-      <path d="M-4.2 -4.4 L-1.6 -4.4 L0 -2.6 L1.6 -4.4 L4.2 -4.4 L4.6 4.4 L-4.6 4.4 Z" fill={palette.gold} stroke="#b88a00" strokeWidth={0.7} />
-      <line x1={-4.4} y1={0.3} x2={4.4} y2={0.3} stroke="#fff" strokeWidth={1.1} />
+    <g data-testid="vest" transform="scale(0.85)">
+      <VestArt />
     </g>
   );
 }

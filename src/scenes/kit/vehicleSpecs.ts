@@ -1,6 +1,6 @@
 import { palette } from './theme';
 
-export type VehicleKind = 'car' | 'van' | 'truck' | 'bus' | 'moto' | 'bike' | 'scooter' | 'ambulance' | 'tram' | 'tractor';
+export type VehicleKind = 'car' | 'van' | 'truck' | 'bus' | 'moto' | 'bike' | 'scooter' | 'ambulance' | 'tram' | 'train' | 'tractor';
 
 export interface VehicleSpec {
   /** Length along the heading (x axis), in scene units. */
@@ -21,6 +21,7 @@ export const VEHICLE_SPECS: Readonly<Record<VehicleKind, VehicleSpec>> = {
   scooter: { length: 20, width: 8, color: palette.green },
   ambulance: { length: 44, width: 20, color: palette.white },
   tram: { length: 84, width: 22, color: palette.grayLight },
+  train: { length: 84, width: 22, color: palette.red },
   tractor: { length: 34, width: 21, color: palette.green },
 };
 

@@ -4,7 +4,7 @@
  */
 import { motion, useReducedMotion } from 'framer-motion';
 import { useId, type ReactNode } from 'react';
-import { at, FONT_FAMILY, palette, pathFrom, SCENE_HEIGHT, SCENE_WIDTH, set, shade, type Path, type Step } from './kit';
+import { at, FONT_FAMILY, palette, pathFrom, RiderArt, SCENE_HEIGHT, SCENE_WIDTH, set, type Path, type Step } from './kit';
 
 const FONT_SIZE = 11.5;
 const LINE_HEIGHT = 14;
@@ -163,11 +163,7 @@ export function AlertCone({ x, y, angle = 0, length = 40, visible = true }: { x:
 export function Horse({ color = '#8a5a2b' }: { color?: string }): ReactNode {
   return (
     <g data-testid="horse" transform="scale(1.3)">
-      <path d="M-13 0 q-5 3 -8 8" fill="none" stroke={shade(color, 0.35)} strokeWidth={2.2} strokeLinecap="round" />
-      <ellipse cx={0} cy={0} rx={13} ry={5.6} fill={color} stroke={shade(color, 0.3)} strokeWidth={1} />
-      <rect x={8} y={-2.6} width={12} height={5.2} rx={2.4} fill={color} stroke={shade(color, 0.3)} strokeWidth={1} />
-      <ellipse cx={-1} cy={0} rx={3} ry={5.2} fill={palette.blue} stroke={shade(palette.blue, 0.3)} strokeWidth={0.9} />
-      <circle cx={-0.5} cy={0} r={3} fill={palette.gold} stroke={shade(palette.gold, 0.3)} strokeWidth={0.8} />
+      <RiderArt color={color} />
     </g>
   );
 }

@@ -145,6 +145,23 @@ const BIKE =
   '<ellipse cx="12.5" cy="6.5" rx="3" ry="4" fill="#2B2F36"/><circle cx="13.8" cy="6.5" r="2.5" fill="#FFC800"/><circle cx="13" cy="5.7" r="0.8" fill="white" fill-opacity="0.5"/>' +
   '<rect x="13" y="2.1" width="5.5" height="1.4" rx="0.7" fill="#2B2F36"/><rect x="13" y="9.5" width="5.5" height="1.4" rx="0.7" fill="#2B2F36"/>';
 
+/** Voiture de train (automotrice) vue de dessus, cap à l'est : toit, climatisations, pantographe, cabines vitrées aux deux bouts. */
+const TRAIN =
+  SHADOW(3.6, 4.2, 84, 22, 8) +
+  '<rect x="10" y="1.8" width="14" height="3" rx="1.2" fill="#2B2F36"/><rect x="66" y="1.8" width="14" height="3" rx="1.2" fill="#2B2F36"/>' +
+  '<rect x="10" y="23.2" width="14" height="3" rx="1.2" fill="#2B2F36"/><rect x="66" y="23.2" width="14" height="3" rx="1.2" fill="#2B2F36"/>' +
+  '<rect x="3" y="3" width="84" height="22" rx="7.5" fill="#FF00FF" stroke-width="0.9" stroke="#C000C0"/>' +
+  '<rect x="14" y="5.6" width="62" height="16.8" rx="4.2" fill="#E000E0"/>' +
+  [29, 45, 61].map((x) => `<rect x="${x}" y="5.6" width="0.9" height="16.8" fill="#C000C0" fill-opacity="0.55"/>`).join('') +
+  '<rect x="18" y="11.2" width="9" height="5.6" rx="1.5" fill="white" fill-opacity="0.24"/><rect x="63" y="11.2" width="9" height="5.6" rx="1.5" fill="white" fill-opacity="0.24"/>' +
+  [34, 50].map((x) => `<rect x="${x}" y="9.6" width="7" height="8.8" rx="1.2" fill="none" stroke-width="1" stroke="#2B2F36"/><path d="M${x} 9.6L${x + 7} 18.4M${x + 7} 9.6L${x} 18.4" fill="none" stroke-width="0.7" stroke="#2B2F36"/>`).join('') +
+  HI(16, 6.6, 58, 1.5, 0.2) +
+  `<path d="M78 5.2L84.4 7.8V20.2L78 22.8V5.2Z" fill="${GLASS}"/>` + SHEEN('M79.4 6.8L82.8 8.2V11L79.4 10.2V6.8Z') +
+  `<path d="M12 5.2L5.6 7.8V20.2L12 22.8V5.2Z" fill="${GLASS}" fill-opacity="0.85"/>` +
+  '<rect x="84.8" y="8.6" width="1.6" height="10.8" rx="0.8" fill="white" fill-opacity="0.5"/>' +
+  '<circle cx="85.4" cy="6.4" r="1.2" fill="#FFC800"/><circle cx="85.4" cy="21.6" r="1.2" fill="#FFC800"/>' +
+  '<circle cx="4.6" cy="6.4" r="1.1" fill="#FF4B4B"/><circle cx="4.6" cy="21.6" r="1.1" fill="#FF4B4B"/>';
+
 export const VEHICLE_ART: Readonly<Record<VehicleKind, VehicleArt>> = {
   car: { width: 42, height: 24, svg: CAR },
   van: { width: 48, height: 26, svg: VAN },
@@ -152,6 +169,7 @@ export const VEHICLE_ART: Readonly<Record<VehicleKind, VehicleArt>> = {
   bus: { width: 78, height: 28, svg: BUS },
   ambulance: { width: 50, height: 26, svg: AMBULANCE },
   tram: { width: 90, height: 28, svg: TRAM },
+  train: { width: 90, height: 28, svg: TRAIN },
   tractor: { width: 40, height: 27, svg: TRACTOR },
   moto: { width: 28, height: 14, svg: MOTO },
   scooter: { width: 26, height: 14, svg: SCOOTER },

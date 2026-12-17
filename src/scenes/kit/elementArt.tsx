@@ -7,7 +7,7 @@ import { shade } from './theme';
  * les couleurs paramétrables (#FF00FF, #E000E0, #C000C0) sont remplacées à l'affichage.
  * Les chaînes viennent du dépôt, jamais de l'utilisateur.
  */
-interface Art {
+export interface Art {
   readonly cx: number;
   readonly cy: number;
   readonly svg: string;
@@ -82,7 +82,7 @@ function tint(svg: string, color: string | undefined): string {
     .replaceAll('#C000C0', shade(color, 0.25));
 }
 
-function Piece({ art, color }: { art: Art; color?: string }): ReactNode {
+export function Piece({ art, color }: { art: Art; color?: string }): ReactNode {
   const html = useMemo(() => tint(art.svg, color), [art.svg, color]);
   return <g transform={`translate(${-art.cx} ${-art.cy})`} dangerouslySetInnerHTML={{ __html: html }} />;
 }

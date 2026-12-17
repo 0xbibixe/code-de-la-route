@@ -5,7 +5,7 @@
  */
 import { useMotionValueEvent } from 'framer-motion';
 import { useId, useLayoutEffect, useRef, type ReactNode } from 'react';
-import { FONT_FAMILY, palette, shade, WarningTriangleArt, type TimelineHandle } from './kit';
+import { FONT_FAMILY, palette, shade, VestArt, WarningTriangleArt, type TimelineHandle } from './kit';
 
 const clamp01 = (v: number): number => Math.min(Math.max(v, 0), 1);
 
@@ -293,8 +293,9 @@ export function VestIcon({ x, y }: { x: number; y: number }): ReactNode {
   return (
     <g transform={`translate(${x} ${y})`} data-testid="vest-icon">
       <circle r={12} fill={palette.white} stroke={palette.gold} strokeWidth={2} />
-      <path d="M-6 -6 L-2.5 -7 L0 -4.5 L2.5 -7 L6 -6 L5 6.5 H-5 Z" fill="#f2e600" stroke="#b7a800" strokeWidth={1} strokeLinejoin="round" />
-      <line x1={-5} y1={1.5} x2={5} y2={1.5} stroke={palette.white} strokeWidth={1.6} />
+      <g transform="scale(1.05)">
+        <VestArt />
+      </g>
     </g>
   );
 }

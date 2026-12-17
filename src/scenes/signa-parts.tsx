@@ -4,7 +4,7 @@
  */
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
-import { FONT_FAMILY, palette, SCENE_HEIGHT, SCENE_WIDTH } from './kit';
+import { FONT_FAMILY, palette, SCENE_HEIGHT, SCENE_WIDTH, TrafficOfficerArt } from './kit';
 
 const MARK = 2;
 const DASH = '10 9';
@@ -330,16 +330,7 @@ export function Agent({ x, y, turned }: { x: number; y: number; turned: boolean 
   return (
     <g transform={`translate(${x} ${y}) scale(1.35)`} data-testid="agent" data-turned={turned}>
       <g style={{ transform: `rotate(${turned ? 90 : 0}deg)`, transformOrigin: '0px 0px', transition: reduced ? 'none' : 'transform 0.7s ease-in-out' }}>
-        <ellipse cx={0} cy={1.5} rx={30} ry={11} fill="#000" opacity={0.12} />
-        <path d="M-9 0 H-27 M9 0 H27" stroke="#2f5fb3" strokeWidth={5.5} strokeLinecap="round" />
-        <path d="M-17 0 H-21 M17 0 H21" stroke={palette.white} strokeWidth={5.8} />
-        <circle cx={-28} cy={0} r={3.4} fill={palette.white} stroke="#c9ced6" strokeWidth={0.8} />
-        <circle cx={28} cy={0} r={3.4} fill={palette.white} stroke="#c9ced6" strokeWidth={0.8} />
-        <ellipse cx={0} cy={0} rx={11} ry={6.5} fill="#2f5fb3" stroke="#244a8c" strokeWidth={1.2} />
-        <circle cx={0} cy={0} r={5.2} fill="#f2c9a0" />
-        <circle cx={0} cy={0.3} r={4.4} fill="#2f5fb3" />
-        <path d="M-4.4 0.3 A4.4 4.4 0 0 1 4.4 0.3" fill="none" stroke={palette.white} strokeWidth={1.2} />
-        <rect x={-1.2} y={2.6} width={2.4} height={3.2} rx={1} fill="#244a8c" />
+        <TrafficOfficerArt />
       </g>
     </g>
   );

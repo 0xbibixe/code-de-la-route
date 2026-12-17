@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { Pose } from './path';
+import { BeaconArt } from './peopleArt';
 import { palette } from './theme';
 import { VehicleBody } from './VehicleBodies';
 import { VEHICLE_SPECS, type VehicleKind, type VehicleSignals } from './vehicleSpecs';
@@ -17,6 +18,13 @@ export interface VehicleProps {
 }
 
 function Lamp({ name, x, y, r = 2, color, on }: { name: 'left' | 'right' | 'brake' | 'beacon'; x: number; y: number; r?: number; color: string; on: boolean }): ReactNode {
+  if (name === 'beacon') {
+    return (
+      <g data-lamp={name} style={{ opacity: on ? 1 : 0 }} transform={`translate(${x} ${y}) scale(${r / 2.6})`}>
+        <BeaconArt color={color} />
+      </g>
+    );
+  }
   return (
     <g data-lamp={name} style={{ opacity: on ? 1 : 0 }}>
       <circle cx={x} cy={y} r={r * 1.9} fill={color} opacity={0.35} />
@@ -40,7 +48,7 @@ export function Vehicle({ kind, color, signals = {}, pose, label }: VehicleProps
   const body = (
     <g data-testid={`vehicle-${kind}`} role={label ? 'img' : undefined} aria-label={label}>
       <VehicleBody kind={kind} color={color ?? spec.color} />
-      {!twoWheels && kind !== 'tram' && (
+      {!twoWheels && kind !== 'tram' && kind !== 'train' && (
         <>
           <circle cx={L / 2 - 0.6} cy={-W / 2 + 4.5} r={1.4} fill={palette.gold} />
           <circle cx={L / 2 - 0.6} cy={W / 2 - 4.5} r={1.4} fill={palette.gold} />

@@ -4,7 +4,7 @@
  */
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
-import { FONT_FAMILY, laneCoord, palette, polyline, Vehicle, VEHICLE_SPECS, type Path, type VehicleKind, type VehicleSignals } from './kit';
+import { BarrierArmArt, FONT_FAMILY, laneCoord, palette, polyline, RailLightsArt, RailwayArt, SaintAndrewCrossArt, Vehicle, VEHICLE_SPECS, type Path, type VehicleKind, type VehicleSignals } from './kit';
 
 /** Lane centres: the y of E/W-bound traffic, the x of S/N-bound traffic (right-hand traffic). */
 export const LANE_E = laneCoord('E');
@@ -119,13 +119,11 @@ export function pathOf(points: readonly XY[]): Path {
   return polyline(points);
 }
 
-/** Hatched wooden barrier arm (rail crossing), pivot at the origin, pointing along `angle`. */
+/** Barrier arm (rail crossing, drawn in Figma), pivot at the origin, pointing along `angle`. */
 export function BarrierArm({ x, y, angle, length }: { x: number; y: number; angle: number; length: number }): ReactNode {
   return (
     <g transform={`translate(${x} ${y}) rotate(${angle})`} data-testid="barrier-arm">
-      <line x1={0} y1={0} x2={length} y2={0} stroke={palette.white} strokeWidth={5} strokeLinecap="round" />
-      <line x1={0} y1={0} x2={length} y2={0} stroke={palette.red} strokeWidth={5} strokeDasharray="7 7" />
-      <circle r={4.5} fill={palette.ink} />
+      <BarrierArmArt length={length} />
     </g>
   );
 }
@@ -134,12 +132,7 @@ export function BarrierArm({ x, y, angle, length }: { x: number; y: number; angl
 export function Railway({ x }: { x: number }): ReactNode {
   return (
     <g data-testid="railway">
-      <rect x={x - 19} y={0} width={38} height={240} fill="#bdb5a8" />
-      {Array.from({ length: 24 }, (_, i) => (
-        <rect key={i} x={x - 17} y={i * 10 + 3} width={34} height={3.2} fill="#8a6d4b" />
-      ))}
-      <line x1={x - 8} y1={0} x2={x - 8} y2={240} stroke="#6b7078" strokeWidth={2.6} />
-      <line x1={x + 8} y1={0} x2={x + 8} y2={240} stroke="#6b7078" strokeWidth={2.6} />
+      <RailwayArt x={x} />
     </g>
   );
 }
@@ -148,31 +141,24 @@ export function Railway({ x }: { x: number }): ReactNode {
 export function RailLights({ x, y, phase }: { x: number; y: number; phase: number }): ReactNode {
   return (
     <g transform={`translate(${x} ${y})`} data-testid="rail-lights">
-      <rect x={-17} y={-9} width={34} height={18} rx={5} fill={palette.ink} />
-      {[0, 1].map((i) => (
-        <g key={i}>
-          <circle cx={i === 0 ? -8 : 8} cy={0} r={5.5} fill="#3d4148" />
-          {phase === i && <circle cx={i === 0 ? -8 : 8} cy={0} r={7.5} fill={palette.red} opacity={0.35} />}
-          {phase === i && <circle cx={i === 0 ? -8 : 8} cy={0} r={5} fill={palette.red} />}
-        </g>
-      ))}
+      <RailLightsArt />
+      {[0, 1].map((i) =>
+        phase === i ? (
+          <g key={i}>
+            <circle cx={i === 0 ? -8 : 8} cy={0} r={7.5} fill={palette.red} opacity={0.35} />
+            <circle cx={i === 0 ? -8 : 8} cy={0} r={5} fill={palette.red} />
+          </g>
+        ) : null,
+      )}
     </g>
   );
 }
 
-/** Saint Andrew's cross: two crossed red and white boards on a post. */
+/** Saint Andrew's cross: two crossed red and white boards on a post (drawn in Figma). */
 export function SaintAndrewCross({ x, y }: { x: number; y: number }): ReactNode {
   return (
     <g transform={`translate(${x} ${y})`} data-testid="saint-andrew-cross">
-      <rect x={-1} y={4} width={2} height={12} fill={palette.gray} />
-      <g stroke={palette.red} strokeWidth={7} strokeLinecap="butt">
-        <line x1={-11} y1={-11} x2={11} y2={11} />
-        <line x1={-11} y1={11} x2={11} y2={-11} />
-      </g>
-      <g stroke={palette.white} strokeWidth={3.6}>
-        <line x1={-10} y1={-10} x2={10} y2={10} />
-        <line x1={-10} y1={10} x2={10} y2={-10} />
-      </g>
+      <SaintAndrewCrossArt />
     </g>
   );
 }

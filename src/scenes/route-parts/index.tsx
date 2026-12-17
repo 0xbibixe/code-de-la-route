@@ -5,7 +5,7 @@
  */
 import { motion, useReducedMotion } from 'framer-motion';
 import { useId, type ReactNode } from 'react';
-import { FONT_FAMILY, palette, pathFrom, shade, Vehicle, VEHICLE_SPECS, type VehicleKind, type VehicleSignals } from '../kit';
+import { BeaconArt, FONT_FAMILY, palette, pathFrom, shade, Vehicle, VEHICLE_SPECS, type VehicleKind, type VehicleSignals } from '../kit';
 
 export const LANE = 30;
 export const HIGHLIGHT = palette.gold;
@@ -184,9 +184,8 @@ export function OrangeBeacon({ x = 8 }: { x?: number }): ReactNode {
   return (
     <g data-lamp="beacon" style={{ opacity: 0 }} data-testid="orange-beacon">
       {[-5, 5].map((y) => (
-        <g key={y}>
-          <circle cx={x} cy={y} r={7} fill={palette.orange} opacity={0.35} />
-          <circle cx={x} cy={y} r={2.8} fill={palette.orange} />
+        <g key={y} transform={`translate(${x} ${y})`}>
+          <BeaconArt color={palette.orange} />
         </g>
       ))}
     </g>

@@ -60,10 +60,10 @@ export default function PrioritesPnBarrieres({ playing, onEnd }: SceneProps) {
         <MeCar />
       </Actor>
       <Actor id="tail" initial={startPose(trainTail)}>
-        <Vehicle kind="tram" color="#e5e5e5" />
+        <Vehicle kind="train" color="#e5e5e5" />
       </Actor>
       <Actor id="head" initial={startPose(trainHead)}>
-        <Vehicle kind="tram" color="#ff4b4b" />
+        <Vehicle kind="train" color="#ff4b4b" />
       </Actor>
       <Caption x={86} y={46} lines={['Feux clignotants', '+ barrières : arrêt']} visible={note} />
       <Caption x={272} y={10} lines={['Ne jamais', 'contourner']} visible={note2} />

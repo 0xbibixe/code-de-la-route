@@ -24,7 +24,7 @@ export interface NumberArrowProps {
 /** Numbered legend badge, optionally with an arrow to the vehicle or pedestrian it designates. */
 export function NumberArrow({ x, y, n, visible = true, to, color = palette.green }: NumberArrowProps): ReactNode {
   const fade = useFade(visible);
-  const R = 9;
+  const R = 9.5;
   let arrow: ReactNode = null;
   if (to) {
     const dx = to[0] - x;
@@ -39,7 +39,7 @@ export function NumberArrow({ x, y, n, visible = true, to, color = palette.green
     arrow = (
       <g>
         <line x1={sx} y1={sy} x2={hx} y2={hy} stroke={color} strokeWidth={2.4} strokeLinecap="round" />
-        <polygon points={`${to[0]},${to[1]} ${hx - uy * 4},${hy + ux * 4} ${hx + uy * 4},${hy - ux * 4}`} fill={color} />
+        <polygon points={`${to[0]},${to[1]} ${hx - uy * 4.5},${hy + ux * 4.5} ${hx + uy * 4.5},${hy - ux * 4.5}`} fill={color} stroke={color} strokeWidth={1} strokeLinejoin="round" />
       </g>
     );
   }
@@ -48,7 +48,7 @@ export function NumberArrow({ x, y, n, visible = true, to, color = palette.green
       {arrow}
       <circle cx={x} cy={y + 1.5} r={R} fill={shade(color, 0.25)} />
       <circle cx={x} cy={y} r={R} fill={color} stroke={palette.white} strokeWidth={1.6} />
-      <text x={x} y={y} textAnchor="middle" dominantBaseline="central" fontSize={11.5} fontWeight={800} fill={palette.white} fontFamily={FONT_FAMILY}>
+      <text x={x} y={y} textAnchor="middle" dominantBaseline="central" fontSize={12} fontWeight={800} fill={palette.white} fontFamily={FONT_FAMILY}>
         {n}
       </text>
     </motion.g>
@@ -65,20 +65,41 @@ export interface BubbleProps {
   readonly width?: number;
 }
 
-/** Speech/indication bubble (e.g. "Priorité a droite"). (x, y) is the tail tip, or the top centre when tail is none. */
+const BUBBLE_FONT = 11.5;
+const BUBBLE_LINE_H = 14;
+const BUBBLE_PAD_X = 10;
+const BUBBLE_MAX_W = 200;
+const CHAR_W = 6.4; // average glyph width at BUBBLE_FONT, weight 700
+const TAIL_HALF = 6;
+const TAIL_LEN = 8;
+const RADIUS = 10;
+
+/** Bubble outline with its tail in one closed path (no seam), tail tip at (x, tipY). */
+function bubblePath(x: number, left: number, right: number, top: number, bottom: number, tail: 'down' | 'up' | 'none', tipY: number): string {
+  const r = RADIUS;
+  const topEdge = tail === 'up' ? `H${x - TAIL_HALF}L${x} ${tipY}L${x + TAIL_HALF} ${top}H${right - r}` : `H${right - r}`;
+  const bottomEdge = tail === 'down' ? `H${x + TAIL_HALF}L${x} ${tipY}L${x - TAIL_HALF} ${bottom}H${left + r}` : `H${left + r}`;
+  return `M${left + r} ${top}${topEdge}Q${right} ${top} ${right} ${top + r}V${bottom - r}Q${right} ${bottom} ${right - r} ${bottom}${bottomEdge}Q${left} ${bottom} ${left} ${bottom - r}V${top + r}Q${left} ${top} ${left + r} ${top}Z`;
+}
+
+/**
+ * Speech/indication bubble (e.g. "Priorite a droite"), text 11.5 px. (x, y) is the tail tip, or the top centre when tail
+ * is none. The box widens past `width` when a line would not fit.
+ */
 export function Bubble({ x, y, lines, visible = true, tail = 'down', width = 116 }: BubbleProps): ReactNode {
   const fade = useFade(visible);
-  const h = 8 + lines.length * 13;
-  const top = tail === 'down' ? y - 8 - h : tail === 'up' ? y + 8 : y;
+  const longest = Math.max(0, ...lines.map((l) => l.length));
+  const w = Math.min(BUBBLE_MAX_W, Math.max(width, Math.ceil(longest * CHAR_W + 2 * BUBBLE_PAD_X)));
+  const h = 10 + lines.length * BUBBLE_LINE_H;
+  const top = tail === 'down' ? y - TAIL_LEN - h : tail === 'up' ? y + TAIL_LEN : y;
+  const left = x - w / 2;
+  const path = bubblePath(x, left, left + w, top, top + h, tail, y);
   return (
     <motion.g initial={false} animate={fade.animate} transition={fade.transition} data-testid="bubble" data-visible={visible}>
-      <rect x={x - width / 2} y={top + 2} width={width} height={h} rx={9} fill="#000" opacity={0.12} />
-      <rect x={x - width / 2} y={top} width={width} height={h} rx={9} fill={palette.white} stroke={palette.grayLight} strokeWidth={2} />
-      {tail === 'down' && <polygon points={`${x - 5},${top + h - 1} ${x + 5},${top + h - 1} ${x},${y}`} fill={palette.white} stroke={palette.grayLight} strokeWidth={2} strokeLinejoin="round" />}
-      {tail === 'up' && <polygon points={`${x - 5},${top + 1} ${x + 5},${top + 1} ${x},${y}`} fill={palette.white} stroke={palette.grayLight} strokeWidth={2} strokeLinejoin="round" />}
-      {tail !== 'none' && <rect x={x - 5.5} y={tail === 'down' ? top + h - 3 : top - 0.5} width={11} height={3.5} fill={palette.white} />}
+      <rect x={left + 1} y={top + 2.5} width={w} height={h} rx={RADIUS} fill="#000" opacity={0.12} />
+      <path d={path} fill={palette.white} stroke={palette.grayLight} strokeWidth={2} strokeLinejoin="round" />
       {lines.map((line, i) => (
-        <text key={line} x={x} y={top + 6 + 13 * i + 6.5} textAnchor="middle" fontSize={10.5} fontWeight={700} fill={palette.text} fontFamily={FONT_FAMILY}>
+        <text key={line} x={x} y={top + 5 + BUBBLE_LINE_H * i + BUBBLE_LINE_H / 2} textAnchor="middle" dominantBaseline="central" fontSize={BUBBLE_FONT} fontWeight={700} fill={palette.text} fontFamily={FONT_FAMILY}>
           {line}
         </text>
       ))}

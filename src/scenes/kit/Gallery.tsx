@@ -10,7 +10,9 @@ import { Bubble, NumberArrow } from './Legend';
 import { BikeBox, Crosswalk, RoadArrow, StopLine, StopText, YieldLine, Zebra } from './Markings';
 import { Pedestrian, type PedestrianKind } from './Pedestrian';
 import { Road, type RoadLayout } from './Road';
-import { Building, Tree } from './Scenery';
+import { BeaconArt, RiderArt, TrafficOfficerArt, VestArt } from './peopleArt';
+import { Building, TrafficCone, Tree } from './Scenery';
+import { BarrierArmArt, RailLightsArt, RailwayArt, SaintAndrewCrossArt } from './sceneryArt';
 import { Sign, type SignGlyph, type SignShape } from './Sign';
 import { palette } from './theme';
 import { TrafficLight, type LightState } from './TrafficLight';
@@ -99,6 +101,15 @@ export function Gallery(): ReactNode {
       <Section title="Décor et légendes">
         <Cell label="arbre" width={50}><Tree x={0} y={0} /></Cell>
         <Cell label="bâtiment" width={80}><Building x={-30} y={-18} width={60} height={36} /></Cell>
+        <Cell label="cône" width={40}><TrafficCone x={0} y={0} size={1.6} /></Cell>
+        <Cell label="croix St-André" width={60}><SaintAndrewCrossArt /></Cell>
+        <Cell label="feux de PN" width={60}><RailLightsArt /></Cell>
+        <Cell label="barrière" width={70}><g transform="translate(-30 0)"><BarrierArmArt length={42} /></g></Cell>
+        <Cell label="voie" width={50} height={60}><RailwayArt x={0} height={60} /></Cell>
+        <Cell label="cavalier" width={70}><g transform="scale(1.3)"><RiderArt color="#8a5a2b" /></g></Cell>
+        <Cell label="agent" width={100}><g transform="scale(1.35)"><TrafficOfficerArt /></g></Cell>
+        <Cell label="gilet" width={40}><g transform="scale(2)"><VestArt /></g></Cell>
+        <Cell label="gyrophares" width={80}><g transform="translate(-18 0)"><BeaconArt color="#ff9600" /></g><g transform="translate(18 0)"><BeaconArt color="#1cb0f6" /></g></Cell>
         <Cell label="flèche 1-2-3" width={110}><NumberArrow x={-30} y={0} n={1} to={[-10, 8]} /><NumberArrow x={10} y={-4} n={2} /><NumberArrow x={34} y={4} n={3} /></Cell>
         <Cell label="bulle" width={150} height={64}><Bubble x={0} y={0} tail="none" lines={['Priorité à droite']} width={130} /></Cell>
       </Section>

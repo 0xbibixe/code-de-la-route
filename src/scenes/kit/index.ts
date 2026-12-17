@@ -12,5 +12,7 @@ export { Pedestrian, type PedestrianKind, type PedestrianProps } from './Pedestr
 export { TrafficLight, type LightState, type TrafficLightProps } from './TrafficLight';
 export { Sign, type SignGlyph, type SignProps, type SignShape } from './Sign';
 export { WarningTriangleArt } from './elementArt';
-export { Tree, Building, type BuildingProps } from './Scenery';
+export { Tree, Building, TrafficCone, type BuildingProps } from './Scenery';
+export { BarrierArmArt, RailwayArt, RailLightsArt, SaintAndrewCrossArt } from './sceneryArt';
+export { RiderArt, TrafficOfficerArt, VestArt, BeaconArt } from './peopleArt';
 export { NumberArrow, Bubble, type BubbleProps, type NumberArrowProps } from './Legend';
