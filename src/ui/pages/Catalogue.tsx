@@ -17,11 +17,10 @@ type TrackFilter = Track | 'tous';
 interface FilterState {
   level: LevelFilter;
   track: TrackFilter;
-  quizOnly: boolean;
   query: string;
 }
 
-const NO_FILTER: FilterState = { level: 'tous', track: 'tous', quizOnly: false, query: '' };
+const NO_FILTER: FilterState = { level: 'tous', track: 'tous', query: '' };
 
 const normalize = (s: string): string =>
   s
@@ -30,10 +29,9 @@ const normalize = (s: string): string =>
     .toLowerCase()
     .trim();
 
-function matches(v: CourseView, { level, track, quizOnly, query }: FilterState): boolean {
+function matches(v: CourseView, { level, track, query }: FilterState): boolean {
   if (level !== 'tous' && v.level !== level) return false;
   if (track !== 'tous' && v.track !== track) return false;
-  if (quizOnly && !v.hasQuiz) return false;
   const q = normalize(query);
   return q === '' || normalize(`${v.title} ${TRACK_LABELS[v.track]}`).includes(q);
 }
@@ -43,12 +41,12 @@ function Filters({ filters, update }: { filters: FilterState; update: (patch: Pa
   return (
     <div className="filters">
       <label className="search">
-        <span className="visually-hidden">Rechercher un cours</span>
+        <span className="visually-hidden">Rechercher un thème</span>
         <Icon name="search" size={20} />
         <input
           type="search"
           className="search__input"
-          placeholder="Rechercher un cours"
+          placeholder="Rechercher un thème"
           value={filters.query}
           onChange={(e) => update({ query: e.target.value })}
         />
@@ -81,25 +79,17 @@ function Filters({ filters, update }: { filters: FilterState; update: (patch: Pa
           </button>
         ))}
       </div>
-      <label className="check">
-        <input type="checkbox" checked={filters.quizOnly} onChange={(e) => update({ quizOnly: e.target.checked })} />
-        <span className="check__box" aria-hidden="true">
-          <Icon name="check" size={16} />
-        </span>
-        <span>Avec quiz officiel</span>
-      </label>
     </div>
   );
 }
 
-function emptyMessage({ query, level, track, quizOnly }: FilterState): string {
+function emptyMessage({ query, level, track }: FilterState): string {
   const q = query.trim();
-  const what = q === '' ? 'Aucun cours ne correspond' : `Aucun cours ne correspond à «\u00a0${q}\u00a0»`;
+  const what = q === '' ? 'Aucun thème ne correspond' : `Aucun thème ne correspond à «\u00a0${q}\u00a0»`;
   const hints = [
     q !== '' ? 'vérifier l’orthographe' : '',
     level !== 'tous' ? 'choisir un autre niveau' : '',
     track !== 'tous' ? 'choisir un autre parcours' : '',
-    quizOnly ? 'retirer le filtre quiz' : '',
   ].filter(Boolean);
   return hints.length === 0 ? `${what}.` : `${what}. Essaie de ${hints.join(', ').replace(/, ([^,]*)$/, ' ou $1')}.`;
 }
@@ -124,12 +114,12 @@ export default function Catalogue() {
   return (
     <div className="page page--catalogue">
       <header className="page-head">
-        <h1 className="display">Catalogue</h1>
-        <p className="muted">Tous les cours de Claude Academy, rangés par parcours.</p>
+        <h1 className="display">Thèmes</h1>
+        <p className="muted">Tous les thèmes du programme de l’examen du code, rangés par parcours.</p>
       </header>
       <Filters filters={filters} update={update} />
       <p className="result-count" role="status">
-        {plural(visible.length, 'cours affiché', 'cours affichés')}
+        {plural(visible.length, 'thème affiché', 'thèmes affichés')}
       </p>
       {groups.length === 0 ? (
         <div className="empty">
@@ -151,7 +141,7 @@ export default function Catalogue() {
               />
               <h2 id={`track-${g.track}`} className="track__title">
                 {TRACK_LABELS[g.track]}
-                <span className="track__count">{g.items.length} cours</span>
+                <span className="track__count">{plural(g.items.length, 'thème', 'thèmes')}</span>
               </h2>
             </div>
             <div className="course-grid">

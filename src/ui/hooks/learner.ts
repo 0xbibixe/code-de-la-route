@@ -8,11 +8,8 @@ import { localTz } from '../../lib/tz';
 
 export { localTz };
 
-/**
- * track -> slugs of the courses that have an official quiz, so markCoursePassed can award track
- * achievements. Courses without a quiz cannot be marked passed, so they must not be required.
- */
-export const TRACK_COURSES: TrackCourses = COURSE_CATALOG.filter((c) => c.hasQuiz).reduce<Record<string, string[]>>(
+/** track -> slugs of its themes, so finishing every theme of a track awards the track achievement. */
+export const TRACK_COURSES: TrackCourses = COURSE_CATALOG.reduce<Record<string, string[]>>(
   (acc, c) => ({ ...acc, [c.track]: [...(acc[c.track] ?? []), c.slug] }),
   {},
 );

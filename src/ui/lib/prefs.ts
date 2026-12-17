@@ -4,11 +4,11 @@
  * All access is wrapped so a denied/full storage never crashes the UI.
  */
 export const PREF_KEYS = {
-  onboarded: 'pocket-academy-onboarded',
-  theme: 'pocket-academy-theme',
-  daily: 'pocket-academy-daily',
+  onboarded: 'permis-pocket-onboarded',
+  theme: 'permis-pocket-theme',
+  daily: 'permis-pocket-daily',
   /** Local day (YYYY-MM-DD) on which the daily-goal burst last played, so it plays once per day. */
-  goalBurst: 'pocket-academy-goal-burst',
+  goalBurst: 'permis-pocket-goal-burst',
 } as const;
 
 export type ThemeChoice = 'auto' | 'clair' | 'sombre';

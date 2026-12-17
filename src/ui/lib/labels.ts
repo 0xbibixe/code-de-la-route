@@ -1,13 +1,12 @@
 import { LEVELS, TRACKS, type Level, type Track } from '../../content/schema';
 
 export const TRACK_LABELS: Record<Track, string> = {
-  fondamentaux: 'Fondamentaux',
-  'claude-code': 'Claude Code',
-  api: 'API & développeurs',
-  'agents-mcp': 'Agents & MCP',
-  cloud: 'Cloud (Bedrock, Vertex)',
-  'ai-fluency': 'AI Fluency',
-  entreprise: 'Entreprise & équipes',
+  regles: 'Règles & réglementation',
+  conducteur: 'Le conducteur',
+  route: 'Route & signalisation',
+  usagers: 'Les autres usagers',
+  vehicule: 'Véhicule & environnement',
+  secours: 'Accidents & secours',
 };
 
 export const LEVEL_LABELS: Record<Level, string> = {
@@ -17,14 +16,6 @@ export const LEVEL_LABELS: Record<Level, string> = {
 };
 
 export { LEVELS, TRACKS };
-
-export function formatDuration(min: number | null): string {
-  if (min === null) return 'Durée libre';
-  if (min < 60) return `${min} min`;
-  const h = Math.floor(min / 60);
-  const m = min % 60;
-  return m === 0 ? `${h} h` : `${h} h ${String(m).padStart(2, '0')}`;
-}
 
 export const plural = (n: number, one: string, many: string): string => `${n} ${n > 1 ? many : one}`;
 
@@ -39,14 +30,14 @@ const BASE_ACHIEVEMENTS: Record<string, AchievementLabel> = {
   'streak-3': { title: 'Trois jours de suite', description: 'Apprendre trois jours d’affilée.' },
   'streak-7': { title: 'Une semaine entière', description: 'Apprendre sept jours d’affilée.' },
   'streak-30': { title: 'Un mois de constance', description: 'Apprendre trente jours d’affilée.' },
-  'first-course': { title: 'Premier quiz officiel', description: 'Déclarer un premier quiz officiel réussi.' },
+  'first-course': { title: 'Premier thème terminé', description: 'Terminer toutes les leçons d’un premier thème.' },
   'questions-100': { title: 'Cent questions', description: 'Répondre à cent questions différentes.' },
 };
 
 const TRACK_ACHIEVEMENTS: Record<string, AchievementLabel> = Object.fromEntries(
   TRACKS.map((t) => [
     `track-${t}`,
-    { title: `Parcours ${TRACK_LABELS[t]}`, description: `Réussir tous les quiz du parcours ${TRACK_LABELS[t]}.` },
+    { title: `Parcours ${TRACK_LABELS[t]}`, description: `Terminer tous les thèmes du parcours ${TRACK_LABELS[t]}.` },
   ]),
 );
 

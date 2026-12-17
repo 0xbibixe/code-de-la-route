@@ -22,8 +22,8 @@ describe('Mascot', () => {
     expect(img).toHaveAttribute('alt', '');
     expect(img).toHaveAttribute('aria-hidden', 'true');
     cleanup();
-    render(<Mascot mood="happy" label="Étincelle te salue" />);
-    expect(screen.getByRole('img', { name: 'Étincelle te salue' })).not.toHaveAttribute('aria-hidden');
+    render(<Mascot mood="happy" label="La mascotte te salue" />);
+    expect(screen.getByRole('img', { name: 'La mascotte te salue' })).not.toHaveAttribute('aria-hidden');
   });
 
   it('uses the head-only icon at header sizes, without a loop', () => {

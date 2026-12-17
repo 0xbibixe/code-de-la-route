@@ -11,7 +11,7 @@ interface Tab {
 
 const TABS: readonly Tab[] = [
   { to: '/', label: 'Apprendre', icon: 'path', end: true },
-  { to: '/catalogue', label: 'Catalogue', icon: 'catalogue' },
+  { to: '/catalogue', label: 'Thèmes', icon: 'catalogue' },
   { to: '/revision', label: 'Révision', icon: 'review' },
   { to: '/profil', label: 'Profil', icon: 'profile' },
 ];

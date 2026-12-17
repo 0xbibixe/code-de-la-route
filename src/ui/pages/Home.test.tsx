@@ -29,13 +29,14 @@ describe('Home', () => {
   it('shows the course readiness gauge for a started course', () => {
     seedLearner({ lessonDone: { [`${FIXTURE_SLUG}.0`]: { score: 1, at: Date.now() } } });
     renderApp('/', [fixtureCourse]);
-    const gauge = screen.getByRole('meter', { name: /préparation au quiz officiel/i });
+    const gauge = screen.getByRole('meter', { name: /préparation à l.examen/i });
     expect(gauge).toHaveAttribute('aria-valuenow', '0');
   });
 
-  it('invites to pick a course when no course content exists', () => {
+  it('shows a clean preparation state when no content exists yet', () => {
     renderApp('/', []);
-    expect(screen.getByRole('link', { name: /choisir un cours/i })).toHaveAttribute('href', '/catalogue');
+    expect(screen.getByRole('heading', { name: /contenu en cours de préparation/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /voir les thèmes/i })).toHaveAttribute('href', '/catalogue');
   });
 
   it('first run asks for a daily goal with 3 choices and stores it', () => {

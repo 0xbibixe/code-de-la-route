@@ -51,7 +51,7 @@ export function createCourseStore(source: CourseSource, initial: CourseSnapshot 
       (e: unknown) => {
         const error = e instanceof Error ? e.message : String(e);
         // Invalid content must not take the app down: the course falls back to catalogue data.
-        console.error('[Pocket Academy] contenu du cours ignoré :', error);
+        console.error('[Permis Pocket] contenu du thème ignoré :', error);
         set(slug, { status: 'error', error });
       },
     );
@@ -82,7 +82,7 @@ export function preloadedSource(courses: readonly Course[]): [CourseSource, Cour
     slugs: courses.map((c) => c.slug),
     load: (slug) => {
       const course = courses.find((c) => c.slug === slug);
-      return course ? Promise.resolve(course) : Promise.reject(new Error(`Cours absent : ${slug}`));
+      return course ? Promise.resolve(course) : Promise.reject(new Error(`Thème absent : ${slug}`));
     },
   };
   const initial: CourseSnapshot = Object.fromEntries(courses.map((course) => [course.slug, { status: 'ready', course }]));

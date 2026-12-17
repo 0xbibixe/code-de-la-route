@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cleanup, fireEvent, screen, within } from '@testing-library/react';
+import { cleanup, screen, within } from '@testing-library/react';
 import { renderApp, seedLearner } from '../../../tests/ui/render';
 import { fixtureCourse, FIXTURE_SLUG } from '../../../tests/fixtures/course';
 import { useLearner } from '../../store';
@@ -33,44 +33,23 @@ describe('CoursePath', () => {
     expect(states()).toEqual(['gold', 'done', 'available']);
   });
 
-  it("CoursePath shows 'Passer le quiz officiel' link with target=_blank rel=noopener to course.url", () => {
+  it('an unfinished theme shows the mock exam teaser, not the gold badge', () => {
+    seedLearner({
+      lessonDone: {
+        [`${FIXTURE_SLUG}.0`]: { score: 1, at: 1 },
+        [`${FIXTURE_SLUG}.1`]: { score: 1, at: 1 },
+      },
+    });
     renderApp(`/cours/${FIXTURE_SLUG}`, [fixtureCourse]);
-    const link = screen.getByRole('link', { name: /passer le quiz officiel/i });
-    expect(link).toHaveAttribute('href', fixtureCourse.url);
-    expect(link).toHaveAttribute('target', '_blank');
-    expect(link.getAttribute('rel')).toContain('noopener');
-    expect(link.getAttribute('rel')).toContain('noreferrer');
+    expect(screen.getByRole('heading', { name: 'Examen blanc' })).toBeInTheDocument();
+    expect(screen.queryByRole('img', { name: /thème terminé/i })).toBeNull();
+    expect(useLearner.getState().coursePassed[FIXTURE_SLUG]).toBeUndefined();
   });
 
-  it('marking course passed shows gold badge', () => {
+  it('a finished theme shows the gold badge', () => {
+    seedLearner({ coursePassed: { [FIXTURE_SLUG]: 100 } });
     renderApp(`/cours/${FIXTURE_SLUG}`, [fixtureCourse]);
-    expect(screen.queryByRole('img', { name: /quiz officiel réussi/i })).toBeNull();
-    expect(screen.getByText(/rien n.est envoyé à anthropic/i)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /j.ai réussi le quiz officiel/i }));
-    const sheet = screen.getByRole('dialog', { name: /tu as bien réussi le quiz officiel/i });
-    expect(useLearner.getState().coursePassed[FIXTURE_SLUG]).toBeUndefined();
-    fireEvent.click(within(sheet).getByRole('button', { name: /oui, je l.ai réussi/i }));
-    expect(useLearner.getState().coursePassed[FIXTURE_SLUG]).toBe(100);
-    expect(screen.getByRole('img', { name: /quiz officiel réussi/i })).toBeInTheDocument();
-    expect(useLearner.getState().achievements).toContain('first-course');
-    // Honest copy: the app cannot know whether a badge was issued on the official site.
-    expect(screen.queryByText(/badge .*t.attend/i)).toBeNull();
-    expect(screen.getByText(/si ce cours délivre un badge/i)).toBeInTheDocument();
-  });
-
-  it('the passed confirmation can be cancelled, and un-marking needs no confirmation', () => {
-    renderApp(`/cours/${FIXTURE_SLUG}`, [fixtureCourse]);
-    const toggle = screen.getByRole('button', { name: /j.ai réussi le quiz officiel/i });
-    fireEvent.click(toggle);
-    fireEvent.click(within(screen.getByRole('dialog')).getByRole('button', { name: /pas encore/i }));
-    expect(screen.queryByRole('dialog')).toBeNull();
-    expect(useLearner.getState().coursePassed[FIXTURE_SLUG]).toBeUndefined();
-    fireEvent.click(toggle);
-    fireEvent.click(within(screen.getByRole('dialog')).getByRole('button', { name: /oui/i }));
-    expect(toggle).toHaveAttribute('aria-pressed', 'true');
-    fireEvent.click(toggle);
-    expect(screen.queryByRole('dialog')).toBeNull();
-    expect(useLearner.getState().coursePassed[FIXTURE_SLUG]).toBeUndefined();
+    expect(screen.getByRole('img', { name: /thème terminé/i })).toBeInTheDocument();
   });
 
   it('lesson links use the player route helper', () => {
@@ -78,22 +57,16 @@ describe('CoursePath', () => {
     expect(within(nodes()[0]!).getByRole('link')).toHaveAttribute('href', lessonPath(FIXTURE_SLUG, `${FIXTURE_SLUG}.0`));
   });
 
-  it('a course without content shows catalogue data and a coming-soon state', () => {
-    renderApp('/cours/claude-101', [fixtureCourse]);
-    expect(screen.getByRole('heading', { level: 1, name: 'Claude 101' })).toBeInTheDocument();
-    expect(screen.getByText(/contenu bientôt disponible/i)).toBeInTheDocument();
+  it('a theme without content shows catalogue data and a preparation state', () => {
+    renderApp('/cours/conducteur', [fixtureCourse]);
+    expect(screen.getByRole('heading', { level: 1, name: 'Le conducteur' })).toBeInTheDocument();
+    expect(screen.getByText(/contenu en cours de préparation/i)).toBeInTheDocument();
     expect(screen.queryAllByTestId('lesson-node')).toHaveLength(0);
-    expect(screen.getByRole('link', { name: /passer le quiz officiel/i })).toBeInTheDocument();
-  });
-
-  it('a course without official quiz has no quiz link', () => {
-    renderApp('/cours/introduction-to-subagents', []);
-    expect(screen.queryByRole('link', { name: /passer le quiz officiel/i })).toBeNull();
   });
 
   it('unknown slug shows a not-found message', () => {
     renderApp('/cours/nope', []);
-    expect(screen.getByText(/cours introuvable/i)).toBeInTheDocument();
+    expect(screen.getByText(/thème introuvable/i)).toBeInTheDocument();
   });
 
   it('pops a node unlocked since the last visit, never on first load', () => {
@@ -108,10 +81,10 @@ describe('CoursePath', () => {
     expect(within(nodes()[1]!).getByRole('link')).toHaveAttribute('href', `/lecon/${FIXTURE_SLUG}/${FIXTURE_SLUG}.1`);
   });
 
-  it('shows the track emblem in the course header and a proud Étincelle once passed', () => {
+  it('shows the track emblem in the course header and a proud mascot once passed', () => {
     seedLearner({ coursePassed: { [FIXTURE_SLUG]: 100 } });
     renderApp(`/cours/${FIXTURE_SLUG}`, [fixtureCourse]);
-    expect(screen.getByRole('img', { name: /parcours claude code : (terminé|en cours)/i })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: /parcours règles & réglementation : (terminé|en cours)/i })).toBeInTheDocument();
     expect(document.querySelector('.quiz [data-mood]')).toHaveAttribute('data-mood', 'proud');
   });
 });

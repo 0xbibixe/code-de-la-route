@@ -19,7 +19,7 @@ export function safeLoad(loader: CourseLoader): { courses: Course[]; error: stri
   } catch (e) {
     const error = e instanceof Error ? e.message : String(e);
     // Invalid content must not take the app down: courses fall back to catalogue data.
-    console.error('[Pocket Academy] contenu des cours ignoré :', error);
+    console.error('[Permis Pocket] contenu des thèmes ignoré :', error);
     return { courses: [], error };
   }
 }
@@ -27,13 +27,10 @@ export function safeLoad(loader: CourseLoader): { courses: Course[]; error: stri
 const toEntry = (c: Course): CatalogEntry => ({
   slug: c.slug,
   title: c.title,
-  url: c.url,
+  theme: c.theme,
   track: c.track,
   level: c.level,
-  durationMin: c.durationMin,
-  hasQuiz: c.hasQuiz,
-  hasBadge: c.hasBadge,
-  lessonCountOfficial: c.lessonCountOfficial,
+  description: c.description,
 });
 
 type StatusOf = (slug: string, course: Course | null) => CourseStatus;

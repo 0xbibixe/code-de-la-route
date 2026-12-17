@@ -61,7 +61,7 @@ describe('Profile and achievements', () => {
       xp: 250,
       // stale stored count: last activity long ago, so the displayed streak is 0
       streak: { count: 9, best: 12, lastDay: '2020-01-01', freezes: 0, graceUsedAt: null },
-      coursePassed: { 'claude-code-101': 100 },
+      coursePassed: { 'dispositions-legales': 100 },
     });
     renderApp('/profil', [fixtureCourse]);
     expect(screen.getByRole('heading', { level: 1, name: /ton profil/i })).toBeInTheDocument();
@@ -75,33 +75,33 @@ describe('Profile and achievements', () => {
     seedLearner({ achievements: ['first-lesson', 'streak-3'] });
     renderApp('/succes', []);
     const list = screen.getByRole('list', { name: /liste des succès/i });
-    expect(within(list).getAllByRole('listitem')).toHaveLength(14);
+    expect(within(list).getAllByRole('listitem')).toHaveLength(13);
     const first = within(list).getByRole('listitem', { name: /première leçon/i });
     expect(within(first).getByText('Débloqué')).toBeInTheDocument();
     const perfect = within(list).getByRole('listitem', { name: /sans faute/i });
     expect(within(perfect).getByText('Verrouillé')).toBeInTheDocument();
     // Medals: decorative artwork, gold track emblem for track achievements.
     expect(first.querySelector('img.medal')).toHaveAttribute('alt', '');
-    const track = within(list).getByRole('listitem', { name: /parcours claude code/i });
-    expect(track.querySelector('img.medal')).toHaveAttribute('src', TRACK_EMBLEM_URLS['claude-code'].gold);
+    const track = within(list).getByRole('listitem', { name: /parcours règles/i });
+    expect(track.querySelector('img.medal')).toHaveAttribute('src', TRACK_EMBLEM_URLS.regles.gold);
   });
 
   it('a locked lesson deep link redirects to the course path', () => {
-    renderApp('/lecon/claude-code-101/claude-code-101.2', [fixtureCourse]);
+    renderApp('/lecon/dispositions-legales/dispositions-legales.2', [fixtureCourse]);
     expect(screen.queryByTestId('lesson-player')).toBeNull();
-    expect(screen.getByRole('heading', { level: 1, name: 'Claude Code 101' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1, name: 'Dispositions légales en matière de circulation routière' })).toBeInTheDocument();
     expect(screen.getAllByTestId('lesson-node')).toHaveLength(3);
   });
 
   it('an available lesson opens the player without the app chrome', () => {
-    renderApp('/lecon/claude-code-101/claude-code-101.0', [fixtureCourse]);
+    renderApp('/lecon/dispositions-legales/dispositions-legales.0', [fixtureCourse]);
     expect(screen.getByTestId('lesson-player')).toBeInTheDocument();
     expect(screen.queryByRole('navigation', { name: /navigation principale/i })).toBeNull();
   });
 
   it('a lesson unlocked by the previous one is reachable by index too', () => {
-    seedLearner({ lessonDone: { 'claude-code-101.0': { score: 1, at: 1 } } });
-    renderApp('/lecon/claude-code-101/1', [fixtureCourse]);
+    seedLearner({ lessonDone: { 'dispositions-legales.0': { score: 1, at: 1 } } });
+    renderApp('/lecon/dispositions-legales/1', [fixtureCourse]);
     expect(screen.getByTestId('lesson-player')).toBeInTheDocument();
   });
 

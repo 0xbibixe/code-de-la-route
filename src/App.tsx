@@ -23,7 +23,7 @@ function NotFound() {
     <div className="page empty">
       <Mascot mood="sad" size={96} />
       <h1 className="display">Page introuvable</h1>
-      <p className="muted">Ce lien ne mène nulle part dans Pocket Academy.</p>
+      <p className="muted">Ce lien ne mène nulle part dans Permis Pocket.</p>
       <ButtonLink to="/" icon="path">
         Revenir à l’accueil
       </ButtonLink>

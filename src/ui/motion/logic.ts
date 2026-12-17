@@ -11,7 +11,7 @@ const localDayOf = (d: Date): string =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 /**
- * Streak reminder (sleepy Étincelle): a live streak (`count` is the display streak), no activity
+ * Streak reminder (sleepy la mascotte): a live streak (`count` is the display streak), no activity
  * today, evening local time. A practice session keeps the streak without earning XP, so "no activity"
  * means both no XP today and a streak not already touched today.
  */
@@ -25,9 +25,8 @@ export function isStreakAtRisk(
 }
 
 /**
- * Track emblem state. gold: the track achievement is earned, or every course of the track that has
- * an official quiz is passed. unlocked: at least one course of the track is started (a lesson done
- * or a quiz passed). locked: nothing started yet.
+ * Track emblem state. gold: the track achievement is earned, or every theme of the track is finished.
+ * unlocked: at least one theme of the track is started (a lesson done). locked: nothing started yet.
  */
 export function trackEmblemState(
   track: Track,
@@ -38,8 +37,7 @@ export function trackEmblemState(
 ): EmblemState {
   if (achievements.includes(`track-${track}`)) return 'gold';
   const courses = views.filter((v) => v.track === track);
-  const quiz = courses.filter((v) => v.hasQuiz);
-  if (quiz.length > 0 && quiz.every((v) => v.slug in passed)) return 'gold';
+  if (courses.length > 0 && courses.every((v) => v.slug in passed)) return 'gold';
   const started = courses.some(
     (v) => v.slug in passed || (v.course?.lessons.some((l) => done[l.id] !== undefined) ?? false),
   );

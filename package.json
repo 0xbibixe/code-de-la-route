@@ -1,5 +1,5 @@
 {
-  "name": "claude-academy-learning-app",
+  "name": "permis-pocket",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -10,7 +10,6 @@
     "typecheck": "tsc --noEmit",
     "validate:content": "tsx scripts/validate-content.ts",
     "audit:content": "node scripts/audit-content.mjs",
-    "lock:ids": "tsx scripts/lock-ids.ts",
     "test:e2e": "playwright test",
     "icons": "node scripts/make-icons.mjs"
   },

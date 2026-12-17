@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Generates the PWA icons (original art: indigo field, orange spark) into public/icons.
+ * Generates the PWA icons (original art: green field, little white car) into public/icons.
  *
  *   node scripts/make-icons.mjs
  *
@@ -18,33 +18,37 @@ import { fileURLToPath } from 'node:url';
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'icons');
 const FROM_SVG = process.argv.includes('--from-svg');
 
-// Colours from src/styles/tokens.css (--color-sky-2, --color-sky, --color-accent, --color-accent-soft).
-const SKY_2 = '#3e2fc0';
-const SKY = '#2a2392';
-const ACCENT = '#ff8a2b';
-const ACCENT_SOFT = '#ffe7d1';
-
-/** Four-point spark centred on (cx, cy) with outer radius r. */
-function spark(cx, cy, r, fill) {
-  const k = r * 0.16; // waist: how far the curves pull towards the centre
-  return `<path fill="${fill}" d="M${cx} ${cy - r} C${cx + k} ${cy - k} ${cx + k} ${cy - k} ${cx + r} ${cy} C${cx + k} ${cy + k} ${cx + k} ${cy + k} ${cx} ${cy + r} C${cx - k} ${cy + k} ${cx - k} ${cy + k} ${cx - r} ${cy} C${cx - k} ${cy - k} ${cx - k} ${cy - k} ${cx} ${cy - r} Z"/>`;
-}
+// Colours from src/styles/tokens.css (--color-primary and its edge, gold, ink).
+const GREEN_TOP = '#6bd91a';
+const GREEN = '#58cc02';
+const GOLD = '#ffc800';
+const INK = '#3c3c3c';
+const GLASS = '#ddf4ff';
 
 /** @param {{ rounded: boolean, scale: number }} o */
 function design({ rounded, scale }) {
-  const c = 256;
-  const s = (v) => Math.round(c + (v - c) * scale);
+  const t = `translate(${Math.round(256 - 256 * scale)} ${Math.round(256 - 256 * scale)}) scale(${scale})`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="${SKY_2}"/>
-      <stop offset="1" stop-color="${SKY}"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="${GREEN_TOP}"/>
+      <stop offset="1" stop-color="${GREEN}"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="${rounded ? 112 : 0}" fill="url(#bg)"/>
-  ${spark(s(244), s(268), Math.round(150 * scale), ACCENT)}
-  ${spark(s(364), s(144), Math.round(46 * scale), ACCENT_SOFT)}
-  ${spark(s(150), s(390), Math.round(24 * scale), ACCENT_SOFT)}
+  <g transform="${t}">
+    <rect x="146" y="352" width="56" height="44" rx="14" fill="${INK}"/>
+    <rect x="310" y="352" width="56" height="44" rx="14" fill="${INK}"/>
+    <path d="M168 252L204 150Q209 138 224 138H288Q303 138 308 150L344 252Z" fill="#ffffff"/>
+    <path d="M190 246L220 164H292L322 246Z" fill="${GLASS}"/>
+    <rect x="112" y="252" width="288" height="128" rx="48" fill="#cfcfcf"/>
+    <rect x="112" y="244" width="288" height="128" rx="48" fill="#ffffff"/>
+    <circle cx="164" cy="300" r="20" fill="${GOLD}"/>
+    <circle cx="348" cy="300" r="20" fill="${GOLD}"/>
+    <ellipse cx="234" cy="208" rx="11" ry="15" fill="${INK}"/>
+    <ellipse cx="278" cy="208" rx="11" ry="15" fill="${INK}"/>
+    <path d="M222 318Q256 346 290 318" fill="none" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>
+  </g>
 </svg>
 `;
 }
@@ -52,7 +56,7 @@ function design({ rounded, scale }) {
 const SOURCES = {
   any: FROM_SVG ? readFileSync(join(OUT, 'icon.svg'), 'utf8') : design({ rounded: true, scale: 1 }),
   // Maskable and Apple icons are full bleed (the platform applies its own mask/corners);
-  // the spark is shrunk to stay inside the maskable safe zone.
+  // the car is shrunk to stay inside the maskable safe zone.
   maskable: FROM_SVG ? readFileSync(join(OUT, 'icon-maskable.svg'), 'utf8') : design({ rounded: false, scale: 0.78 }),
 };
 

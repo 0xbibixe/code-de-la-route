@@ -5,9 +5,9 @@ interface ReadinessGaugeProps {
 }
 
 const verdict = (v: number): string =>
-  v >= 85 ? 'Prêt à tenter le quiz' : v >= 50 ? 'En bonne voie' : v > 0 ? 'Les bases se posent' : 'Pas encore commencé';
+  v >= 85 ? 'Prêt pour l’examen' : v >= 50 ? 'En bonne voie' : v > 0 ? 'Les bases se posent' : 'Pas encore commencé';
 
-/** Readiness for the official quiz (courseReadiness, 0..100). An estimate, never a promise. */
+/** Readiness for the exam (courseReadiness, 0..100). An estimate, never a promise. */
 export function ReadinessGauge({ value, title }: ReadinessGaugeProps) {
   const v = Math.round(Math.min(100, Math.max(0, value)));
   return (
@@ -19,7 +19,7 @@ export function ReadinessGauge({ value, title }: ReadinessGaugeProps) {
       <div
         className="gauge__track"
         role="meter"
-        aria-label={`Préparation au quiz officiel : ${title}`}
+        aria-label={`Préparation à l’examen : ${title}`}
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={v}

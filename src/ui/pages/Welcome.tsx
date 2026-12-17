@@ -14,13 +14,13 @@ export function Welcome({ initialGoal, onDone }: { initialGoal: number; onDone: 
   const [goal, setGoal] = useState(GOAL_CHOICES.some((c) => c.value === initialGoal) ? initialGoal : 30);
   return (
     <section className="welcome" aria-labelledby="welcome-title">
-      <Mascot mood="happy" size={104} label="Étincelle, la mascotte, te souhaite la bienvenue" />
+      <Mascot mood="happy" size={104} label="La mascotte te souhaite la bienvenue" />
       <h1 id="welcome-title" className="display">
-        Bienvenue sur Pocket Academy
+        Bienvenue sur Permis Pocket
       </h1>
       <p className="lede">
-        Les cours de Claude Academy en petites leçons de quelques minutes, pour préparer les quiz officiels depuis ton
-        téléphone. Quel rythme te convient ?
+        Prépare le code de la route en petites leçons de quelques minutes, où que tu sois, même sans réseau. Quel rythme te
+        convient ?
       </p>
       <ChoiceGroup legend="Objectif quotidien" options={GOAL_CHOICES} value={goal} onChange={setGoal} layout="stack" />
       <div className="welcome__cta">

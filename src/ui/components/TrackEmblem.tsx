@@ -3,7 +3,7 @@ import type { Track } from '../../content/schema';
 
 /** Spoken state: the locked emblem is deliberately faint, so its meaning is always in text too. */
 export const EMBLEM_STATE_TEXT: Record<EmblemState, string> = {
-  locked: 'verrouillé, aucun cours commencé',
+  locked: 'verrouillé, aucun thème commencé',
   unlocked: 'en cours',
   gold: 'terminé, emblème d’or',
 };
@@ -11,7 +11,7 @@ export const EMBLEM_STATE_TEXT: Record<EmblemState, string> = {
 interface TrackEmblemProps {
   track: Track;
   state: EmblemState;
-  /** Track name, for the accessible name ("Parcours Claude Code : en cours"). */
+  /** Track name, for the accessible name ("Parcours La route : en cours"). */
   label: string;
   size?: number;
   className?: string;

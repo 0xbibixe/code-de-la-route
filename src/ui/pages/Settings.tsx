@@ -87,7 +87,7 @@ export default function Settings() {
           Données
         </h2>
         <p className="muted small">
-          Ta progression reste sur cet appareil. Rien n’est envoyé à un serveur ni à Anthropic.
+          Ta progression reste sur cet appareil. Rien n’est envoyé à un serveur.
         </p>
         <Button variant="danger" onClick={() => setConfirming(true)}>
           Tout réinitialiser

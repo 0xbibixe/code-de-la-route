@@ -4,8 +4,8 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // Values from src/styles/tokens.css: --color-sky (theme bar) and --color-bg (splash background).
-const THEME_COLOR = '#c4623f';
-const BACKGROUND_COLOR = '#faf9f5';
+const THEME_COLOR = '#58cc02';
+const BACKGROUND_COLOR = '#ffffff';
 
 export default defineConfig({
   // Relative base: the static build works from any sub-path (HashRouter handles routing).
@@ -19,9 +19,9 @@ export default defineConfig({
       injectRegister: false,
       manifest: {
         id: './',
-        name: 'Pocket Academy',
-        short_name: 'Pocket Acad.',
-        description: 'Les cours de Claude Academy en petites leçons, pour préparer les quiz officiels depuis ton téléphone.',
+        name: 'Permis Pocket',
+        short_name: 'Permis',
+        description: 'Prépare l’examen du code de la route (ETG) en petites leçons, avec des questions à choix multiples et des mises en situation, même sans connexion.',
         lang: 'fr',
         dir: 'ltr',
         display: 'standalone',
@@ -39,7 +39,7 @@ export default defineConfig({
       },
       workbox: {
         // Precache everything the app can need offline: shell, every lazy course chunk, fonts, icons.
-        globPatterns: ['**/*.{html,js,css,woff2,png,svg,webmanifest,txt}'],
+        globPatterns: ['**/*.{html,js,css,woff2,png,jpg,svg,mp4,webmanifest,txt}'],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,

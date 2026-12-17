@@ -71,7 +71,17 @@ function GoalPanel() {
   );
 }
 
-function ContinueCard({ view, views, loading }: { view: CourseView | null; views: readonly CourseView[]; loading: boolean }) {
+function ContinueCard({
+  view,
+  views,
+  loading,
+  hasContent,
+}: {
+  view: CourseView | null;
+  views: readonly CourseView[];
+  loading: boolean;
+  hasContent: boolean;
+}) {
   const done = useLearner((s) => s.lessonDone);
   const passed = useLearner((s) => s.coursePassed);
   const achievements = useLearner((s) => s.achievements);
@@ -84,9 +94,22 @@ function ContinueCard({ view, views, loading }: { view: CourseView | null; views
         <div className="continue__head">
           <Mascot mood="thinking" size={48} />
           <p className="muted" role="status">
-            Chargement du cours…
+            Chargement du thème…
           </p>
         </div>
+      </Card>
+    );
+  }
+  if (view?.course == null && !hasContent) {
+    return (
+      <Card className="continue continue--empty" aria-labelledby="continue-title">
+        <h2 id="continue-title" className="section-title">
+          Contenu en cours de préparation
+        </h2>
+        <p className="muted">Les leçons du code de la route arrivent bientôt. Tu peux déjà parcourir les douze thèmes du programme.</p>
+        <ButtonLink to="/catalogue" icon="catalogue">
+          Voir les thèmes
+        </ButtonLink>
       </Card>
     );
   }
@@ -96,9 +119,9 @@ function ContinueCard({ view, views, loading }: { view: CourseView | null; views
         <h2 id="continue-title" className="section-title">
           Par où commencer ?
         </h2>
-        <p className="muted">Trente cours t’attendent, des fondamentaux aux agents. Choisis-en un pour ouvrir ton sentier.</p>
+        <p className="muted">Douze thèmes couvrent tout le programme de l’examen du code. Choisis-en un pour ouvrir ton sentier.</p>
         <ButtonLink to="/catalogue" icon="catalogue">
-          Choisir un cours
+          Choisir un thème
         </ButtonLink>
       </Card>
     );
@@ -144,7 +167,7 @@ function ContinueCard({ view, views, loading }: { view: CourseView | null; views
         </ButtonLink>
       ) : (
         <ButtonLink to={coursePath(view.slug)} variant="secondary" icon="trophy" block>
-          Voir le quiz officiel
+          Voir le thème
         </ButtonLink>
       )}
     </Card>
@@ -177,7 +200,7 @@ function ReadinessList({ views }: { views: CourseView[] }) {
   return (
     <Card className="readiness" aria-labelledby="readiness-title">
       <h2 id="readiness-title" className="section-title">
-        Préparation au quiz officiel
+        Préparation à l’examen
       </h2>
       <p className="muted small">Estimation calculée sur cet appareil à partir de tes révisions. Ce n’est pas une garantie.</p>
       <div className="readiness__list">
@@ -192,7 +215,7 @@ function ReadinessList({ views }: { views: CourseView[] }) {
 export default function Home() {
   const done = useLearner((s) => s.lessonDone);
   const first = useFirstAvailableSlug();
-  // Only the courses Home shows are loaded: the ones started, plus the default first course.
+  // Only the themes Home shows are loaded: the ones started, plus the default first theme.
   const wanted = [...Object.keys(done).map(slugOfId), ...(first ? [first] : [])];
   const views = useCourses(wanted);
   const current = currentCourseView(views, done);
@@ -201,7 +224,7 @@ export default function Home() {
     <div className="page page--home">
       <GoalPanel />
       <div className="home-grid">
-        <ContinueCard view={current} views={views} loading={loading} />
+        <ContinueCard view={current} views={views} loading={loading} hasContent={first !== null} />
         <InstallPrompt />
         <StreakRow />
         <ReadinessList views={startedViews(views, done)} />

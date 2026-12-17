@@ -10,9 +10,9 @@ import { StreakFlame } from './StreakFlame';
 
 export function BrandMark() {
   return (
-    <Link to="/" className="brand" aria-label="Pocket Academy, accueil">
+    <Link to="/" className="brand" aria-label="Permis Pocket, accueil">
       <Mascot size={28} />
-      <span className="brand__name">Pocket Academy</span>
+      <span className="brand__name">Permis Pocket</span>
     </Link>
   );
 }

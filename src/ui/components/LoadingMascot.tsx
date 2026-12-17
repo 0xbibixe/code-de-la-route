@@ -1,6 +1,6 @@
 import { Mascot } from './Mascot';
 
-/** Loading state (e.g. a Suspense fallback): Étincelle thinking, announced politely. */
+/** Loading state (e.g. a Suspense fallback): la mascotte thinking, announced politely. */
 export function LoadingMascot({ text = 'Chargement…' }: { text?: string }) {
   return (
     <div className="loading" role="status">

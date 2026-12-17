@@ -36,7 +36,7 @@ const renderLesson = (path: string) =>
 describe('LessonPage', () => {
   it('shows a friendly state when there is no content yet', () => {
     // A catalogue course whose content file does not exist yet.
-    renderLesson(lessonPath('claude-101', '0'));
+    renderLesson(lessonPath('conducteur', '0'));
     expect(screen.getByText(/pas encore de contenu/i)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Retour/ })).toBeInTheDocument();
   });

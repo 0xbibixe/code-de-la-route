@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import { MASCOT_ICON_URL, MOOD_URLS, type Mood } from '../../assets/mascot';
 
-/** Étincelle moods. 'sad' is drawn as encouraging, never mocking. */
+/** la mascotte moods. 'sad' is drawn as encouraging, never mocking. */
 export type MascotMood = Mood;
 
 /** At or below this size the head-only icon reads better than the full body. */
@@ -31,7 +31,7 @@ interface MascotProps {
   style?: CSSProperties;
 }
 
-/** Étincelle, Pocket Academy's spark creature. Fixed width/height: no layout shift while the SVG loads. */
+/** The Permis Pocket mascot (a little car). Fixed width/height: no layout shift while the SVG loads. */
 export function Mascot({ mood = 'idle', size = 96, label, animated = true, icon, className, style }: MascotProps) {
   const head = icon ?? size <= MASCOT_ICON_MAX;
   const loop = animated && !head ? LOOP[mood] : null;

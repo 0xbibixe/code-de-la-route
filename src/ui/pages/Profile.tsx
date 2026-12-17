@@ -33,7 +33,7 @@ export default function Profile() {
     { id: 'streak', icon: 'flame', value: streak, label: 'Jours de suite' },
     { id: 'best', icon: 'trophy', value: best, label: 'Meilleure série' },
     { id: 'lessons', icon: 'check', value: Object.keys(done).length, label: 'Leçons terminées' },
-    { id: 'passed', icon: 'medal', value: passed, label: 'Quiz officiels réussis' },
+    { id: 'passed', icon: 'medal', value: passed, label: 'Thèmes terminés' },
   ];
 
   return (
@@ -75,7 +75,7 @@ export default function Profile() {
       {started.length > 0 && (
         <Card aria-labelledby="profile-ready">
           <h2 id="profile-ready" className="section-title">
-            Préparation au quiz officiel
+            Préparation à l’examen
           </h2>
           <div className="readiness__list">
             {started.map((v) => (

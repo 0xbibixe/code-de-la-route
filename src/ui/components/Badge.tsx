@@ -19,10 +19,10 @@ export function Badge({ tone = 'neutral', icon, children }: BadgeProps) {
   );
 }
 
-/** Gold medal shown once the official quiz is self-reported as passed. */
+/** Gold medal shown once every lesson of a theme is done. */
 export function GoldBadge({ size = 56 }: { size?: number }) {
   return (
-    <svg className="gold-badge" width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Quiz officiel réussi">
+    <svg className="gold-badge" width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Thème terminé">
       <path d="M20 4h10l4 14h-10zM44 4H34l-4 14h10z" fill="var(--color-primary)" />
       <circle cx="32" cy="38" r="22" fill="var(--color-gold)" />
       <circle cx="32" cy="38" r="16.5" fill="none" stroke="var(--color-gold-ink)" strokeWidth="2" opacity=".5" />
