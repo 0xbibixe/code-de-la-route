@@ -33,7 +33,7 @@
           "source": {
             "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
             "date": "2021-05-31",
-            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes (panneaux de priorité) ; Code de la route R415-5",
+            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes, art. 3-1 (version en vigueur au 31 mai 2021) ; Code de la route R415-5",
             "verified": "2026-12-17"
           },
           "media": {
@@ -359,7 +359,7 @@
           "source": {
             "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
             "date": "2021-05-31",
-            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes (panneaux de priorité) ; Code de la route R415-5",
+            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes, art. 3-1 (version en vigueur au 31 mai 2021) ; Code de la route R415-5",
             "verified": "2026-12-17"
           },
           "media": {
@@ -498,7 +498,7 @@
             0,
             3
           ],
-          "explanation": "L'obligation de céder aux usagers de l'anneau s'applique quel que soit le classement de la route que l'on s'apprête à quitter, ; ils viennent par construction de la gauche de celui qui entre (R415-10).",
+          "explanation": "L'obligation de céder aux usagers de l'anneau s'applique quel que soit le classement de la route que l'on s'apprête à quitter ; ces usagers viennent, par construction, de la gauche de celui qui entre (R415-10).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
             "date": "2001-03-25",
@@ -536,7 +536,7 @@
         {
           "id": "priorites-intersections.2.5",
           "type": "multi",
-          "prompt": "Vous êtes dans un giratoire à deux voies et vous changez de voie pour préparer votre sortie. Quelles règles s'appliquent ?",
+          "prompt": "Vous circulez sur la voie intérieure d'un giratoire à deux voies et vous voulez passer sur la voie extérieure pour préparer votre sortie. Quelles règles s'appliquent ?",
           "choices": [
             "Vous pouvez changer de voie sans clignotant s'il n'y a personne",
             "Vous êtes toujours prioritaire sur ceux de l'autre voie, car vous êtes dans l'anneau",
@@ -557,7 +557,7 @@
           "media": {
             "kind": "scene",
             "ref": "priorites-giratoire-2voies",
-            "alt": "Vue de dessus d'un giratoire à deux voies : votre voiture bleue est sur la voie extérieure et une voiture rouge circule sur la voie intérieure, à sa gauche."
+            "alt": "Vue de dessus d'un giratoire à deux voies : votre voiture bleue est sur la voie intérieure et une voiture rouge circule sur la voie extérieure, à sa droite."
           }
         },
         {
@@ -611,7 +611,7 @@
             "Seulement à l'entrée du giratoire"
           ],
           "answerIndex": 2,
-          "explanation": "Tout conducteur qui va changer la direction de son véhicule doit avertir les autres usagers de son intention (R412-10) : on signale à droite avant de quitter l'anneau, après avoir dépassé la sortie précédente.",
+          "explanation": "Tout conducteur qui va changer la direction de son véhicule doit avertir les autres usagers de son intention (R412-10) : sur la voie de droite, on met le clignotant droit avant de quitter l'anneau (en pratique, après avoir dépassé la sortie qui précède celle que l'on veut prendre).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842127",
             "date": "2003-04-01",
@@ -862,7 +862,7 @@
             1,
             2
           ],
-          "explanation": "Tout conducteur cède en toutes circonstances le passage aux véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux (R415-12) et facilite leur passage en réduisant sa vitesse et, au besoin, en se garant (R414-9). Franchir un feu rouge reste interdit (R412-30).",
+          "explanation": "Tout conducteur cède en toutes circonstances le passage aux véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux (R415-12) et, lorsque la largeur ou l'état de la chaussée ne permet pas de les dépasser aisément, réduit sa vitesse et, au besoin, s'arrête ou se gare pour faciliter leur passage (R414-9). Franchir un feu rouge reste interdit (R412-30).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
             "date": "2001-03-25",
@@ -1020,11 +1020,11 @@
         {
           "id": "priorites-intersections.4.8",
           "type": "mcq",
-          "prompt": "Un tramway est à l'arrêt à une station, au milieu de la rue ; les voyageurs montent et descendent du côté de votre voie. Pouvez-vous le dépasser ?",
+          "prompt": "Un tramway est à l'arrêt à une station, au milieu de la rue ; les voyageurs montent et descendent du côté de votre voie. Pouvez-vous le dépasser de ce côté ?",
           "choices": [
             "Oui, à moins de 20 km/h",
             "Oui, en klaxonnant",
-            "Oui, par la gauche, si la voie est libre",
+            "Oui, au pas, en laissant au moins un mètre aux voyageurs",
             "Non : c'est interdit du côté où les voyageurs montent et descendent"
           ],
           "answerIndex": 3,
@@ -1038,7 +1038,7 @@
           "media": {
             "kind": "scene",
             "ref": "priorites-tram-arret",
-            "alt": "Vue de dessus : un tramway est à l'arrêt à une station, portes ouvertes côté chaussée, voyageurs qui montent et descendent ; votre voiture bleue arrive derrière lui."
+            "alt": "Vue de dessus : un tramway est à l'arrêt à une station au milieu de la rue, portes ouvertes côté chaussée, voyageurs qui montent et descendent ; votre voiture bleue arrive derrière lui, dans la voie du côté des portes."
           }
         }
       ]
@@ -1160,7 +1160,7 @@
           "prompt": "Dans lesquels de ces cas le dépassement est-il interdit ?",
           "choices": [
             "À la traversée d'une voie ferrée sans barrière ni demi-barrière",
-            "Au sommet d'une côte où la visibilité vers l'avant est insuffisante, sur route à double sens",
+            "Au sommet d'une côte où la visibilité vers l'avant est insuffisante, sur route à double sens, ligne axiale discontinue",
             "D'un tramway à l'arrêt, du côté où les voyageurs montent ou descendent",
             "D'une voiture qui roule lentement sur une ligne droite dégagée, sans circulation en face"
           ],
@@ -1200,13 +1200,13 @@
           "type": "mcq",
           "prompt": "Vous suivez une voiture à l'approche d'une intersection en croix sans feu, sans panneau et sans agent. Pouvez-vous la dépasser ?",
           "choices": [
-            "Non : le dépassement est interdit aux intersections sans priorité pour vous",
+            "Non : à une intersection où personne ne doit vous céder le passage, le dépassement est interdit",
             "Oui, si vous clignotez à gauche",
             "Oui, si la voiture roule très lentement",
             "Oui, à moins de 30 km/h"
           ],
           "answerIndex": 0,
-          "explanation": "Hors deux-roues, tout dépassement est interdit aux intersections, sauf si les conducteurs des autres routes doivent céder le passage (STOP, cédez-le-passage, route à grande circulation) ou si l'intersection est réglée par feux ou par un agent (R414-11).",
+          "explanation": "Le dépassement d'un véhicule autre qu'un deux-roues est interdit aux intersections, sauf si les conducteurs des autres routes doivent céder le passage (STOP, cédez-le-passage, route à grande circulation) ou si l'intersection est réglée par feux ou par un agent (R414-11).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
             "date": "2003-04-01",
@@ -1292,7 +1292,7 @@
             0,
             3
           ],
-          "explanation": "Tout conducteur qui emprunte une bretelle de raccordement autoroutière cède le passage aux véhicules qui circulent sur l'autoroute (R421-3) ; il avertit de son intention avant de reprendre sa place dans le courant de la circulation (R412-10).",
+          "explanation": "Tout conducteur qui emprunte une bretelle de raccordement autoroutière cède le passage aux véhicules qui circulent sur l'autoroute (R421-3) ; il avertit de son intention avant de se porter vers la gauche pour s'insérer (R412-10).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
             "date": "2001-03-25",
