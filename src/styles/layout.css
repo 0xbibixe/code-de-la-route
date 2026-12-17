@@ -115,7 +115,7 @@
 
 .tabbar__list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   max-width: var(--content-max);
   margin: 0 auto;
 }
@@ -138,18 +138,47 @@
   display: grid;
   place-items: center;
   width: 52px;
-  height: 30px;
-  border-radius: var(--radius-pill);
-  transition: background-color 0.2s var(--ease-out);
+  height: 36px;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
 }
 
 .tabbar__link[aria-current='page'] {
-  color: var(--color-primary-ink);
+  color: var(--color-text);
 }
 
 .tabbar__link[aria-current='page'] .tabbar__icon {
-  background: var(--color-primary-soft);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
 }
+
+.tabbar__link[aria-current='page'] .tabicon {
+  animation: tab-pop 0.45s var(--ease-out);
+}
+
+/* Two-tone tab icons: each tab keeps its own hue in both themes. */
+.tabicon .ti-a { fill: var(--ti-a); }
+.tabicon .ti-b { fill: var(--ti-b); }
+.tabicon .ti-c { fill: var(--ti-c); }
+.tabicon--exam path[fill='none'] { stroke: var(--ti-b); }
+.tabicon--learn { --ti-a: #58cc02; --ti-b: #ffe08a; --ti-c: #1cb0f6; }
+.tabicon--quests { --ti-a: #7d44d6; --ti-b: #a66bff; --ti-c: #ffc800; }
+.tabicon--exam { --ti-a: #ffc800; --ti-b: #e5a800; --ti-c: #ff9600; }
+.tabicon--review { --ti-a: #1cb0f6; --ti-b: #1899d6; --ti-c: #58cc02; }
+.tabicon--profile { --ti-a: #ffb74d; --ti-b: #ff7a1a; --ti-c: #ffffff; }
+
+@keyframes tab-pop {
+  0% { transform: scale(0.78); }
+  55% { transform: scale(1.18) rotate(-4deg); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tabbar__link[aria-current='page'] .tabicon { animation: none; }
+}
+
+:root[data-motion='reduced'] .tabbar__link[aria-current='page'] .tabicon { animation: none; }
 
 .tabbar__link:focus-visible {
   outline-offset: -3px;
@@ -207,12 +236,13 @@
   }
 
   .tabbar__link[aria-current='page'] {
-    background: var(--color-primary-soft);
+    background: var(--color-accent-soft);
   }
 
   .tabbar__icon {
     width: 40px;
     background: transparent !important;
+    border-color: transparent !important;
   }
 
   .topbar {

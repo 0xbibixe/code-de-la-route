@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, screen, within } from '@testing-library/react';
 import { renderApp, seedLearner } from '../../../tests/ui/render';
 import { fixtureCourse, FIXTURE_SLUG } from '../../../tests/fixtures/course';
+import { completeOnboarding } from '../../../tests/ui/onboardingFlow';
 import { useLearner } from '../../store';
 import { localDay } from '../../engine';
 import { createInitialState } from '../../engine/types';
@@ -21,9 +22,9 @@ describe('Home', () => {
     const ring = screen.getByRole('progressbar', { name: /objectif du jour/i });
     expect(ring).toHaveAttribute('aria-valuemax', '30');
 
-    const next = screen.getByRole('link', { name: /continuer/i });
+    const next = screen.getByRole('link', { name: /leçon 2 : .*en cours/i });
     expect(next).toHaveAttribute('href', `/lecon/${FIXTURE_SLUG}/${FIXTURE_SLUG}.1`);
-    expect(screen.getByText('Installer et lancer')).toBeInTheDocument();
+    expect(screen.getByText(/Installer et lancer/)).toBeInTheDocument();
   });
 
   it('shows the course readiness gauge for a started course', () => {
@@ -39,20 +40,16 @@ describe('Home', () => {
     expect(screen.getByRole('link', { name: /voir les thèmes/i })).toHaveAttribute('href', '/catalogue');
   });
 
-  it('first run asks for a daily goal with 3 choices and stores it', () => {
+  it('first run walks the onboarding, stores the daily goal and lands on Home', async () => {
     localStorage.removeItem(PREF_KEYS.onboarded);
     renderApp('/', [fixtureCourse]);
     // Full screen: no HUD, no tab bar.
     expect(screen.queryByRole('navigation', { name: /navigation principale/i })).toBeNull();
     expect(screen.queryByLabelText(/cœurs/i)).toBeNull();
-    const group = screen.getByRole('radiogroup', { name: /objectif quotidien/i });
-    const choices = within(group).getAllByRole('radio');
-    expect(choices).toHaveLength(3);
-    fireEvent.click(choices[2]!);
-    fireEvent.click(screen.getByRole('button', { name: /commencer/i }));
+    await completeOnboarding({ goal: /20 min/i });
+    expect(await screen.findByRole('progressbar', { name: /objectif du jour/i }, { timeout: 4000 })).toHaveAttribute('aria-valuemax', '50');
     expect(useLearner.getState().settings.dailyGoalXp).toBe(50);
     expect(localStorage.getItem(PREF_KEYS.onboarded)).toBe('1');
-    expect(screen.getByRole('progressbar', { name: /objectif du jour/i })).toHaveAttribute('aria-valuemax', '50');
     expect(screen.getByRole('navigation', { name: /navigation principale/i })).toBeInTheDocument();
   });
 

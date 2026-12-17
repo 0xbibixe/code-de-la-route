@@ -1,0 +1,876 @@
+/*
+ * Learning path, unit banners, chests, streak card, quests.
+ * Structure inspired by common "winding course path" patterns; every shape, colour and text is original.
+ * Motion honours prefers-reduced-motion and the in-app setting (html[data-motion='reduced']).
+ */
+
+/* ------------------------------------------------------------------ Track palettes */
+[data-track] {
+  --u-bg: #2f7d04;
+  --u-edge: #1f5700;
+  --u-node: #58cc02;
+  --u-node-edge: #3f9400;
+  --banner-top: calc(57px + env(safe-area-inset-top));
+}
+
+[data-track='regles'] {
+  --u-bg: #2f7d04;
+  --u-edge: #1f5700;
+  --u-node: #58cc02;
+  --u-node-edge: #3f9400;
+}
+
+[data-track='conducteur'] {
+  --u-bg: #b45309;
+  --u-edge: #7c3a05;
+  --u-node: #ff9600;
+  --u-node-edge: #c26f00;
+}
+
+[data-track='route'] {
+  --u-bg: #0b6fa4;
+  --u-edge: #064a70;
+  --u-node: #1cb0f6;
+  --u-node-edge: #1688c2;
+}
+
+[data-track='usagers'] {
+  --u-bg: #7c3aed;
+  --u-edge: #5b21b6;
+  --u-node: #a66bff;
+  --u-node-edge: #7d44d6;
+}
+
+[data-track='vehicule'] {
+  --u-bg: #0f766e;
+  --u-edge: #0a524c;
+  --u-node: #14b8a6;
+  --u-node-edge: #0e8a7d;
+}
+
+[data-track='secours'] {
+  --u-bg: #b91c1c;
+  --u-edge: #7f1313;
+  --u-node: #ff4b4b;
+  --u-node-edge: #c93636;
+}
+
+@media (min-width: 1024px) {
+  [data-track] {
+    --banner-top: 65px;
+  }
+}
+
+/* ------------------------------------------------------------------ Journey */
+.path-section {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.path-section__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.path-section__all {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
+  font-weight: 700;
+}
+
+.journey {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.unit__note {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+  color: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------------ Sticky unit banner */
+.unit-banner {
+  position: sticky;
+  top: var(--banner-top);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--u-bg);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--u-edge);
+}
+
+.unit-banner__text {
+  min-width: 0;
+}
+
+.unit-banner__kicker {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.94);
+}
+
+.unit-banner__title {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.unit-banner__meta {
+  font-size: 0.8125rem;
+  color: rgb(255 255 255 / 0.94);
+}
+
+.unit-banner__guide {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--tap-min);
+  height: var(--tap-min);
+  border-radius: var(--radius-md);
+  border: 2px solid rgb(255 255 255 / 0.55);
+  background: rgb(0 0 0 / 0.18);
+  color: #fff;
+  transition: transform 0.15s var(--ease-out), background-color 0.15s;
+}
+
+.unit-banner__guide:hover {
+  background: rgb(0 0 0 / 0.3);
+}
+
+.unit-banner__guide:active {
+  transform: translateY(2px);
+}
+
+.unit-banner__guide:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------ Trail and nodes */
+.unit__body {
+  position: relative;
+  margin-top: var(--space-3);
+}
+
+.trail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+}
+
+.trail__base,
+.trail__done {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 6;
+  stroke-dasharray: 0.1 14;
+}
+
+.trail__base {
+  stroke: var(--color-border);
+}
+
+.trail__done {
+  stroke: var(--u-node, var(--color-accent));
+}
+
+.nodes {
+  position: relative;
+  display: grid;
+}
+
+.node {
+  height: 112px;
+  display: flex;
+  align-items: center;
+}
+
+.node__target {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--tap-min);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--color-text);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+}
+
+.node__target--button {
+  cursor: pointer;
+}
+
+.node__target--button[aria-disabled='true'] {
+  cursor: default;
+}
+
+/* 26px band padding = AMPLITUDE in UnitTrail, so the disc centre sits at BAND_CENTER + offset. */
+.node__stage {
+  position: relative;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  margin-left: calc(26px + var(--offset, 0px));
+  margin-right: calc(26px - var(--offset, 0px));
+}
+
+.node__disc {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--u-node, var(--color-primary));
+  color: #fff;
+  box-shadow:
+    0 6px 0 var(--u-node-edge, var(--color-primary-edge)),
+    inset 0 -3px 0 rgb(0 0 0 / 0.1),
+    inset 0 3px 0 rgb(255 255 255 / 0.28);
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out);
+}
+
+.node__disc svg {
+  filter: drop-shadow(0 2px 0 rgb(0 0 0 / 0.22));
+}
+
+a.node__target:hover .node__disc,
+button.node__target:hover .node__disc {
+  transform: translateY(-1px);
+}
+
+a.node__target:active .node__disc,
+button.node__target[aria-disabled='false']:active .node__disc {
+  transform: translateY(4px);
+  box-shadow:
+    0 2px 0 var(--u-node-edge, var(--color-primary-edge)),
+    inset 0 -3px 0 rgb(0 0 0 / 0.1);
+}
+
+.node__target:focus-visible {
+  outline-offset: 2px;
+}
+
+.node__text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: var(--space-1) var(--space-2) var(--space-1) 0;
+}
+
+.node__title {
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+.node__state {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+/* Locked: flat grey disc. */
+.node--locked .node__disc {
+  background: var(--color-border);
+  color: var(--color-text-muted);
+  box-shadow: 0 6px 0 var(--color-border-edge);
+}
+
+.node--locked .node__disc svg {
+  filter: none;
+}
+
+.node--locked .node__title {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+/* Done keeps the track colour; perfect is gold. */
+.node--gold .node__disc {
+  background: var(--color-gold);
+  color: var(--color-gold-ink);
+  box-shadow:
+    0 6px 0 var(--color-gold-edge),
+    inset 0 3px 0 rgb(255 255 255 / 0.35);
+}
+
+.node--gold .node__disc svg {
+  filter: none;
+}
+
+/* Current node: bigger, with a progress ring and a bouncing "Commencer" bubble. */
+.node--next .node__disc {
+  transform: scale(1.14);
+}
+
+.node--next a.node__target:active .node__disc {
+  transform: scale(1.14) translateY(4px);
+}
+
+.node--next .node__state {
+  color: var(--color-primary-ink);
+  font-weight: 800;
+}
+
+.node--next .node__text {
+  padding-right: 64px;
+}
+
+.node__ring {
+  position: absolute;
+  inset: -12px;
+  width: 88px;
+  height: 88px;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.node__ring circle {
+  fill: none;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.node__ring-track {
+  stroke: var(--color-border);
+}
+
+.node__ring-fill {
+  stroke: var(--u-node, var(--color-primary));
+}
+
+.node__bubble {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: calc(100% + 14px);
+  translate: -50% 0;
+  padding: 5px 10px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 var(--color-border);
+  animation: path-bounce 1.4s ease-in-out infinite;
+}
+
+.node__bubble::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  width: 10px;
+  height: 10px;
+  translate: -50% 0;
+  rotate: 45deg;
+  background: var(--color-surface);
+  border-right: 2px solid var(--color-border);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.unit__mascot {
+  position: absolute;
+  right: 0;
+}
+
+/* ------------------------------------------------------------------ Chest */
+.chest-art {
+  --cb: #a8672a;
+  --cl: #c9832f;
+  --cband: #ffc800;
+  --clatch: #fff0a0;
+  overflow: visible;
+}
+
+.chest-art__body {
+  fill: var(--cb);
+}
+
+.chest-art__lid > path {
+  fill: var(--cl);
+}
+
+.chest-art__band {
+  fill: var(--cband);
+}
+
+.chest-art__latch {
+  fill: var(--clatch);
+  stroke: var(--cband);
+  stroke-width: 1.5;
+}
+
+.chest-art__key {
+  fill: var(--cb);
+}
+
+.chest-art__glow {
+  fill: rgb(255 200 0 / 0);
+}
+
+.chest-art__spark {
+  fill: #fff;
+  opacity: 0;
+}
+
+.chest-art__lid {
+  transform-origin: 6px 25px;
+  transition: transform 0.35s var(--ease-out);
+}
+
+.node--chest-locked .chest-art,
+.quest__chest--locked .chest-art,
+.quest--progress .chest-art {
+  --cb: #7d8b94;
+  --cl: #96a3ab;
+  --cband: #5f6d76;
+  --clatch: #b9c3c9;
+}
+
+.node--chest-ready .chest-art__glow,
+.quest__chest--ready .chest-art__glow {
+  fill: rgb(255 200 0 / 0.38);
+}
+
+.node--chest-ready .chest-art__spark,
+.quest__chest--ready .chest-art__spark {
+  opacity: 1;
+}
+
+.node--chest-opened .chest-art__lid,
+.quest__chest--claimed .chest-art__lid {
+  transform: rotate(-34deg);
+}
+
+.node--chest-opened .chest-art__glow,
+.quest__chest--claimed .chest-art__glow {
+  fill: rgb(255 200 0 / 0.55);
+}
+
+.node__disc--chest {
+  background: var(--color-gold-soft);
+  box-shadow: 0 6px 0 var(--color-gold-edge);
+}
+
+.node--chest-locked .node__disc--chest {
+  background: var(--color-border);
+  box-shadow: 0 6px 0 var(--color-border-edge);
+}
+
+.node--chest-ready .node__disc--chest {
+  background: var(--color-gold);
+  animation: path-wiggle 1.8s ease-in-out infinite;
+}
+
+.node--chest .node__disc svg {
+  filter: none;
+}
+
+.chest--opening {
+  animation: chest-open 0.7s var(--ease-out) both;
+}
+
+.chest__reward {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: -8px;
+  translate: -50% 0;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-gold);
+  color: var(--color-gold-ink);
+  font-weight: 800;
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ Exam node */
+.path-exam__link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 88px;
+  padding: var(--space-3);
+  border: 2px solid var(--color-gold);
+  border-radius: var(--radius-lg);
+  background: var(--color-gold-soft);
+  color: var(--color-text);
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--color-gold-edge);
+}
+
+.path-exam__link:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--color-gold-edge);
+}
+
+.path-exam__disc {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-gold);
+  color: var(--color-gold-ink);
+  box-shadow: 0 5px 0 var(--color-gold-edge);
+}
+
+.path-exam__text {
+  display: grid;
+  gap: 2px;
+}
+
+.path-exam__title {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.path-exam__sub {
+  color: var(--color-text);
+}
+
+/* ------------------------------------------------------------------ Streak card and countdown */
+.streak-card {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.streak-card__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.streak-card__flame {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-gold-soft);
+}
+
+.streak-card__title {
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.streak-card__sub {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}
+
+.streak-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.streak-week__day {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.streak-week__label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  color: var(--color-text-muted);
+}
+
+.streak-week__dot {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-surface-2);
+  border: 2px solid var(--color-border);
+  color: var(--color-gold-ink);
+}
+
+.streak-week__day.is-done .streak-week__dot {
+  background: var(--color-gold);
+  border-color: var(--color-gold-edge);
+}
+
+.streak-week__day.is-today .streak-week__dot {
+  border-color: var(--color-accent);
+}
+
+.streak-week__day.is-today .streak-week__label {
+  color: var(--color-text);
+}
+
+.exam-countdown {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+}
+
+.exam-countdown svg {
+  flex: none;
+  color: var(--color-accent-ink);
+}
+
+.exam-countdown__sub {
+  color: var(--color-text);
+}
+
+/* ------------------------------------------------------------------ Quests page */
+.page--quests {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.quests__hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-3) var(--space-4) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: #6b3fc4;
+  color: #fff;
+  box-shadow: 0 4px 0 #4a2a94;
+}
+
+.quests__title {
+  color: #fff;
+}
+
+.quests__lead {
+  color: #fff;
+  max-width: 18em;
+}
+
+.quests__mascot {
+  flex: none;
+}
+
+.quests__section {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.quests__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.quests__kicker {
+  font-size: 0.875rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.quests__timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 800;
+  font-size: 0.875rem;
+  color: var(--color-danger);
+}
+
+.quests__soon {
+  display: grid;
+  gap: var(--space-2);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quest {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.quest--ready {
+  border-color: var(--color-gold);
+}
+
+.quest__main {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.quest__title {
+  font-size: 1.0625rem;
+  font-weight: 800;
+}
+
+.quest__bar {
+  height: 18px;
+  border-radius: var(--radius-pill);
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.quest__fill {
+  display: block;
+  height: 100%;
+  min-width: 0;
+  border-radius: inherit;
+  background: var(--color-gold);
+  box-shadow: inset 0 -4px 0 var(--color-gold-edge), inset 0 3px 0 rgb(255 255 255 / 0.3);
+  transition: width 0.5s var(--ease-out);
+}
+
+.quest__count {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.quest__chest {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.quest__claim,
+.quest__done {
+  grid-column: 1 / -1;
+}
+
+.quest__done {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+.quest--soon {
+  background: var(--color-surface-2);
+  border-color: transparent;
+  color: var(--color-text-muted);
+}
+
+.quest--soon .quest__title {
+  color: var(--color-text-muted);
+}
+
+.quest__hint {
+  color: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------------ Motion */
+@keyframes path-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes path-wiggle {
+  0%,
+  70%,
+  100% {
+    transform: rotate(0);
+  }
+  78% {
+    transform: rotate(-6deg);
+  }
+  86% {
+    transform: rotate(6deg);
+  }
+  94% {
+    transform: rotate(-3deg);
+  }
+}
+
+@keyframes chest-open {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(0.9) rotate(-5deg);
+  }
+  50% {
+    transform: scale(1.18) rotate(4deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .node__bubble,
+  .node--chest-ready .node__disc--chest,
+  .chest--opening {
+    animation: none;
+  }
+  .chest-art__lid,
+  .quest__fill,
+  .unit-banner__guide,
+  .node__disc {
+    transition: none;
+  }
+}
+
+:root[data-motion='reduced'] .node__bubble,
+:root[data-motion='reduced'] .node--chest-ready .node__disc--chest,
+:root[data-motion='reduced'] .chest--opening {
+  animation: none;
+}
+
+:root[data-motion='reduced'] .chest-art__lid,
+:root[data-motion='reduced'] .quest__fill,
+:root[data-motion='reduced'] .unit-banner__guide,
+:root[data-motion='reduced'] .node__disc {
+  transition: none;
+}

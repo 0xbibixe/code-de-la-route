@@ -82,11 +82,12 @@
     'title title'
     'ring side';
   align-items: center;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--space-4);
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-3);
 }
 
 .goal__title {
+  font-size: 1.25rem;
   grid-area: title;
 }
 
@@ -422,176 +423,10 @@
   gap: var(--space-1);
 }
 
-/* The trail: lesson nodes on a winding dotted path (the page's signature element). */
+/* The course trail, unit banners, nodes and chests live in path.css. */
 .units {
   display: grid;
   gap: var(--space-5);
-}
-
-/* Unit marker: a light band with an indigo spine, lighter than the hero surfaces. */
-.unit__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--space-1) var(--space-3);
-  padding: var(--space-2) var(--space-3);
-  border-left: 6px solid var(--color-primary);
-  border-radius: var(--radius-sm) var(--radius-md) var(--radius-md) var(--radius-sm);
-  background: var(--color-primary-soft);
-  color: var(--color-text);
-}
-
-.unit__title {
-  font-family: var(--font-display);
-  font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 48;
-  font-weight: 680;
-  font-size: 1.25rem;
-  color: var(--color-primary-ink);
-}
-
-:root[data-theme='dark'] .unit__title {
-  color: var(--color-text);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .unit__title {
-    color: var(--color-text);
-  }
-}
-
-.unit__meta {
-  font-size: 0.9375rem;
-  color: var(--color-text-muted);
-}
-
-.unit__body {
-  position: relative;
-  margin-top: var(--space-3);
-}
-
-.trail {
-  position: absolute;
-  top: 0;
-  left: 0;
-  overflow: visible;
-}
-
-.trail__base,
-.trail__done {
-  fill: none;
-  stroke-linecap: round;
-}
-
-.trail__base {
-  stroke: var(--color-border);
-  stroke-width: 6;
-  stroke-dasharray: 0.1 14;
-}
-
-.trail__done {
-  stroke: var(--color-accent);
-  stroke-width: 6;
-  stroke-dasharray: 0.1 14;
-}
-
-.nodes {
-  position: relative;
-  display: grid;
-}
-
-.node {
-  height: 112px;
-  display: flex;
-  align-items: center;
-}
-
-.node__target {
-  display: flex;
-  align-items: center;
-  /* Breathing room between a right-swung disc (and its glow) and the lesson title. */
-  gap: var(--space-3);
-  width: 100%;
-  min-height: var(--tap-min);
-  color: var(--color-text);
-  text-decoration: none;
-  border-radius: var(--radius-md);
-}
-
-.node__disc {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 64px;
-  height: 64px;
-  /* 26px band padding = AMPLITUDE in CourseTrail, so the disc centre sits at BAND_CENTER + offset. */
-  margin-left: calc(26px + var(--offset, 0px));
-  margin-right: calc(26px - var(--offset, 0px));
-  border-radius: 50%;
-  border: 3px solid var(--color-border);
-  background: var(--color-surface);
-  color: var(--color-text-muted);
-  transition: transform 0.15s var(--ease-out);
-}
-
-a.node__target:hover .node__disc {
-  transform: scale(1.06);
-}
-
-.node__text {
-  display: grid;
-  gap: 2px;
-  min-width: 0;
-  padding: var(--space-1) var(--space-2) var(--space-1) 0;
-}
-
-.node__title {
-  font-weight: 700;
-  line-height: 1.3;
-  overflow-wrap: break-word;
-}
-
-.node__state {
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
-}
-
-.node--locked .node__title {
-  color: var(--color-text-muted);
-  font-weight: 400;
-}
-
-.node--available .node__disc {
-  border-color: var(--color-primary);
-  background: var(--color-primary);
-  color: var(--color-primary-contrast);
-  box-shadow: 0 0 0 6px var(--color-primary-soft);
-}
-
-.node--next .node__state {
-  color: var(--color-primary-ink);
-  font-weight: 700;
-}
-
-.node--next .node__text {
-  padding-right: 64px;
-}
-
-.node--done .node__disc {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
-  color: var(--color-on-accent);
-}
-
-.node--gold .node__disc {
-  border-color: var(--color-gold);
-  background: var(--color-gold);
-  color: var(--color-gold-ink);
-  box-shadow: 0 0 0 6px var(--color-gold-soft);
-}
-
-.unit__mascot {
-  position: absolute;
-  right: 0;
 }
 
 /* Profile */

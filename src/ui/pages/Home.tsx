@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { COURSE_CATALOG } from '../../content/catalog';
 import { InstallPrompt } from '../../pwa/InstallPrompt';
 import { courseReadiness, localDay } from '../../engine';
 import { useLearner } from '../../store';
@@ -8,17 +9,19 @@ import { Card } from '../components/Card';
 import { Mascot, type MascotMood } from '../components/Mascot';
 import { ProgressRing } from '../components/ProgressRing';
 import { ReadinessGauge } from '../components/ReadinessGauge';
-import { StreakFlame } from '../components/StreakFlame';
-import { TrackEmblem } from '../components/TrackEmblem';
+import { ExamCountdown } from '../components/path/ExamCountdown';
+import { JourneyPath } from '../components/path/JourneyPath';
+import { StreakCard } from '../components/path/StreakCard';
 import { useTodayXp } from '../hooks/dailyXp';
 import { localTz, useDisplayStreak } from '../hooks/learner';
-import { slugOfId } from '../hooks/courseStore';
 import { useCourses, useFirstAvailableSlug, type CourseView } from '../hooks/useCourses';
-import { plural, TRACK_LABELS } from '../lib/labels';
+import { plural } from '../lib/labels';
 import { PREF_KEYS, readPref, writePref } from '../lib/prefs';
-import { isStreakAtRisk, trackEmblemState } from '../motion/logic';
-import { coursePath, EXAM, lessonPath } from '../player/routes';
-import { currentCourseView, doneCount, nextLessonIndex, startedViews } from '../lib/progress';
+import { isStreakAtRisk } from '../motion/logic';
+import { CATALOGUE } from '../player/routes';
+import { startedViews } from '../lib/progress';
+
+const CATALOG_SLUGS = COURSE_CATALOG.map((e) => e.slug);
 
 /** The daily-goal burst plays the first time the goal is seen reached on a given local day. */
 function useGoalBurst(reached: boolean): boolean {
@@ -56,7 +59,7 @@ function GoalPanel() {
           max={goal}
           label="Objectif du jour"
           valueText={`${today} XP sur ${goal}`}
-          size={136}
+          size={96}
           burst={burst}
         >
           <span className="ring__value">{today}</span>
@@ -65,151 +68,23 @@ function GoalPanel() {
       </div>
       <div className="goal__side">
         <p className="goal__sub">{goalSub(reached, atRisk, streak, goal - today)}</p>
-        <Mascot mood={mood} size={64} className="goal__mascot" />
+        <Mascot mood={mood} size={56} className="goal__mascot" />
       </div>
     </Card>
   );
 }
 
-function ContinueCard({
-  view,
-  views,
-  loading,
-  hasContent,
-}: {
-  view: CourseView | null;
-  views: readonly CourseView[];
-  loading: boolean;
-  hasContent: boolean;
-}) {
-  const done = useLearner((s) => s.lessonDone);
-  const passed = useLearner((s) => s.coursePassed);
-  const achievements = useLearner((s) => s.achievements);
-  if (view?.course == null && loading) {
-    return (
-      <Card className="continue" aria-labelledby="continue-title" aria-busy="true">
-        <h2 id="continue-title" className="section-title">
-          Ton prochain pas
-        </h2>
-        <div className="continue__head">
-          <Mascot mood="thinking" size={48} />
-          <p className="muted" role="status">
-            Chargement du thème…
-          </p>
-        </div>
-      </Card>
-    );
-  }
-  if (view?.course == null && !hasContent) {
-    return (
-      <Card className="continue continue--empty" aria-labelledby="continue-title">
-        <h2 id="continue-title" className="section-title">
-          Contenu en cours de préparation
-        </h2>
-        <p className="muted">Les leçons du code de la route arrivent bientôt. Tu peux déjà parcourir les douze thèmes du programme.</p>
-        <ButtonLink to="/catalogue" icon="catalogue">
-          Voir les thèmes
-        </ButtonLink>
-      </Card>
-    );
-  }
-  if (view?.course == null) {
-    return (
-      <Card className="continue continue--empty" aria-labelledby="continue-title">
-        <h2 id="continue-title" className="section-title">
-          Par où commencer ?
-        </h2>
-        <p className="muted">Douze thèmes couvrent tout le programme de l’examen du code. Choisis-en un pour ouvrir ton sentier.</p>
-        <ButtonLink to="/catalogue" icon="catalogue">
-          Choisir un thème
-        </ButtonLink>
-      </Card>
-    );
-  }
-  const { lessons } = view.course;
-  const next = nextLessonIndex(lessons, done);
-  const n = doneCount(lessons, done);
-  const lesson = next === null ? null : lessons[next];
+/** No lesson content shipped yet: say so instead of showing an empty path. */
+function PreparingCard() {
   return (
-    <Card className="continue" aria-labelledby="continue-title">
-      <div className="continue__head">
-        <TrackEmblem
-          track={view.track}
-          state={trackEmblemState(view.track, views, done, passed, achievements)}
-          label={TRACK_LABELS[view.track]}
-          size={44}
-        />
-        <p className="continue__course">
-          <Link to={coursePath(view.slug)} className="link-quiet">
-            {view.title}
-          </Link>
-        </p>
-      </div>
-      <h2 id="continue-title" className="continue__lesson">
-        {lesson ? lesson.title : 'Toutes les leçons sont faites'}
+    <Card className="continue continue--empty" aria-labelledby="continue-title">
+      <h2 id="continue-title" className="section-title">
+        Contenu en cours de préparation
       </h2>
-      <div className="continue__progress">
-        <div className="bar" aria-hidden="true">
-          <span className="bar__fill" style={{ width: `${(100 * n) / lessons.length}%` }} />
-        </div>
-        <span className="muted small">
-          {n} sur {plural(lessons.length, 'leçon', 'leçons')}
-        </span>
-      </div>
-      {lesson && next !== null ? (
-        <ButtonLink
-          to={lessonPath(view.slug, lesson.id)}
-          icon="play"
-          block
-          aria-label={`${n === 0 ? 'Commencer' : 'Continuer'} : ${lesson.title}`}
-        >
-          {n === 0 ? 'Commencer' : 'Continuer'}
-        </ButtonLink>
-      ) : (
-        <ButtonLink to={coursePath(view.slug)} variant="secondary" icon="trophy" block>
-          Voir le thème
-        </ButtonLink>
-      )}
-    </Card>
-  );
-}
-
-/** Entry to the mock exam, with the last score once one has been taken. */
-function ExamTeaser() {
-  const last = useLearner((s) => s.exams[s.exams.length - 1]);
-  return (
-    <Card className="exam-teaser" aria-labelledby="exam-teaser-title">
-      <h2 id="exam-teaser-title" className="section-title">
-        Examen blanc
-      </h2>
-      <p className="muted">
-        {last
-          ? `Dernier score : ${last.score}/${last.total}. 40 questions, 35 bonnes réponses minimum.`
-          : '40 questions dans les conditions de l’examen. Il faut 35 bonnes réponses pour réussir.'}
-      </p>
-      <ButtonLink to={EXAM} variant="secondary" icon="trophy" block>
-        {last ? 'Repasser un examen blanc' : 'Tenter un examen blanc'}
+      <p className="muted">Les leçons du code de la route arrivent bientôt. Tu peux déjà parcourir les douze thèmes du programme.</p>
+      <ButtonLink to="/catalogue" icon="catalogue">
+        Voir les thèmes
       </ButtonLink>
-    </Card>
-  );
-}
-
-function StreakRow() {
-  const streak = useDisplayStreak();
-  const best = useLearner((s) => Math.max(s.streak.best, s.streak.count));
-  return (
-    <Card className="streak" aria-labelledby="streak-title">
-      <span className="streak__icon">
-        <StreakFlame streak={streak} size={30} />
-      </span>
-      <div>
-        <h2 id="streak-title" className="streak__title">
-          {streak > 0 ? `${plural(streak, 'jour', 'jours')} de suite` : 'Pas encore de série'}
-        </h2>
-        <p className="muted small">
-          {streak > 0 ? `Record : ${plural(best, 'jour', 'jours')}.` : 'Une leçon aujourd’hui lance ta série.'}
-        </p>
-      </div>
     </Card>
   );
 }
@@ -235,21 +110,30 @@ function ReadinessList({ views }: { views: CourseView[] }) {
 export default function Home() {
   const done = useLearner((s) => s.lessonDone);
   const first = useFirstAvailableSlug();
-  // Only the themes Home shows are loaded: the ones started, plus the default first theme.
-  const wanted = [...Object.keys(done).map(slugOfId), ...(first ? [first] : [])];
-  const views = useCourses(wanted);
-  const current = currentCourseView(views, done);
-  const loading = views.some((v) => wanted.includes(v.slug) && v.status === 'pending');
+  // The whole programme is one path: every theme is a unit, so every theme body is requested.
+  const views = useCourses(CATALOG_SLUGS);
   return (
     <div className="page page--home">
+      <ExamCountdown />
       <GoalPanel />
-      <div className="home-grid">
-        <ContinueCard view={current} views={views} loading={loading} hasContent={first !== null} />
-        <ExamTeaser />
-        <InstallPrompt />
-        <StreakRow />
-        <ReadinessList views={startedViews(views, done)} />
-      </div>
+      <StreakCard />
+      <InstallPrompt />
+      {first === null ? (
+        <PreparingCard />
+      ) : (
+        <section className="path-section" aria-labelledby="path-title">
+          <div className="path-section__head">
+            <h2 id="path-title" className="section-title">
+              Ton parcours
+            </h2>
+            <Link to={CATALOGUE} className="link-quiet path-section__all">
+              Tous les thèmes
+            </Link>
+          </div>
+          <JourneyPath views={views} />
+        </section>
+      )}
+      <ReadinessList views={startedViews(views, done)} />
     </div>
   );
 }

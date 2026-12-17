@@ -11,3 +11,5 @@ export const LESSON_ROUTE = '/lecon/:slug/:lessonId';
 /** Mock exam: home (rules, scores) and the full-screen run. */
 export const EXAM = '/examen';
 export const EXAM_PLAY = '/examen/passage';
+/** Daily and weekly quests. */
+export const QUESTS = '/quetes';

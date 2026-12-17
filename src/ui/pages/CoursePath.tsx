@@ -133,7 +133,7 @@ export default function CoursePath() {
           )}
         <div className="course-main">
           {lessons.length > 0 ? (
-            <CourseTrail slug={view.slug} lessons={lessons} states={states} />
+            <CourseTrail slug={view.slug} lessons={lessons} states={states} unit={view.theme} track={view.track} />
           ) : view.status === 'pending' ? (
             <LoadingMascot text="Chargement des leçons…" />
           ) : view.status === 'error' ? (

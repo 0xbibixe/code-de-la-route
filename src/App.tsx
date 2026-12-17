@@ -8,7 +8,7 @@ import { DailyBaselineKeeper } from './ui/hooks/dailyXp';
 import { IdPruner } from './ui/hooks/idPruning';
 import { CoursesProvider, useCourse } from './ui/hooks/useCourses';
 import { lessonStates } from './ui/lib/progress';
-import { CATALOGUE, COURSE_ROUTE, coursePath, EXAM, EXAM_PLAY, LESSON_ROUTE, REVIEW } from './ui/player/routes';
+import { CATALOGUE, COURSE_ROUTE, coursePath, EXAM, EXAM_PLAY, LESSON_ROUTE, QUESTS, REVIEW } from './ui/player/routes';
 import Achievements from './ui/pages/Achievements';
 import Catalogue from './ui/pages/Catalogue';
 import CoursePath from './ui/pages/CoursePath';
@@ -17,6 +17,7 @@ import ExamPlay from './ui/pages/ExamPlay';
 import Home from './ui/pages/Home';
 import LessonPage, { LessonLoading } from './ui/pages/LessonPage';
 import Profile from './ui/pages/Profile';
+import Quests from './ui/pages/Quests';
 import Review from './ui/pages/Review';
 import Settings from './ui/pages/Settings';
 
@@ -66,6 +67,7 @@ export function AppRoutes() {
           <Route path={CATALOGUE} element={<Catalogue />} />
           <Route path={EXAM} element={<Exam />} />
           <Route path={COURSE_ROUTE} element={<CoursePath />} />
+          <Route path={QUESTS} element={<Quests />} />
           <Route path="/profil" element={<Profile />} />
           <Route path="/succes" element={<Achievements />} />
           <Route path="/reglages" element={<Settings />} />

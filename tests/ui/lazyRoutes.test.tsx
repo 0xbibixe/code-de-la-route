@@ -46,9 +46,9 @@ describe('on-demand course loading', () => {
     const d = deferredStore();
     renderWith(d.store, '/');
     expect(screen.getByRole('progressbar', { name: /objectif du jour/i })).toBeInTheDocument();
-    expect(screen.getByText(/Chargement du thème/)).toBeInTheDocument();
+    expect(screen.getByText(/Chargement des leçons/)).toBeInTheDocument();
     expect(d.load).toHaveBeenCalledTimes(1);
     await act(async () => d.resolve(fixtureCourse));
-    expect(screen.getByRole('link', { name: /commencer/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /leçon 1 .*en cours/i })).toBeInTheDocument();
   });
 });
