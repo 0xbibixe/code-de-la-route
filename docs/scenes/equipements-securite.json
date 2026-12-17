@@ -1,0 +1,72 @@
+[
+  {
+    "id": "equipements-securite-ceinture-arriere",
+    "kind": "scene",
+    "title": "Passager arrière non attaché",
+    "brief": "Berline 5 places vue de dessus roulant vers le haut de l'écran sur route droite à deux voies, 4 à 8 s. Quatre occupants adultes : conducteur, passager avant, un passager arrière extérieur avec ceinture (sangle verte). Le passager arrière central n'a pas de sangle (sangle rouge clignotante). Légende : 'Place équipée, ceinture non attachée'.",
+    "correctAnswerSummary": "Le passager central est en infraction (R412-1, 4e classe) ; la place arrière ne dispense pas. Le conducteur ne perd pas de points pour un passager adulte."
+  },
+  {
+    "id": "equipements-securite-trois-enfants",
+    "kind": "scene",
+    "title": "Trois enfants de 2, 7 et 11 ans",
+    "brief": "Berline vue de dessus, à l'arrêt puis roulant lentement 4 à 6 s. Avant : deux adultes ceinturés. Arrière de gauche à droite : enfant de 2 ans (étiquette '2 ans') dans un siège auto, enfant de 7 ans ('7 ans') sur un siège auto/rehausseur, enfant de 11 ans ('11 ans') avec ceinture. Légendes sous chaque enfant.",
+    "correctAnswerSummary": "2 ans et 7 ans : système de retenue homologué adapté (sauf dispense) ; 11 ans : ceinture ; un enfant par place."
+  },
+  {
+    "id": "equipements-securite-bebe-avant",
+    "kind": "scene",
+    "title": "Bébé dos à la route à l'avant",
+    "brief": "Voiture vue de dessus, à l'arrêt 4 s. Siège passager avant : siège bébé dos à la route (flèche indiquant l'orientation vers l'arrière). Pictogramme airbag passager avec croix verte 'désactivé'. Légende : 'Dos à la route à l'avant = airbag désactivé'.",
+    "correctAnswerSummary": "Cas autorisé (R412-3 I 1°) : siège homologué prévu pour l'avant, dos à la route, airbag frontal désactivé."
+  },
+  {
+    "id": "equipements-securite-enfant-face-route-avant",
+    "kind": "scene",
+    "title": "Enfant de 5 ans face à la route à l'avant",
+    "brief": "Voiture 5 places vue de dessus à l'arrêt 4 s. Siège avant passager : enfant de 5 ans dans un siège face à la route ; pictogramme airbag désactivé. Banquette arrière vide avec ceintures. Légende : 'Place arrière libre'.",
+    "correctAnswerSummary": "Non : interdit, la banquette arrière est disponible et l'enfant n'est pas dos à la route (R412-3)."
+  },
+  {
+    "id": "equipements-securite-panne-virage",
+    "kind": "scene",
+    "title": "Panne dans un virage",
+    "brief": "Route à deux voies avec virage à droite, 6 à 8 s. Voiture A immobilisée sur sa voie après le virage, feux de détresse clignotants. Voiture B arrive derrière A depuis l'entrée du virage, vitesse modérée. Un conducteur en gilet jaune dépose un triangle à 30 m derrière A (cote : 30 m). Légende : 'Danger : visibilité réduite'.",
+    "correctAnswerSummary": "Présignalisation obligatoire : feux de détresse et triangle (R416-19 I) ; gilet revêtu en sortant."
+  },
+  {
+    "id": "equipements-securite-file-ralentissement",
+    "kind": "scene",
+    "title": "Ralentissement en file",
+    "brief": "Voie rapide vue de dessus, 6 à 8 s. Quatre voitures V1 à V4 en file, roulent à 90 puis ralentissent fortement à 20. Seule V4 (dernier véhicule) a les feux de détresse clignotants. Une voiture V5 approche de loin dans la même voie. Légende : 'File ininterrompue'.",
+    "correctAnswerSummary": "Seul le dernier conducteur de la file allume ses feux de détresse (R416-18)."
+  },
+  {
+    "id": "equipements-securite-motard-casque",
+    "kind": "scene",
+    "title": "Casque non attaché",
+    "brief": "Rue en agglomération vue de dessus, 4 à 6 s. Moto avec conducteur roulant vers le haut ; pictogramme casque avec sangle ouverte (rouge). Un agent à droite de la chaussée lève le bras. Légende : 'Casque non attaché'.",
+    "correctAnswerSummary": "Infraction R431-1 : 4e classe, -3 points, immobilisation possible."
+  },
+  {
+    "id": "equipements-securite-enfant-8-ans",
+    "kind": "scene",
+    "title": "Enfant de 8 ans à l'arrière",
+    "brief": "Voiture vue de dessus à l'arrêt 4 s. Adulte au volant. Banquette arrière : enfant de 8 ans (étiquette '8 ans') installé dans un siège auto homologué (logo E dans un cercle) ; la ceinture passe sur l'épaule de l'enfant. Légende : 'Moins de 10 ans'.",
+    "correctAnswerSummary": "Système de retenue homologué adapté à la morphologie et au poids (R412-2 II)."
+  },
+  {
+    "id": "equipements-securite-controle-gilet",
+    "kind": "scene",
+    "title": "Contrôle : gilet dans le coffre",
+    "brief": "Bord de route vu de dessus, 4 à 6 s. Voiture arrêtée, agent à côté de la portière conducteur. Conducteur sort, va au coffre arrière ouvert où un gilet jaune est visible ; triangle visible sur la plage arrière (coche verte). Légende : 'Gilet hors de portée de main'.",
+    "correctAnswerSummary": "Gilet pas à portée de main : infraction de 1re classe (R416-19 II et V)."
+  },
+  {
+    "id": "equipements-securite-utilitaire-2-places",
+    "kind": "scene",
+    "title": "Utilitaire sans siège arrière",
+    "brief": "Utilitaire vu de dessus, roulant doucement 4 à 6 s. Cabine à deux places seulement : conducteur adulte et enfant de 6 ans (étiquette '6 ans') dans un siège auto homologué sur la place avant ; derrière la cabine, pas de banquette (zone grise). Légende : 'Pas de siège arrière'.",
+    "correctAnswerSummary": "Avant autorisé (R412-3 I 2°) avec système de retenue homologué adapté (R412-2 II)."
+  }
+]

@@ -1,0 +1,1269 @@
+{
+  "slug": "equipements-securite",
+  "title": "Équipements de sécurité des véhicules",
+  "theme": 8,
+  "track": "vehicule",
+  "level": "intermediaire",
+  "description": "Ceinture, sièges enfants, airbag, gilet, triangle, casque, avertisseur et équipements obligatoires, non obligatoires ou interdits.",
+  "lessons": [
+    {
+      "id": "equipements-securite.0",
+      "title": "La ceinture de sécurité",
+      "summary": "Où et quand porter la ceinture, qui en est dispensé, et ce que risque un conducteur non attaché.",
+      "keyPoints": [
+        "Ceinture obligatoire à toutes les places équipées, avant et arrière (R412-1)",
+        "Dispenses : taxi en service, certificat médical, morphologie inadaptée, intervention d'urgence...",
+        "Non ceinturé : 4e classe (135 € forfaitaire), -3 points pour le conducteur",
+        "Une place = une personne = une ceinture"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.0.1",
+          "type": "truefalse",
+          "prompt": "La ceinture de sécurité n'est obligatoire qu'aux places avant d'une voiture.",
+          "answer": false,
+          "explanation": "Faux. Tout conducteur ou passager d'un véhicule à moteur doit porter une ceinture homologuée dès lors que son siège en est équipé, à l'avant comme à l'arrière (R412-1 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.2",
+          "type": "mcq",
+          "prompt": "Dans une voiture, à quelles places la ceinture doit-elle être attachée ?",
+          "choices": [
+            "Aux places avant uniquement",
+            "Hors agglomération uniquement",
+            "À toutes les places équipées d'une ceinture, avant comme arrière",
+            "Sur autoroute et voie rapide uniquement"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'obligation vaut pour toute place équipée d'une ceinture, en ville comme sur route (R412-1 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.3",
+          "type": "mcq",
+          "prompt": "Un conducteur est contrôlé sans sa ceinture attachée. Combien de points perd-il sur son permis ?",
+          "choices": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "4 points"
+          ],
+          "answerIndex": 2,
+          "explanation": "Contravention de 4e classe et réduction de plein droit de 3 points lorsqu'elle est commise par le conducteur (R412-1 III et IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.4",
+          "type": "multi",
+          "prompt": "Parmi ces personnes, lesquelles ne sont pas tenues de porter la ceinture ?",
+          "choices": [
+            "Le conducteur d'un taxi en service",
+            "Un passager muni d'un certificat médical d'exemption mentionnant sa durée de validité",
+            "Un conducteur qui fait un très court trajet",
+            "Un passager assis à l'arrière d'une voiture particulière"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Dispenses prévues par R412-1 II : taxi en service, certificat médical d'exemption valide, morphologie manifestement inadaptée, intervention d'urgence, certains services publics ou livraisons en agglomération. Ni la distance ni la place arrière ne dispensent.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.5",
+          "type": "truefalse",
+          "prompt": "Deux personnes peuvent partager la même ceinture si l'une d'elles est un enfant.",
+          "answer": false,
+          "explanation": "Une personne = une place = une ceinture : chaque siège équipé ne doit être occupé que par une seule personne.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F628",
+            "date": "2026-11-02",
+            "ref": "Service-public F628",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.6",
+          "type": "blank",
+          "prompt": "Le port de la ceinture est obligatoire pour tout occupant dès lors que son siège en est ___.",
+          "options": [
+            "équipé",
+            "occupé",
+            "réglé",
+            "situé à l'avant"
+          ],
+          "answerIndex": 0,
+          "explanation": "R412-1 I : « dès lors que le siège qu'il occupe en est équipé ». Le critère est l'équipement du siège en ceinture.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.7",
+          "type": "multi",
+          "prompt": "Un conducteur est contrôlé sans ceinture attachée. Quelles sanctions s'appliquent ?",
+          "choices": [
+            "Une amende de 4e classe (135 € forfaitaire)",
+            "Un retrait de 3 points",
+            "Un retrait de 1 point",
+            "Une suspension immédiate du permis"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-1 III et IV : amende de 4e classe (135 € forfaitaire, jusqu'à 750 €) et réduction de 3 points du permis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.0.8",
+          "type": "multi",
+          "prompt": "Dans une voiture de cinq places, les quatre occupants sont adultes. Le passager assis au milieu à l'arrière n'est pas attaché, alors que sa place est équipée. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il commet une infraction",
+            "Il est dispensé car il est à l'arrière",
+            "Il encourt une amende de 4e classe",
+            "Le conducteur perd 3 points à cause de lui"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "La ceinture est obligatoire à toutes les places équipées. Le passager qui ne la porte pas est passible de l'amende de 4e classe (R412-1 III). Le retrait de 3 points ne concerne que le conducteur qui ne s'est pas attaché lui-même (R412-1 IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-ceinture-arriere",
+            "alt": "Vue de dessus : une berline roule de jour en ligne droite avec quatre adultes ; le conducteur, le passager avant et un passager arrière extérieur sont attachés, le passager arrière central ne l'est pas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.1",
+      "title": "Siège auto et âge des enfants",
+      "summary": "Quel dispositif pour quel âge, normes R44 et R129, Isofix.",
+      "keyPoints": [
+        "Moins de 10 ans : système de retenue homologué adapté (R412-2)",
+        "Moins de 18 ans : ceinture ou système de retenue, sous la responsabilité du conducteur",
+        "Moins de 3 ans : interdit sur un siège sans ceinture",
+        "R129 classe par taille ; R44 par poids, plus vendues depuis le 01/09/2024",
+        "Isofix sur tous les véhicules neufs depuis 2011"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.1.1",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les âges fixés par le Code de la route pour le transport des enfants sont exactes ?",
+          "choices": [
+            "Moins de 12 ans : système de retenue obligatoire sans exception",
+            "Moins de 10 ans : système de retenue homologué adapté, sauf dispense",
+            "Moins de 3 ans : interdit sur un siège non équipé de ceinture",
+            "Moins de 18 ans : maintenu par une ceinture ou un système de retenue"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R412-2 : moins de 18 ans (I), moins de 3 ans sur siège sans ceinture (I), moins de 10 ans : système homologué adapté (II). Le seuil de 12 ans n'existe pas.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.2",
+          "type": "truefalse",
+          "prompt": "À défaut de siège auto, un enfant de 5 ans peut voyager à l'arrière avec la seule ceinture de l'adulte.",
+          "answer": false,
+          "explanation": "Un enfant de moins de 10 ans doit être retenu par un système homologué adapté à sa morphologie et à son poids, sauf dispense (R412-2 II et III).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.3",
+          "type": "multi",
+          "prompt": "Quelles situations dispensent un enfant de moins de 10 ans de l'usage d'un système de retenue ?",
+          "choices": [
+            "Un trajet de moins de 5 km",
+            "Le transport en taxi",
+            "Un certificat médical d'exemption mentionnant sa durée de validité",
+            "Une morphologie adaptée au port de la ceinture"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R412-2 III : morphologie adaptée à la ceinture, certificat médical d'exemption, transport en taxi ou en transport en commun. La durée du trajet ne dispense jamais.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.4",
+          "type": "mcq",
+          "prompt": "Un passager de 15 ans est installé à l'arrière d'une voiture de cinq places. Que doit vérifier le conducteur ?",
+          "choices": [
+            "Rien : c'est la responsabilité de l'adolescent",
+            "Qu'il est installé à l'avant",
+            "Qu'il est maintenu par une ceinture ou un système de retenue homologué",
+            "Qu'il utilise obligatoirement un rehausseur"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le conducteur doit s'assurer que tout passager de moins de 18 ans est maintenu soit par un système homologué de retenue, soit par une ceinture (R412-2 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.5",
+          "type": "blank",
+          "prompt": "La norme R129 (i-Size) classe les sièges auto selon la ___ de l'enfant.",
+          "options": [
+            "taille",
+            "couleur",
+            "nationalité",
+            "profession"
+          ],
+          "answerIndex": 0,
+          "explanation": "La norme R129 classe les sièges par taille de l'enfant, alors que l'ancienne norme R44 les classait par poids.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F628",
+            "date": "2026-11-02",
+            "ref": "Service-public F628",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.6",
+          "type": "truefalse",
+          "prompt": "Les sièges auto de norme R44 ne peuvent plus être vendus depuis le 1er septembre 2024, mais ceux déjà possédés peuvent continuer à être utilisés.",
+          "answer": true,
+          "explanation": "Le dépliant officiel de la Sécurité routière précise que les sièges R44 ne sont plus commercialisés depuis le 1er septembre 2024 mais peuvent continuer à être utilisés.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-11/depliant_siege_auto.pdf",
+            "date": "2024-10-01",
+            "ref": "Sécurité routière, dépliant « Le siège auto » (octobre 2024)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.7",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les sièges auto pour enfant sont exactes ?",
+          "choices": [
+            "La norme R129 classe les sièges selon la taille de l'enfant",
+            "L'Isofix équipe tous les véhicules neufs depuis 2011",
+            "La norme R44 classe les sièges selon la taille uniquement",
+            "Un siège homologué porte une lettre E entourée d'un cercle"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Dépliant officiel : R129 = classement par taille ; Isofix sur tous les véhicules neufs depuis 2011 ; le logo E dans un cercle atteste l'homologation. La R44 classait par poids.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-11/depliant_siege_auto.pdf",
+            "date": "2024-10-01",
+            "ref": "Sécurité routière, dépliant « Le siège auto » (octobre 2024)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.1.8",
+          "type": "multi",
+          "prompt": "Trois enfants de 2, 7 et 11 ans voyagent à l'arrière d'une berline équipée de ceintures. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Les enfants de 2 et 7 ans peuvent partager le même système de retenue",
+            "L'enfant de 11 ans doit être attaché par une ceinture",
+            "L'enfant de 2 ans doit être dans un système de retenue homologué adapté",
+            "L'enfant de 7 ans doit être dans un système de retenue homologué adapté, sauf dispense"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Moins de 10 ans : système de retenue homologué adapté, sauf dispense (R412-2 II-III). À partir de 10 ans : ceinture (F628). Chaque siège équipé ne doit être occupé que par une seule personne.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-trois-enfants",
+            "alt": "Vue de dessus : une berline avec deux adultes à l'avant et trois enfants à l'arrière, de 2, 7 et 11 ans, chacun sur sa place."
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.2",
+      "title": "Enfant à l'avant et airbag",
+      "summary": "Cas où un enfant peut voyager à l'avant, airbag à désactiver, airbags de réemploi interdits.",
+      "keyPoints": [
+        "Moins de 10 ans à l'avant : interdit sauf cas de R412-3",
+        "Dos à la route à l'avant : airbag frontal désactivé",
+        "Pas de siège arrière ou arrière sans ceinture : avant autorisé",
+        "Airbag de réemploi interdit (R317-23) ; de remplacement : neuf",
+        "L'airbag complète la ceinture, ne la remplace pas"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.2.1",
+          "type": "mcq",
+          "prompt": "Que prévoit le Code de la route pour le transport d'un enfant de moins de 10 ans sur un siège avant ?",
+          "choices": [
+            "Il est autorisé s'il est attaché",
+            "Il est autorisé hors agglomération",
+            "Il est autorisé si un adulte est assis à l'arrière",
+            "Il est interdit, sauf cas particuliers prévus par le texte"
+          ],
+          "answerIndex": 3,
+          "explanation": "R412-3 I : le transport d'un enfant de moins de dix ans sur un siège avant est interdit, sauf dans les cas énumérés.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.2.2",
+          "type": "multi",
+          "prompt": "Dans quels cas un enfant de moins de 10 ans peut-il être transporté à l'avant ?",
+          "choices": [
+            "Le véhicule ne comporte pas de siège arrière",
+            "Les sièges arrière sont occupés par d'autres enfants de moins de 10 ans, chacun étant retenu par un système homologué",
+            "Il est dos à la route dans un siège prévu pour l'avant, airbag frontal actif",
+            "Le trajet est court et en ville"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-3 I : (1°) dos à la route avec airbag frontal désactivé ; (2°) pas de siège arrière ou siège arrière sans ceinture ; (3°) sièges arrière inutilisables ou occupés par des enfants de moins de 10 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.2.3",
+          "type": "multi",
+          "prompt": "Un bébé est installé à l'avant, dos à la route, dans un siège conçu pour cette place. Que faut-il respecter ?",
+          "choices": [
+            "Désactiver l'airbag frontal du passager",
+            "Le siège doit être un système homologué spécialement conçu pour l'avant",
+            "Laisser l'airbag actif car le siège le protège",
+            "Installer le siège face à la route"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-3 I 1° : enfant transporté face à l'arrière dans un système homologué spécialement conçu pour l'avant, et coussin de sécurité frontal désactivé.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-bebe-avant",
+            "alt": "Vue de dessus : un bébé dans un siège auto dos à la route sur le siège passager avant ; l'airbag passager est signalé comme désactivé."
+          }
+        },
+        {
+          "id": "equipements-securite.2.4",
+          "type": "truefalse",
+          "prompt": "Un enfant de 5 ans installé face à la route peut voyager à l'avant si l'airbag est désactivé et si la banquette arrière est libre.",
+          "answer": false,
+          "explanation": "Le cas prévu par R412-3 I 1° concerne un enfant transporté face à l'arrière. Désactiver l'airbag ne suffit pas pour un enfant face à la route quand aucun autre cas du texte ne s'applique.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-enfant-face-route-avant",
+            "alt": "Vue de dessus : un enfant de 5 ans installé face à la route sur le siège passager avant, airbag désactivé, banquette arrière libre."
+          }
+        },
+        {
+          "id": "equipements-securite.2.5",
+          "type": "blank",
+          "prompt": "L'airbag ne remplace pas la ceinture : il ___ le choc en complément d'elle.",
+          "options": [
+            "amortit",
+            "supprime",
+            "provoque",
+            "annule"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'airbag est un coussin gonflable qui, combiné à la ceinture, amortit le choc en cas de collision.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F628",
+            "date": "2026-11-02",
+            "ref": "Service-public F628",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.2.6",
+          "type": "truefalse",
+          "prompt": "Il est permis d'installer un airbag issu du réemploi s'il est en bon état.",
+          "answer": false,
+          "explanation": "R317-23 : l'installation de coussins gonflables issus du réemploi ou de la réutilisation est interdite. Un airbag de remplacement doit être neuf.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055016902",
+            "date": "2026-10-24",
+            "ref": "Code de la route R317-23",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.2.7",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les airbags sont exactes ?",
+          "choices": [
+            "Il est interdit d'installer un airbag issu du réemploi",
+            "Un airbag de remplacement doit être neuf",
+            "Un airbag d'occasion est toléré s'il est posé par un garage",
+            "L'airbag dispense du port de la ceinture"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R317-23 interdit le réemploi (contravention de 3e classe, immobilisation possible). L'airbag amortit le choc avec la ceinture et ne la remplace jamais.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055016902",
+            "date": "2026-10-24",
+            "ref": "Code de la route R317-23",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.2.8",
+          "type": "match",
+          "prompt": "Associez chaque situation à la règle qui s'applique.",
+          "pairs": [
+            {
+              "left": "Enfant de moins de 3 ans",
+              "right": "Interdit sur un siège sans ceinture"
+            },
+            {
+              "left": "Enfant de moins de 10 ans",
+              "right": "Système de retenue homologué adapté"
+            },
+            {
+              "left": "Passager de moins de 18 ans",
+              "right": "Ceinture ou système de retenue homologué"
+            },
+            {
+              "left": "Enfant de moins de 10 ans à l'avant",
+              "right": "Interdit, sauf cas prévus par le Code"
+            }
+          ],
+          "explanation": "R412-2 I (moins de 3 ans sur siège sans ceinture ; moins de 18 ans) ; R412-2 II (moins de 10 ans) ; R412-3 I (siège avant).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.3",
+      "title": "Gilet et triangle",
+      "summary": "Obligations, usage et sanctions du gilet de haute visibilité et du triangle de présignalisation.",
+      "keyPoints": [
+        "Triangle et gilet à disposer en circulation ; gilet à portée de main",
+        "Triangle à 30 m ou plus, avec feux de détresse",
+        "Gilet à revêtir en quittant un véhicule immobilisé après arrêt d'urgence",
+        "Défaut de port : 4e classe ; non présenté : 1re classe (38 €)",
+        "Deux-roues motorisés : pas de triangle"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.3.1",
+          "type": "mcq",
+          "prompt": "Où doit se trouver le gilet de haute visibilité lorsqu'on circule ?",
+          "choices": [
+            "Dans le coffre",
+            "À portée de main du conducteur",
+            "Sous la roue de secours",
+            "Au domicile du conducteur"
+          ],
+          "answerIndex": 1,
+          "explanation": "R416-19 II : en circulation, le conducteur doit disposer du gilet à portée de main.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.2",
+          "type": "mcq",
+          "prompt": "À quelle distance du véhicule immobilisé faut-il placer le triangle de présignalisation ?",
+          "choices": [
+            "À 10 mètres",
+            "Au pied du véhicule",
+            "À 30 mètres ou plus",
+            "À 100 mètres exactement"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le triangle se place à 30 mètres ou plus du véhicule, feux de détresse allumés, lorsque l'immobilisation constitue un danger.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.3",
+          "type": "multi",
+          "prompt": "Votre véhicule est immobilisé et constitue un danger pour la circulation. Dans quelles situations devez-vous assurer la présignalisation avec les feux de détresse et le triangle ?",
+          "choices": [
+            "Dans un virage",
+            "Au sommet d'une côte",
+            "Lorsque votre chargement tombe sur la chaussée sans pouvoir être relevé immédiatement",
+            "Lorsque vous êtes à l'arrêt sur une aire de stationnement dégagée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R416-19 I : véhicule immobilisé dangereux, notamment près des intersections, virages, sommets de côtes, passages à niveau, visibilité insuffisante, ou chargement tombé sur la chaussée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-panne-virage",
+            "alt": "Vue de dessus : une voiture en panne immobilisée sur la voie dans un virage, feux de détresse allumés ; une voiture arrive derrière."
+          }
+        },
+        {
+          "id": "equipements-securite.3.4",
+          "type": "truefalse",
+          "prompt": "Le conducteur doit placer le triangle même si cela met sa vie en danger.",
+          "answer": false,
+          "explanation": "Le conducteur n'est pas obligé de placer le triangle si cela peut mettre sa vie en danger.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.5",
+          "type": "mcq",
+          "prompt": "Quand le conducteur doit-il revêtir le gilet de haute visibilité ?",
+          "choices": [
+            "Dès le départ, avant de rouler",
+            "Seulement la nuit",
+            "Quand il quitte un véhicule immobilisé sur la chaussée ou ses abords après un arrêt d'urgence",
+            "Seulement sur autoroute"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-19 II : le gilet est à revêtir lorsque le conducteur est amené à quitter un véhicule immobilisé sur la chaussée ou ses abords à la suite d'un arrêt d'urgence.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.6",
+          "type": "multi",
+          "prompt": "Quelles sanctions s'appliquent au gilet de haute visibilité ?",
+          "choices": [
+            "Gilet non revêtu alors qu'il fallait le porter : amende de 4e classe (135 € forfaitaire)",
+            "Gilet non présenté lors d'un contrôle : jusqu'à 38 €",
+            "Retrait de 1 point pour gilet non revêtu",
+            "Immobilisation systématique du véhicule"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-19 V : 4e classe pour le défaut de port ; 1re classe (jusqu'à 38 €) pour le défaut de gilet à portée de main. Aucun retrait de point n'est prévu par cet article.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.7",
+          "type": "blank",
+          "prompt": "Le triangle de présignalisation s'utilise avec les feux de ___ allumés.",
+          "options": [
+            "détresse",
+            "brouillard avant",
+            "croisement",
+            "position seulement"
+          ],
+          "answerIndex": 0,
+          "explanation": "R416-19 I : présignalisation avec les feux de détresse et un triangle.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.3.8",
+          "type": "multi",
+          "prompt": "Pour le conducteur d'une motocyclette, quelles affirmations sont exactes ?",
+          "choices": [
+            "Le triangle de présignalisation n'est pas obligatoire",
+            "Le gilet doit être sur lui ou dans un rangement du véhicule",
+            "Le triangle est obligatoire comme pour une voiture",
+            "Le gilet n'est pas exigé"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-19 III exclut les deux-roues motorisés de l'obligation de triangle ; R416-19 II exige le gilet sur le conducteur ou dans un rangement du véhicule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.4",
+      "title": "Équipements du véhicule et feux de détresse",
+      "summary": "Avertisseur, rétroviseurs, vitres, plaques et usage des feux de détresse.",
+      "keyPoints": [
+        "Avertisseur sonore homologué obligatoire (R313-33)",
+        "Rétroviseurs sans angle mort notable (R316-6)",
+        "Vitres avant : au moins 70 % de transmission lumineuse",
+        "Avertisseurs spéciaux réservés aux véhicules d'intérêt général",
+        "Feux de détresse : allure fortement réduite, dernier de la file (R416-18)"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.4.1",
+          "type": "multi",
+          "prompt": "Quels équipements sont exigés sur tout véhicule à moteur ?",
+          "choices": [
+            "Un avertisseur sonore homologué",
+            "Un ou plusieurs rétroviseurs ou systèmes de vision indirecte",
+            "Une sirène à deux tons",
+            "Un détecteur de radar"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R313-33 : avertisseur sonore homologué ; R316-6 : systèmes de vision indirecte. La sirène est réservée aux véhicules d'intérêt général et le détecteur de radar est interdit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039277997",
+            "date": "2019-10-25",
+            "ref": "Code de la route R313-33",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.2",
+          "type": "multi",
+          "prompt": "Quels équipements sont obligatoires sur une voiture ?",
+          "choices": [
+            "Deux plaques d'immatriculation homologuées",
+            "Un signal de détresse en état de marche",
+            "Une roue de secours",
+            "Un éthylotest"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Plaques et signal de détresse sont obligatoires. La roue de secours est recommandée, l'éthylotest n'est pas obligatoire.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.3",
+          "type": "truefalse",
+          "prompt": "Un particulier peut installer sur sa voiture un avertisseur sonore spécial de type pompiers.",
+          "answer": false,
+          "explanation": "R313-35 : détenir ou utiliser les avertisseurs spéciaux réservés aux véhicules d'intérêt général est puni de l'amende de 4e classe et ils peuvent être saisis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841663",
+            "date": "2003-06-22",
+            "ref": "Code de la route R313-35",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.4",
+          "type": "mcq",
+          "prompt": "Quelle part minimale de lumière le pare-brise et les vitres avant latérales doivent-ils laisser passer ?",
+          "choices": [
+            "30 %",
+            "50 %",
+            "70 %",
+            "90 %"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le pare-brise et les vitres avant latérales doivent transmettre au moins 70 % de la lumière.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.5",
+          "type": "multi",
+          "prompt": "Quels éléments ne doivent pas réduire le champ de vision ou les possibilités de mouvement du conducteur ?",
+          "choices": [
+            "Le nombre ou la position des passagers",
+            "Les objets transportés",
+            "Des objets non transparents apposés sur les vitres",
+            "Le port de lunettes de vue"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R412-6 II : possibilités de mouvement et champ de vision ne doivent pas être réduits par les passagers, les objets transportés ou l'apposition d'objets non transparents sur les vitres.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.6",
+          "type": "blank",
+          "prompt": "Un conducteur contraint de circuler momentanément à allure fortement réduite doit avertir les autres usagers avec ses feux de ___.",
+          "options": [
+            "détresse",
+            "brouillard arrière",
+            "route",
+            "position"
+          ],
+          "answerIndex": 0,
+          "explanation": "R416-18 : il est tenu d'avertir, en faisant usage de ses feux de détresse, les usagers qu'il risque de surprendre.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842278",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-18",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.4.7",
+          "type": "mcq",
+          "prompt": "La circulation est établie en file ininterrompue et ralentit fortement. Qui doit allumer ses feux de détresse ?",
+          "choices": [
+            "Tous les conducteurs de la file",
+            "Le conducteur du premier véhicule",
+            "Le conducteur du dernier véhicule de la file",
+            "Aucun conducteur"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-18 : en file ininterrompue, l'obligation ne s'applique qu'au conducteur du dernier véhicule de la file.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842278",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-18",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-file-ralentissement",
+            "alt": "Vue de dessus : quatre voitures en file sur une voie, la dernière allume ses feux de détresse pendant que la file ralentit fortement."
+          }
+        },
+        {
+          "id": "equipements-securite.4.8",
+          "type": "multi",
+          "prompt": "Dans quelles situations les feux de détresse doivent-ils être utilisés ?",
+          "choices": [
+            "Véhicule immobilisé sur la chaussée constituant un danger, avec le triangle",
+            "Circulation momentanée à allure fortement réduite",
+            "Pour remercier un conducteur qui vous a cédé le passage",
+            "Pour signaler un stationnement en double file"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-19 I et R416-18 prévoient ces deux usages : immobilisation dangereuse avec triangle ; allure fortement réduite pour avertir les autres usagers.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842278",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-18",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.5",
+      "title": "Casque, gants, éthylotest, radar",
+      "summary": "Équipements du deux-roues motorisé et équipements non obligatoires ou interdits en voiture.",
+      "keyPoints": [
+        "Casque homologué et attaché : 4e classe, -3 points",
+        "Gants conformes : 3e classe, -1 point",
+        "Éthylotest non obligatoire en voiture",
+        "Avertisseur de radar interdit : 1 500 €, -6 points",
+        "Alcoolémie contraventionnelle dès 0,50 g/l (0,20 probatoire)"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.5.1",
+          "type": "mcq",
+          "prompt": "Quelle obligation s'applique au casque du conducteur et du passager d'une motocyclette ?",
+          "choices": [
+            "Casque homologué, attaché seulement hors agglomération",
+            "Casque obligatoire au conducteur uniquement",
+            "Casque de type homologué et attaché",
+            "Casque obligatoire sur route uniquement"
+          ],
+          "answerIndex": 2,
+          "explanation": "R431-1 : tout conducteur ou passager doit être coiffé d'un casque de type homologué, et ce casque doit être attaché.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2006-01-15",
+            "ref": "Code de la route R431-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.2",
+          "type": "multi",
+          "prompt": "Un motard roule avec un casque non attaché. Quelles conséquences sont possibles ?",
+          "choices": [
+            "Amende de 4e classe",
+            "Retrait de 3 points pour le conducteur",
+            "Immobilisation possible du véhicule",
+            "Retrait de 1 point"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R431-1 : contravention de 4e classe ; le véhicule peut être immobilisé ; réduction de 3 points lorsqu'elle est commise par le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2006-01-15",
+            "ref": "Code de la route R431-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-motard-casque",
+            "alt": "Vue de dessus : un motard roule en agglomération, casque posé sur la tête mais sangle détachée ; un agent lui fait signe de s'arrêter."
+          }
+        },
+        {
+          "id": "equipements-securite.5.3",
+          "type": "multi",
+          "prompt": "Un conducteur de moto roule sans gants conformes. Quelles sanctions encourt-il ?",
+          "choices": [
+            "Une amende de 4e classe",
+            "Une amende de 3e classe",
+            "Un retrait de 3 points",
+            "Un retrait de 1 point"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R431-1-2 : gants conformes obligatoires ; contravention de 3e classe et réduction de 1 point du permis pour le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033132243",
+            "date": "2016-09-20",
+            "ref": "Code de la route R431-1-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.4",
+          "type": "truefalse",
+          "prompt": "Le passager d'une motocyclette est dispensé de casque si le trajet est court.",
+          "answer": false,
+          "explanation": "R431-1 impose le casque homologué attaché à tout conducteur et passager, sans condition de distance.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2006-01-15",
+            "ref": "Code de la route R431-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.5",
+          "type": "truefalse",
+          "prompt": "En voiture, la détention d'un éthylotest n'est pas obligatoire.",
+          "answer": true,
+          "explanation": "Le service-public indique que l'éthylotest n'est pas obligatoire.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.6",
+          "type": "multi",
+          "prompt": "Un conducteur circule avec un détecteur de radar. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il risque une amende pouvant aller jusqu'à 1 500 €",
+            "Il risque un retrait de 6 points",
+            "Il risque seulement 135 € d'amende",
+            "C'est autorisé si l'appareil est éteint"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Détenir, transporter ou utiliser un avertisseur de radar est interdit : jusqu'à 1 500 € d'amende et retrait de 6 points.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.7",
+          "type": "blank",
+          "prompt": "Hors cas particuliers, une alcoolémie contraventionnelle est constituée à partir de ___ g/l de sang.",
+          "options": [
+            "0,20",
+            "0,50",
+            "0,80",
+            "1,20"
+          ],
+          "answerIndex": 1,
+          "explanation": "R234-1 I 2° : 0,50 g/l de sang (ou 0,25 mg/l d'air expiré) chez les conducteurs autres que probatoires ou de transport en commun (0,20 g/l). Contravention de 4e classe et retrait de 6 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.5.8",
+          "type": "mcq",
+          "prompt": "Parmi ces équipements, lequel est obligatoire dans une voiture particulière ?",
+          "choices": [
+            "Un éthylotest",
+            "Une roue de secours",
+            "Un triangle de présignalisation",
+            "Des ampoules de rechange"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le triangle est obligatoire en circulation (R416-19 I). L'éthylotest n'est pas obligatoire ; roue de secours et ampoules de rechange sont recommandées mais non obligatoires.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipements-securite.6",
+      "title": "Révision mixte",
+      "summary": "Mélange de tous les points : ceinture, enfants, airbag, gilet, triangle, équipements.",
+      "keyPoints": [
+        "Ceinture : toutes les places équipées",
+        "Enfant < 10 ans : système de retenue ; avant : cas stricts",
+        "Gilet à portée de main ; triangle à 30 m ou plus",
+        "Éthylotest non obligatoire ; radar interdit"
+      ],
+      "questions": [
+        {
+          "id": "equipements-securite.6.1",
+          "type": "multi",
+          "prompt": "En circulation, quels équipements un conducteur de voiture doit-il avoir à bord ?",
+          "choices": [
+            "Un triangle de présignalisation",
+            "Un gilet de haute visibilité",
+            "Un éthylotest",
+            "Une roue de secours"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-19 : triangle et gilet obligatoires. Éthylotest non obligatoire ; roue de secours recommandée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.2",
+          "type": "mcq",
+          "prompt": "Un enfant de 8 ans, dont la morphologie n'est pas adaptée à la ceinture, voyage à l'arrière. Que doit utiliser le conducteur ?",
+          "choices": [
+            "La ceinture de l'adulte seule",
+            "Un système de retenue homologué adapté à sa morphologie et à son poids",
+            "Un coussin non homologué",
+            "Rien, car il est assis à l'arrière"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-2 II : enfant de moins de 10 ans retenu par un système homologué adapté, sauf dispense de R412-2 III.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-enfant-8-ans",
+            "alt": "Vue de dessus : un adulte attache un enfant de 8 ans sur la banquette arrière d'une voiture."
+          }
+        },
+        {
+          "id": "equipements-securite.6.3",
+          "type": "truefalse",
+          "prompt": "Le conducteur d'un taxi en service est dispensé du port de la ceinture.",
+          "answer": true,
+          "explanation": "R412-1 II 4° : le port de la ceinture n'est pas obligatoire pour tout conducteur de taxi en service.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.4",
+          "type": "multi",
+          "prompt": "Lors d'un contrôle, un conducteur présente un triangle homologué, mais son gilet est dans le coffre. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le gilet doit être à portée de main du conducteur",
+            "Le défaut de gilet à portée de main est puni de la 1re classe (jusqu'à 38 €)",
+            "Il est puni de la 4e classe (135 €)",
+            "Il n'y a pas d'infraction puisque le gilet est à bord"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-19 II et V : le gilet doit être à portée de main ; le défaut est puni de l'amende de 1re classe. La 4e classe vise le gilet non revêtu quand il fallait le porter.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-controle-gilet",
+            "alt": "Vue de dessus : une voiture arrêtée par un agent ; le conducteur ouvre le coffre où se trouve le gilet."
+          }
+        },
+        {
+          "id": "equipements-securite.6.5",
+          "type": "blank",
+          "prompt": "En cas de choc, l'airbag ne remplace jamais la ___.",
+          "options": [
+            "ceinture",
+            "vitesse",
+            "visibilité",
+            "chaussée"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'airbag amortit le choc en association avec la ceinture ; il ne la remplace pas.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F628",
+            "date": "2026-11-02",
+            "ref": "Service-public F628",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.6",
+          "type": "mcq",
+          "prompt": "Un triangle a été posé à 10 mètres derrière un véhicule en panne dans un virage. Est-ce conforme ?",
+          "choices": [
+            "Oui, 10 mètres suffisent",
+            "Oui, en agglomération",
+            "Non, il doit être à 30 mètres ou plus",
+            "Non, il doit être posé sur le véhicule"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le triangle se place à 30 mètres ou plus du véhicule, feux de détresse allumés.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.7",
+          "type": "match",
+          "prompt": "Associez chaque équipement à la règle qui le concerne.",
+          "pairs": [
+            {
+              "left": "Gilet de haute visibilité",
+              "right": "À portée de main du conducteur"
+            },
+            {
+              "left": "Triangle de présignalisation",
+              "right": "À avoir à bord en circulation"
+            },
+            {
+              "left": "Éthylotest",
+              "right": "Non obligatoire"
+            },
+            {
+              "left": "Détecteur de radar",
+              "right": "Interdit"
+            }
+          ],
+          "explanation": "R416-19 (gilet, triangle) ; F19459 (éthylotest non obligatoire, avertisseur de radar interdit).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.8",
+          "type": "order",
+          "prompt": "Classez ces seuils d'âge du plus petit au plus grand.",
+          "items": [
+            "Moins de 3 ans : interdit sur un siège sans ceinture",
+            "Moins de 10 ans : système de retenue homologué adapté",
+            "Moins de 18 ans : le conducteur s'assure que le passager est attaché"
+          ],
+          "explanation": "R412-2 I (3 ans, 18 ans) et II (10 ans).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "equipements-securite.6.9",
+          "type": "multi",
+          "prompt": "Un utilitaire à deux places n'a pas de siège arrière. Un enfant de 6 ans voyage à l'avant. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le transport à l'avant est autorisé car il n'y a pas de siège arrière",
+            "L'enfant doit être retenu par un système de retenue homologué adapté",
+            "L'enfant n'a besoin d'aucune protection",
+            "L'enfant doit obligatoirement être installé dos à la route"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-3 I 2° autorise l'avant si le véhicule n'a pas de siège arrière, à condition que l'enfant soit retenu par un système homologué adapté (R412-2 II). Le dos à la route n'est pas exigé dans ce cas.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "equipements-securite-utilitaire-2-places",
+            "alt": "Vue de dessus : un utilitaire à deux places avec un adulte conducteur et un enfant de 6 ans dans un siège auto à l'avant ; pas de banquette arrière."
+          }
+        }
+      ]
+    }
+  ]
+}
