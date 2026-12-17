@@ -9,7 +9,7 @@ export type { SceneProps };
 type SceneModule = { default: ComponentType<SceneProps> };
 
 /** Each scene is its own lazy chunk, fetched when a question that uses it is shown. */
-const sceneModules = import.meta.glob<SceneModule>('../../../scenes/*.tsx');
+const sceneModules = import.meta.glob<SceneModule>(['../../../scenes/*.tsx', '!../../../scenes/*.test.tsx']);
 
 const sceneLoader = (ref: string): (() => Promise<SceneModule>) | undefined =>
   sceneModules[`../../../scenes/${ref}.tsx`];
