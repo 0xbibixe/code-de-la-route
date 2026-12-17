@@ -1,0 +1,135 @@
+[
+  {
+    "id": "autres-usagers-pieton-intention",
+    "kind": "scene",
+    "title": "Piéton au bord d’un passage",
+    "brief": "Rue à double sens, vue de dessus, agglomération. Une voiture bleue (A) arrive de la gauche à 30 km/h vers un passage pour piétons (panneau A13b visible). Un piéton (P) est immobile au bord du trottoir nord, tourné vers la chaussée. À t=1 s P fait un pas vers la chaussée, bras levé légèrement. Pendant t=1 à 4 s la voiture ralentit puis s’arrête avant les bandes. À t=4 s P traverse jusqu’au trottoir sud. Légende : « Intention manifeste de traverser ».",
+    "correctAnswerSummary": "Céder le passage, au besoin en s’arrêtant : l’intention manifeste suffit (R415-11)."
+  },
+  {
+    "id": "autres-usagers-depasser-pieton",
+    "kind": "scene",
+    "title": "Dépasser un piéton hors agglomération",
+    "brief": "Route de campagne à double sens, vue de dessus, hors agglomération, sans accotement. Un piéton (P) marche près du bord gauche de la chaussée (dans son sens de marche, face à la voiture). Une voiture grise (A) arrive derrière P (côté opposé) à 70 km/h, signale, se déporte et dépasse. Une règle graphique apparaît à t=3 s entre le rétroviseur de A et P avec la mention « ≥ 1,50 m ». A reprend sa place à t=6 s. Rien en sens inverse.",
+    "correctAnswerSummary": "1,50 m minimum hors agglomération (1 m en agglomération), R414-4 IV."
+  },
+  {
+    "id": "autres-usagers-velo-nuit",
+    "kind": "scene",
+    "title": "Cycliste de nuit hors agglomération",
+    "brief": "Route de campagne, nuit, vue de dessus avec faisceaux lumineux visibles. Un cycliste (C) roule près du bord droit avec un feu avant blanc fixe, un feu arrière fixe et un gilet haute visibilité (pastille jaune fluo sur le cycliste). Une voiture (A) arrive derrière à 80 km/h, ralentit à t=2 s, s’écarte et le dépasse à t=4 s. Légende : « Gilet + feux ».",
+    "correctAnswerSummary": "Gilet de haute visibilité obligatoire (hors agglomération, nuit) en plus des feux (R431-1-1, R313-4, R313-5)."
+  },
+  {
+    "id": "autres-usagers-double-sens-cyclable",
+    "kind": "scene",
+    "title": "Double sens cyclable",
+    "brief": "Rue étroite à sens unique en zone 30 (panneau B30 à l’entrée), vue de dessus. Une voiture (A) circule d’ouest en est à 30 km/h. Un cycliste (C) arrive en sens inverse (est vers ouest) sur la chaussée, près du bord de sa droite. Ils se croisent à t=3 s avec une marge latérale suffisante. Légende : « Double sens cyclable ».",
+    "correctAnswerSummary": "Les cyclistes peuvent circuler dans les deux sens en rue à 30 km/h ou moins (R412-28-1)."
+  },
+  {
+    "id": "autres-usagers-depasser-cycliste-ville",
+    "kind": "clip",
+    "title": "Dépasser un cycliste en agglomération",
+    "brief": "Vue conducteur (caméra capot, voiture à 40 km/h), rue en agglomération à deux voies sens inverse, limite 50 km/h. Un cycliste roule 25 m devant, à 1 m du bord droit, à 18 km/h. Le conducteur met son clignotant gauche à t=1 s, se déporte, et une règle verticale lumineuse apparaît entre le rétroviseur droit et le cycliste avec « ≥ 1 m » à t=3 s. Sens inverse libre. Retour à droite à t=6 s sans gêner. Légende : « Agglomération : 1 m minimum ».",
+    "correctAnswerSummary": "1 m minimum en agglomération (1,50 m hors agglomération), R414-4 IV."
+  },
+  {
+    "id": "autres-usagers-ligne-continue-cycliste",
+    "kind": "scene",
+    "title": "Chevaucher la ligne continue pour dépasser un cycliste",
+    "brief": "Route départementale à double sens, ligne continue axiale, hors agglomération, vue de dessus. Un cycliste (C) roule près du bord droit à 20 km/h. Une voiture (A) arrive derrière à 70 km/h. Voie opposée vide sur 300 m (visible). A signale à t=1 s, ses roues gauches chevauchent la ligne à t=3 s avec règle « 1,50 m » entre A et C, dépasse, revient à droite à t=6 s. Légende : « Chevauchement autorisé, voie libre ».",
+    "correctAnswerSummary": "Chevauchement autorisé pour dépasser un cycle (R412-19 al. 2), si l’écart de 1,50 m et la sécurité sont assurés."
+  },
+  {
+    "id": "autres-usagers-sas-velo",
+    "kind": "scene",
+    "title": "Le sas vélo au feu rouge",
+    "brief": "Carrefour en agglomération, vue de dessus, feu tricolore rouge pour la voie. Zone avancée (sas) peinte entre deux lignes d’arrêt : deux cyclistes (C1, C2) y sont arrêtés devant la ligne avancée. Une voiture (A) arrive, freine et s’arrête à la ligne arrière (première ligne rencontrée) à t=3 s. Légende : « Ligne arrière » pour A, « Ligne avancée » pour les cycles. À t=6 s le feu passe au vert, cyclistes démarrent d’abord.",
+    "correctAnswerSummary": "La voiture s’arrête à la ligne d’arrêt arrière ; le sas est réservé aux cycles, EDPM et cyclomobiles légers (R415-15, R415-2)."
+  },
+  {
+    "id": "autres-usagers-tourner-droite-piste",
+    "kind": "clip",
+    "title": "Tourner à droite avec piste cyclable",
+    "brief": "Vue conducteur, voiture à 15 km/h qui approche d’un carrefour en agglomération, clignotant droit allumé. La rue à prendre à droite est traversée par une piste cyclable peinte en vert. À t=2 s un cycliste apparaît à droite, sur la piste, rapide (20 km/h), à 20 m. Le conducteur freine et s’arrête avant la piste à t=4 s ; le cycliste traverse devant à t=5 s. Légende : « Priorité au cycliste sur la piste ».",
+    "correctAnswerSummary": "Céder le passage au cycliste de la piste avant de s’engager (R415-3 III)."
+  },
+  {
+    "id": "autres-usagers-portiere-cycliste",
+    "kind": "scene",
+    "title": "Ouverture de portière",
+    "brief": "Rue en agglomération, vue de dessus. Une voiture (A) est stationnée le long d’une bande cyclable. Un cycliste (C) arrive de derrière à 20 km/h sur la bande. À t=2 s le conducteur de A commence à ouvrir sa portière sans regarder ; une zone rouge apparaît sur le trajet de C. À t=3 s C freine et dévie vers la chaussée, croisant une voiture qui le dépasse. Légende : « Regarder avant d’ouvrir ».",
+    "correctAnswerSummary": "Ouvrir une portière est interdit si cela crée un danger (R417-7)."
+  },
+  {
+    "id": "autres-usagers-edpm-hors-agglo",
+    "kind": "scene",
+    "title": "Trottinette hors agglomération",
+    "brief": "Route départementale limitée à 80 km/h, hors agglomération, vue de dessus. Aucune piste ni voie verte. Un conducteur de trottinette électrique (T) roule à 20 km/h sur le bord droit. Une voiture (A) arrive derrière à 80 km/h et doit freiner/dévier à t=3 s. Une croix rouge apparaît sur T avec la légende « Interdit hors agglomération (hors piste cyclable / voie verte) ».",
+    "correctAnswerSummary": "L’EDPM est interdit hors agglomération sauf sur voies vertes et pistes cyclables (R412-43-1 II)."
+  },
+  {
+    "id": "autres-usagers-inter-files",
+    "kind": "scene",
+    "title": "Moto en inter-files",
+    "brief": "Autoroute à 2x3 voies, vue de dessus, circulation dense en files ininterrompues. Les voitures avancent à 20 km/h. Une moto (M, largeur ≤ 1 m) clignote à gauche à t=1 s puis s’engage entre les deux files de gauche et avance à 40 km/h, compteur affiché. À t=5 s une seconde moto derrière M : croix rouge sur la tentative de la dépasser. Légende : « 50 km/h max, pas de dépassement entre inter-files ».",
+    "correctAnswerSummary": "50 km/h maximum (30 si une file est à l’arrêt), pas de dépassement en inter-files (R412-11-3)."
+  },
+  {
+    "id": "autres-usagers-distance-pl",
+    "kind": "clip",
+    "title": "Distance entre poids lourds",
+    "brief": "Vue conducteur depuis une voiture en retrait sur une route à 2x2 voies hors agglomération. Deux camions (C1, C2) roulent sur la voie de droite à 80 km/h, C2 suit C1. Un bandeau graphique matérialise l’écart entre eux avec repères tous les 10 m jusqu’à « 50 m » au niveau de l’arrière de C1. La voiture double les deux. Durée 6 s. Légende : « Plus de 3,5 t : 50 m ».",
+    "correctAnswerSummary": "Au moins 50 m entre véhicules de plus de 3,5 t ou de plus de 7 m hors agglomération (R412-12 II)."
+  },
+  {
+    "id": "autres-usagers-bus-arret",
+    "kind": "scene",
+    "title": "Bus quittant son arrêt",
+    "brief": "Avenue en agglomération, vue de dessus. Un bus (B) est arrêté le long du trottoir, à un arrêt signalé (abribus visible), clignotant gauche allumé. Une voiture (A) arrive derrière à 40 km/h. À t=2 s A ralentit, s’arrête à t=3 s derrière le bus. À t=4 s le bus s’engage sur la voie, A attend puis repart à t=7 s. Légende : « Laisser le bus repartir (agglomération) ».",
+    "correctAnswerSummary": "Ralentir et au besoin s’arrêter pour laisser le bus quitter son arrêt, en agglomération (R412-11)."
+  },
+  {
+    "id": "autres-usagers-camion-angle-mort",
+    "kind": "scene",
+    "title": "Angle mort du camion",
+    "brief": "Carrefour urbain, vue de dessus. Un camion (T) est arrêté au feu rouge, clignotant droit. Zones d’angle mort hachurées en orange le long du côté droit et derrière la cabine, avec le pictogramme d’angle mort. Un cycliste (C) arrive par la droite et se place dans la zone hachurée à t=2 s. À t=4 s le feu passe au vert, T amorce son virage à droite, alerte rouge sur C. Rejeu à t=6 s : C reste en arrière de la zone, T tourne sans danger. Légende : « Ne pas stationner dans l’angle mort ».",
+    "correctAnswerSummary": "Ne pas se placer dans la zone d’angle mort signalée (L313-1)."
+  },
+  {
+    "id": "autres-usagers-vehicule-prioritaire",
+    "kind": "scene",
+    "title": "Véhicule de pompiers en intervention",
+    "brief": "Route à deux voies sens inverse, vue de dessus. Deux voitures (A, B) roulent à 50 km/h dans la voie de droite. Un camion de pompiers (F) arrive derrière, sirène et gyrophare animés (ondes sonores graphiques). À t=2 s A et B se rangent à droite et ralentissent. F les dépasse à t=4 s sans ralentir. Légende : « Céder le passage ».",
+    "correctAnswerSummary": "Céder le passage au véhicule prioritaire, ranger/ralentir (R415-12, R414-9)."
+  },
+  {
+    "id": "autres-usagers-cavalier",
+    "kind": "scene",
+    "title": "Dépasser un cavalier",
+    "brief": "Route de campagne à double sens, hors agglomération, vue de dessus. Un cavalier (H) au pas près du bord droit. Une voiture (A) arrive derrière à 80 km/h, ralentit à 30 km/h à t=2 s sans klaxonner, se déporte (règle « ≥ 1,50 m ») et dépasse à t=4 s, voie opposée dégagée. Légende : « Ralentir, ne pas klaxonner, 1,50 m ».",
+    "correctAnswerSummary": "1,50 m minimum hors agglomération (R414-4 IV)."
+  },
+  {
+    "id": "autres-usagers-engin-large-route-etroite",
+    "kind": "scene",
+    "title": "Engin large sur route étroite",
+    "brief": "Route communale étroite (4,5 m), vue de dessus. Un engin agricole (E, largeur 2,5 m, gyrophare orange) arrive de la gauche à 25 km/h. Une voiture (A) arrive en sens inverse. À t=2 s E ralentit et se déporte sur l’accotement herbeux à droite ; à t=4 s E est arrêté, A passe. Légende : « Le plus gros s’efface ».",
+    "correctAnswerSummary": "Le véhicule de plus de 2 m de large réduit sa vitesse et s’arrête ou se gare pour laisser passer (R414-9)."
+  },
+  {
+    "id": "autres-usagers-enfant-ballon",
+    "kind": "scene",
+    "title": "Ballon et enfant caché",
+    "brief": "Rue résidentielle en agglomération, vue de dessus, voitures stationnées des deux côtés. Une voiture (A) roule à 30 km/h. À t=1 s un ballon roule hors d’entre deux voitures stationnées. À t=1,5 s un enfant (E) apparaît derrière une voiture stationnée, signalé par un cône d’alerte jaune. A freine fort et s’arrête à t=3 s avant le ballon. Légende : « Si un ballon passe, un enfant suit ».",
+    "correctAnswerSummary": "Freiner et se tenir prêt à s’arrêter : prudence accrue envers les enfants (R412-6)."
+  },
+  {
+    "id": "autres-usagers-virage-droite-multi",
+    "kind": "scene",
+    "title": "Virage à droite en ville",
+    "brief": "Carrefour en agglomération, vue de dessus. Une voiture (A) à l’arrêt, clignotant droit, avant la rue d’arrivée. Piéton (P1) engagé sur le passage de la rue d’arrivée ; cycliste (C) sur piste cyclable verte qui longe le passage, arrivant de la droite ; piéton (P2) marchant sur le trottoir sans traverser. À t=3 s P1 et C passent ; A attend. À t=6 s A tourne, P2 continue sur le trottoir. Légende : P1, C = priorité.",
+    "correctAnswerSummary": "Céder au piéton engagé et au cycliste de la piste ; pas au piéton resté sur le trottoir."
+  }
+]

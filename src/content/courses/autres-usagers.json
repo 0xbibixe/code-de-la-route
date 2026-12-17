@@ -1,0 +1,1714 @@
+{
+  "slug": "autres-usagers",
+  "title": "Les autres usagers de la route",
+  "theme": 4,
+  "track": "usagers",
+  "level": "debutant",
+  "description": "Piétons, cyclistes, trottinettes, deux-roues, poids lourds, bus, véhicules prioritaires : partager la route en sécurité.",
+  "lessons": [
+    {
+      "id": "autres-usagers.0",
+      "title": "Piétons : la priorité",
+      "summary": "Le piéton est un usager vulnérable : quand le conducteur doit-il lui céder le passage, et que risque-t-il s’il refuse ?",
+      "keyPoints": [
+        "Il faut céder le passage, au besoin en s’arrêtant, au piéton engagé régulièrement ou qui manifeste clairement l’intention de traverser (R415-11).",
+        "Refus de priorité au piéton : amende de 4e classe, 6 points retirés, suspension possible jusqu’à 3 ans.",
+        "Sont assimilés aux piétons : voiture d’enfant, cycle ou cyclomoteur conduit à la main, fauteuil roulant.",
+        "Zone de rencontre : 20 km/h, piétons prioritaires et autorisés sur la chaussée.",
+        "Aire piétonne : véhicules de desserte à l’allure du pas, piétons prioritaires."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.0.1",
+          "type": "mcq",
+          "prompt": "Vous approchez d’un passage pour piétons à 30 km/h. Un piéton, debout au bord du trottoir, s’avance et regarde vers vous comme pour traverser. Vous devez :",
+          "choices": [
+            "Passer si vous roulez lentement",
+            "Klaxonner et poursuivre votre route",
+            "Ne céder que s’il a déjà un pied sur la chaussée",
+            "Lui céder le passage, au besoin en vous arrêtant"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le conducteur doit céder le passage, au besoin en s’arrêtant, au piéton qui s’engage régulièrement OU qui manifeste clairement l’intention de traverser (R415-11). Il n’est pas nécessaire qu’il soit déjà sur la chaussée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-pieton-intention",
+            "alt": "Vue de dessus, en agglomération : une voiture roule à 30 km/h vers un passage pour piétons ; un piéton au bord du trottoir fait un pas vers la chaussée."
+          }
+        },
+        {
+          "id": "autres-usagers.0.2",
+          "type": "truefalse",
+          "prompt": "Si un piéton est encore sur le trottoir, vous n’avez pas à vous arrêter même s’il manifeste clairement l’intention de traverser.",
+          "answer": false,
+          "explanation": "Faux : l’obligation de céder le passage vise aussi le piéton qui manifeste clairement l’intention de traverser, pas seulement celui qui est déjà engagé (R415-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.3",
+          "type": "multi",
+          "prompt": "Dans quels cas un conducteur doit-il céder le passage à un piéton ?",
+          "choices": [
+            "Il manifeste clairement l’intention de traverser",
+            "Il circule dans une aire piétonne",
+            "Il marche sur le trottoir sans regarder la chaussée",
+            "Il s’engage régulièrement dans la traversée de la chaussée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R415-11 vise le piéton qui s’engage régulièrement, celui qui manifeste clairement l’intention de traverser, et celui qui circule dans une aire piétonne ou une zone de rencontre. Un piéton qui reste sur le trottoir sans intention de traverser n’est pas concerné.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.4",
+          "type": "blank",
+          "prompt": "Le refus de céder le passage à un piéton retire de plein droit ___ points du permis de conduire.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answerIndex": 3,
+          "explanation": "R415-11 : la contravention (4e classe) donne lieu de plein droit à la réduction de six points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.5",
+          "type": "blank",
+          "prompt": "Le refus de priorité à un piéton peut entraîner une suspension du permis jusqu’à ___ ans.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answerIndex": 2,
+          "explanation": "R415-11 : peine complémentaire de suspension du permis pour une durée de trois ans au plus, éventuellement limitée à la conduite hors activité professionnelle.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.6",
+          "type": "multi",
+          "prompt": "Lesquelles de ces personnes sont assimilées à des piétons ?",
+          "choices": [
+            "Un cycliste adulte qui roule sur le trottoir",
+            "Une personne qui pousse une voiture d’enfant",
+            "Une personne en fauteuil roulant mû par elle-même",
+            "Une personne qui conduit son vélo à la main"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R412-34 II assimile aux piétons : les personnes qui conduisent une voiture d’enfant, un cycle, un EDPM ou un cyclomoteur à la main, et les infirmes en chaise roulante mue par eux-mêmes ou à l’allure du pas. Un cycliste qui roule n’est pas un piéton.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051526001",
+            "date": "2025-04-26",
+            "ref": "Code de la route R412-34",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.7",
+          "type": "multi",
+          "prompt": "Dans une zone de rencontre, quelles affirmations sont exactes ?",
+          "choices": [
+            "Les piétons peuvent stationner sur la chaussée",
+            "La vitesse est limitée à 30 km/h",
+            "Les piétons sont prioritaires sur les véhicules",
+            "Les piétons sont autorisés à circuler sur la chaussée"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Zone de rencontre (R110-2) : 20 km/h, piétons autorisés à circuler sur la chaussée SANS y stationner, et prioritaires sur les véhicules.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.8",
+          "type": "match",
+          "prompt": "Associez chaque zone à sa règle.",
+          "pairs": [
+            {
+              "left": "Aire piétonne",
+              "right": "Véhicules de desserte à l’allure du pas"
+            },
+            {
+              "left": "Zone de rencontre",
+              "right": "20 km/h"
+            },
+            {
+              "left": "Zone 30",
+              "right": "30 km/h"
+            }
+          ],
+          "explanation": "R110-2 définit chacune de ces zones : allure du pas en aire piétonne, 20 km/h en zone de rencontre, 30 km/h en zone 30. Les piétons sont prioritaires dans les deux premières.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.0.9",
+          "type": "multi",
+          "prompt": "Vous devez traverser une aire piétonne pour rejoindre un garage. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Les piétons sont prioritaires sur vous",
+            "Vous roulez à 30 km/h comme en zone 30",
+            "Tous les véhicules peuvent s’y engager librement",
+            "Vous roulez à l’allure du pas"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "Dans une aire piétonne seuls les véhicules nécessaires à la desserte interne de la zone sont autorisés, à l’allure du pas, et les piétons y sont prioritaires (R110-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.1",
+      "title": "Piétons : où et comment marcher",
+      "summary": "Trottoir, bord de la chaussée, passage à moins de 50 m, groupes et colonnes : les règles qui s’imposent aux piétons eux-mêmes.",
+      "keyPoints": [
+        "Le piéton doit utiliser trottoirs et accotements quand ils existent, sauf aire piétonne, zone de rencontre ou voie verte.",
+        "S’il y a un passage à moins de 50 m, le piéton doit l’utiliser.",
+        "Hors agglomération, sur la chaussée, le piéton se tient près du bord gauche ; fauteuil roulant et cycle poussé : bord droit.",
+        "Un cortège se tient sur la droite et laisse libre au moins la moitié gauche de la chaussée.",
+        "Dépassement d’un piéton : écart d’au moins 1 m en agglomération, 1,50 m hors agglomération."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.1.1",
+          "type": "mcq",
+          "prompt": "Hors agglomération, sans trottoir ni accotement praticable, où un piéton doit-il normalement marcher ?",
+          "choices": [
+            "Près du bord droit, dans le sens de la circulation",
+            "Au milieu de la chaussée",
+            "Là où il y a le moins de véhicules",
+            "Près du bord gauche, dans le sens de sa marche"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hors agglomération, le piéton se tient près du bord gauche de la chaussée dans le sens de sa marche, donc face aux véhicules, sauf si cela compromet sa sécurité (R412-36).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842159",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-36",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.2",
+          "type": "multi",
+          "prompt": "Hors agglomération, qui doit marcher près du bord droit de la chaussée dans son sens de marche ?",
+          "choices": [
+            "Un piéton portant un sac à dos",
+            "Un piéton seul",
+            "Une personne qui pousse un cyclomoteur à la main",
+            "Une personne en fauteuil roulant"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Règle générale : bord gauche. Exception (R412-36) : les personnes en fauteuil roulant et celles qui poussent à la main un cycle, un cyclomoteur ou une motocyclette circulent près du bord droit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842159",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-36",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.3",
+          "type": "truefalse",
+          "prompt": "Aux intersections sans passage piéton à proximité, les piétons doivent emprunter la partie de la chaussée en prolongement du trottoir.",
+          "answer": true,
+          "explanation": "R412-37 : à défaut de passage prévu, le piéton traverse dans le prolongement du trottoir, en tenant compte de la visibilité, de la distance et de la vitesse des véhicules.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023095943",
+            "date": "2010-11-16",
+            "ref": "Code de la route R412-37",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.4",
+          "type": "blank",
+          "prompt": "Le piéton doit utiliser le passage prévu pour lui lorsqu’il en existe un à moins de ___ mètres.",
+          "options": [
+            "20",
+            "50",
+            "100",
+            "200"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-37 : « Ils sont tenus d’utiliser, lorsqu’il en existe à moins de 50 mètres, les passages prévus à leur intention » (sauf aires piétonnes et zones de rencontre).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023095943",
+            "date": "2010-11-16",
+            "ref": "Code de la route R412-37",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.5",
+          "type": "multi",
+          "prompt": "Pour traverser, un piéton doit tenir compte de :",
+          "choices": [
+            "La visibilité",
+            "La vitesse des véhicules",
+            "La couleur des véhicules",
+            "La distance des véhicules"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-37 : les piétons traversent en tenant compte de la visibilité ainsi que de la distance et de la vitesse des véhicules.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023095943",
+            "date": "2010-11-16",
+            "ref": "Code de la route R412-37",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.6",
+          "type": "mcq",
+          "prompt": "Quelle sanction est prévue pour un piéton qui enfreint les règles de circulation des piétons ?",
+          "choices": [
+            "Une amende de 2e classe",
+            "Un retrait de points",
+            "Une amende de 1re classe",
+            "Une amende de 4e classe"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-43 : le piéton qui contrevient à ces règles encourt l’amende prévue pour les contraventions de 1re classe. Le permis à points ne concerne pas les piétons.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842166",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-43",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.7",
+          "type": "multi",
+          "prompt": "Un cortège ou une procession circule sur la chaussée. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il occupe le centre de la chaussée",
+            "Il doit toujours marcher sur le bord gauche",
+            "Il laisse libre au moins la moitié gauche de la chaussée",
+            "Il se tient sur la droite de la chaussée dans son sens de marche"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R412-42 I : cortèges, convois et processions se tiennent sur la droite de la chaussée dans leur sens de marche, de manière à en laisser libre au moins toute la moitié gauche.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842165",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-42",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.8",
+          "type": "multi",
+          "prompt": "La nuit, une colonne de piétons organisée qui emprunte la chaussée doit être signalée par :",
+          "choices": [
+            "Au moins un feu blanc ou jaune à l’avant",
+            "Au moins un feu rouge à l’arrière",
+            "Un feu bleu à l’avant",
+            "Un feu vert à l’arrière"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-42 IV : la nuit (ou de jour si visibilité insuffisante), chaque colonne ou élément de colonne est signalé à l’avant par un feu blanc ou jaune et à l’arrière par un feu rouge, visibles à au moins 150 m.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842165",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-42",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.1.9",
+          "type": "mcq",
+          "prompt": "Hors agglomération, vous dépassez un piéton qui marche au bord de la chaussée. Quel écart latéral minimal devez-vous respecter ?",
+          "choices": [
+            "0,50 m",
+            "1 m",
+            "2 m",
+            "1,50 m"
+          ],
+          "answerIndex": 3,
+          "explanation": "R414-4 IV : écart d’au moins 1 m en agglomération et 1,50 m hors agglomération pour dépasser un piéton, un cycle, un deux-roues, un cavalier ou un animal.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-depasser-pieton",
+            "alt": "Vue de dessus, route de campagne : une voiture dépasse un piéton qui marche près du bord gauche, avec un écart latéral matérialisé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.2",
+      "title": "Cyclistes : règles de circulation",
+      "summary": "À deux de front, pistes cyclables, double sens, équipements, casque et gilet : ce que doit respecter le cycliste.",
+      "keyPoints": [
+        "Deux cyclistes de front au maximum ; file simple dès la chute du jour et quand les conditions l’exigent (sauf aire piétonne, voie verte, zone de rencontre).",
+        "L’obligation d’emprunter une piste ou bande cyclable est instituée par l’autorité de police (panneau B22a) ; le panneau C113 ne fait que la conseiller.",
+        "Équipement : deux freins, timbre ou grelot audible à 50 m, feu avant jaune ou blanc et feu arrière non clignotant la nuit.",
+        "Casque attaché obligatoire pour les moins de 12 ans (conducteur et passager).",
+        "Gilet de haute visibilité hors agglomération la nuit ou par visibilité insuffisante.",
+        "Double sens cyclable : possible dans les rues limitées à 30 km/h ou moins, sauf décision contraire."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.2.1",
+          "type": "mcq",
+          "prompt": "Combien de cyclistes (cycles à deux roues, sans remorque) peuvent rouler de front sur la chaussée au maximum ?",
+          "choices": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "answerIndex": 2,
+          "explanation": "R431-7 : les conducteurs de cycles à deux roues sans remorque ni side-car ne doivent jamais rouler à plus de deux de front sur la chaussée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678298",
+            "date": "2024-11-29",
+            "ref": "Code de la route R431-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.2.2",
+          "type": "multi",
+          "prompt": "Dans quels cas des cyclistes roulant à deux de front doivent-ils se mettre en file simple ?",
+          "choices": [
+            "Quand un véhicule voulant les dépasser annonce son approche",
+            "Dans une zone de rencontre",
+            "Uniquement en agglomération",
+            "Dès la chute du jour"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "R431-7 : file simple dès la chute du jour et chaque fois que les conditions de circulation l’exigent (par exemple un véhicule qui annonce son approche), sauf sur aires piétonnes, voies vertes et zones de rencontre.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678298",
+            "date": "2024-11-29",
+            "ref": "Code de la route R431-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.2.3",
+          "type": "mcq",
+          "prompt": "Ce panneau est placé au début d’une piste. Que signifie-t-il pour un cycliste ?",
+          "choices": [
+            "La piste est interdite aux cycles",
+            "La piste est réservée aux piétons",
+            "La piste cyclable est seulement conseillée",
+            "La piste ou bande cyclable est obligatoire"
+          ],
+          "answerIndex": 3,
+          "explanation": "B22a : piste ou bande obligatoire pour les cycles. L’obligation d’emprunter la piste est instituée par l’autorité de police (R431-9), sans panneau elle n’existe pas.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, panneau B22a, Code de la route R431-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B22a",
+            "alt": "Panneau rond bleu B22a : piste ou bande obligatoire pour les cycles à deux ou trois roues."
+          }
+        },
+        {
+          "id": "autres-usagers.2.4",
+          "type": "truefalse",
+          "prompt": "Un cycliste est obligé d’emprunter la piste cyclable dès qu’elle est signalée par un panneau carré bleu C113.",
+          "answer": false,
+          "explanation": "Faux : le panneau carré C113 indique une piste conseillée. L’obligation résulte du panneau rond B22a (R431-9).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, panneau C113, Code de la route R431-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C113",
+            "alt": "Panneau carré bleu C113 : piste ou bande cyclable conseillée et réservée aux cycles à deux ou trois roues."
+          }
+        },
+        {
+          "id": "autres-usagers.2.5",
+          "type": "multi",
+          "prompt": "Quels équipements sont obligatoires sur un vélo ?",
+          "choices": [
+            "Un casque pour tout cycliste adulte",
+            "Une trompe ou un klaxon",
+            "Deux dispositifs de freinage efficaces",
+            "Un timbre ou un grelot audible à 50 m au moins"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R315-3 : deux dispositifs de freinage efficaces. R313-33 : appareil avertisseur à timbre ou grelot audible à 50 m au moins ; tout autre signal sonore est interdit. Le casque n’est obligatoire que pour les moins de 12 ans (R431-1-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841674",
+            "date": "2019-10-25",
+            "ref": "Code de la route R315-3, R313-33",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.2.6",
+          "type": "multi",
+          "prompt": "La nuit, ou le jour si la visibilité est insuffisante, un vélo doit être équipé :",
+          "choices": [
+            "D’un feu arrière qui ne clignote pas",
+            "D’un feu avant émettant une lumière jaune ou blanche non éblouissante",
+            "D’un feu arrière clignotant",
+            "D’un feu avant rouge"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R313-4 X : feu de position avant jaune ou blanc, non éblouissant. R313-5 V : feu de position arrière, qui ne doit pas être clignotant, nettement visible de l’arrière.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678242",
+            "date": "2025-06-03",
+            "ref": "Code de la route R313-4, R313-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.2.7",
+          "type": "blank",
+          "prompt": "À vélo, le casque attaché est obligatoire pour le conducteur et le passager âgés de moins de ___ ans.",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "16"
+          ],
+          "answerIndex": 2,
+          "explanation": "R431-1-3 : conducteur et passager d’un cycle de moins de douze ans doivent porter un casque attaché ; l’adulte qui l’accompagne doit s’en assurer.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033669070",
+            "date": "2016-12-22",
+            "ref": "Code de la route R431-1-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.2.8",
+          "type": "multi",
+          "prompt": "Un cycliste roule hors agglomération, de nuit. Que doit-il porter ?",
+          "choices": [
+            "Un casque s’il a 30 ans",
+            "Un gilet de haute visibilité",
+            "Un brassard orange",
+            "Un casque s’il a 11 ans"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R431-1-1 : la nuit (ou de jour si visibilité insuffisante), le conducteur et le passager d’un cycle portent hors agglomération un gilet de haute visibilité. Le casque est obligatoire avant 12 ans (R431-1-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033132246",
+            "date": "2016-12-22",
+            "ref": "Code de la route R431-1-1, R431-1-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-velo-nuit",
+            "alt": "Vue de dessus, route de campagne de nuit : un cycliste avec feux avant et arrière roule près du bord droit, une voiture le suit."
+          }
+        },
+        {
+          "id": "autres-usagers.2.9",
+          "type": "mcq",
+          "prompt": "Dans une rue à sens unique pour les voitures, limitée à 30 km/h, les cyclistes :",
+          "choices": [
+            "Ne peuvent jamais circuler à contresens",
+            "Peuvent circuler à contresens uniquement sur le trottoir",
+            "Peuvent circuler dans les deux sens, sauf décision contraire de l’autorité de police",
+            "Doivent suivre le même sens que les voitures"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-28-1 : lorsque la vitesse maximale autorisée est de 30 km/h ou moins, les chaussées sont à double sens pour les cyclistes, EDPM et cyclomobiles légers, sauf décision contraire de l’autorité de police.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025523",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-28-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-double-sens-cyclable",
+            "alt": "Vue de dessus : rue à sens unique en zone 30, une voiture et un cycliste qui arrive en sens inverse sur la chaussée."
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.3",
+      "title": "Cyclistes : dépasser, croiser et tourner",
+      "summary": "Dépassement d’un cycliste, sas vélo, virage à droite avec piste cyclable, portières : les situations où se jouent la plupart des accidents.",
+      "keyPoints": [
+        "Écart latéral minimal au dépassement d’un deux-roues : 1 m en agglomération, 1,50 m hors agglomération (R414-4).",
+        "Le chevauchement d’une ligne continue est autorisé pour dépasser un cycle, un EDPM ou un cyclomobile léger.",
+        "Sas vélo : l’automobiliste s’arrête à la ligne d’arrêt qui lui est destinée et ne s’engage pas entre les deux lignes.",
+        "En tournant, céder le passage aux cycles qui circulent sur une piste cyclable traversant la chaussée.",
+        "Ouvrir une portière est interdit si cela constitue un danger ; stationner sur une piste ou bande cyclable est très gênant (4e classe)."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.3.1",
+          "type": "mcq",
+          "prompt": "Vous dépassez un cycliste en agglomération. Quel écart latéral minimal devez-vous laisser ?",
+          "choices": [
+            "2 m",
+            "1,50 m",
+            "0,50 m",
+            "1 m"
+          ],
+          "answerIndex": 3,
+          "explanation": "R414-4 IV : au moins 1 m en agglomération (1,50 m hors agglomération) pour un engin à deux ou trois roues, dont le cycle.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "autres-usagers-depasser-cycliste-ville",
+            "alt": "Vue conducteur : en ville, vous rattrapez un cycliste qui roule près du bord droit ; l’écart latéral nécessaire est indiqué."
+          }
+        },
+        {
+          "id": "autres-usagers.3.2",
+          "type": "multi",
+          "prompt": "Vous voulez dépasser un cycliste hors agglomération. Que devez-vous faire ?",
+          "choices": [
+            "Vous rabattre juste devant lui après l’avoir dépassé",
+            "Vous assurer que vous pouvez dépasser sans danger",
+            "Avertir le cycliste de votre intention",
+            "Laisser au moins 1,50 m d’écart latéral"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R414-4 : s’assurer de pouvoir dépasser sans danger, avertir l’usager, laisser 1,50 m hors agglomération. Après le dépassement, il faut se rabattre sans provoquer le ralentissement du véhicule dépassé (R414-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4, R414-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.3.3",
+          "type": "truefalse",
+          "prompt": "Pour dépasser un cycliste en respectant l’écart réglementaire, vous pouvez chevaucher une ligne continue si les conditions de l’article R414-4 sont réunies.",
+          "answer": true,
+          "explanation": "R412-19 : le chevauchement d’une ligne continue est autorisé pour dépasser un cycle, un EDPM ou un cyclomobile léger dans les conditions de R414-4 (voie libre, dépassement sans danger).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19, R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-ligne-continue-cycliste",
+            "alt": "Vue de dessus : une voiture chevauche la ligne continue axiale pour dépasser un cycliste, voie opposée dégagée."
+          }
+        },
+        {
+          "id": "autres-usagers.3.4",
+          "type": "mcq",
+          "prompt": "Au feu rouge, la chaussée comporte deux lignes d’arrêt : l’une avancée pour les cycles (sas), l’autre en arrière. Vous conduisez une voiture. Où vous arrêtez-vous ?",
+          "choices": [
+            "N’importe où devant le feu",
+            "Dans le sas, devant les cyclistes",
+            "Entre les deux lignes, si le sas est libre",
+            "À la ligne d’arrêt prévue pour les autres véhicules, en arrière du sas"
+          ],
+          "answerIndex": 3,
+          "explanation": "R415-15 prévoit deux lignes d’arrêt distinctes : la ligne avancée est destinée aux cycles, EDPM et cyclomobiles légers. Les autres véhicules s’arrêtent à la ligne arrière et ne doivent pas s’engager entre les deux lignes lorsqu’ils risquent d’y être immobilisés (R415-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025544",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-15, R415-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-sas-velo",
+            "alt": "Vue de dessus : feu rouge, deux lignes d’arrêt ; deux cyclistes dans la zone avancée, une voiture arrêtée à la ligne arrière."
+          }
+        },
+        {
+          "id": "autres-usagers.3.5",
+          "type": "multi",
+          "prompt": "Qui peut utiliser la ligne d’arrêt avancée d’un sas (sans décision particulière de l’autorité de police) ?",
+          "choices": [
+            "Les cycles",
+            "Les engins de déplacement personnel motorisés",
+            "Les voitures",
+            "Les camionnettes"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R415-15 : la ligne d’arrêt avancée est destinée aux EDPM, aux cyclomobiles légers et aux cycles. Les cyclomoteurs n’y accèdent que si l’autorité de police l’autorise.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025544",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-15",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.3.6",
+          "type": "mcq",
+          "prompt": "Vous tournez à droite. La chaussée sur laquelle vous allez vous engager est traversée par une piste cyclable et un cycliste s’y présente. Vous devez :",
+          "choices": [
+            "Lui céder le passage",
+            "Passer en premier si vous avez mis votre clignotant",
+            "Passer si le cycliste est loin de vous",
+            "Klaxonner pour qu’il s’arrête"
+          ],
+          "answerIndex": 0,
+          "explanation": "R415-3 III : en quittant une route sur sa droite, le conducteur cède le passage aux EDPM, cycles et cyclomoteurs qui circulent dans les deux sens sur les pistes cyclables traversant la chaussée sur laquelle il va s’engager (même règle à gauche, R415-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278135",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-3, R415-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "autres-usagers-tourner-droite-piste",
+            "alt": "Vue conducteur : vous tournez à droite à un carrefour urbain, un cycliste arrive sur la piste cyclable qui traverse la rue que vous allez prendre."
+          }
+        },
+        {
+          "id": "autres-usagers.3.7",
+          "type": "truefalse",
+          "prompt": "Il est interdit d’ouvrir la portière d’un véhicule à l’arrêt lorsque cette manœuvre constitue un danger pour les autres usagers.",
+          "answer": true,
+          "explanation": "R417-7 : l’interdiction vise tout occupant d’un véhicule à l’arrêt ou en stationnement ; contravention de 1re classe. Avant d’ouvrir, on regarde dans le rétroviseur et l’angle mort côté ouverture.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-portiere-cycliste",
+            "alt": "Vue de dessus : une voiture stationnée, une personne ouvre la portière gauche pendant qu’un cycliste arrive derrière sur la bande cyclable."
+          }
+        },
+        {
+          "id": "autres-usagers.3.8",
+          "type": "multi",
+          "prompt": "Quels stationnements sont considérés comme très gênants pour un véhicule motorisé (4e classe) ?",
+          "choices": [
+            "Devant l’entrée carrossable d’un immeuble",
+            "Sur une bande ou piste cyclable",
+            "Au droit d’une bouche d’incendie",
+            "En double file"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "R417-11 I 8° : très gênants (4e classe) les stationnements sur trottoirs, voies vertes, bandes et pistes cyclables, 5 m avant un passage piéton ou devant une bouche d’incendie. Double file et entrées carrossables sont gênants (2e classe, R417-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11, R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.3.9",
+          "type": "blank",
+          "prompt": "Ne pas respecter l’écart latéral lors du dépassement d’un cycliste retire de plein droit ___ points.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "answerIndex": 2,
+          "explanation": "R414-4 VII : la contravention (4e classe) aux II à IV donne lieu de plein droit à la réduction de trois points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.4",
+      "title": "Trottinettes, motos et cyclomoteurs",
+      "summary": "EDPM (trottinettes électriques), deux-roues motorisés : âge, circulation, équipement obligatoire et inter-files.",
+      "keyPoints": [
+        "Conduire un EDPM : 14 ans minimum ; un seul conducteur, pas de passager.",
+        "EDPM en agglomération : bandes et pistes cyclables, sinon routes limitées à 50 km/h ; jamais de front ; trottoir interdit sauf décision locale.",
+        "Hors agglomération : EDPM interdit sauf voies vertes et pistes cyclables.",
+        "Moto, tricycle, quadricycle, cyclomoteur : casque homologué attaché et gants conformes, conducteur et passager.",
+        "Inter-files : 2RM de 1 m de large maximum, 50 km/h maximum (30 km/h si une file est à l’arrêt), sur voies rapides à chaussées séparées."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.4.1",
+          "type": "blank",
+          "prompt": "Il faut avoir au moins ___ ans pour conduire un engin de déplacement personnel motorisé (trottinette électrique).",
+          "options": [
+            "12",
+            "14",
+            "16",
+            "18"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-43-3 I : tout conducteur d’EDPM doit être âgé d’au moins quatorze ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678293",
+            "date": "2024-11-29",
+            "ref": "Code de la route R412-43-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.2",
+          "type": "mcq",
+          "prompt": "Un jeune adulte veut emmener son ami sur sa trottinette électrique. Que dit le Code de la route ?",
+          "choices": [
+            "C’est autorisé si le passager porte un casque",
+            "C’est autorisé hors agglomération",
+            "C’est autorisé à 6 km/h",
+            "C’est interdit : un EDPM ne peut transporter qu’un conducteur"
+          ],
+          "answerIndex": 3,
+          "explanation": "R412-43-3 III : les EDPM ne peuvent transporter qu’un conducteur. Le non-respect est puni d’une amende de 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678293",
+            "date": "2024-11-29",
+            "ref": "Code de la route R412-43-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.3",
+          "type": "multi",
+          "prompt": "En agglomération, sans décision locale particulière, où un conducteur d’EDPM peut-il circuler ?",
+          "choices": [
+            "Sur le trottoir",
+            "Sur une route limitée à 50 km/h s’il n’y a pas de bande ni de piste",
+            "Sur une route limitée à 70 km/h",
+            "Sur les bandes ou pistes cyclables"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R412-43-1 I : en agglomération, bandes ou pistes cyclables ; à défaut, routes limitées à 50 km/h ou moins (jamais de front), aires piétonnes ou accotements revêtus dans les conditions prévues. Le trottoir n’est possible que par décision de l’autorité de police, à l’allure du pas.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783",
+            "date": "2023-09-01",
+            "ref": "Code de la route R412-43-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.4",
+          "type": "mcq",
+          "prompt": "Hors agglomération, sur une route sans piste cyclable ni voie verte, un conducteur d’EDPM :",
+          "choices": [
+            "Peut rouler si la route est limitée à 90 km/h",
+            "Ne peut circuler que sur voies vertes et pistes cyclables : sinon c’est interdit",
+            "Circule normalement sur le bord droit",
+            "Peut rouler sur l’accotement"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-43-1 II : hors agglomération, la circulation des EDPM est interdite, sauf sur les voies vertes et les pistes cyclables (une dérogation locale pour les routes à 80 km/h au plus est possible par décision motivée).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783",
+            "date": "2023-09-01",
+            "ref": "Code de la route R412-43-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-edpm-hors-agglo",
+            "alt": "Vue de dessus : route de campagne à 80 km/h sans piste ; une trottinette électrique roule sur la chaussée, une voiture arrive derrière."
+          }
+        },
+        {
+          "id": "autres-usagers.4.5",
+          "type": "multi",
+          "prompt": "Quelles actions sont interdites à un conducteur d’EDPM ?",
+          "choices": [
+            "Porter sur lui un feu de position supplémentaire",
+            "Se faire remorquer par un véhicule",
+            "Rouler de front sur la chaussée",
+            "Pousser ou tracter une charge"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R412-43-2 interdit de pousser ou tracter une charge ou un véhicule et de se faire remorquer (2e classe). R412-43-1 I 1° : jamais de front. R313-4 X : le conducteur peut porter sur lui un feu supplémentaire.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039276191",
+            "date": "2024-11-29",
+            "ref": "Code de la route R412-43-2, R412-43-1, R313-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.6",
+          "type": "truefalse",
+          "prompt": "Le Code de la route impose le casque à tout conducteur d’EDPM, en toutes circonstances.",
+          "answer": false,
+          "explanation": "Faux : le casque est imposé quand l’autorité autorise l’EDPM sur route à 80 km/h au plus (R412-43-1 IV). Ailleurs il est recommandé ; certaines collectivités peuvent prendre des règles locales plus strictes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048035783",
+            "date": "2023-09-01",
+            "ref": "Code de la route R412-43-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.7",
+          "type": "multi",
+          "prompt": "Quels équipements sont obligatoires pour le conducteur d’une motocyclette ?",
+          "choices": [
+            "Un gilet de haute visibilité",
+            "Un casque de type homologué attaché",
+            "Des gants conformes à la réglementation",
+            "Des bottes montantes"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "R431-1 : casque homologué attaché (conducteur et passager) ; R431-1-2 : gants conformes aux EPI (conducteur et passager).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2016-09-20",
+            "ref": "Code de la route R431-1, R431-1-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.8",
+          "type": "mcq",
+          "prompt": "Un motard roule sans casque attaché. Quelle sanction le Code de la route prévoit-il pour le conducteur ?",
+          "choices": [
+            "Amende de 4e classe et retrait de 3 points",
+            "Amende de 3e classe et retrait de 1 point",
+            "Amende de 1re classe seulement",
+            "Avertissement sans sanction"
+          ],
+          "answerIndex": 0,
+          "explanation": "R431-1 : contravention de 4e classe, réduction de trois points pour le conducteur ; le véhicule peut être immobilisé. (Les gants relèvent de la 3e classe et 1 point, R431-1-2.)",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2006-01-15",
+            "ref": "Code de la route R431-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.4.9",
+          "type": "multi",
+          "prompt": "Circulation inter-files des motos : quelles conditions sont exactes ?",
+          "choices": [
+            "Vitesse limitée à 30 km/h si l’une des files est à l’arrêt",
+            "Vitesse limitée à 50 km/h",
+            "Autorisée sur toutes les routes à double sens",
+            "Dépassement d’un autre deux-roues en inter-files autorisé"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-11-3 : seulement sur autoroutes et routes à chaussées séparées d’au moins deux voies, avec circulation en files ininterrompues ; 50 km/h au plus (30 km/h si une file est à l’arrêt) ; interdit de dépasser un autre véhicule en inter-files.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050963583",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-11-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-inter-files",
+            "alt": "Vue de dessus : autoroute en circulation dense, une moto circule entre les deux files de gauche."
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.5",
+      "title": "Poids lourds, bus, tramways et véhicules prioritaires",
+      "summary": "Distance de sécurité, angles morts, arrêts de bus, tramway et véhicules d’urgence : partager la route avec les gros gabarits.",
+      "keyPoints": [
+        "Distance de sécurité : l’équivalent d’au moins 2 secondes ; hors agglomération, 50 m pour les véhicules de plus de 3,5 t ou de plus de 7 m qui se suivent à la même vitesse.",
+        "En agglomération, ralentir et au besoin s’arrêter pour laisser un transport en commun quitter son arrêt signalé.",
+        "Les véhicules de plus de 3,5 t portent une signalisation des angles morts sur les côtés et à l’arrière.",
+        "Interdit de dépasser un tramway à l’arrêt du côté où les voyageurs montent ou descendent.",
+        "Céder le passage en toutes circonstances aux véhicules d’intérêt général prioritaires qui annoncent leur approche (4 points)."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.5.1",
+          "type": "mcq",
+          "prompt": "Hors agglomération, deux camions de 19 t se suivent à la même vitesse. Quelle distance de sécurité minimale le second doit-il respecter ?",
+          "choices": [
+            "30 m",
+            "50 m",
+            "100 m",
+            "20 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-12 II : hors agglomération, lorsque des véhicules dont le PTAC dépasse 3,5 t ou dont la longueur dépasse 7 m se suivent à la même vitesse, la distance de sécurité est d’au moins 50 m.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "autres-usagers-distance-pl",
+            "alt": "Vue conducteur : sur route nationale, deux camions se suivent ; l’écart de 50 m entre eux est indiqué."
+          }
+        },
+        {
+          "id": "autres-usagers.5.2",
+          "type": "multi",
+          "prompt": "Hors agglomération, la distance de sécurité d’au moins 50 m s’impose entre véhicules qui se suivent à la même vitesse lorsqu’il s’agit de :",
+          "choices": [
+            "Camions de 12 tonnes en agglomération",
+            "Voitures de 1,5 tonne",
+            "Autocars de plus de 7 m de long",
+            "Camions de 12 tonnes"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R412-12 II : véhicules ou ensembles de PTAC supérieur à 3,5 t ou de plus de 7 m, hors agglomération uniquement. En agglomération et pour les voitures, la règle générale des 2 secondes s’applique (R412-12 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.3",
+          "type": "blank",
+          "prompt": "La distance de sécurité correspond à la distance parcourue par le véhicule pendant au moins ___ secondes.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-12 I : la distance de sécurité correspond à la distance parcourue pendant un délai d’au moins deux secondes (d’autant plus grande que la vitesse est élevée).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.4",
+          "type": "mcq",
+          "prompt": "En agglomération, un bus est arrêté à son arrêt signalé et s’apprête à repartir. Vous roulez derrière lui. Que devez-vous faire ?",
+          "choices": [
+            "Klaxonner pour qu’il se dépêche",
+            "Ralentir si nécessaire et au besoin vous arrêter pour le laisser quitter l’arrêt",
+            "Le doubler en accélérant",
+            "Ne rien changer : il doit attendre"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-11 : en agglomération, tout conducteur doit ralentir si nécessaire et au besoin s’arrêter pour laisser les véhicules de transport en commun quitter les arrêts signalés comme tels.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842128",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-bus-arret",
+            "alt": "Vue de dessus, en ville : un bus s’apprête à quitter son arrêt, une voiture arrive derrière lui sur la même voie et ralentit."
+          }
+        },
+        {
+          "id": "autres-usagers.5.5",
+          "type": "truefalse",
+          "prompt": "Hors agglomération, vous devez dans tous les cas vous arrêter pour laisser un bus quitter son arrêt.",
+          "answer": false,
+          "explanation": "Faux : R412-11 ne vise que l’agglomération. Hors agglomération, les règles générales de priorité s’appliquent.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842128",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.6",
+          "type": "mcq",
+          "prompt": "Une signalisation matérialisant la position des angles morts est apposée sur les côtés et à l’arrière d’un camion. Que signifie-t-elle pour un cycliste ou un piéton ?",
+          "choices": [
+            "Qu’il ne doit pas se placer dans cette zone, où le conducteur peut ne pas le voir",
+            "Que le camion transporte des matières dangereuses",
+            "Que le camion est prioritaire",
+            "Que le camion roule à vitesse réduite"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les véhicules de plus de 3,5 t doivent porter cette signalisation, visible en particulier des cyclistes, piétons et utilisateurs d’EDPM, pour signaler les zones où le conducteur peut ne pas les voir (L313-1, R313-32-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039679316",
+            "date": "2020-11-19",
+            "ref": "Code de la route L313-1, R313-32-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-camion-angle-mort",
+            "alt": "Vue de dessus : un camion s’arrête à un carrefour en clignotant à droite ; un cycliste arrive sur sa droite et s’arrête dans la zone latérale signalée."
+          }
+        },
+        {
+          "id": "autres-usagers.5.7",
+          "type": "truefalse",
+          "prompt": "Il est interdit de dépasser un tramway à l’arrêt, du côté où les voyageurs montent ou descendent.",
+          "answer": true,
+          "explanation": "R414-13 : il est interdit de dépasser un train ou un véhicule de transport public guidé sur rails empruntant la chaussée, à l’arrêt pendant la montée ou la descente des voyageurs du côté où elle s’effectue (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842232",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-13",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.8",
+          "type": "multi",
+          "prompt": "Un véhicule des pompiers annonce son approche avec sa sirène et ses feux spéciaux. Que devez-vous faire ?",
+          "choices": [
+            "Accélérer pour dégager la voie",
+            "Réduire votre vitesse et vous ranger pour faciliter son passage si la route est étroite",
+            "Lui laisser le passage seulement s’il est derrière vous",
+            "Lui céder le passage en toutes circonstances"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R415-12 : tout conducteur cède le passage, en toutes circonstances, aux véhicules d’intérêt général prioritaires annonçant leur approche par leurs avertisseurs spéciaux ; R414-9 : sur chaussée étroite, réduire sa vitesse et au besoin s’arrêter ou se garer pour faciliter leur passage.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12, R414-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-vehicule-prioritaire",
+            "alt": "Vue de dessus : deux voitures se rangent sur la droite pour laisser passer un camion de pompiers sirène et gyrophare en marche."
+          }
+        },
+        {
+          "id": "autres-usagers.5.9",
+          "type": "multi",
+          "prompt": "Quels véhicules sont des véhicules d’intérêt général prioritaires ?",
+          "choices": [
+            "Une ambulance de transport sanitaire",
+            "Un véhicule des services d’incendie et de secours",
+            "Un véhicule de police ou de gendarmerie",
+            "Une unité mobile hospitalière (SMUR)"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R311-1 6.5 : police, gendarmerie, douanes, services d’incendie et de secours, SMUR… L’ambulance de transport sanitaire relève des véhicules bénéficiant de facilités de passage (6.6), non prioritaires au sens de R415-12.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054478354",
+            "date": "2026-07-25",
+            "ref": "Code de la route R311-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.10",
+          "type": "truefalse",
+          "prompt": "Refuser de céder le passage à un véhicule d’intérêt général prioritaire qui annonce son approche retire 4 points de permis.",
+          "answer": true,
+          "explanation": "R415-12 : amende de 4e classe, suspension possible jusqu’à 3 ans et réduction de quatre points de plein droit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.6",
+      "title": "Animaux, enfants et usagers vulnérables",
+      "summary": "Cavaliers et animaux, enfants en voiture, prudence envers les plus vulnérables : des règles simples mais souvent mal connues.",
+      "keyPoints": [
+        "Tout animal isolé ou en groupe doit avoir un conducteur ; il reste près du bord droit ; lanterne allumée de nuit hors agglomération (sauf cavaliers).",
+        "Dépasser un cavalier ou un animal : 1 m en agglomération, 1,50 m hors agglomération.",
+        "Le conducteur doit faire preuve d’une prudence accrue envers les usagers les plus vulnérables (R412-6).",
+        "Enfant de moins de 10 ans : système de retenue homologué adapté (exceptions limitées).",
+        "En agglomération, l’avertisseur sonore n’est autorisé qu’en cas de danger immédiat."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.6.1",
+          "type": "truefalse",
+          "prompt": "Tout animal, isolé ou en groupe, qui circule sur la route doit avoir un conducteur.",
+          "answer": true,
+          "explanation": "R412-44 : tout animal isolé ou en groupe doit avoir un conducteur (contravention de 2e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842167",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-44",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.2",
+          "type": "multi",
+          "prompt": "Un conducteur de troupeau circule sur une route hors agglomération. Quelles obligations s’imposent à lui ?",
+          "choices": [
+            "Rester sur le bord gauche de la chaussée",
+            "Laisser les animaux sans conducteur s’ils sont groupés",
+            "Maintenir ses animaux près du bord droit de la chaussée, autant que possible",
+            "Porter de façon très visible une lanterne allumée dès la chute du jour"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R412-45 : bord droit autant que le permet l’état de la chaussée. R412-48 : lanterne allumée très visible, surtout de l’arrière, dès la chute du jour hors agglomération (sauf cavaliers). R412-44 : tout groupe a un conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842168",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-45, R412-48, R412-44",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.3",
+          "type": "mcq",
+          "prompt": "Hors agglomération, vous dépassez un cavalier au pas. Quel écart latéral minimal devez-vous laisser ?",
+          "choices": [
+            "2 m",
+            "0,50 m",
+            "1 m",
+            "1,50 m"
+          ],
+          "answerIndex": 3,
+          "explanation": "R414-4 IV : 1,50 m hors agglomération (1 m en agglomération) pour un cavalier, un animal, un piéton ou un deux-roues.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-cavalier",
+            "alt": "Vue de dessus : route de campagne, une voiture ralentit et dépasse un cavalier avec un grand écart latéral."
+          }
+        },
+        {
+          "id": "autres-usagers.6.4",
+          "type": "mcq",
+          "prompt": "Un véhicule est sur le point de vous dépasser. Que devez-vous faire ?",
+          "choices": [
+            "Serrer à droite immédiatement sans accélérer",
+            "Accélérer pour rester devant",
+            "Freiner brusquement",
+            "Vous déporter vers le centre pour le gêner"
+          ],
+          "answerIndex": 0,
+          "explanation": "R414-16 : lorsqu’ils sont sur le point d’être dépassés, les conducteurs serrent immédiatement sur leur droite sans accélérer l’allure (accélérer : 2 points retirés).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842236",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-16",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.5",
+          "type": "multi",
+          "prompt": "Sur une route étroite, vous conduisez un engin de 2,50 m de large et vous croisez une voiture sans pouvoir passer facilement. Que devez-vous faire ?",
+          "choices": [
+            "Exiger que la voiture recule en premier",
+            "Réduire votre vitesse",
+            "Au besoin vous arrêter ou vous garer",
+            "Laisser le passage aux véhicules de dimensions inférieures"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R414-9 : si la largeur, le profil ou l’état de la chaussée ne permettent pas le passage facilement, le conducteur d’un véhicule de plus de 2 m de large ou 7 m de long réduit sa vitesse et au besoin s’arrête ou se gare pour laisser passer les véhicules de dimensions inférieures.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842225",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-engin-large-route-etroite",
+            "alt": "Vue de dessus : un engin agricole large et une voiture se rencontrent sur une route étroite ; l’engin ralentit et se gare sur l’accotement."
+          }
+        },
+        {
+          "id": "autres-usagers.6.6",
+          "type": "blank",
+          "prompt": "Tout enfant de moins de ___ ans doit être retenu par un système homologué de retenue adapté à sa morphologie et à son poids.",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "10"
+          ],
+          "answerIndex": 3,
+          "explanation": "R412-2 II : tout enfant de moins de dix ans est retenu par un système homologué adapté à sa morphologie et à son poids (amende de 4e classe pour le conducteur).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.7",
+          "type": "multi",
+          "prompt": "Dans quels cas le système de retenue pour enfant n’est-il pas obligatoire ?",
+          "choices": [
+            "Pour un enfant muni d’un certificat médical d’exemption",
+            "Pour un enfant de moins de 10 ans qui trouve le siège inconfortable",
+            "Pour un enfant transporté dans un taxi",
+            "Pour un enfant de moins de 10 ans dont la morphologie est adaptée à la ceinture"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R412-2 III : exceptions limitées à la morphologie adaptée à la ceinture, au certificat médical d’exemption (avec durée de validité et symbole) et aux taxis et transports en commun.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.8",
+          "type": "truefalse",
+          "prompt": "Dans un véhicule dont un siège n’est pas équipé de ceinture, il est interdit d’y transporter un enfant de moins de trois ans.",
+          "answer": true,
+          "explanation": "R412-2 I : dans les véhicules d’au plus neuf places assises, il est interdit de transporter un enfant de moins de trois ans sur un siège dépourvu de ceinture.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.9",
+          "type": "multi",
+          "prompt": "Selon le Code de la route, le conducteur doit adopter :",
+          "choices": [
+            "Un comportement prudent et respectueux envers les autres usagers",
+            "Un usage de l’avertisseur sonore à chaque dépassement en ville",
+            "Une prudence accrue à l’égard des usagers les plus vulnérables",
+            "Une priorité systématique sur les piétons hors passage"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R412-6 I : comportement prudent et respectueux envers les autres usagers, prudence accrue envers les usagers les plus vulnérables. R416-1 : en agglomération, avertisseur sonore seulement en cas de danger immédiat.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6, R416-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.6.10",
+          "type": "mcq",
+          "prompt": "En agglomération, un ballon traverse la chaussée devant vous et un enfant semble courir derrière. Que faites-vous ?",
+          "choices": [
+            "Vous klaxonnez longuement et accélérez",
+            "Vous freinez immédiatement et vous vous tenez prêt à vous arrêter",
+            "Vous vous contentez de ralentir si l’enfant n’est pas visible",
+            "Vous passez en vous déportant à gauche"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-6 impose une prudence accrue envers les usagers vulnérables, dont les enfants. Le klaxon n’est autorisé en agglomération qu’en cas de danger immédiat (R416-1) et ne remplace pas le freinage.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6, R416-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-enfant-ballon",
+            "alt": "Vue de dessus, rue résidentielle : un ballon roule sur la chaussée devant une voiture, un enfant est caché derrière une voiture stationnée."
+          }
+        }
+      ]
+    },
+    {
+      "id": "autres-usagers.7",
+      "title": "Révision : tous les usagers",
+      "summary": "Mélange de pièges : écarts, casques, priorités, panneaux, sanctions. Vérifiez que vous maîtrisez tout le thème.",
+      "keyPoints": [
+        "Écarts de dépassement : 1 m en agglomération, 1,50 m hors agglomération pour piéton, cycle, deux-roues, cavalier, animal.",
+        "Casque obligatoire : moto et cyclomoteur (tous), cycle moins de 12 ans ; EDPM : non, sauf dérogation locale.",
+        "Barème : refus au piéton 6 points, refus au véhicule prioritaire 4 points, écart de dépassement 3 points.",
+        "Piétons prioritaires dans zones de rencontre (20 km/h) et aires piétonnes.",
+        "Cyclistes : 2 de front, double sens en zone 30, piste obligatoire seulement si B22a."
+      ],
+      "questions": [
+        {
+          "id": "autres-usagers.7.1",
+          "type": "multi",
+          "prompt": "Pour quels usagers le casque attaché est-il obligatoire d’après le Code de la route (sans dérogation locale) ?",
+          "choices": [
+            "Le conducteur d’une moto",
+            "Un adulte à vélo",
+            "Un enfant de 11 ans à vélo",
+            "Le passager d’un cyclomoteur",
+            "Le conducteur d’un EDPM"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R431-1 : conducteur et passager de moto, tricycle, quadricycle à moteur, cyclomoteur. R431-1-3 : cycle, moins de 12 ans. Adulte à vélo : non obligatoire. EDPM : seulement en cas de dérogation locale (R412-43-1 IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2023-09-01",
+            "ref": "Code de la route R431-1, R431-1-3, R412-43-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.2",
+          "type": "truefalse",
+          "prompt": "Un cycliste de 14 ans est tenu par le Code de la route de porter un casque.",
+          "answer": false,
+          "explanation": "Faux : l’obligation concerne les moins de 12 ans (R431-1-3). Il reste recommandé à tout âge.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033669070",
+            "date": "2016-12-22",
+            "ref": "Code de la route R431-1-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.3",
+          "type": "order",
+          "prompt": "Remettez dans l’ordre les étapes d’un dépassement de cycliste en agglomération.",
+          "items": [
+            "S’assurer qu’on peut dépasser sans danger",
+            "Avertir le cycliste de son intention",
+            "Se déporter en gardant au moins 1 m d’écart latéral",
+            "Dépasser le cycliste",
+            "Revenir à droite sans provoquer son ralentissement"
+          ],
+          "explanation": "R414-4 : s’assurer, avertir, se déporter avec 1 m d’écart minimal en agglomération ; R414-10 : revenir sur sa droite sans provoquer le ralentissement du véhicule dépassé.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4, R414-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.4",
+          "type": "match",
+          "prompt": "Associez chaque infraction au nombre de points retirés de plein droit.",
+          "pairs": [
+            {
+              "left": "Refus de priorité à un piéton",
+              "right": "6 points"
+            },
+            {
+              "left": "Refus de céder à un véhicule prioritaire",
+              "right": "4 points"
+            },
+            {
+              "left": "Écart latéral insuffisant au dépassement",
+              "right": "3 points"
+            },
+            {
+              "left": "Conduite d’une moto sans gants conformes",
+              "right": "1 point"
+            }
+          ],
+          "explanation": "R415-11 : 6 points ; R415-12 : 4 points ; R414-4 : 3 points ; R431-1-2 : 1 point (3e classe) pour le conducteur d’un deux-roues motorisé.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11, R415-12, R414-4, R431-1-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.5",
+          "type": "mcq",
+          "prompt": "Ce panneau est placé à l’entrée d’une voie. Que signifie-t-il ?",
+          "choices": [
+            "Piste cyclable obligatoire",
+            "Accès interdit aux cyclomoteurs",
+            "Accès interdit aux piétons",
+            "Accès interdit aux cycles"
+          ],
+          "answerIndex": 3,
+          "explanation": "B9b : accès interdit aux cycles (le B9g concerne les cyclomoteurs, le B9a les piétons). Le panneau B22a, rond et bleu, impose la piste cyclable.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, panneau B9b, Code de la route R411-25",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B9b",
+            "alt": "Panneau rond à bordure rouge B9b : accès interdit aux cycles (silhouette de vélo barrée)."
+          }
+        },
+        {
+          "id": "autres-usagers.7.6",
+          "type": "multi",
+          "prompt": "Vous êtes en zone de rencontre. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Les véhicules peuvent stationner n’importe où",
+            "La vitesse maximale est de 30 km/h",
+            "Toutes les chaussées sont à double sens pour les cyclistes, sauf décision contraire",
+            "Les piétons peuvent marcher sur la chaussée et sont prioritaires"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R110-2 : zone de rencontre limitée à 20 km/h, piétons prioritaires et autorisés sur la chaussée, chaussées à double sens pour cyclistes, EDPM et cyclomobiles légers sauf décision contraire. R417-10 : stationnement hors emplacements aménagés gênant.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2, R417-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B52",
+            "alt": "Panneau carré bleu B52 : entrée d’une zone de rencontre."
+          }
+        },
+        {
+          "id": "autres-usagers.7.7",
+          "type": "multi",
+          "prompt": "Vous vous apprêtez à tourner à droite dans une rue. À quels usagers devez-vous céder le passage ?",
+          "choices": [
+            "Un piéton qui continue de marcher sur le trottoir",
+            "Un cycliste qui traverse cette rue sur une piste cyclable",
+            "Un piéton déjà engagé sur la chaussée de la rue où vous entrez",
+            "Un cyclomoteur qui traverse cette rue sur la piste cyclable"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R415-11 : céder au piéton qui s’engage régulièrement ou manifeste l’intention de traverser. R415-3 III : céder aux EDPM, cycles et cyclomoteurs sur les pistes cyclables qui traversent la chaussée où l’on s’engage.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2019-10-25",
+            "ref": "Code de la route R415-11, R415-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "autres-usagers-virage-droite-multi",
+            "alt": "Vue de dessus : carrefour urbain, une voiture s’apprête à tourner à droite ; un piéton traverse la rue d’arrivée, un cycliste arrive sur la piste cyclable."
+          }
+        },
+        {
+          "id": "autres-usagers.7.8",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les EDPM sont exactes ?",
+          "choices": [
+            "Un seul conducteur, sans passager",
+            "Hors agglomération, circulation interdite sauf voie verte ou piste cyclable",
+            "L’âge minimal est de 14 ans",
+            "Le trottoir est autorisé de plein droit à l’allure du pas"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R412-43-3 : 14 ans, un seul conducteur. R412-43-1 : trottoir possible seulement par décision de l’autorité de police ; hors agglomération interdit sauf voies vertes et pistes cyclables.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678293",
+            "date": "2024-11-29",
+            "ref": "Code de la route R412-43-3, R412-43-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.9",
+          "type": "multi",
+          "prompt": "Hors agglomération, quelle(s) affirmation(s) sur les piétons et leur dépassement est/sont exacte(s) ?",
+          "choices": [
+            "Sur la chaussée, le piéton marche près du bord gauche dans son sens de marche",
+            "Le dépassement d’un piéton exige au moins 1,50 m d’écart latéral",
+            "Le piéton marche toujours près du bord droit",
+            "L’écart minimal de dépassement est de 1 m"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-36 : bord gauche hors agglomération (sauf exceptions). R414-4 IV : 1,50 m hors agglomération.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842159",
+            "date": "2003-06-22",
+            "ref": "Code de la route R412-36, R414-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.7.10",
+          "type": "mcq",
+          "prompt": "Quelle phrase est exacte au sujet des piétons ?",
+          "choices": [
+            "Le conducteur cède le passage au piéton qui manifeste clairement l’intention de traverser",
+            "Seul le piéton engagé sur le passage est prioritaire",
+            "Le piéton cède toujours le passage aux véhicules, même sur un passage protégé",
+            "Le piéton n’est jamais sanctionné"
+          ],
+          "answerIndex": 0,
+          "explanation": "R415-11 : intention manifeste de traverser = priorité au piéton. R412-43 : le piéton peut lui-même être sanctionné (1re classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11, R412-43",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}
