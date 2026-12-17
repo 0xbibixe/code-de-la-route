@@ -8,7 +8,7 @@ import { Mascot } from '../Mascot';
 import { ChestNode, type ChestState } from './ChestNode';
 import '../../../styles/path.css';
 
-export const ROW = 112;
+export const ROW = 124;
 const BAND_CENTER = 58;
 const AMPLITUDE = 26;
 

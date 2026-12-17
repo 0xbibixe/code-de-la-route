@@ -195,7 +195,7 @@
 }
 
 .node {
-  height: 112px;
+  height: 124px;
   display: flex;
   align-items: center;
 }
@@ -338,9 +338,12 @@ button.node__target[aria-disabled='false']:active .node__disc {
 
 .node__ring {
   position: absolute;
-  inset: -12px;
-  width: 88px;
-  height: 88px;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  max-width: none;
+  margin: -50px 0 0 -50px;
   transform: rotate(-90deg);
   pointer-events: none;
 }
@@ -363,7 +366,7 @@ button.node__target[aria-disabled='false']:active .node__disc {
   position: absolute;
   z-index: 2;
   left: 50%;
-  bottom: calc(100% + 14px);
+  bottom: calc(100% + 12px);
   translate: -50% 0;
   padding: 5px 10px;
   border: 2px solid var(--color-border);

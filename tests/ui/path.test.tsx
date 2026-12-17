@@ -38,8 +38,8 @@ describe('Home journey', () => {
   it('names each node with its number, title and state', () => {
     seedLearner({ lessonDone: { [`${FIXTURE_SLUG}.0`]: { score: 1, at: Date.now() } } });
     renderApp('/', [fixtureCourse]);
-    expect(screen.getByRole('link', { name: 'Leçon 1 : Découvrir le permis, terminée sans faute' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Leçon 2 : Installer et lancer, en cours' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /^Leçon 1 : Découvrir le permis\s*,\s*Terminée, sans faute$/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /^Leçon 2 : Installer et lancer\s*,\s*En cours$/ })).toBeInTheDocument();
     expect(screen.getByRole('group', { name: 'Leçon 3 : Les contrôles, verrouillée' })).toBeInTheDocument();
   });
 
@@ -51,7 +51,7 @@ describe('Home journey', () => {
 
   it('ends with the mock exam node', () => {
     renderApp('/', [fixtureCourse]);
-    expect(screen.getByRole('link', { name: /examen blanc : 40 questions/i })).toHaveAttribute('href', '/examen');
+    expect(screen.getByRole('link', { name: /examen blanc.*40 questions/i })).toHaveAttribute('href', '/examen');
   });
 
   it('shows the last exam score on the exam node', () => {
@@ -102,7 +102,7 @@ describe('unit chest', () => {
   it('stays locked while lessons remain and cannot be opened', () => {
     seedLearner({ xp: 10 });
     renderApp('/', [fixtureCourse]);
-    const chest = screen.getByRole('button', { name: /coffre de l’unité 1 .*verrouillé/i });
+    const chest = screen.getByRole('button', { name: /coffre de l’unité 1.*verrouillé/i });
     fireEvent.click(chest);
     expect(useLearner.getState().xp).toBe(10);
     expect(readRewards().chests).toEqual([]);
@@ -111,12 +111,12 @@ describe('unit chest', () => {
   it('opens once when the unit is complete and grants bonus XP', () => {
     seedLearner({ xp: 100, lessonDone: allDone });
     renderApp('/', [fixtureCourse]);
-    fireEvent.click(screen.getByRole('button', { name: /coffre de l’unité 1 .*à ouvrir/i }));
+    fireEvent.click(screen.getByRole('button', { name: /coffre de l’unité 1.*ouvre-le/i }));
     expect(useLearner.getState().xp).toBe(115);
     expect(readRewards().chests).toEqual([FIXTURE_SLUG]);
     expect(screen.getByRole('status')).toHaveTextContent('+15 XP');
-    expect(screen.getByRole('button', { name: /coffre de l’unité 1 .*ouvert/i })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /coffre de l’unité 1 .*ouvert/i }));
+    expect(screen.getByRole('button', { name: /coffre de l’unité 1.*ouvert/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /coffre de l’unité 1.*ouvert/i }));
     expect(useLearner.getState().xp).toBe(115);
   });
 
@@ -124,7 +124,7 @@ describe('unit chest', () => {
     localStorage.setItem(REWARDS_KEY, JSON.stringify({ chests: [FIXTURE_SLUG], daily: null, weekly: null }));
     seedLearner({ lessonDone: allDone });
     renderApp(`/cours/${FIXTURE_SLUG}`, [fixtureCourse]);
-    expect(screen.getByRole('button', { name: /coffre de l’unité 1 .*ouvert/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /coffre de l’unité 1.*ouvert/i })).toBeInTheDocument();
   });
 });
 

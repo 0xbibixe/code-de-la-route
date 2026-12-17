@@ -7,7 +7,7 @@ const STATE_TEXT: Record<NodeState, string> = {
   locked: 'Verrouillée',
   available: 'À faire',
   done: 'Terminée',
-  gold: 'Sans faute',
+  gold: 'Terminée, sans faute',
 };
 
 /** Spoken state: "en cours" marks the one lesson to do next. */
@@ -89,8 +89,9 @@ export function LessonNode({
     </span>
   );
   const text = (
-    <span className="node__text" aria-hidden="true">
+    <span className="node__text">
       <span className="node__title">{label}</span>
+      <span className="visually-hidden">, </span>
       <span className="node__state">{isNext ? 'En cours' : STATE_TEXT[state]}</span>
     </span>
   );
@@ -108,7 +109,7 @@ export function LessonNode({
           {text}
         </div>
       ) : (
-        <Link className="node__target" to={to} aria-label={spoken}>
+        <Link className="node__target" to={to}>
           {disc}
           {text}
         </Link>

@@ -13,12 +13,6 @@ interface ChestNodeProps {
   offset: number;
 }
 
-const WORDS: Record<ChestState, string> = {
-  locked: 'verrouillé, termine toutes les leçons de l’unité',
-  ready: 'à ouvrir',
-  opened: 'ouvert',
-};
-
 /** Reward chest closing a unit: locked until every lesson is done, then opens once for bonus XP. */
 export function ChestNode({ slug, unit, state, offset }: ChestNodeProps) {
   const reduced = useReducedMotion();
@@ -29,13 +23,11 @@ export function ChestNode({ slug, unit, state, offset }: ChestNodeProps) {
   };
   const style = { '--offset': `${offset}px` } as CSSProperties;
   const shown: ChestState = state;
-  const label = `Coffre de l’unité ${unit} : ${CHEST_BONUS_XP} XP bonus, ${WORDS[shown]}`;
   return (
     <li className={`node node--chest node--chest-${shown}`} data-testid="chest-node" data-state={shown} style={style}>
       <button
         type="button"
         className="node__target node__target--button"
-        aria-label={label}
         aria-disabled={shown !== 'ready'}
         onClick={open}
       >
@@ -49,8 +41,9 @@ export function ChestNode({ slug, unit, state, offset }: ChestNodeProps) {
             ) : null}
           </span>
         </span>
-        <span className="node__text" aria-hidden="true">
+        <span className="node__text">
           <span className="node__title">Coffre de l’unité {unit}</span>
+          <span className="visually-hidden">, </span>
           <span className="node__state">
             {shown === 'ready' ? `Ouvre-le : +${CHEST_BONUS_XP} XP` : shown === 'opened' ? 'Ouvert' : 'Verrouillé'}
           </span>

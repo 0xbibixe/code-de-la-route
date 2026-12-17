@@ -7,14 +7,15 @@ export function ExamNode({ lastScore }: { lastScore: { score: number; total: num
   const sub = lastScore ? `Dernier score : ${lastScore.score}/${lastScore.total}` : '40 questions, 35 pour réussir';
   return (
     <section className="path-exam" aria-label="Fin du parcours">
-      <Link to={EXAM} className="path-exam__link" aria-label={`Examen blanc : ${sub}`}>
+      <Link to={EXAM} className="path-exam__link">
         <span className="path-exam__disc">
           <Icon name="trophy" size={40} />
         </span>
-        <span className="path-exam__text" aria-hidden="true">
+        <span className="path-exam__text">
           <span className="path-exam__title">
             Examen blanc
           </span>
+          <span className="visually-hidden">, </span>
           <span className="path-exam__sub">{sub}</span>
         </span>
       </Link>
