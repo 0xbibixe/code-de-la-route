@@ -26,7 +26,7 @@ function drop(i: number): CSSProperties {
   } as CSSProperties;
 }
 
-/** Lesson-complete burst + spark rain around Étincelle. Decorative; not rendered under reduced motion. */
+/** Lesson-complete burst + spark rain around la mascotte. Decorative; not rendered under reduced motion. */
 export function Celebration() {
   return (
     <div className={styles.celebration} data-testid="confetti" aria-hidden="true">

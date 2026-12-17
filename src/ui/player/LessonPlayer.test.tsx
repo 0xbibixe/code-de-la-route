@@ -2,7 +2,7 @@ import '@testing-library/jest-dom/vitest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { demoCourse, demoLesson, shortSession, mcq, order, truefalse } from '../../../tests/fixtures/playerCourse';
+import { demoCourse, demoLesson, shortSession, mcq, multi, order, truefalse } from '../../../tests/fixtures/playerCourse';
 import { createInitialState } from '../../engine/types';
 import { useLearner } from '../../store/useLearner';
 import type { Question } from '../../content/schema';
@@ -18,7 +18,7 @@ function setup(questions: Question[] = shortSession, extra: Partial<Parameters<t
   );
 }
 
-const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
 const next = clickContinue;
 
 beforeEach(() => {
@@ -33,14 +33,14 @@ afterEach(() => {
 describe('LessonPlayer', () => {
   it('mcq: select then check shows explanation and correct state', () => {
     setup();
-    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Valider' })).toBeDisabled();
     answerRight(mcq);
-    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Valider' })).toBeEnabled();
     check();
     expect(screen.getByText('Correct !')).toBeInTheDocument();
-    expect(screen.getByText(/température basse/)).toBeInTheDocument();
+    expect(screen.getByText(/limitée à 50/)).toBeInTheDocument();
     expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'correct');
-    expect(screen.getByRole('button', { name: /contrôle la part de hasard/ })).toHaveAttribute('data-state', 'correct');
+    expect(screen.getByRole('button', { name: /50 km\/h/ })).toHaveAttribute('data-state', 'correct');
     expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continuer' }));
   });
 
@@ -147,7 +147,7 @@ describe('LessonPlayer', () => {
     const matchQ = demoLesson.questions[4]!;
     setup([matchQ]);
     answerRight(matchQ);
-    expect(screen.getByRole('button', { name: 'Terme : Token' })).toHaveAttribute('data-locked', 'true');
+    expect(screen.getByRole('button', { name: 'Terme : STOP' })).toHaveAttribute('data-locked', 'true');
     check();
     expect(screen.getByText('Correct !')).toBeInTheDocument();
   });
@@ -199,12 +199,12 @@ describe('LessonPlayer', () => {
     const matchQ = demoLesson.questions[4]!;
     if (matchQ.type !== 'match') throw new Error('fixture');
     setup([matchQ]);
-    fireEvent.click(screen.getByRole('button', { name: 'Terme : Token' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Définition : Fonction appelable' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Terme : STOP' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Définition : Entrée interdite' }));
     answerRight(matchQ);
     check();
     expect(screen.getByText('Pas tout à fait')).toBeInTheDocument();
-    expect(screen.getByText(/Token = Unité de texte/)).toBeInTheDocument();
+    expect(screen.getByText(/STOP = Arrêt obligatoire/)).toBeInTheDocument();
     expect(screen.getByText(matchQ.explanation)).toBeInTheDocument();
     expect(useLearner.getState().hearts.count).toBe(4);
   });
@@ -228,10 +228,10 @@ describe('LessonPlayer', () => {
     const after = screen.getByTestId('feedback-live');
     expect(after).toBe(before);
     expect(after).toHaveTextContent('Pas tout à fait');
-    expect(after).toHaveTextContent(/température basse/);
+    expect(after).toHaveTextContent(/limitée à 50/);
     const cont = screen.getByRole('button', { name: 'Continuer' });
     const describedBy = cont.getAttribute('aria-describedby')!;
-    expect(document.getElementById(describedBy)).toHaveTextContent(/température basse/);
+    expect(document.getElementById(describedBy)).toHaveTextContent(/limitée à 50/);
     next();
     expect(screen.getByTestId('feedback-live')).toBe(before);
   });
@@ -248,13 +248,13 @@ describe('LessonPlayer', () => {
   it('Enter on a focused option that is not the selection does not grade the earlier selection', () => {
     setup();
     fireEvent.keyDown(window, { key: '2' }); // select the right answer
-    const other = screen.getByRole('button', { name: /longueur maximale/ });
+    const other = screen.getByRole('button', { name: /30 km\/h/ });
     other.focus();
     fireEvent.keyDown(other, { key: 'Enter' });
     expect(screen.queryByText('Correct !')).not.toBeInTheDocument();
     expect(screen.queryByText('Pas tout à fait')).not.toBeInTheDocument();
     // Enter on the selected option itself still checks.
-    const selected = screen.getByRole('button', { name: /part de hasard/ });
+    const selected = screen.getByRole('button', { name: /50 km\/h/ });
     selected.focus();
     fireEvent.keyDown(selected, { key: 'Enter' });
     expect(screen.getByText('Correct !')).toBeInTheDocument();
@@ -299,5 +299,53 @@ describe('LessonPlayer', () => {
     next();
     const h = await screen.findByRole('heading', { name: 'Leçon terminée' });
     expect(document.activeElement).toBe(h);
+  });
+});
+
+describe('LessonPlayer: multi answers, media, theme completion', () => {
+  it('multi: Valider is disabled until a box is ticked, the exact set is correct, solution text lists every right choice', () => {
+    setup([multi, truefalse]);
+    expect(screen.getByRole('button', { name: 'Valider' })).toBeDisabled();
+    answerRight(multi);
+    check();
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'correct');
+  });
+
+  it('multi: a partial answer is wrong and shows the full solution', () => {
+    setup([multi, truefalse]);
+    answerWrong(multi);
+    check();
+    expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'wrong');
+    expect(screen.getByText(/Un gilet de sécurité ; Un triangle de présignalisation/)).toBeInTheDocument();
+    expect(useLearner.getState().hearts.count).toBeLessThan(5);
+  });
+
+  it('shows the question media above the statement', () => {
+    const withMedia: Question = { ...mcq, media: { kind: 'sign', ref: 'B1', alt: 'Panneau de sens interdit' } };
+    setup([withMedia, truefalse]);
+    expect(screen.getByRole('img', { name: 'Panneau de sens interdit' })).toBeInTheDocument();
+  });
+
+  it('finishing the last remaining lesson marks the theme finished; an earlier lesson does not', () => {
+    const lesson2 = demoCourse.lessons[1]!;
+    useLearner.setState({ lessonDone: { [lesson2.id]: { score: 1, at: 1 } } });
+    const { unmount } = setup(shortSession, { lesson: demoLesson });
+    for (const q of shortSession) {
+      answerRight(q);
+      check();
+      next();
+    }
+    expect(useLearner.getState().coursePassed[demoCourse.slug]).toBe(100);
+    unmount();
+    cleanup();
+    useLearner.setState({ ...createInitialState() });
+    setup(shortSession);
+    for (const q of shortSession) {
+      answerRight(q);
+      check();
+      next();
+    }
+    expect(useLearner.getState().coursePassed[demoCourse.slug]).toBeUndefined();
   });
 });

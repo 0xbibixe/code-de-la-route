@@ -15,7 +15,7 @@ const setup = (questions: Question[] = shortSession) =>
       <LessonPlayer course={demoCourse} lesson={demoLesson} questions={questions} />
     </MemoryRouter>,
   );
-const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
 const next = clickContinue;
 const reduce = (reducedMotion: boolean) =>
   useLearner.setState((s) => ({ settings: { ...s.settings, sound: false, reducedMotion } }));
@@ -33,7 +33,7 @@ afterEach(() => {
 });
 
 describe('lesson player motion', () => {
-  it('correct answer: happy Étincelle and the gentle entrance', () => {
+  it('correct answer: happy la mascotte and the gentle entrance', () => {
     setup();
     answerRight(mcq);
     check();
@@ -42,7 +42,7 @@ describe('lesson player motion', () => {
     expect(screen.getByTestId('hearts-icon')).not.toHaveAttribute('data-loss');
   });
 
-  it('wrong answer: encouraging Étincelle, no shake on the text, soft shake on the lost heart', () => {
+  it('wrong answer: encouraging la mascotte, no shake on the text, soft shake on the lost heart', () => {
     setup();
     answerWrong(mcq);
     check();
@@ -73,7 +73,7 @@ describe('lesson player motion', () => {
     expect(screen.getByTestId('feedback-live').querySelector('img')!.className).not.toMatch(/pa-anim/);
   });
 
-  it('lesson complete: celebrating Étincelle, XP pulse after the count-up, streak flame pops', async () => {
+  it('lesson complete: celebrating la mascotte, XP pulse after the count-up, streak flame pops', async () => {
     setup([mcq]);
     answerRight(mcq);
     check();

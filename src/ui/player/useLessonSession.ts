@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { Lesson, Question } from '../../content/schema';
+import type { Course, Lesson, Question } from '../../content/schema';
 import type { Answer } from '../../engine/grade';
 import { regenHearts } from '../../engine/hearts';
 import { currentStreak } from '../../engine/streak';
 import { buildSession } from '../../engine/session';
 import { localTz } from '../../lib/tz';
 import { useLearner } from '../../store/useLearner';
+import { markPassed } from '../hooks/learner';
 import { advance, currentItem, isFinished, startQueue, type QueueItem, type QueueState } from './sessionQueue';
 import { playBlip } from './sound';
 
@@ -22,13 +23,15 @@ export interface SessionResult {
 }
 
 export interface SessionInput {
+  /** When given, finishing its last remaining lesson marks the whole theme as finished. */
+  course?: Course | null;
   lesson: Lesson;
   questions?: Question[];
   practice: boolean;
 }
 
 /** Session state machine: queue, check/continue, hearts sheet, completion and store updates. */
-export function useLessonSession({ lesson, questions, practice }: SessionInput) {
+export function useLessonSession({ course, lesson, questions, practice }: SessionInput) {
   const store = useLearner;
   const startSession = useLearner((s) => s.startSession);
   const [queue, setQueue] = useState<QueueState>(() =>
@@ -75,6 +78,10 @@ export function useLessonSession({ lesson, questions, practice }: SessionInput) 
       const xp = store
         .getState()
         .completeLesson({ lessonId: lesson.id, correct: q.correct, total: q.total, practice: practiceMode }, now);
+      if (course && !practiceMode) {
+        const doneNow = store.getState().lessonDone;
+        if (course.lessons.every((l) => doneNow[l.id] !== undefined)) markPassed(course.slug);
+      }
       const after = store.getState();
       playBlip('done', after.settings.sound);
       setResult({
@@ -87,7 +94,7 @@ export function useLessonSession({ lesson, questions, practice }: SessionInput) 
       });
       setPhase('done');
     },
-    [lesson.id, practiceMode, store],
+    [course, lesson.id, practiceMode, store],
   );
 
   const next = useCallback(() => {

@@ -16,7 +16,7 @@ export interface FeedbackBarProps {
 
 const TITLES = { correct: 'Correct !', wrong: 'Pas tout à fait' } as const;
 
-/** A "Continuer" tap this soon after the verdict is the second half of a double tap on "Vérifier". */
+/** A "Continuer" tap this soon after the verdict is the second half of a double tap on "Valider". */
 export const CONTINUE_GUARD_MS = 300;
 
 /**
@@ -56,7 +56,7 @@ function Glyph({ ok }: { ok: boolean }) {
 }
 
 /**
- * Bottom bar: "Vérifier" while answering, verdict + explanation + "Continuer" after.
+ * Bottom bar: "Valider" while answering, verdict + explanation + "Continuer" after.
  * The polite live region is persistent (never re-keyed) so the verdict is announced when it
  * fills in; "Continuer" also describes itself with the verdict text for the focus jump.
  */
@@ -120,7 +120,7 @@ export function FeedbackBar(p: FeedbackBarProps) {
           </button>
         ) : (
           <button type="button" className={styles.primary} disabled={!p.canCheck} onClick={p.onCheck}>
-            Vérifier
+            Valider
           </button>
         )}
       </div>

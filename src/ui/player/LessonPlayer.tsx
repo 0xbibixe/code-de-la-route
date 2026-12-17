@@ -68,7 +68,7 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
   const reduced = useReducedMotion();
   const hearts = useDisplayHearts();
   const [streakBefore] = useState(() => currentStreak(useLearner.getState().streak, Date.now(), localTz()));
-  const s = useLessonSession({ lesson, questions: props.questions, practice: props.practice ?? false });
+  const s = useLessonSession({ course, lesson, questions: props.questions, practice: props.practice ?? false });
   useSessionKeys({
     phase: s.phase,
     canCheck: s.pending !== null,

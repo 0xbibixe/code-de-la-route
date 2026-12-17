@@ -27,7 +27,7 @@
   font-size: clamp(2.75rem, 2rem + 4vw, 4rem);
   font-weight: 900;
   line-height: 1;
-  color: var(--color-primary, #C4623F);
+  color: var(--color-primary-ink, #3b8500);
   font-variant-numeric: tabular-nums;
   display: inline-flex;
   align-items: center;
@@ -86,13 +86,13 @@
   cursor: pointer;
 }
 .cta {
-  background: var(--color-primary, #C4623F);
-  color: var(--color-primary-contrast, #fff);
-  box-shadow: 0 4px 0 rgb(0 0 0 / 0.28);
+  background: var(--color-primary, #58cc02);
+  color: var(--color-primary-contrast, #173300);
+  box-shadow: 0 4px 0 var(--color-primary-edge, #58a700);
 }
 .ghost { background: transparent; border-color: var(--color-border, #d9d5cb); color: var(--color-text, #1c1b22); }
 .ghost:hover { background: var(--color-surface-2, #f0eee8); }
-.cta:focus-visible, .ghost:focus-visible { outline: 3px solid var(--color-primary, #C4623F); outline-offset: 2px; }
+.cta:focus-visible, .ghost:focus-visible { outline: 3px solid var(--color-primary, #58cc02); outline-offset: 2px; }
 
 .srOnly {
   position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;

@@ -25,10 +25,10 @@
   min-height: max(48px, var(--tap-min, 44px));
   padding: 0 var(--space-5, 20px);
   border-radius: var(--radius-md, 12px);
-  background: var(--color-primary, #C4623F);
+  background: var(--color-primary, #58cc02);
   color: var(--color-primary-contrast, #fff);
   font-weight: 800;
   text-decoration: none;
 }
 .retry { margin-right: var(--space-3, 12px); border: 0; font: inherit; font-weight: 800; cursor: pointer; }
-.back:focus-visible { outline: 3px solid var(--color-primary, #C4623F); outline-offset: 2px; }
+.back:focus-visible { outline: 3px solid var(--color-primary, #58cc02); outline-offset: 2px; }

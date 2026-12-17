@@ -4,9 +4,11 @@ import type { Answer } from '../../engine/grade';
 import { BlankExercise } from './exercises/BlankExercise';
 import { MatchExercise } from './exercises/MatchExercise';
 import { McqExercise } from './exercises/McqExercise';
+import { MultiExercise } from './exercises/MultiExercise';
 import { OrderExercise } from './exercises/OrderExercise';
 import { TrueFalseExercise } from './exercises/TrueFalseExercise';
 import styles from './player.module.css';
+import { QuestionMedia } from './QuestionMedia';
 
 export interface ExerciseFrameProps {
   question: Question;
@@ -18,6 +20,8 @@ function renderExercise({ question, onAnswer, disabled }: ExerciseFrameProps) {
   switch (question.type) {
     case 'mcq':
       return <McqExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
+    case 'multi':
+      return <MultiExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
     case 'truefalse':
       return <TrueFalseExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
     case 'blank':
@@ -31,6 +35,7 @@ function renderExercise({ question, onAnswer, disabled }: ExerciseFrameProps) {
 
 const KIND_LABEL: Record<Question['type'], string> = {
   mcq: 'Choisissez la bonne réponse',
+  multi: 'Cochez les bonnes réponses',
   truefalse: 'Vrai ou faux ?',
   blank: 'Complétez la phrase',
   order: 'Remettez dans l’ordre',
@@ -46,6 +51,7 @@ export function ExerciseFrame(props: ExerciseFrameProps) {
   return (
     <section ref={ref} tabIndex={-1} className={styles.frame} aria-label={KIND_LABEL[props.question.type]}>
       <p className={styles.kind}>{KIND_LABEL[props.question.type]}</p>
+      {props.question.media ? <QuestionMedia media={props.question.media} /> : null}
       {renderExercise(props)}
     </section>
   );
@@ -56,6 +62,8 @@ export function correctAnswerText(q: Question): string {
   switch (q.type) {
     case 'mcq':
       return q.choices[q.answerIndex] ?? '';
+    case 'multi':
+      return q.answerIndexes.map((i) => q.choices[i] ?? '').join(' ; ');
     case 'blank':
       return q.options[q.answerIndex] ?? '';
     case 'truefalse':

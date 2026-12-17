@@ -15,6 +15,9 @@ export function answerRight(q: Question): void {
     case 'mcq':
       fireEvent.click(screen.getByRole('button', { name: new RegExp(escape(q.choices[q.answerIndex]!)) }));
       break;
+    case 'multi':
+      for (const i of q.answerIndexes) fireEvent.click(screen.getByRole('checkbox', { name: new RegExp(escape(q.choices[i]!)) }));
+      break;
     case 'blank':
       fireEvent.click(screen.getByRole('button', { name: new RegExp(`^\\d?\\s*${escape(q.options[q.answerIndex]!)}$`) }));
       break;
@@ -41,6 +44,11 @@ export function answerWrong(q: Question): void {
     case 'blank':
       fireEvent.click(screen.getByRole('button', { name: new RegExp(`^\\d?\\s*${escape(q.options[(q.answerIndex + 1) % q.options.length]!)}$`) }));
       break;
+    case 'multi': {
+      // Ticking only the first right choice is a partial, therefore wrong, answer.
+      fireEvent.click(screen.getByRole('checkbox', { name: new RegExp(escape(q.choices[q.answerIndexes[0]!]!)) }));
+      break;
+    }
     case 'truefalse':
       fireEvent.click(screen.getByRole('button', { name: q.answer ? /Faux/ : /Vrai/ }));
       break;
