@@ -29,7 +29,7 @@ export function wirePwa(registerSW: RegisterSW): void {
       showPwaToast({ kind: 'need-refresh', reload: () => void updateSW(true) });
     },
     onRegisterError(error: unknown) {
-      console.error('[Pocket Academy] service worker non enregistré :', error);
+      console.error('[Permis Pocket] service worker non enregistré :', error);
     },
   });
 }

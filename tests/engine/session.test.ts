@@ -22,6 +22,14 @@ describe('buildSession', () => {
     }
   });
 
+  it('handles multi questions like any other type (each asked once, types alternate)', () => {
+    const lesson = makeLesson('c.0', 12); // cycles through all six types, multi included
+    const session = buildSession(lesson, {}, seeded(7));
+    expect(session.some((q) => q.type === 'multi')).toBe(true);
+    expect(new Set(session.map((q) => q.id)).size).toBe(session.length);
+    session.slice(1).forEach((q, i) => expect(q.type === session[i]!.type && q.type === 'multi').toBe(false));
+  });
+
   it('prefers unseen and low-box questions', () => {
     const lesson = makeLesson('c.0', 14);
     const boxes: Record<string, Box> = {};

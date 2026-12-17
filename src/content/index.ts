@@ -23,17 +23,17 @@ export const CONTENT_SLUGS: readonly string[] = [...loaders.keys()];
 /** Parse and validate one raw course; throws a French message naming the source on failure. */
 export function parseCourse(raw: unknown, label: string): Course {
   const parsed = CourseSchema.safeParse(raw);
-  if (!parsed.success) throw new Error(`Cours invalide (${label}): ${parsed.error.message}`);
+  if (!parsed.success) throw new Error(`Thème invalide (${label}): ${parsed.error.message}`);
   const errors = validateCourse(parsed.data);
-  if (errors.length > 0) throw new Error(`Cours invalide (${label}): ${errors.join('; ')}`);
+  if (errors.length > 0) throw new Error(`Thème invalide (${label}): ${errors.join('; ')}`);
   return parsed.data;
 }
 
 /** Fetch (lazy chunk) and validate one course. Rejects when the file is missing or invalid. */
 export async function loadCourse(slug: string): Promise<Course> {
   const load = loaders.get(slug);
-  if (!load) throw new Error(`Cours absent : ${slug}`);
+  if (!load) throw new Error(`Thème absent : ${slug}`);
   const course = parseCourse(await load(), `${slug}.json`);
-  if (course.slug !== slug) throw new Error(`Cours invalide (${slug}.json): slug « ${course.slug} » inattendu`);
+  if (course.slug !== slug) throw new Error(`Thème invalide (${slug}.json): slug « ${course.slug} » inattendu`);
   return course;
 }

@@ -1,6 +1,6 @@
 /** Pure install-prompt rules, kept free of DOM globals so they are unit-testable. */
 
-export const INSTALL_DISMISSED_KEY = 'pocket-academy-install-dismissed';
+export const INSTALL_DISMISSED_KEY = 'permis-pocket-install-dismissed';
 
 export type KeyValueStore = Pick<Storage, 'getItem' | 'setItem'>;
 

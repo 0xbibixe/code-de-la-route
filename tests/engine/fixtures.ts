@@ -1,12 +1,15 @@
 import type { Course, Lesson, Question } from '../../src/content/schema';
+import { SRC } from '../fixtures/source';
 
-const TYPES = ['mcq', 'truefalse', 'blank', 'order', 'match'] as const;
+const TYPES = ['mcq', 'truefalse', 'blank', 'order', 'match', 'multi'] as const;
 
 export function makeQuestion(id: string, type: (typeof TYPES)[number] = 'mcq'): Question {
-  const base = { id, prompt: `Prompt ${id} ___`, explanation: `Expl ${id}` };
+  const base = { id, prompt: `Prompt ${id} ___`, explanation: `Expl ${id}`, source: SRC };
   switch (type) {
     case 'mcq':
       return { ...base, type, choices: ['a', 'b', 'c'], answerIndex: 1 };
+    case 'multi':
+      return { ...base, type, choices: ['a', 'b', 'c'], answerIndexes: [0, 2] };
     case 'truefalse':
       return { ...base, type, answer: true };
     case 'blank':
@@ -42,14 +45,10 @@ export function makeCourse(slug: string, lessons: Lesson[]): Course {
   return {
     slug,
     title: slug,
-    url: 'https://example.com',
-    track: 'fondamentaux',
+    theme: 1,
+    track: 'regles',
     level: 'debutant',
-    durationMin: null,
-    hasQuiz: false,
-    hasBadge: false,
-    lessonCountOfficial: lessons.length,
-    partial: false,
+    description: 'fixture',
     lessons,
   };
 }

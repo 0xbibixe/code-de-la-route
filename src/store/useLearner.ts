@@ -12,10 +12,10 @@ import type { Question } from '../content/schema';
 import { localTz } from '../lib/tz';
 import { migrateWithReport } from './migrate';
 
-export const STORE_KEY = 'pocket-academy';
+export const STORE_KEY = 'permis-pocket';
 export const STORE_VERSION = 1;
 /** Raw copy of persisted data that recovery had to drop, so it can be inspected or restored by hand. */
-export const BACKUP_KEY = 'pocket-academy-backup';
+export const BACKUP_KEY = 'permis-pocket-backup';
 
 /** Keeps the raw blob before recovery overwrites it; best effort (storage may be full or denied). */
 function backupRaw(raw: unknown, now: number = Date.now()): void {

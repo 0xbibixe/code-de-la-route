@@ -1,6 +1,6 @@
 /** Service-worker toast state, fed by registerPwa and read by <PwaToast />. */
 
-export const OFFLINE_READY_SHOWN_KEY = 'pocket-academy-offline-ready-shown';
+export const OFFLINE_READY_SHOWN_KEY = 'permis-pocket-offline-ready-shown';
 
 export type PwaToastState = { kind: 'offline-ready' } | { kind: 'need-refresh'; reload: () => void } | null;
 

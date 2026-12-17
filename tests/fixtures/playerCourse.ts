@@ -1,68 +1,85 @@
 import type { Course, Lesson, Question } from '../../src/content/schema';
+import { SRC } from './source';
 
 export const mcq: Question = {
   id: 'demo.0.1',
   type: 'mcq',
-  prompt: 'Que fait le paramètre temperature ?',
-  context: "Vous configurez un assistant de support client et vous voulez des réponses très stables d'un appel à l'autre.",
-  choices: ['Il règle la longueur maximale', 'Il contrôle la part de hasard des réponses', 'Il choisit le modèle utilisé'],
+  prompt: 'Quelle est la vitesse maximale autorisée en agglomération ?',
+  context: 'Vous traversez une commune, sur une route sans panneau de limitation particulier.',
+  choices: ['30 km/h', '50 km/h', '70 km/h'],
   answerIndex: 1,
-  explanation: 'Une température basse rend les réponses plus déterministes ; une haute les rend plus variées.',
+  explanation: 'En agglomération, la vitesse est limitée à 50 km/h sauf indication contraire.',
+  source: SRC,
+};
+
+export const multi: Question = {
+  id: 'demo.0.7',
+  type: 'multi',
+  prompt: 'Quels équipements sont obligatoires dans une voiture ?',
+  choices: ['Un gilet de sécurité', 'Un triangle de présignalisation', 'Une trousse de secours', 'Un extincteur'],
+  answerIndexes: [0, 1],
+  explanation: 'Le gilet et le triangle sont obligatoires ; la trousse et l’extincteur sont seulement conseillés.',
+  source: SRC,
 };
 
 export const truefalse: Question = {
   id: 'demo.0.2',
   type: 'truefalse',
-  prompt: 'Claude garde en mémoire vos conversations passées par défaut.',
-  answer: false,
-  explanation: "Chaque conversation repart d'un contexte vide, sauf si vous fournissez l'historique.",
+  prompt: 'Le port de la ceinture est obligatoire à toutes les places.',
+  answer: true,
+  explanation: 'La ceinture est obligatoire pour le conducteur et tous les passagers.',
+  source: SRC,
 };
 
 export const blank: Question = {
   id: 'demo.0.3',
   type: 'blank',
-  prompt: 'Un prompt système définit le ___ de l\'assistant.',
-  options: ['rôle', 'budget', 'serveur'],
+  prompt: 'Un panneau STOP impose de s’___ complètement.',
+  options: ['arrêter', 'ralentir', 'klaxonner'],
   answerIndex: 0,
-  explanation: "Le prompt système cadre le rôle, le ton et les limites de l'assistant.",
+  explanation: 'Le STOP impose l’arrêt complet, même si la voie est libre.',
+  source: SRC,
 };
 
 export const order: Question = {
   id: 'demo.0.4',
   type: 'order',
-  prompt: 'Remettez les étapes d\'un appel API dans l\'ordre.',
-  items: ['Construire la requête', 'Envoyer la requête', 'Lire la réponse', 'Gérer les erreurs'],
-  explanation: "On prépare, on envoie, on lit puis on traite les erreurs éventuelles.",
+  prompt: 'Remettez les gestes de secours dans l’ordre.',
+  items: ['Protéger', 'Alerter', 'Secourir'],
+  explanation: 'On protège d’abord, on alerte, puis on secourt.',
+  source: SRC,
 };
 
 export const match: Question = {
   id: 'demo.0.5',
   type: 'match',
-  prompt: 'Associez chaque terme à sa définition.',
+  prompt: 'Associez chaque panneau à sa signification.',
   pairs: [
-    { left: 'Token', right: 'Unité de texte' },
-    { left: 'Contexte', right: 'Ce que le modèle voit' },
-    { left: 'Outil', right: 'Fonction appelable' },
+    { left: 'STOP', right: 'Arrêt obligatoire' },
+    { left: 'Cédez le passage', right: 'Ralentir et céder' },
+    { left: 'Sens interdit', right: 'Entrée interdite' },
   ],
-  explanation: 'Ces trois notions reviennent dans toutes les intégrations.',
+  explanation: 'Ces trois panneaux reviennent souvent à l’examen.',
+  source: SRC,
 };
 
 export const mcq2: Question = {
   id: 'demo.0.6',
   type: 'mcq',
-  prompt: 'Quel en-tête authentifie un appel à l\'API ?',
-  choices: ['x-api-key', 'x-token-id', 'authorization-key', 'x-secret'],
+  prompt: 'Quel taux d’alcool maximal pour un conducteur novice ?',
+  choices: ['0,2 g/l', '0,5 g/l', '0,8 g/l', '1 g/l'],
   answerIndex: 0,
-  explanation: "La clé API se transmet dans l'en-tête x-api-key.",
+  explanation: 'Pour un permis probatoire, la limite est de 0,2 g/l de sang.',
+  source: SRC,
 };
 
 export const lessonQuestions: Question[] = [mcq, truefalse, blank, order, match, mcq2];
 
 export const demoLesson: Lesson = {
   id: 'demo.0',
-  title: 'Premiers pas avec Claude',
-  summary: "Comprendre ce que fait un modèle et comment lui parler.",
-  keyPoints: ['Les modèles lisent des tokens', 'Le contexte est limité', 'Le prompt système cadre le rôle'],
+  title: 'Les premières règles',
+  summary: 'Vitesse, ceinture et panneaux de base.',
+  keyPoints: ['50 km/h en agglomération', 'Ceinture pour tous', 'STOP : arrêt complet'],
   questions: lessonQuestions,
 };
 
@@ -70,15 +87,11 @@ export const demoLesson2: Lesson = { ...demoLesson, id: 'demo.1', title: 'Aller 
 
 export const demoCourse: Course = {
   slug: 'demo',
-  title: 'Cours de démonstration',
-  url: 'https://example.com',
-  track: 'fondamentaux',
+  title: 'Thème de démonstration',
+  theme: 1,
+  track: 'regles',
   level: 'debutant',
-  durationMin: 30,
-  hasQuiz: false,
-  hasBadge: false,
-  lessonCountOfficial: 2,
-  partial: false,
+  description: 'Thème de démonstration pour les tests.',
   lessons: [demoLesson, demoLesson2],
 };
 

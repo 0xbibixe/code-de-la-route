@@ -1,0 +1,228 @@
+{
+  "slug": "environnement",
+  "title": "Respect de l’environnement",
+  "theme": 9,
+  "track": "vehicule",
+  "level": "debutant",
+  "description": "Thème de démonstration (fixture de test, non publié).",
+  "lessons": [
+    {
+      "id": "environnement.0",
+      "title": "Conduite économe",
+      "summary": "Leçon de démonstration pour tester le lecteur.",
+      "keyPoints": [
+        "Premier point clé",
+        "Deuxième point clé",
+        "Troisième point clé"
+      ],
+      "questions": [
+        {
+          "id": "environnement.0.1",
+          "type": "mcq",
+          "prompt": "Que devez-vous faire à ce panneau STOP ?",
+          "choices": [
+            "Ralentir puis passer",
+            "Marquer un arrêt complet",
+            "Klaxonner et passer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le STOP impose un arrêt complet, même si la voie semble libre.",
+          "media": {
+            "kind": "scene",
+            "ref": "demo-stop",
+            "alt": "Une voiture freine puis s’arrête derrière la ligne d’un panneau STOP."
+          },
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.0.2",
+          "type": "multi",
+          "prompt": "Quelles conduites réduisent la consommation de carburant ?",
+          "choices": [
+            "Anticiper les ralentissements",
+            "Rouler pneus sous-gonflés",
+            "Couper le moteur lors d’un arrêt long",
+            "Accélérer fort puis freiner"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "Anticiper et couper le moteur lors d’un arrêt long économisent du carburant.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.0.3",
+          "type": "truefalse",
+          "prompt": "Un pneu sous-gonflé augmente la consommation.",
+          "answer": true,
+          "explanation": "La résistance au roulement augmente quand la pression est trop basse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.0.4",
+          "type": "blank",
+          "prompt": "Le contrôle de la pression des pneus se fait à ___.",
+          "options": [
+            "froid",
+            "chaud",
+            "vitesse élevée"
+          ],
+          "answerIndex": 0,
+          "explanation": "La pression se vérifie pneus froids.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.0.5",
+          "type": "mcq",
+          "prompt": "Quel est ce panneau ?",
+          "choices": [
+            "Interdiction de dépasser",
+            "Sens interdit",
+            "Stationnement interdit"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le panneau B1 signale un sens interdit.",
+          "media": {
+            "kind": "sign",
+            "ref": "B1",
+            "alt": "Panneau rond rouge avec une barre blanche horizontale : sens interdit."
+          },
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "environnement.1",
+      "title": "Gestes essentiels",
+      "summary": "Leçon de démonstration pour tester le lecteur.",
+      "keyPoints": [
+        "Premier point clé",
+        "Deuxième point clé",
+        "Troisième point clé"
+      ],
+      "questions": [
+        {
+          "id": "environnement.1.1",
+          "type": "order",
+          "prompt": "Remettez les gestes de secours dans l’ordre.",
+          "items": [
+            "Protéger",
+            "Alerter",
+            "Secourir"
+          ],
+          "explanation": "On protège, on alerte, puis on secourt.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.1.2",
+          "type": "match",
+          "prompt": "Associez chaque panneau à sa signification.",
+          "pairs": [
+            {
+              "left": "STOP",
+              "right": "Arrêt obligatoire"
+            },
+            {
+              "left": "Cédez le passage",
+              "right": "Ralentir et céder"
+            },
+            {
+              "left": "Sens interdit",
+              "right": "Entrée interdite"
+            }
+          ],
+          "explanation": "Ces panneaux reviennent souvent à l’examen.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.1.3",
+          "type": "truefalse",
+          "prompt": "La ceinture est obligatoire à toutes les places.",
+          "answer": true,
+          "explanation": "Elle l’est pour le conducteur et tous les passagers.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.1.4",
+          "type": "multi",
+          "prompt": "Que faire en premier sur les lieux d’un accident ?",
+          "choices": [
+            "Protéger la zone",
+            "Alerter les secours",
+            "Déplacer systématiquement les blessés"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Protéger puis alerter ; on ne déplace pas un blessé sans nécessité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "environnement.1.5",
+          "type": "mcq",
+          "prompt": "Quel numéro européen d’urgence ?",
+          "choices": [
+            "112",
+            "118",
+            "1012"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le 112 fonctionne dans toute l’Union européenne.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300/",
+            "date": "2024-01-01",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

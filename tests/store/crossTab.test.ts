@@ -25,7 +25,7 @@ describe('cross-tab sync', () => {
   });
 
   it('ignores other keys and stops listening once uninstalled', () => {
-    window.dispatchEvent(new StorageEvent('storage', { key: 'pocket-academy-theme', newValue: 'sombre' }));
+    window.dispatchEvent(new StorageEvent('storage', { key: 'permis-pocket-theme', newValue: 'sombre' }));
     expect(useLearner.getState().xp).toBe(0);
     uninstall();
     otherTabWrites({ ...createInitialState(), xp: 99 });

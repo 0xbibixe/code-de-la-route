@@ -9,6 +9,18 @@ describe('gradeAnswer', () => {
     expect(gradeAnswer(q, 0)).toBe(false);
     expect(gradeAnswer(q, true)).toBe(false);
   });
+  it('multi needs exactly the right set, in any order', () => {
+    const q = makeQuestion('q', 'multi'); // answerIndexes [0, 2] of 3 choices
+    expect(gradeAnswer(q, [0, 2])).toBe(true);
+    expect(gradeAnswer(q, [2, 0])).toBe(true);
+    expect(gradeAnswer(q, [0])).toBe(false); // partial
+    expect(gradeAnswer(q, [0, 1, 2])).toBe(false); // over-ticked
+    expect(gradeAnswer(q, [0, 1])).toBe(false);
+    expect(gradeAnswer(q, [])).toBe(false);
+    expect(gradeAnswer(q, [0, 0])).toBe(false);
+    expect(gradeAnswer(q, 0)).toBe(false);
+    expect(gradeAnswer(q, ['one', 'two'])).toBe(false);
+  });
   it('truefalse compares booleans', () => {
     const q = makeQuestion('q', 'truefalse');
     expect(gradeAnswer(q, true)).toBe(true);

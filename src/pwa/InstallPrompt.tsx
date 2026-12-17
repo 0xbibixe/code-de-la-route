@@ -74,7 +74,7 @@ export function InstallPrompt({ env }: { env?: InstallEnv }) {
   return (
     <Card as="aside" className="install" aria-labelledby="install-title">
       <h2 id="install-title" className="section-title">
-        Installe Pocket Academy
+        Installe Permis Pocket
       </h2>
       {mode === 'prompt' ? (
         <>

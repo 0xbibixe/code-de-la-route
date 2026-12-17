@@ -71,9 +71,9 @@ describe('useLearner', () => {
     useLearner.getState().resetAll();
   });
 
-  it('is exported from the store index and uses the pocket-academy key', () => {
+  it('is exported from the store index and uses the permis-pocket key', () => {
     expect(viaIndex).toBe(useLearner);
-    expect(STORE_KEY).toBe('pocket-academy');
+    expect(STORE_KEY).toBe('permis-pocket');
   });
   it('answerQuestion grades, updates box and loses a heart on a wrong answer', () => {
     const q = makeQuestion('c.0.1', 'mcq');
@@ -141,9 +141,9 @@ describe('useLearner', () => {
     useLearner.getState().regen(31 * 60_000);
     expect(useLearner.getState().hearts.count).toBe(5);
   });
-  it('persists under the pocket-academy key', () => {
+  it('persists under the permis-pocket key', () => {
     useLearner.getState().markCoursePassed('p', 10);
-    const raw = localStorage.getItem('pocket-academy');
+    const raw = localStorage.getItem('permis-pocket');
     expect(raw).toBeTruthy();
     expect(JSON.parse(raw!).version).toBe(1);
   });
@@ -197,7 +197,7 @@ describe('useLearner', () => {
     const session = buildSession(lesson, {}, seeded(5));
     expect(session).toHaveLength(5);
     useLearner.getState().startSession();
-    for (const q of session) useLearner.getState().answerQuestion(q, q.type === 'mcq' ? 1 : q.type === 'truefalse' ? true : q.type === 'blank' ? 0 : q.type === 'order' ? q.items : Object.fromEntries(q.pairs.map((p) => [p.left, p.right])));
+    for (const q of session) useLearner.getState().answerQuestion(q, q.type === 'mcq' ? 1 : q.type === 'truefalse' ? true : q.type === 'blank' ? 0 : q.type === 'order' ? q.items : q.type === 'multi' ? q.answerIndexes : q.type === 'match' ? Object.fromEntries(q.pairs.map((p) => [p.left, p.right])) : 0);
     const boxes = useLearner.getState().boxes;
     expect(Object.keys(boxes)).toHaveLength(5);
     expect(Object.values(boxes).every((b) => b === 2)).toBe(true);
