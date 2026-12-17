@@ -1,6 +1,6 @@
 // Audit de qualité du contenu (biais de réponses). Usage: node scripts/audit-content.mjs [--only slug1,slug2] [--json]
 // Échoue (exit 1) si un cours dépasse un seuil. Seuils: voir THRESHOLDS.
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -21,7 +21,8 @@ const onlyIdx = args.indexOf('--only')
 const only = onlyIdx >= 0 ? new Set((args[onlyIdx + 1] ?? '').split(',').map((s) => s.trim())) : null
 const asJson = args.includes('--json')
 
-const files = readdirSync(DIR).filter((f) => f.endsWith('.json'))
+// Dossier absent ou vide : rien à auditer, pas une erreur.
+const files = existsSync(DIR) ? readdirSync(DIR).filter((f) => f.endsWith('.json')) : []
 const report = []
 let failed = false
 
@@ -34,6 +35,7 @@ for (const file of files) {
   const pos = {}
   let tfTrue = 0
   let tf = 0
+  let multiAllTicked = 0
   let lessonsUnderFive = 0
   for (const lesson of course.lessons) {
     if (lesson.questions.length < 5) lessonsUnderFive++
@@ -46,6 +48,9 @@ for (const file of files) {
         if (correct >= Math.max(...lens) && correct > bestWrong) longest++
         if (correct / Math.max(bestWrong, 1) > THRESHOLDS.maxLongestRatio) tooObvious++
         pos[q.answerIndex] = (pos[q.answerIndex] ?? 0) + 1
+      } else if (q.type === 'multi') {
+        // Cocher toutes les cases ne doit jamais être la réponse : trop facile à deviner.
+        if (q.answerIndexes.length === q.choices.length) multiAllTicked++
       } else if (q.type === 'truefalse') {
         tf++
         if (q.answer) tfTrue++
@@ -54,6 +59,7 @@ for (const file of files) {
   }
   const problems = []
   if (lessonsUnderFive) problems.push(`${lessonsUnderFive} leçon(s) < 5 questions`)
+  if (multiAllTicked) problems.push(`${multiAllTicked} question(s) multi où toutes les cases sont bonnes`)
   if (mcq >= THRESHOLDS.minMcqForChecks) {
     const longestShare = longest / mcq
     if (longestShare > THRESHOLDS.maxCorrectLongestShare)
@@ -74,6 +80,7 @@ for (const file of files) {
 
 if (asJson) console.log(JSON.stringify(report, null, 2))
 else {
+  if (report.length === 0) console.log('Aucun thème à auditer (dossier courses vide).')
   for (const r of report)
     console.log(`${r.problems.length ? 'KO' : 'ok'}  ${r.slug}  mcq=${r.mcq} longest=${r.correctLongestPct}% tf=${r.tf} vrai=${r.tfTruePct}%${r.problems.length ? '  -> ' + r.problems.join(' ; ') : ''}`)
   console.log(failed ? '\nAUDIT ÉCHOUÉ' : '\nAudit OK')
