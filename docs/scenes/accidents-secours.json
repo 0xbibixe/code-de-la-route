@@ -25,7 +25,7 @@
     "kind": "scene",
     "title": "Voiture en panne juste après un virage",
     "brief": "Vue de dessus, jour. Route à deux voies qui décrit un virage à droite en haut de l'image. Une voiture rouge est immobilisée sur sa voie, juste après la sortie du virage, feux de détresse allumés ; le conducteur est encore à l'intérieur. Un véhicule bleu arrive en sens inverse (voie opposée) et un second véhicule blanc arrive derrière la courbe, caché par un talus (zone grisée « visibilité insuffisante »). Le blanc apparaît à t=3 s et freine à t=5 s. Une règle à gauche de l'image figure la distance entre un triangle placé et la voiture : « 30 m ou plus » (le triangle apparaît à t=4 s en amont de la voiture).",
-    "correctAnswerSummary": "Feux de détresse, gilet avant de sortir, triangle à 30 m ou plus du véhicule, en amont dans le virage pour être vu (R416-19 I et II ; service-public F19459). Le triangle ne se pose pas juste derrière le véhicule."
+    "correctAnswerSummary": "Feux de détresse, gilet avant de sortir, triangle à 30 m ou plus du véhicule, en amont dans le virage pour être vu (R416-19 I et II ; service-public F19459 ; 30 m : arrêté du 30 septembre 2008). Le triangle ne se pose pas juste derrière le véhicule."
   },
   {
     "id": "accidents-secours-delit-fuite",
@@ -74,7 +74,7 @@
     "kind": "scene",
     "title": "Brûlure simple de la main : refroidir à l'eau",
     "brief": "Vue de dessus, bord de route, jour. Une voiture accidentée fume légèrement, garée sur l'accotement. Le conducteur, debout à côté, tient sa main droite rougie (petite cloque) tendue. Un témoin lui verse l'eau d'une grande bouteille sur la main pendant toute la séquence (filet d'eau, de t=2 à 8 s). Un compteur à l'écran défile « 1 min ... 10 min ... 20 min » en accéléré pour indiquer la durée. Légendes : « Eau tempérée, faible pression », « Au moins 10 minutes, idéalement 20 ».",
-    "correctAnswerSummary": "Refroidir à l'eau courante tempérée, à faible pression, au moins 10 minutes, idéalement 20 (PSC, fiche Brûlures)."
+    "correctAnswerSummary": "Refroidir à l'eau courante tempérée, à faible pression, au moins 10 minutes, idéalement 20 (PSC, fiche Brûlures). Une brûlure de la main est classée grave par le PSC : faire alerter les secours."
   },
   {
     "id": "accidents-secours-pieton-nuque",

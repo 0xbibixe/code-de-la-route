@@ -421,11 +421,11 @@
             "10 mètres"
           ],
           "answerIndex": 1,
-          "explanation": "Le triangle se place à 30 mètres ou plus du véhicule, en plus de l'allumage des feux de détresse.",
+          "explanation": "Le triangle se place à 30 mètres ou plus du véhicule, en plus de l'allumage des feux de détresse. Cette distance n'est pas écrite dans R416-19 : elle figure dans l'arrêté du 30 septembre 2008 pris pour son application (relayé par service-public).",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
-            "ref": "Code de la route R416-19",
+            "ref": "Service-public F19459 ; distance de 30 m et exception de mise en danger : arrêté du 30 septembre 2008 pris pour l'application de R416-19 IV (R416-19 ne chiffre pas la distance)",
             "verified": "2026-12-17"
           }
         },
@@ -456,11 +456,11 @@
           "type": "truefalse",
           "prompt": "Le conducteur doit poser le triangle même s'il estime que cela met sa vie en danger.",
           "answer": false,
-          "explanation": "Il n'est pas obligé de mettre en place le triangle s'il estime que cela peut mettre sa vie en danger.",
+          "explanation": "Selon service-public (arrêté du 30 septembre 2008), il n'est pas obligé de mettre en place le triangle s'il estime que cela peut mettre sa vie en danger.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
-            "ref": "Code de la route R416-19",
+            "ref": "Service-public F19459 ; distance de 30 m et exception de mise en danger : arrêté du 30 septembre 2008 pris pour l'application de R416-19 IV (R416-19 ne chiffre pas la distance)",
             "verified": "2026-12-17"
           }
         },
@@ -589,7 +589,7 @@
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
-            "ref": "Code de la route R416-19",
+            "ref": "Service-public F19459 ; distance de 30 m et exception de mise en danger : arrêté du 30 septembre 2008 pris pour l'application de R416-19 IV (R416-19 ne chiffre pas la distance)",
             "verified": "2026-12-17"
           },
           "media": {
@@ -751,11 +751,12 @@
             "1 mois"
           ],
           "answerIndex": 1,
-          "explanation": "Le délai est généralement de 5 jours ouvrés suivant l'accident, mais il suit surtout celui prévu par votre contrat.",
+          "explanation": "Le délai est généralement de 5 jours ouvrés suivant l'accident ; pour le constat papier, il suit surtout celui prévu par votre contrat.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
             "date": "2025-04-22",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "Service-public F2683, Constat amiable d'accident automobile"
           }
         },
         {
@@ -767,7 +768,8 @@
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
             "date": "2025-04-22",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "Service-public F2683, Constat amiable d'accident automobile"
           }
         },
         {
@@ -785,7 +787,8 @@
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
             "date": "2025-04-22",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "Service-public F2683, Constat amiable d'accident automobile"
           },
           "media": {
             "kind": "scene",
@@ -812,7 +815,8 @@
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
             "date": "2025-04-22",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "Service-public F2683, Constat amiable d'accident automobile"
           }
         },
         {
@@ -1273,7 +1277,7 @@
             "Quelques secondes suffisent"
           ],
           "answerIndex": 2,
-          "explanation": "On refroidit à l'eau courante tempérée et à faible pression, pendant au moins 10 minutes, idéalement 20 minutes (jusqu'à disparition de la douleur pour une brûlure simple).",
+          "explanation": "On refroidit à l'eau courante tempérée et à faible pression, pendant au moins 10 minutes, idéalement 20 minutes (en poursuivant jusqu'à disparition de la douleur pour une brûlure simple). Attention : le PSC classe une brûlure de la main parmi les brûlures graves (localisation) : on fait alerter les secours dès le début de l'arrosage.",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
             "date": "2026-07-01",
