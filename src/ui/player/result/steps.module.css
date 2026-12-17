@@ -32,7 +32,8 @@
 }
 .recapMascot { margin-top: var(--space-5, 32px); }
 
-.title { margin: var(--space-3, 16px) var(--space-3, 16px) var(--space-2, 8px); font-family: var(--font-display, inherit); font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.6rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+.title { text-wrap: balance; margin: var(--space-3, 16px) var(--space-3, 16px) var(--space-2, 8px); font-family: var(--font-display, inherit); font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.6rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+.title:first-child { margin-top: var(--space-7, 48px); }
 .title:focus { outline: none; }
 .title:focus-visible { outline: 3px solid var(--color-focus, #1cb0f6); outline-offset: 4px; border-radius: 6px; }
 .titleGold { color: var(--res-gold-text); }
@@ -43,7 +44,7 @@
 @keyframes titlePop { 0% { opacity: 0; transform: scale(0.6) translateY(18px); } 100% { opacity: 1; transform: none; } }
 
 .body { display: flex; flex: 1; flex-direction: column; align-items: center; width: 100%; padding: 0 var(--space-3, 16px); }
-.lead { margin: var(--space-2, 8px) 0 0; max-width: 34ch; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted, #666); }
+.lead { text-wrap: balance; margin: var(--space-2, 8px) 0 0; max-width: 34ch; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted, #666); }
 .note { margin: var(--space-3, 16px) 0 0; max-width: 36ch; color: var(--color-text-muted, #666); }
 
 /* Recap tiles */
@@ -87,7 +88,7 @@
 @keyframes sealRing { 0% { opacity: 0.9; transform: scale(0.8); } 100% { opacity: 0; transform: scale(1.35); } }
 .medalStill .sealRing { display: none; }
 .achTitle { margin: var(--space-2, 8px) 0 0; font-size: 1.375rem; font-weight: 900; color: var(--color-text, #4b4b4b); }
-.chest { display: block; }
+.chest { display: block; margin-top: 40px; }
 .lid { transform-origin: 18px 62px; }
 .lidOpen { transform-origin: 18px 62px; transform: rotate(-52deg); transition: transform 420ms cubic-bezier(0.34, 1.56, 0.64, 1); }
 .chestWiggle { animation: wiggle 1.4s ease-in-out infinite; }

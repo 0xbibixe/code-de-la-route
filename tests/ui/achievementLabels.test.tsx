@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { MemoryRouter } from 'react-router-dom';
 import { ACHIEVEMENTS, achievementTitle } from '../../src/ui/lib/labels';
 import { ResultScreen } from '../../src/ui/player/ResultScreen';
+import { pressResultCta } from '../../src/ui/player/testHelpers';
 
 afterEach(cleanup);
 
@@ -31,8 +32,11 @@ describe('achievement labels (single source)', () => {
         />
       </MemoryRouter>,
     );
+    // One screen per achievement, after the lesson, recap and XP screens.
+    for (let i = 0; i < 3; i += 1) pressResultCta();
     expect(screen.getByText(ACHIEVEMENTS['first-lesson']!.title)).toBeInTheDocument();
+    pressResultCta();
     expect(screen.getByText('Parcours Les autres usagers')).toBeInTheDocument();
-    expect(screen.queryByText(/agents-mcp/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/track-usagers|agents-mcp/)).not.toBeInTheDocument();
   });
 });

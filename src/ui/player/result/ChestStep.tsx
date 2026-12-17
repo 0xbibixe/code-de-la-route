@@ -14,7 +14,7 @@ interface ChestStepProps {
 
 function Chest({ open }: { open: boolean }) {
   return (
-    <svg viewBox="0 0 160 140" width="176" height="154" aria-hidden="true" focusable="false" className={styles.chest}>
+    <svg viewBox="0 0 160 140" width="176" height="154" aria-hidden="true" focusable="false" className={styles.chest} style={{ overflow: 'visible' }}>
       <ellipse cx="80" cy="128" rx="62" ry="8" fill="rgb(0 0 0 / 0.18)" />
       <rect x="22" y="62" width="116" height="62" rx="8" fill="#a8602a" stroke="#5e330f" strokeWidth="4" />
       <rect x="22" y="84" width="116" height="10" fill="#5e330f" opacity="0.35" />
