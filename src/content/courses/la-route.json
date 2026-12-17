@@ -709,8 +709,8 @@
           "explanation": "Selon le tableau de la Sécurité routière, distance d'arrêt = distance de réaction (1 s) + distance de freinage.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
         },
@@ -727,8 +727,8 @@
           "explanation": "Distances d'arrêt du guide de la Sécurité routière (réaction 1 s, décélération 7 m/s²) : 28, 57, 97 et 129 m.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
         },
@@ -746,8 +746,8 @@
           "explanation": "36 m de réaction + 93 m de freinage = 129 m. 93 m n'est que le freinage, 36 m que la réaction.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           },
           "media": {
@@ -774,8 +774,8 @@
           "explanation": "Guide de la Sécurité routière : 36 m + 93 m = 129 m. 97 m est la distance d'arrêt à 110 km/h.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
         },
@@ -838,8 +838,8 @@
           "explanation": "Repère du guide de la Sécurité routière : deux traits de la bande d'arrêt d'urgence entre vous et le véhicule qui précède = distance de sécurité suffisante.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
         },
@@ -883,7 +883,7 @@
         {
           "id": "la-route.4.1",
           "type": "mcq",
-          "prompt": "Que interdit une ligne continue séparant deux voies ?",
+          "prompt": "Qu'interdit une ligne continue séparant deux voies ?",
           "choices": [
             "Uniquement son franchissement",
             "Son franchissement et son chevauchement",
@@ -1312,8 +1312,8 @@
           "explanation": "Guide du bon conducteur : pause de 10 à 20 minutes toutes les 2 heures.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
-            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
         }
@@ -1574,7 +1574,7 @@
             0,
             1
           ],
-          "explanation": "D314-8 II 1° : dispositifs antidérapants OU pneus hiver. Un pneu hiver porte conjointement le symbole alpin et M+S (V) : M+S seul ne suffit pas.",
+          "explanation": "D314-8 II 1° : dispositifs antidérapants OU pneus hiver. Un pneu hiver porte conjointement le symbole alpin et M+S (D314-8 V) : M+S seul ne suffit pas.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042436965",
             "date": "2020-10-18",
