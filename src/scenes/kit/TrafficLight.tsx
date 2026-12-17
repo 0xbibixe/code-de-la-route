@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
+import { TrafficLightHousing } from './elementArt';
 import { palette } from './theme';
 
 export type LightState = 'red' | 'orange' | 'green' | 'blinking';
@@ -45,7 +46,7 @@ export function TrafficLight({ x, y, state, kind = 'vehicle' }: TrafficLightProp
     const green = state === 'green' || state === 'blinking';
     return (
       <g transform={`translate(${x} ${y})`} data-testid="traffic-light" data-state={state}>
-        <rect x={-8} y={-15} width={16} height={30} rx={4} fill={palette.ink} />
+        <TrafficLightHousing kind="pedestrian" />
         <circle cx={0} cy={-7} r={5} fill={green ? OFF : palette.red} opacity={green ? 1 : 0.2} />
         {!green ? <Lit cx={0} cy={-7} r={4.5} color={palette.red} flashing={false} /> : null}
         <circle cx={0} cy={7} r={5} fill={OFF} />
@@ -57,10 +58,7 @@ export function TrafficLight({ x, y, state, kind = 'vehicle' }: TrafficLightProp
   }
   return (
     <g transform={`translate(${x} ${y})`} data-testid="traffic-light" data-state={state}>
-      <rect x={-6.5} y={-17} width={13} height={34} rx={4} fill={palette.ink} />
-      <circle cx={0} cy={-10} r={4} fill={OFF} />
-      <circle cx={0} cy={0} r={4} fill={OFF} />
-      <circle cx={0} cy={10} r={4} fill={OFF} />
+      <TrafficLightHousing kind="vehicle" />
       {state === 'red' && <Lit cx={0} cy={-10} r={4} color={palette.red} flashing={false} />}
       {(state === 'orange' || state === 'blinking') && <Lit cx={0} cy={0} r={4} color={palette.orange} flashing={state === 'blinking'} />}
       {state === 'green' && <Lit cx={0} cy={10} r={4} color={palette.green} flashing={false} />}

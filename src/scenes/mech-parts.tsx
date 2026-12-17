@@ -5,7 +5,7 @@
  */
 import { useMotionValueEvent } from 'framer-motion';
 import { useId, useLayoutEffect, useRef, type ReactNode } from 'react';
-import { FONT_FAMILY, palette, shade, type TimelineHandle } from './kit';
+import { FONT_FAMILY, palette, shade, WarningTriangleArt, type TimelineHandle } from './kit';
 
 const clamp01 = (v: number): number => Math.min(Math.max(v, 0), 1);
 
@@ -165,8 +165,7 @@ export function Mark({ x, y, ok }: { x: number; y: number; ok: boolean }): React
 export function WarnTriangle({ x, y, size = 1 }: { x: number; y: number; size?: number }): ReactNode {
   return (
     <g transform={`translate(${x} ${y}) rotate(-90) scale(${size})`} data-testid="warning-triangle">
-      <polygon points="0,-9 9,7 -9,7" fill={palette.red} stroke={palette.redDark} strokeWidth={1.4} strokeLinejoin="round" />
-      <polygon points="0,-4.2 4.6,4 -4.6,4" fill={palette.white} />
+      <WarningTriangleArt />
     </g>
   );
 }

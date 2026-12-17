@@ -5,7 +5,7 @@
  */
 import { motion, useReducedMotion } from 'framer-motion';
 import { useId, type ReactNode } from 'react';
-import { Actor, FONT_FAMILY, palette, polyline, shade, type Path } from './kit';
+import { Actor, FONT_FAMILY, palette, polyline, shade, WarningTriangleArt, type Path } from './kit';
 
 export const GLASS = '#d4effc';
 export const SKIN = '#f1c27d';
@@ -433,12 +433,9 @@ export function Officer({ x, y, angle = 180, raised = false }: { x: number; y: n
 
 /** Warning triangle seen from above, drawn around its centre. */
 export function WarningTriangle({ x, y, size = 12 }: { x: number; y: number; size?: number }): ReactNode {
-  const r = size;
-  const pts = (k: number): string => `${x},${y - r * k} ${x + r * 0.9 * k},${y + r * 0.6 * k} ${x - r * 0.9 * k},${y + r * 0.6 * k}`;
   return (
-    <g data-testid="warning-triangle">
-      <polygon points={pts(1)} fill={palette.red} stroke={palette.red} strokeWidth={2} strokeLinejoin="round" />
-      <polygon points={pts(0.58)} fill={palette.white} />
+    <g data-testid="warning-triangle" transform={`translate(${x} ${y}) scale(${size / 11})`}>
+      <WarningTriangleArt />
     </g>
   );
 }

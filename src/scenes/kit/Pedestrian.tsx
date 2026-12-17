@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Pose } from './path';
-import { palette, shade } from './theme';
+import { PedestrianBody } from './elementArt';
+import { palette } from './theme';
 
 export type PedestrianKind = 'adult' | 'child' | 'cane' | 'wheelchair';
 
@@ -40,8 +41,7 @@ export function Pedestrian({ kind = 'adult', color, pose }: PedestrianProps): Re
         </g>
       )}
       <g transform={`scale(${scale})`}>
-        <ellipse cx={0} cy={0} rx={3.4} ry={6} fill={body} stroke={shade(body, 0.25)} strokeWidth={0.9} />
-        <circle cx={1.2} cy={0} r={3.2} fill="#7a4b2a" stroke="#5a3519" strokeWidth={0.8} />
+        <PedestrianBody color={body} />
         {kind === 'cane' && <circle cx={4} cy={1.5} r={1.1} fill={palette.white} />}
       </g>
     </g>

@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import type { ReactNode } from 'react';
-import { FONT_FAMILY, palette, shade, type Pose } from './kit';
+import { FONT_FAMILY, palette, shade, WarningTriangleArt, type Pose } from './kit';
 
 /**
  * Local drawing pieces shared by the "accidents-secours" scenes (lying victims, flames, call badge,
@@ -186,9 +186,9 @@ export function WarningTriangle({ x, y, angle = 0, visible }: { readonly x: numb
   return (
     <Fade visible={visible}>
       <g transform={`translate(${x} ${y}) rotate(${angle})`} data-testid="warning-triangle">
-        <polygon points="-8,-8 -8,8 9,0" fill={palette.red} stroke={palette.white} strokeWidth={1} strokeLinejoin="round" />
-        <polygon points="-4.6,-4.6 -4.6,4.6 4,0" fill={palette.white} />
-        <circle cx={-1.2} cy={0} r={1.5} fill={palette.red} />
+        <g transform="rotate(90)">
+          <WarningTriangleArt />
+        </g>
       </g>
     </Fade>
   );

@@ -11,5 +11,6 @@ export { VEHICLE_SPECS, type VehicleKind, type VehicleSignals } from './vehicleS
 export { Pedestrian, type PedestrianKind, type PedestrianProps } from './Pedestrian';
 export { TrafficLight, type LightState, type TrafficLightProps } from './TrafficLight';
 export { Sign, type SignGlyph, type SignProps, type SignShape } from './Sign';
+export { WarningTriangleArt } from './elementArt';
 export { Tree, Building, type BuildingProps } from './Scenery';
 export { NumberArrow, Bubble, type BubbleProps, type NumberArrowProps } from './Legend';
