@@ -1,0 +1,1927 @@
+{
+  "slug": "mecanique-equipements",
+  "title": "Mécanique et équipements",
+  "theme": 7,
+  "track": "vehicule",
+  "level": "intermediaire",
+  "description": "Pneus, freinage, voyants, contrôle technique, éclairage, visibilité, chargement, remorque, équipements hivernaux et aides à la conduite : ce que l'ETG attend.",
+  "lessons": [
+    {
+      "id": "mecanique-equipements.0",
+      "title": "Pneus : état légal et pression",
+      "summary": "Le pneu assure la tenue de route et le freinage. Apprenez les défauts interdits, la limite légale d'usure, la bonne façon de contrôler la pression et la réaction en cas d'éclatement.",
+      "keyPoints": [
+        "Les sculptures doivent dépasser 1,6 mm ; les témoins d'usure matérialisent cette limite",
+        "Aucune toile apparente et aucune déchirure profonde du flanc (R314-1)",
+        "Pneu en mauvais état : amende de 4e classe, immobilisation possible",
+        "Pression : à froid, chaque mois et avant un long trajet ; pneus chauds, ajouter 0,3 bar",
+        "Un pneu sous-gonflé allonge la distance de freinage et s'use de façon irrégulière",
+        "Éclatement : tenir fermement le volant, freiner par petites touches"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.0.1",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les sculptures des pneus sont exactes ?",
+          "choices": [
+            "La profondeur des sculptures doit être supérieure à 1,6 mm",
+            "Les témoins d'usure marquent la limite légale d'utilisation",
+            "Le minimum légal est de 3 mm",
+            "Seuls les pneus avant sont concernés par ce minimum"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Les sculptures doivent dépasser 1,6 mm, limite matérialisée par les témoins d'usure (petites bosses dans les rainures). Cette règle vaut pour tous les pneus du véhicule.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.2",
+          "type": "multi",
+          "prompt": "Parmi ces cas, lesquels sont interdits par le Code de la route ?",
+          "choices": [
+            "Une toile visible au fond des sculptures",
+            "Une déchirure profonde sur un flanc",
+            "Des sculptures apparentes sur toute la surface de roulement",
+            "Une jante d'une autre couleur que la carrosserie"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Les pneus doivent présenter des sculptures apparentes sur toute la surface de roulement ; aucune toile ne doit apparaître et les flancs ne doivent comporter aucune déchirure profonde (R314-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266112",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.3",
+          "type": "truefalse",
+          "prompt": "Un pneu dont la toile apparaît en surface reste autorisé tant que les sculptures dépassent 1,6 mm.",
+          "answer": false,
+          "explanation": "Faux : « Aucune toile ne doit apparaître ni en surface ni à fond de sculpture » (R314-1), quelle que soit la profondeur des sculptures.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266112",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.4",
+          "type": "mcq",
+          "prompt": "Rouler avec un pneu en mauvais état est puni de l'amende de quelle classe ?",
+          "choices": [
+            "2e classe",
+            "3e classe",
+            "4e classe",
+            "5e classe"
+          ],
+          "answerIndex": 2,
+          "explanation": "Contrevenir aux règles sur l'état des pneumatiques est puni de l'amende de 4e classe, et l'immobilisation du véhicule peut être prescrite (R314-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266112",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.5",
+          "type": "multi",
+          "prompt": "Pour contrôler correctement la pression de vos pneus, que faut-il savoir ?",
+          "choices": [
+            "Il faut la mesurer à froid",
+            "Le contrôle se fait chaque mois et avant chaque long trajet",
+            "Sur des pneus chauds, on ajoute 0,3 bar à la pression recommandée",
+            "Si les pneus sont chauds, il faut les dégonfler jusqu'à la valeur recommandée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Pneus froids : moins de 3 km à vitesse réduite ou véhicule arrêté depuis plus de deux heures. Sur pneus chauds, on majore de 0,3 bar et on ne les dégonfle jamais : leur pression augmente naturellement en roulant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.6",
+          "type": "blank",
+          "prompt": "La pression des pneus doit être contrôlée chaque ___ et avant chaque long trajet.",
+          "options": [
+            "semaine",
+            "mois",
+            "trimestre",
+            "année"
+          ],
+          "answerIndex": 1,
+          "explanation": "La Sécurité routière demande une vérification mensuelle et une autre avant chaque long trajet.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.7",
+          "type": "truefalse",
+          "prompt": "Si vos pneus sont chauds, vous pouvez les dégonfler pour revenir à la pression recommandée à froid.",
+          "answer": false,
+          "explanation": "Faux : ne dégonflez jamais des pneus chauds, leur température et donc leur pression augmentent naturellement en roulant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.8",
+          "type": "multi",
+          "prompt": "Quelles sont des conséquences d'une pression insuffisante ?",
+          "choices": [
+            "Une distance de freinage plus longue",
+            "Une usure irrégulière du pneu",
+            "Une meilleure adhérence sur sol mouillé",
+            "Une direction plus précise"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Une mauvaise pression augmente la distance de freinage et diminue la stabilité ; le sous-gonflage accélère l'usure de façon irrégulière et augmente le risque d'aquaplanage.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.9",
+          "type": "match",
+          "prompt": "Associez chaque élément à sa règle.",
+          "pairs": [
+            {
+              "left": "Témoin d'usure",
+              "right": "Petites bosses dans les rainures, limite légale d'utilisation"
+            },
+            {
+              "left": "Pneus montés sur un même essieu",
+              "right": "Même type, même marque et même dimension"
+            },
+            {
+              "left": "Pression recommandée",
+              "right": "Indiquée sur la portière, la trappe à carburant ou dans le manuel"
+            },
+            {
+              "left": "Pneus chauds",
+              "right": "Ne jamais les dégonfler"
+            }
+          ],
+          "explanation": "Ces repères sont ceux de la Sécurité routière (article R314 du Code de la route pour les pneus d'un même essieu).",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.0.10",
+          "type": "multi",
+          "prompt": "Vous roulez à 80 km/h quand un pneu avant éclate. Que faites-vous ?",
+          "choices": [
+            "Je maintiens fermement le volant pour rester dans ma trajectoire",
+            "Je freine par petites touches",
+            "Je freine violemment pour m'arrêter au plus vite",
+            "Je débraye brusquement"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Gardez votre calme, maintenez le volant fermement, puis freinez par petites touches. Évitez de débrayer et de freiner violemment, au risque d'un tête-à-queue.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-eclatement-pneu",
+            "alt": "Voiture grise vue de dessus roulant à 80 km/h dans sa voie sur une route à deux sens : son pneu avant gauche éclate, elle doit rester dans sa trajectoire"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.1",
+      "title": "Freinage, ABS et distances d'arrêt",
+      "summary": "ABS, aide au freinage d'urgence et ESP : ce que font ces systèmes, ce qu'ils ne font pas, et les distances de réaction et de freinage à retenir selon la Sécurité routière.",
+      "keyPoints": [
+        "L'ABS empêche le blocage des roues mais ne réduit pas les distances d'arrêt",
+        "L'AFU amplifie la pression sur la pédale ; l'ESP corrige l'écart de trajectoire",
+        "Sur route, laisser au moins 2 secondes avec le véhicule qui précède",
+        "À 130 km/h, 1 s de réaction = 36 m ; à 110 km/h, distance d'arrêt 97 m",
+        "À 50 km/h : 14 m de réaction + 14 m de freinage = 28 m",
+        "Pneus sous-gonflés ou usés : distance de freinage plus longue"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.1.1",
+          "type": "multi",
+          "prompt": "Que peut-on dire de l'ABS ?",
+          "choices": [
+            "Il empêche les roues de se bloquer lors d'un freinage d'urgence",
+            "Il optimise le freinage sans réduire pour autant les distances d'arrêt",
+            "Il raccourcit toujours la distance d'arrêt",
+            "Il corrige la trajectoire dans un virage"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "L'ABS (antiblocage) empêche les roues de se bloquer et le dérapage ; il optimise le freinage, sans toutefois réduire les distances d'arrêt. La correction de trajectoire est le rôle de l'ESP.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.2",
+          "type": "mcq",
+          "prompt": "Que fait l'ESP (contrôle électronique de trajectoire) ?",
+          "choices": [
+            "Il corrige l'écart entre la trajectoire du véhicule et la direction voulue par le conducteur",
+            "Il amplifie la pression exercée sur la pédale de frein",
+            "Il maintient automatiquement la vitesse réglée",
+            "Il empêche uniquement les roues de patiner au démarrage"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'ESP corrige l'écart entre la trajectoire réelle du véhicule et la direction voulue par le conducteur. Il ne supprime pas les limites d'adhérence.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.3",
+          "type": "multi",
+          "prompt": "Lesquelles de ces aides sont correctement décrites ?",
+          "choices": [
+            "L'AFU amplifie la pression exercée sur la pédale de frein",
+            "L'ABS empêche les roues de se bloquer en freinage d'urgence",
+            "L'ESP corrige l'écart entre la trajectoire du véhicule et celle voulue par le conducteur",
+            "Le régulateur de vitesse raccourcit la distance de freinage"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "AFU (aide au freinage d'urgence), ABS et ESP sont décrits ainsi par le ministère. Le régulateur de vitesse stabilise la vitesse : il n'agit pas sur le freinage.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.4",
+          "type": "blank",
+          "prompt": "Sur route, laissez au moins ___ secondes entre vous et le véhicule qui vous précède.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answerIndex": 1,
+          "explanation": "La Sécurité routière recommande au moins 2 secondes, car la distance d'arrêt augmente avec la vitesse. Sur autoroute : 1 trait = danger, 2 traits = sécurité.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.5",
+          "type": "mcq",
+          "prompt": "Sur autoroute à 130 km/h, quelle distance parcourez-vous pendant 1 seconde de réaction ?",
+          "choices": [
+            "13 m",
+            "26 m",
+            "36 m",
+            "93 m"
+          ],
+          "answerIndex": 2,
+          "explanation": "Selon le tableau de la Sécurité routière : 36 m parcourus pendant la seconde de réaction à 130 km/h. 93 m est la distance de freinage qui suit.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-reaction-130",
+            "alt": "Vue de dessus : berline sur autoroute à 130 km/h, un obstacle apparaît devant ; la distance parcourue pendant 1 seconde avant le début du freinage est mesurée"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.6",
+          "type": "mcq",
+          "prompt": "À 110 km/h, quelle est approximativement la distance d'arrêt (réaction d'1 seconde, puis freinage) ?",
+          "choices": [
+            "67 m",
+            "97 m",
+            "129 m",
+            "30 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "À 110 km/h : 30 m de réaction + 67 m de freinage = 97 m. 67 m est le freinage seul, 129 m correspond à 130 km/h.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "mecanique-equipements-distance-arret-110",
+            "alt": "Vue conducteur sur route dégagée à 110 km/h : un véhicule s'arrête devant, des repères au sol montrent 30 m de réaction puis 67 m de freinage"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.7",
+          "type": "truefalse",
+          "prompt": "À 50 km/h, la distance parcourue pendant 1 seconde de réaction (14 m) est la même que la distance de freinage (14 m).",
+          "answer": true,
+          "explanation": "Vrai : à 50 km/h, 14 m + 14 m = 28 m d'arrêt. Ensuite le freinage s'allonge plus vite que la réaction : à 80 km/h, 22 m puis 35 m.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.8",
+          "type": "multi",
+          "prompt": "À 80 km/h, quelles valeurs de la Sécurité routière sont exactes ?",
+          "choices": [
+            "Distance de réaction (1 s) : 22 m",
+            "Distance de freinage : 35 m",
+            "Distance d'arrêt : 57 m",
+            "Distance d'arrêt : 22 m"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "À 80 km/h : 22 m de réaction + 35 m de freinage = 57 m d'arrêt.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.1.9",
+          "type": "multi",
+          "prompt": "Quels éléments allongent la distance de freinage ?",
+          "choices": [
+            "Une pression des pneus insuffisante",
+            "Des sculptures de pneus trop usées",
+            "Un pneu gonflé à la pression recommandée",
+            "Des pneus identiques sur un même essieu"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Une mauvaise pression augmente la distance de freinage ; les sculptures évacuent l'eau et conditionnent la distance de freinage. Des pneus identiques sur un essieu sont la règle (R314).",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.2",
+      "title": "Voyants et contrôle technique",
+      "summary": "Les couleurs des voyants indiquent leur urgence. Le contrôle technique vérifie l'état de la voiture : calendrier, défaillances critiques, contre-visite et sanction.",
+      "keyPoints": [
+        "Rouge : problème majeur à vérifier immédiatement",
+        "Jaune ou orange : à contrôler dès que possible ; vert, blanc ou bleu : fonction activée ou recommandation",
+        "Premier contrôle technique : dans les 6 mois avant le 4e anniversaire, puis tous les 2 ans",
+        "Défaillance critique : danger direct, validité limitée au jour du contrôle",
+        "Contre-visite dans les 2 mois ; circuler sans contrôle valide : amende de 4e classe"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.2.1",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la couleur des voyants sont exactes ?",
+          "choices": [
+            "Rouge : problème ou dysfonctionnement majeur à vérifier immédiatement",
+            "Jaune ou orange : à contrôler dès que possible",
+            "Vert, blanc ou bleu : généralement une fonction activée ou une recommandation",
+            "Orange : sans importance, à ignorer"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Selon le constructeur : les voyants rouges doivent être vérifiés immédiatement, les jaunes ou orange dès que possible, et les symboles verts, blancs ou bleus indiquent généralement des fonctions activées ou des recommandations.",
+          "source": {
+            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
+            "date": "2026-12-17",
+            "ref": "Volkswagen France, voyants et témoins lumineux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.2",
+          "type": "match",
+          "prompt": "Associez chaque couleur de voyant à sa signification.",
+          "pairs": [
+            {
+              "left": "Rouge",
+              "right": "Problème majeur : vérification immédiate"
+            },
+            {
+              "left": "Jaune ou orange",
+              "right": "À contrôler dès que possible"
+            },
+            {
+              "left": "Vert, blanc ou bleu",
+              "right": "Fonction activée ou recommandation"
+            }
+          ],
+          "explanation": "Les couleurs suivent un code commun aux constructeurs ; en cas de doute, la notice du véhicule fait foi.",
+          "source": {
+            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
+            "date": "2026-12-17",
+            "ref": "Volkswagen France, voyants et témoins lumineux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.3",
+          "type": "multi",
+          "prompt": "Sur voie rapide, un voyant rouge s'allume au tableau de bord. Quelles réactions sont adaptées ?",
+          "choices": [
+            "Prendre l'alerte au sérieux et faire vérifier le véhicule immédiatement",
+            "Ralentir et chercher un endroit sûr où s'arrêter",
+            "Continuer à vitesse normale jusqu'à destination",
+            "Attendre simplement que le voyant s'éteigne"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Un voyant rouge signale un problème majeur à vérifier immédiatement : on quitte la voie de circulation en sécurité plutôt que de continuer comme si de rien n'était.",
+          "source": {
+            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
+            "date": "2026-12-17",
+            "ref": "Volkswagen France, voyants et témoins lumineux",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-voyant-rouge-voie-rapide",
+            "alt": "Vue de dessus : voiture verte sur voie rapide à deux voies ; un voyant rouge s'allume, elle met son clignotant et rejoint l'aire d'arrêt à droite"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.4",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la périodicité du contrôle technique d'une voiture sont exactes ?",
+          "choices": [
+            "Le premier contrôle a lieu dans les 6 mois précédant le 4e anniversaire de la mise en circulation",
+            "Il est ensuite renouvelé tous les 2 ans",
+            "Il est ensuite renouvelé chaque année",
+            "Un contrôle est exigé avant une vente intervenant au-delà de 4 ans (sauf contrôle de moins de 6 mois)"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Premier contrôle dans les six mois précédant le délai de quatre ans, puis tous les deux ans ; avant toute mutation au-delà de quatre ans (sauf contrôle de moins de six mois).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034075672",
+            "date": "2017-02-23",
+            "ref": "Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.5",
+          "type": "blank",
+          "prompt": "Après le premier contrôle, le contrôle technique d'une voiture particulière est renouvelé tous les ___ ans.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le contrôle périodique est renouvelé tous les deux ans (R323-22).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034075672",
+            "date": "2017-02-23",
+            "ref": "Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.6",
+          "type": "multi",
+          "prompt": "Une voiture reçoit une défaillance critique au contrôle technique. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Elle représente un danger direct et immédiat pour la sécurité routière",
+            "La validité du contrôle est limitée au jour du contrôle",
+            "Le véhicule peut circuler 2 mois sans réparation",
+            "Le résultat est considéré comme favorable"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Défaillance critique : danger direct et immédiat, résultat défavorable, validité limitée au jour du contrôle. Les 2 mois de validité concernent la défaillance majeure.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+            "date": "2026-01-01",
+            "ref": "Service-Public F2878, contrôle technique voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.7",
+          "type": "truefalse",
+          "prompt": "Après une défaillance majeure, la validité du contrôle technique est de 2 mois.",
+          "answer": true,
+          "explanation": "Vrai : une défaillance majeure donne un résultat défavorable valable 2 mois, délai dans lequel il faut faire la contre-visite.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+            "date": "2026-01-01",
+            "ref": "Service-Public F2878, contrôle technique voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.8",
+          "type": "mcq",
+          "prompt": "Après un résultat défavorable, dans quel délai doit-on faire la contre-visite ?",
+          "choices": [
+            "15 jours",
+            "1 mois",
+            "2 mois",
+            "6 mois"
+          ],
+          "answerIndex": 2,
+          "explanation": "La contre-visite doit être faite dans le délai de 2 mois suivant le contrôle périodique.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+            "date": "2026-01-01",
+            "ref": "Service-Public F2878, contrôle technique voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.2.9",
+          "type": "mcq",
+          "prompt": "Mettre ou maintenir en circulation un véhicule sans contrôle technique valide est puni de l'amende de...",
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "4e classe"
+          ],
+          "answerIndex": 3,
+          "explanation": "R323-1 : amende de 4e classe, avec immobilisation possible et mise en fourrière si les réparations prescrites ne sont pas faites.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053003281",
+            "date": "2025-12-09",
+            "ref": "Code de la route R323-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.3",
+      "title": "Éclairage : équipements obligatoires",
+      "summary": "Portée des feux de croisement, de route et de position, feux de brouillard, signal de détresse, feux d'encombrement et sanctions : ce qu'une voiture doit avoir et ce qui reste facultatif.",
+      "keyPoints": [
+        "Croisement : 30 m ; route : 100 m ; position avant : visibles à 150 m",
+        "Croisement et route : lumière jaune ou blanche",
+        "Feux de brouillard avant facultatifs ; arrière rouge, obligatoires pour véhicules mis en circulation depuis le 1er octobre 1990",
+        "Signal de détresse : clignotants simultanés",
+        "Feux d'encombrement au-delà de 2,10 m de large",
+        "Feu de croisement défectueux : amende de 3e classe"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.3.1",
+          "type": "multi",
+          "prompt": "Quelles portées minimales sont exactes (nuit, temps clair) ?",
+          "choices": [
+            "Feux de croisement : 30 mètres",
+            "Feux de route : 100 mètres",
+            "Feux de position avant : visibles à 150 mètres",
+            "Feux de croisement : 100 mètres"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Croisement : 30 m sans éblouir (R313-3) ; route : 100 m (R313-2) ; position avant : visibles à 150 m (R313-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.2",
+          "type": "blank",
+          "prompt": "Les feux de position avant doivent être visibles, la nuit par temps clair, à une distance de ___ mètres.",
+          "options": [
+            "50",
+            "100",
+            "150",
+            "300"
+          ],
+          "answerIndex": 2,
+          "explanation": "R313-4 : feux de position avant visibles à 150 m, lumière blanche, orange ou jaune, sans éblouir.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678242",
+            "date": "2024-11-29",
+            "ref": "Code de la route R313-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.3",
+          "type": "multi",
+          "prompt": "Quelles couleurs de lumière sont admises pour les feux de croisement et de route ?",
+          "choices": [
+            "Jaune",
+            "Blanche",
+            "Rouge",
+            "Verte"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Les feux de croisement comme les feux de route émettent vers l'avant une lumière jaune ou blanche (R313-2, R313-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.4",
+          "type": "truefalse",
+          "prompt": "Les feux de brouillard avant sont obligatoires sur une voiture.",
+          "answer": false,
+          "explanation": "Faux : un véhicule à moteur « peut être muni » de deux feux de brouillard avant, jaunes ou blancs (R313-8). Ils sont facultatifs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019707695",
+            "date": "2008-10-30",
+            "ref": "Code de la route R313-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.5",
+          "type": "multi",
+          "prompt": "À propos du feu arrière de brouillard, quelles affirmations sont exactes ?",
+          "choices": [
+            "Il émet de la lumière rouge",
+            "Il est obligatoire sur les véhicules mis en circulation à partir du 1er octobre 1990",
+            "Il est interdit en France",
+            "Il est facultatif sur toute voiture"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R313-9 : un ou deux feux de brouillard arrière rouges, obligatoires pour les véhicules mis pour la première fois en circulation à compter du 1er octobre 1990.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841629",
+            "date": "2001-12-30",
+            "ref": "Code de la route R313-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.6",
+          "type": "multi",
+          "prompt": "Lesquels de ces équipements d'éclairage et de signalisation sont obligatoires sur une voiture ?",
+          "choices": [
+            "Les feux de croisement",
+            "Les indicateurs de direction (clignotants)",
+            "Le signal de détresse",
+            "Les feux de brouillard avant"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Phares, clignotants, feux stop, signal de détresse et éclairage de la plaque arrière doivent fonctionner. Les feux de brouillard avant sont facultatifs.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.7",
+          "type": "mcq",
+          "prompt": "Comment est constitué le signal de détresse ?",
+          "choices": [
+            "Par le fonctionnement simultané des indicateurs de direction",
+            "Par l'allumage simultané des feux de position et de croisement",
+            "Par l'allumage intermittent des feux de route",
+            "Par le clignotement des feux stop"
+          ],
+          "answerIndex": 0,
+          "explanation": "R313-17 : le signal de détresse est constitué par le fonctionnement simultané des indicateurs de direction ; il peut se déclencher automatiquement en cas de collision.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032401339",
+            "date": "2016-04-14",
+            "ref": "Code de la route R313-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.8",
+          "type": "mcq",
+          "prompt": "Un feu de croisement défectueux est puni de l'amende de...",
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "5e classe"
+          ],
+          "answerIndex": 2,
+          "explanation": "R313-3 : amende de 3e classe ; la nuit ou de jour par visibilité insuffisante, l'immobilisation peut être prescrite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.9",
+          "type": "mcq",
+          "prompt": "À partir de quelle largeur (chargement compris) un véhicule doit-il être muni de feux d'encombrement ?",
+          "choices": [
+            "1,60 m",
+            "1,80 m",
+            "2,55 m",
+            "2,10 m"
+          ],
+          "answerIndex": 3,
+          "explanation": "R313-10 : au-delà de 2,10 m de largeur, chargement compris, deux feux blancs visibles de l'avant et deux feux rouges visibles de l'arrière.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266155",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.3.10",
+          "type": "truefalse",
+          "prompt": "Avoir des ampoules de rechange dans la voiture est obligatoire.",
+          "answer": false,
+          "explanation": "Faux : les ampoules de rechange sont recommandées, pas obligatoires. Les feux doivent en revanche être en état de marche.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.4",
+      "title": "Éclairage : bien utiliser ses feux",
+      "summary": "Quand passer en croisement, quand utiliser les feux de brouillard, les feux de position, l'avertisseur et l'appel de phares : les règles d'usage du Code de la route.",
+      "keyPoints": [
+        "Feux de route interdits à l'arrêt et en stationnement ; croisement quand on croise ou suit un véhicule",
+        "Feu arrière de brouillard : brouillard ou chute de neige seulement, pas sous la pluie",
+        "Feux avant de brouillard : peuvent remplacer ou compléter les feux de croisement",
+        "Feux de position allumés avec les feux de brouillard",
+        "Avertisseur en agglomération : uniquement en cas de danger immédiat ; de nuit, appel de phares"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.4.1",
+          "type": "truefalse",
+          "prompt": "Les feux de route sont interdits à l'arrêt ou en stationnement.",
+          "answer": true,
+          "explanation": "R416-5 : à l'arrêt ou en stationnement, l'usage des feux de route est interdit (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842261",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.2",
+          "type": "multi",
+          "prompt": "Dans quelles situations devez-vous utiliser vos feux de croisement plutôt que vos feux de route ?",
+          "choices": [
+            "Vous croisez un autre véhicule",
+            "Vous suivez un autre véhicule à faible distance (hors dépassement)",
+            "Vous roulez en agglomération sur une route suffisamment éclairée",
+            "Vous roulez de nuit, seul, sur une route de campagne non éclairée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R416-6 : croisement quand on risque d'éblouir (croisement, suivi à faible distance hors dépassement), sur route suffisamment éclairée, ou par visibilité réduite. Seul sur route non éclairée, on peut garder les feux de route.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-croisement-situations",
+            "alt": "Vue de dessus, de nuit : voiture bleue à droite sur route de campagne à deux sens, feux de route allumés, elle croise une voiture rouge arrivant en sens inverse et en rattrape une troisième qui la précède"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.3",
+          "type": "multi",
+          "prompt": "Dans quels cas peut-on utiliser le feu arrière de brouillard ?",
+          "choices": [
+            "Par temps de pluie, même légère",
+            "De nuit sur toute route non éclairée",
+            "En cas de brouillard",
+            "En cas de chute de neige"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "R416-7 : le ou les feux arrière de brouillard ne peuvent être utilisés qu'en cas de brouillard ou de chute de neige.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.4",
+          "type": "truefalse",
+          "prompt": "Il pleut fortement : vous pouvez allumer votre feu arrière de brouillard pour mieux être vu.",
+          "answer": false,
+          "explanation": "Faux : par temps de pluie, les feux arrière de brouillard sont interdits car ils éblouissent très fortement les autres usagers (R416-7).",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-pluie-brouillard-arriere",
+            "alt": "Vue de dessus : deux voitures se suivent sous une forte pluie sur route départementale ; celle de devant a son feu arrière de brouillard allumé et la suivante est éblouie"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.5",
+          "type": "blank",
+          "prompt": "En cas de brouillard, de chute de neige ou de forte pluie, les feux avant de brouillard peuvent remplacer ou compléter les feux de ___.",
+          "options": [
+            "détresse",
+            "recul",
+            "croisement",
+            "stationnement"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-7 I : les feux avant de brouillard peuvent remplacer ou compléter les feux de croisement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.6",
+          "type": "truefalse",
+          "prompt": "Les feux de position doivent être allumés en même temps que les feux de brouillard.",
+          "answer": true,
+          "explanation": "R416-8 : les feux de position doivent être allumés, dans tous les cas, en même temps que les feux de brouillard.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842265",
+            "date": "2003-06-22",
+            "ref": "Code de la route R416-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.7",
+          "type": "mcq",
+          "prompt": "En agglomération, dans quel cas l'usage de l'avertisseur sonore est-il autorisé ?",
+          "choices": [
+            "Pour saluer un autre usager",
+            "Pour presser un conducteur lent",
+            "Uniquement en cas de danger immédiat",
+            "Chaque fois qu'on veut signaler sa présence"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-1 : en agglomération, l'avertisseur n'est autorisé qu'en cas de danger immédiat ; hors agglomération, uniquement pour les avertissements nécessaires.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.8",
+          "type": "mcq",
+          "prompt": "De nuit, comment doivent être donnés les avertissements ?",
+          "choices": [
+            "Par l'allumage intermittent des feux de croisement ou des feux de route",
+            "Par des coups d'avertisseur prolongés",
+            "Par les feux de détresse",
+            "Par les feux de brouillard"
+          ],
+          "answerIndex": 0,
+          "explanation": "R416-2 : de nuit, appel de phares (feux de croisement ou de route allumés par intermittence) ; les signaux sonores seulement en cas d'absolue nécessité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842258",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.9",
+          "type": "multi",
+          "prompt": "De nuit, quels feux doivent être allumés à l'arrière d'une voiture ?",
+          "choices": [
+            "Les feux rouges arrière",
+            "Le feu d'éclairage de la plaque d'immatriculation",
+            "Les feux de recul",
+            "Le feu arrière de brouillard en permanence"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-9 : les véhicules à moteur circulent avec les feux rouges arrière et l'éclairage de la plaque arrière allumés. Le feu de brouillard arrière reste réservé au brouillard ou à la neige.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842266",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.4.10",
+          "type": "multi",
+          "prompt": "Vous roulez hors agglomération dans un brouillard très dense. Quels feux pouvez-vous utiliser ?",
+          "choices": [
+            "Les feux de croisement",
+            "Le ou les feux arrière de brouillard",
+            "Uniquement les feux de position",
+            "Les feux de détresse en continu pour être vu"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Visibilité réduite : feux de croisement (R416-6) ; en cas de brouillard, feux arrière de brouillard autorisés (R416-7). Les feux de position seuls sont insuffisants.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "mecanique-equipements-brouillard-dense",
+            "alt": "Vue conducteur sur route de campagne dans un brouillard très dense : on distingue à peine les feux arrière d'un véhicule à 40 m"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.5",
+      "title": "Visibilité, vitres et équipements",
+      "summary": "Transparence des vitres, essuie-glace, rétroviseurs, avertisseur, plaques, téléphone au volant, avertisseur de radar et silencieux : ce que la loi impose et interdit.",
+      "keyPoints": [
+        "Pare-brise et vitres latérales avant : transmission de la lumière d'au moins 70 %",
+        "Obligatoires : essuie-glace, lave-glace, avertisseur homologué, 2 plaques",
+        "Roue de secours et éthylotest : non obligatoires",
+        "Rétroviseurs : pas d'angle mort notable susceptible de masquer un véhicule qui dépasse",
+        "Téléphone tenu en main ou dispositif à l'oreille : interdit, 4e classe, 3 points",
+        "Avertisseur de radar : jusqu'à 1 500 €, 6 points, saisie"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.5.1",
+          "type": "mcq",
+          "prompt": "Quelle transmission minimale de la lumière est exigée pour le pare-brise et les vitres latérales avant ?",
+          "choices": [
+            "50 %",
+            "60 %",
+            "70 %",
+            "90 %"
+          ],
+          "answerIndex": 2,
+          "explanation": "R316-3 : leur transparence est considérée comme suffisante si le facteur de transmission régulière de la lumière est d'au moins 70 %.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032401379",
+            "date": "2016-04-14",
+            "ref": "Code de la route R316-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.2",
+          "type": "truefalse",
+          "prompt": "Poser un film assombrissant sur le pare-brise ou les vitres latérales avant est en principe interdit.",
+          "answer": true,
+          "explanation": "Vrai : toute opération susceptible de réduire les conditions de transparence est interdite (R316-3), sauf dérogation médicale.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032401379",
+            "date": "2016-04-14",
+            "ref": "Code de la route R316-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.3",
+          "type": "multi",
+          "prompt": "Lesquels de ces équipements sont obligatoires sur une voiture ?",
+          "choices": [
+            "Au moins un essuie-glace et un lave-glace sur le pare-brise",
+            "Un avertisseur sonore homologué",
+            "Deux plaques d'immatriculation homologuées",
+            "Une roue de secours"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Essuie-glace et lave-glace, avertisseur homologué, plaque avant et arrière : obligatoires. La roue de secours est seulement recommandée.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.4",
+          "type": "truefalse",
+          "prompt": "Une roue de secours avec son matériel de montage est obligatoire dans une voiture.",
+          "answer": false,
+          "explanation": "Faux : elle est recommandée, pas obligatoire.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.5",
+          "type": "truefalse",
+          "prompt": "Avoir un éthylotest dans sa voiture est obligatoire.",
+          "answer": false,
+          "explanation": "Faux : « Il n'est pas obligatoire d'avoir un éthylotest ». Le taux d'alcool reste limité à 0,5 g/l (0,2 g/l en permis probatoire).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.6",
+          "type": "multi",
+          "prompt": "Que doit permettre le système de vision indirecte (rétroviseurs) d'une voiture ?",
+          "choices": [
+            "Surveiller la route vers l'arrière depuis le siège du conducteur",
+            "Ne comporter aucun angle mort notable susceptible de masquer un véhicule s'apprêtant à dépasser",
+            "Fonctionner quel que soit le chargement normal du véhicule",
+            "Rester facultatif tant qu'il y a une caméra de recul"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R316-6 : un ou plusieurs systèmes de vision indirecte, sans angle mort notable, quel que soit le chargement normal. Ils ne sont pas facultatifs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278048",
+            "date": "2019-10-25",
+            "ref": "Code de la route R316-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-retroviseur-angle-mort",
+            "alt": "Vue de dessus : berline grise sur route à deux voies, une moto arrive derrière sur la voie de gauche et se glisse dans la zone mal couverte par les rétroviseurs"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.7",
+          "type": "multi",
+          "prompt": "Au volant, en circulation, que le Code de la route interdit-il ?",
+          "choices": [
+            "Utiliser un téléphone tenu en main",
+            "Porter à l'oreille un dispositif susceptible d'émettre du son",
+            "Porter un appareil électronique correcteur de surdité",
+            "Écouter l'autoradio du véhicule"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-6-1 : téléphone tenu en main interdit, ainsi que le port à l'oreille de tout dispositif émettant du son, sauf correcteurs de surdité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.8",
+          "type": "mcq",
+          "prompt": "Combien de points fait perdre l'usage d'un téléphone tenu en main au volant ?",
+          "choices": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "6 points"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-6-1 : contravention de 4e classe avec réduction de trois points, et suspension possible du permis jusqu'à trois ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.9",
+          "type": "multi",
+          "prompt": "Détenir ou utiliser un avertisseur de radar expose à quelles sanctions ?",
+          "choices": [
+            "Une amende pouvant aller jusqu'à 1 500 €",
+            "Un retrait de 6 points",
+            "La saisie du dispositif",
+            "Un simple rappel à la loi"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Il est interdit de détenir, transporter et utiliser un avertisseur de radar : amende jusqu'à 1 500 €, retrait de 6 points et saisie.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-Public F19459, équipements obligatoires",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.5.10",
+          "type": "truefalse",
+          "prompt": "Il est permis de retirer le silencieux d'échappement pour gagner en performance.",
+          "answer": false,
+          "explanation": "Faux : toute opération tendant à supprimer ou réduire l'efficacité du dispositif d'échappement silencieux est interdite (R318-3, 4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
+            "date": "2022-01-04",
+            "ref": "Code de la route R318-3",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.6",
+      "title": "Chargement et remorque",
+      "summary": "Dimensions du chargement, signalisation des dépassements, arrimage et répartition des bagages, puis les règles du permis B pour tracter une remorque.",
+      "keyPoints": [
+        "Largeur maximale du chargement : 2,55 m ; à l'arrière : 3 m maximum ; à l'avant : aucun dépassement",
+        "Signaler dès 1 m de dépassement à l'arrière (dispositif rétroréfléchissant la nuit)",
+        "Bagages lourds le plus bas possible, poids répartis, rien de lourd sur la plage arrière",
+        "Chargement arrimé ; objets ne réduisant ni mouvement ni champ de vision",
+        "Permis B : remorque ≤ 750 kg, ou > 750 kg avec ensemble ≤ 3 500 kg ; B96 jusqu'à 4 250 kg"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.6.1",
+          "type": "multi",
+          "prompt": "Quelles règles sur les dimensions du chargement sont exactes ?",
+          "choices": [
+            "Largeur maximale : 2,55 m",
+            "À l'arrière, dépassement de 3 m au maximum",
+            "À l'avant, aucun dépassement de l'aplomb antérieur du véhicule",
+            "À l'avant, un dépassement de 1 m est admis"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R312-20 : 2,55 m de large ; R312-21 : pas plus de 3 m à l'arrière ; R312-22 : à l'avant, jamais au-delà de l'aplomb antérieur du véhicule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841607",
+            "date": "2001-03-25",
+            "ref": "Code de la route R312-20",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.2",
+          "type": "mcq",
+          "prompt": "À partir de quel dépassement à l'arrière faut-il signaler le chargement ?",
+          "choices": [
+            "50 cm",
+            "1 m",
+            "2 m",
+            "3 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "La Sécurité routière indique une signalisation à partir de 1 m de dépassement à l'arrière ; la nuit, le dispositif doit être rétroréfléchissant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.3",
+          "type": "multi",
+          "prompt": "Vous préparez votre coffre avant de partir en vacances. Que devez-vous faire ?",
+          "choices": [
+            "Placer les bagages lourds le plus bas possible",
+            "Répartir les poids sur l'ensemble du véhicule",
+            "Poser un sac lourd sur la plage arrière",
+            "Laisser le coffre de toit monté toute l'année, même vide"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Répartissez les poids, bagages lourds le plus bas possible, aucun objet lourd sur la plage arrière ; supprimez toute charge inutile, coffre de toit compris.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-coffre-vacances",
+            "alt": "Vue de dessus : voiture familiale coffre ouvert, valises lourdes placées au fond et au plus bas, sacs légers au-dessus, plage arrière dégagée"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.4",
+          "type": "blank",
+          "prompt": "Si la largeur du chargement dépasse de plus de ___ m l'extrémité des feux, il faut le signaler de nuit (feu ou dispositif réfléchissant blanc à l'avant, rouge à l'arrière).",
+          "options": [
+            "0,10",
+            "0,40",
+            "1",
+            "1,50"
+          ],
+          "answerIndex": 1,
+          "explanation": "R313-21 : dépassement de plus de 0,40 m du point le plus éloigné de la plage éclairante des feux.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266134",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-21",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.5",
+          "type": "truefalse",
+          "prompt": "Des objets transportés peuvent réduire votre champ de vision tant que vous gardez la tête droite.",
+          "answer": false,
+          "explanation": "Faux : les possibilités de mouvement et le champ de vision ne doivent pas être réduits par les passagers, les objets transportés ou des objets non transparents sur les vitres (R412-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.6",
+          "type": "multi",
+          "prompt": "Quelles obligations concernent un chargement ?",
+          "choices": [
+            "Prendre toutes précautions utiles pour qu'il ne soit cause ni de dommage ni de danger",
+            "L'amarrer solidement s'il peut déborder du véhicule",
+            "Fixer bâches et chaînes mobiles pour qu'elles ne traînent pas au sol",
+            "Le laisser libre pour mieux absorber les chocs"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R312-19 : précautions utiles, amarrage solide du chargement débordant, accessoires mobiles ou flottants fixés au véhicule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266036",
+            "date": "2020-08-26",
+            "ref": "Code de la route R312-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.7",
+          "type": "mcq",
+          "prompt": "Avec un permis B, une remorque est attelable sans autre condition si son PTAC est inférieur ou égal à...",
+          "choices": [
+            "750 kg",
+            "500 kg",
+            "1 000 kg",
+            "1 500 kg"
+          ],
+          "answerIndex": 0,
+          "explanation": "Condition 1 : PTAC de la remorque inférieur ou égal à 750 kg. Condition 2 : PTAC supérieur à 750 kg et somme des PTAC (voiture + remorque) au plus 3 500 kg.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828",
+            "date": "2025-05-26",
+            "ref": "Service-Public F2828, permis B",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.8",
+          "type": "multi",
+          "prompt": "Quelles combinaisons un titulaire du seul permis B peut-il conduire ?",
+          "choices": [
+            "Remorque de PTAC 750 kg derrière n'importe quelle voiture",
+            "Remorque de PTAC 1 000 kg derrière une voiture de PTAC 2 000 kg (total 3 000 kg)",
+            "Remorque de PTAC 1 200 kg derrière une voiture de PTAC 2 500 kg (total 3 700 kg)",
+            "Remorque de PTAC 800 kg derrière une voiture de PTAC 3 000 kg (total 3 800 kg)"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Au-delà de 750 kg de PTAC, la somme des PTAC ne doit pas dépasser 3 500 kg avec le seul permis B ; entre 3 500 et 4 250 kg, la mention 96 est nécessaire.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828",
+            "date": "2025-05-26",
+            "ref": "Service-Public F2828, permis B",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.9",
+          "type": "mcq",
+          "prompt": "Votre voiture a un PTAC de 1 700 kg et vous attelez une remorque de PTAC 900 kg. Que faut-il ?",
+          "choices": [
+            "La mention 96 sur le permis",
+            "Le permis BE obligatoirement",
+            "Une autorisation de la préfecture",
+            "Le permis B suffit : la somme des PTAC (2 600 kg) ne dépasse pas 3 500 kg"
+          ],
+          "answerIndex": 3,
+          "explanation": "La remorque dépasse 750 kg mais la somme des PTAC (1 700 + 900 = 2 600 kg) reste inférieure ou égale à 3 500 kg : le permis B suffit.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828",
+            "date": "2025-05-26",
+            "ref": "Service-Public F2828, permis B",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-remorque-900",
+            "alt": "Vue de dessus : voiture rouge (PTAC 1 700 kg) attelée à une remorque bâchée (PTAC 900 kg) qui s'engage sur une route nationale ; légendes des PTAC au-dessus de chaque élément"
+          }
+        },
+        {
+          "id": "mecanique-equipements.6.10",
+          "type": "mcq",
+          "prompt": "La mention 96 du permis B est nécessaire si la remorque dépasse 750 kg et si la somme des PTAC est...",
+          "choices": [
+            "supérieure à 3 500 kg sans dépasser 4 250 kg",
+            "inférieure à 3 500 kg",
+            "supérieure à 4 250 kg",
+            "égale à 750 kg"
+          ],
+          "answerIndex": 0,
+          "explanation": "Mention 96 : remorque de plus de 750 kg et ensemble de plus de 3 500 kg sans dépasser 4 250 kg ; formation de 7 heures.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2828",
+            "date": "2025-05-26",
+            "ref": "Service-Public F2828, permis B",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.7",
+      "title": "Hiver et aides à la conduite",
+      "summary": "Équipements hivernaux en montagne (période, pneus 3PMSF, chaînes) puis aides à la conduite : régulateur, limiteur, ACC, TPMS, appel d'urgence. Le conducteur reste responsable.",
+      "keyPoints": [
+        "Équipements hivernaux : du 1er novembre au 31 mars, dans les communes désignées de 34 départements",
+        "4 pneus hiver ou chaînes/chaussettes sur 2 roues motrices ; seul le marquage 3PMSF compte",
+        "Panneau B26 : chaînes obligatoires ; ne pas dépasser 50 km/h avec les chaînes",
+        "Régulateur à éviter sur chaussée mouillée ou glacée ; limiteur : ne pas dépasser la vitesse fixée",
+        "Le conducteur reste responsable de la conduite malgré les aides"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.7.1",
+          "type": "mcq",
+          "prompt": "Quelle période couvre l'obligation d'équipements hivernaux dans les zones de montagne concernées ?",
+          "choices": [
+            "Du 15 octobre au 15 avril",
+            "Du 1er novembre au 31 mars",
+            "Du 1er décembre au 28 février",
+            "Toute l'année"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les équipements hivernaux sont exigés du 1er novembre au 31 mars dans les communes de montagne désignées.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+            "date": "2026-10-20",
+            "ref": "Service-Public A14389, équipements hivernaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.2",
+          "type": "truefalse",
+          "prompt": "L'obligation d'équipements hivernaux s'applique dans toutes les communes de France.",
+          "answer": false,
+          "explanation": "Faux : les préfets de 34 départements de massifs montagneux établissent la liste des communes concernées.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+            "date": "2026-10-20",
+            "ref": "Service-Public A14389, équipements hivernaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.3",
+          "type": "multi",
+          "prompt": "Dans une commune concernée, quelles solutions sont admises pour une voiture ?",
+          "choices": [
+            "4 pneus adaptés à l'hiver (marquage 3PMSF)",
+            "Des chaînes ou chaussettes sur au moins 2 roues motrices",
+            "Des pneus cloutés",
+            "Des pneus M+S seuls, sans 3PMSF ni dispositif"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Il faut soit 4 pneus hiver, soit des dispositifs antidérapants couvrant au moins 2 roues motrices ; les pneus à clous sont exemptés. Les autres pneus neige nécessitent quand même des dispositifs.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+            "date": "2026-10-20",
+            "ref": "Service-Public A14389, équipements hivernaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.4",
+          "type": "truefalse",
+          "prompt": "Un pneu 4 saisons est considéré comme un pneu hiver seulement s'il porte le marquage 3PMSF.",
+          "answer": true,
+          "explanation": "Les pneus 4 saisons n'ont pas de définition réglementaire : ils ne comptent comme pneus hiver que s'ils portent le marquage 3PMSF.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+            "date": "2026-10-20",
+            "ref": "Service-Public A14389, équipements hivernaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.5",
+          "type": "mcq",
+          "prompt": "Que signifie ce panneau B26 ?",
+          "choices": [
+            "Vitesse minimale obligatoire",
+            "Fin d'interdiction de stationner",
+            "Chaînes à neige obligatoires",
+            "Interdiction aux véhicules de plus de 3,5 t"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le panneau B26 rend les chaînes à neige obligatoires ; si la mention « pneus neige admis » n'est pas précisée, il faut des chaînes. Fin d'obligation : panneau B44.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Pneus_hiver_et_equipements_speciaux.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Pneus hiver et équipements spéciaux",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B26",
+            "alt": "Panneau B26 : chaînes à neige obligatoires"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.6",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les chaînes à neige sont exactes ?",
+          "choices": [
+            "Leur taille doit correspondre à la dimension du pneu",
+            "Il est conseillé de ne pas dépasser 50 km/h",
+            "On les fixe sur au moins 2 roues motrices",
+            "Des pneus neige dispensent toujours de chaînes devant un panneau B26"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Chaînes adaptées au pneu, 50 km/h maximum conseillé, montage sur au moins 2 roues motrices. Les pneus neige ne dispensent pas de chaînes si « pneus neige admis » n'est pas indiqué sous le B26.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Pneus_hiver_et_equipements_speciaux.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Pneus hiver et équipements spéciaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.7",
+          "type": "truefalse",
+          "prompt": "Il est recommandé d'activer le régulateur de vitesse sur chaussée mouillée ou glacée pour rouler plus régulièrement.",
+          "answer": false,
+          "explanation": "Faux : le régulateur de vitesse ne doit pas être activé sur chaussée mouillée ou glacée.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
+            "date": "2024-06-05",
+            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-regulateur-pluie",
+            "alt": "Vue de dessus : berline sous la pluie sur chaussée mouillée à 110 km/h, régulateur activé ; elle aborde une flaque et un véhicule ralentit devant elle"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.8",
+          "type": "mcq",
+          "prompt": "Quelle aide vous empêche de dépasser une vitesse que vous avez fixée ?",
+          "choices": [
+            "Le régulateur de vitesse",
+            "L'ESP",
+            "L'ABS",
+            "Le limiteur de vitesse"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le limiteur s'assure que le conducteur ne dépasse pas la vitesse prescrite ; le régulateur permet d'indiquer une vitesse de croisière et de lâcher l'accélérateur.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.9",
+          "type": "multi",
+          "prompt": "À propos des aides à la conduite (ADAS), quelles affirmations sont exactes ?",
+          "choices": [
+            "Le conducteur reste responsable de la conduite et de la maîtrise de son véhicule",
+            "Un régulateur adaptatif (ACC) peut ne pas détecter les objets immobiles : ce n'est pas un système anticollision",
+            "Une alerte d'angle mort dispense de contrôler ses angles morts",
+            "Le régulateur de vitesse est toujours adapté à la pluie et au trafic dense"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Le conducteur doit surveiller les aides et reprendre la main. L'ACC peut ne pas voir les objets immobiles ; le régulateur peut être inapproprié sous la pluie ou en trafic dense ; il faut toujours contrôler ses angles morts.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-acc-immobile",
+            "alt": "Vue de dessus : voiture bleue avec régulateur adaptatif suit un camion ; celui-ci se déporte et dévoile un véhicule arrêté sur la voie, la voiture bleue doit reprendre la main"
+          }
+        },
+        {
+          "id": "mecanique-equipements.7.10",
+          "type": "multi",
+          "prompt": "Quels systèmes embarqués sont correctement décrits ?",
+          "choices": [
+            "Le TPMS avertit le conducteur d'une baisse de pression des pneus",
+            "Le système d'appel d'urgence (eCall) émet automatiquement un appel d'urgence en cas d'accident",
+            "Le limiteur de vitesse maintient une vitesse de croisière sans toucher la pédale",
+            "Le régulateur adaptatif remplace le conducteur dans tous les cas"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "TPMS : surveillance de la pression des pneus. Appel d'urgence : appels émis automatiquement en cas d'accident. Maintenir une vitesse de croisière est le rôle du régulateur, et le conducteur reste responsable.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mecanique-equipements.8",
+      "title": "Révision mixte : mécanique et équipements",
+      "summary": "Révisez pneus, freinage, éclairage, contrôle technique, chargement et aides à la conduite avec des questions mélangées et des mises en situation.",
+      "keyPoints": [
+        "Pneus : 1,6 mm, pression à froid, aucune toile apparente",
+        "Distances : 22 m de réaction à 80 km/h, 36 m à 130 km/h",
+        "Feu arrière de brouillard : brouillard ou neige uniquement ; feux de position avec les feux de brouillard",
+        "Chargement : 3 m maximum à l'arrière, signalé dès 1 m",
+        "Contrôle technique : 4 ans puis tous les 2 ans ; téléphone tenu en main : 4e classe, 3 points"
+      ],
+      "questions": [
+        {
+          "id": "mecanique-equipements.8.1",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les étapes du gonflage d'un pneu à la borne.",
+          "items": [
+            "Consulter les indications du constructeur sur la pression",
+            "Dévisser le bouchon de la valve et placer l'embout du tuyau",
+            "Lire la pression sur le manomètre et la réajuster",
+            "Retirer l'embout et revisser le bouchon de la valve"
+          ],
+          "explanation": "Fiche pratique de la Sécurité routière : consulter la pression recommandée, placer l'embout sur la valve, lire et réajuster au manomètre, puis retirer l'embout et revisser le bouchon.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.2",
+          "type": "multi",
+          "prompt": "Que peut-on dire des feux de brouillard ?",
+          "choices": [
+            "Les feux avant de brouillard sont facultatifs",
+            "Le feu arrière de brouillard est autorisé en cas de brouillard ou de chute de neige",
+            "Le feu arrière de brouillard est autorisé par forte pluie",
+            "Les feux de position doivent être allumés avec les feux de brouillard"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Feux avant facultatifs (R313-8) ; feu arrière limité au brouillard ou à la neige (R416-7) ; feux de position allumés avec les feux de brouillard (R416-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.3",
+          "type": "mcq",
+          "prompt": "À 80 km/h, quelle distance parcourez-vous pendant 1 seconde de réaction ?",
+          "choices": [
+            "14 m",
+            "22 m",
+            "35 m",
+            "57 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "À 80 km/h : 22 m de réaction, puis 35 m de freinage, soit 57 m d'arrêt.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.4",
+          "type": "truefalse",
+          "prompt": "Un pneu usé jusqu'au témoin d'usure a atteint la limite légale d'utilisation.",
+          "answer": true,
+          "explanation": "Les témoins d'usure représentent la limite légale d'utilisation (1,6 mm de sculptures).",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2019-01/sric_depliant_pneu_2005_05_02_cle0111c3.pdf",
+            "date": "2005-05-02",
+            "ref": "Sécurité routière, Des pneus toujours bien gonflés (art. R314 du Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.5",
+          "type": "multi",
+          "prompt": "Vous transportez une planche qui dépasse de 1,50 m à l'arrière de votre voiture. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le dépassement est autorisé car il reste inférieur à 3 m",
+            "Il doit être signalé, de nuit par un dispositif rétroréfléchissant",
+            "Un dépassement de 3,50 m serait interdit",
+            "Elle peut aussi dépasser de 1 m à l'avant"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "À l'arrière : 3 m maximum (R312-21), signalisation dès 1 m, dispositif rétroréfléchissant la nuit ; à l'avant, aucun dépassement de l'aplomb antérieur.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-planche-arriere",
+            "alt": "Vue de dessus : voiture break avec une planche qui dépasse de 1,50 m à l'arrière, un panneau de signalisation est fixé à son extrémité ; une autre voiture la suit"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.6",
+          "type": "mcq",
+          "prompt": "Tenir un téléphone en main au volant est puni de l'amende de quelle classe ?",
+          "choices": [
+            "2e classe",
+            "3e classe",
+            "4e classe",
+            "5e classe"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-6-1 : amende de 4e classe, retrait de 3 points et suspension possible du permis jusqu'à 3 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.7",
+          "type": "multi",
+          "prompt": "Avant un long trajet, que la Sécurité routière vous demande-t-elle de vérifier ?",
+          "choices": [
+            "La pression des pneus",
+            "Les feux",
+            "Les balais d'essuie-glace",
+            "Le nom du fabricant des pneus"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Longs trajets : vérifier le bon état général du véhicule, notamment la pression des pneus, les feux et les balais d'essuie-glace.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-10",
+            "ref": "Sécurité routière, Le guide du bon conducteur",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "mecanique-equipements-depart-long-trajet",
+            "alt": "Vue de dessus : voiture familiale à l'arrêt devant un garage, un conducteur contrôle la pression d'un pneu, un autre vérifie les feux arrière ; coffre chargé"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.8",
+          "type": "mcq",
+          "prompt": "Quel marquage un pneu doit-il porter pour être admis en équivalence aux dispositifs antidérapants amovibles ?",
+          "choices": [
+            "M+S seul",
+            "3PMSF",
+            "Un indice de charge élevé",
+            "Un marquage DOT récent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Seuls les pneus 3PMSF sont admis en équivalence aux dispositifs antidérapants amovibles.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+            "date": "2026-10-20",
+            "ref": "Service-Public A14389, équipements hivernaux",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.9",
+          "type": "match",
+          "prompt": "Associez chaque valeur à la règle correspondante.",
+          "pairs": [
+            {
+              "left": "30 m",
+              "right": "Portée minimale des feux de croisement"
+            },
+            {
+              "left": "100 m",
+              "right": "Portée minimale des feux de route"
+            },
+            {
+              "left": "2,55 m",
+              "right": "Largeur maximale du chargement"
+            },
+            {
+              "left": "3 m",
+              "right": "Dépassement maximal du chargement à l'arrière"
+            }
+          ],
+          "explanation": "R313-3 (30 m), R313-2 (100 m), R312-20 (2,55 m) et R312-21 (3 m).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841608",
+            "date": "2001-03-25",
+            "ref": "Code de la route R312-21",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "mecanique-equipements.8.10",
+          "type": "truefalse",
+          "prompt": "Les feux de croisement s'utilisent notamment quand la visibilité est réduite en raison des circonstances atmosphériques.",
+          "answer": true,
+          "explanation": "R416-6 : feux de croisement quand la visibilité est réduite par les circonstances atmosphériques (brouillard, pluie, neige).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

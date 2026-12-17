@@ -1,0 +1,100 @@
+[
+  {
+    "id": "mecanique-equipements-eclatement-pneu",
+    "kind": "scene",
+    "title": "Éclatement d'un pneu avant à 80 km/h",
+    "brief": "Vue de dessus. Route à deux sens, deux voies, ligne médiane discontinue, accotement herbeux à droite. Voiture grise au centre de sa voie (droite), légende '80 km/h'. Aucun autre véhicule dans les 100 m devant, un camion jaune arrive en sens inverse à 120 m. T=0 s : la voiture roule droit. T=2 s : le pneu avant gauche éclate (étincelles/pictogramme d'éclatement), la voiture tire légèrement vers la gauche. T=3-6 s : la voiture se redresse (volant tenu fermement, pictogramme mains sur le volant), le témoin de freinage s'allume par petites touches (3 impulsions courtes), la vitesse affichée passe progressivement de 80 à 40 km/h, la voiture reste dans sa voie. T=6-8 s : elle se range à droite sur l'accotement. Légendes : 'Tenir le volant fermement', 'Freiner par petites touches'.",
+    "correctAnswerSummary": "Maintenir fermement le volant pour rester dans la trajectoire puis freiner par petites touches ; ne pas freiner violemment ni débrayer brusquement."
+  },
+  {
+    "id": "mecanique-equipements-reaction-130",
+    "kind": "scene",
+    "title": "Distance parcourue pendant 1 seconde de réaction à 130 km/h",
+    "brief": "Vue de dessus. Autoroute à 3 voies, voiture bleue sur la voie du milieu à 130 km/h, légende de vitesse. À 200 m devant, un véhicule immobile avec feux de détresse. T=0 s : la voiture bleue arrive à la hauteur d'un repère 'Obstacle repéré' au sol. T=0 à 1 s : un chronomètre '1 s' s'affiche, la voiture avance, une règle graduée se déploie derrière elle jusqu'à '36 m'. T=1 s : les feux stop s'allument, légende 'Début du freinage'. T=1 à 5 s : la règle poursuit jusqu'à '36 m + 93 m = 129 m', la voiture s'arrête. Légendes : 'Réaction : 36 m', 'Freinage : 93 m', 'Distance d'arrêt : 129 m'.",
+    "correctAnswerSummary": "36 m sont parcourus pendant la seconde de réaction à 130 km/h (93 m de freinage ensuite, 129 m au total)."
+  },
+  {
+    "id": "mecanique-equipements-distance-arret-110",
+    "kind": "clip",
+    "title": "Distance d'arrêt à 110 km/h",
+    "brief": "Vue conducteur (caméra à hauteur des yeux, pare-brise et capot visibles), route nationale dégagée, 2x2 voies, temps sec, compteur '110 km/h'. À 100 m devant, une voiture grise avec feux stop soudain allumés. T=0 s : la voiture grise freine. T=0 à 1 s : repère au sol lumineux de 30 m, légende 'Réaction : 30 m', le conducteur n'a pas encore freiné. T=1 s : la pédale s'enfonce (pictogramme), légende 'Début du freinage'. T=1 à 5 s : un second repère de 67 m se déploie, la vitesse chute de 110 à 0 km/h. T=5-7 s : légende finale 'Distance d'arrêt : 97 m' avec l'arrêt à environ 3 m de la voiture grise.",
+    "correctAnswerSummary": "Environ 97 m : 30 m de réaction (1 s) plus 67 m de freinage à 110 km/h."
+  },
+  {
+    "id": "mecanique-equipements-voyant-rouge-voie-rapide",
+    "kind": "scene",
+    "title": "Voyant rouge en roulant sur voie rapide",
+    "brief": "Vue de dessus, voie rapide à deux voies dans le même sens, aire d'arrêt à droite 300 m plus loin. Voiture verte sur la voie de droite à 90 km/h, un camion blanc la précède de 80 m. En incrustation, tableau de bord : T=0 s aucun voyant. T=2 s : un voyant rouge s'allume (pictogramme générique d'alerte) et clignote, légende 'Voyant rouge : à vérifier immédiatement'. T=3-6 s : la voiture verte met son clignotant droit, ralentit progressivement à 50 km/h. T=6-8 s : elle rejoint l'aire d'arrêt et s'immobilise, feux de détresse allumés.",
+    "correctAnswerSummary": "Un voyant rouge signale un problème majeur à vérifier immédiatement : ralentir et s'arrêter en sécurité plutôt que de continuer normalement ou d'attendre son extinction."
+  },
+  {
+    "id": "mecanique-equipements-croisement-situations",
+    "kind": "scene",
+    "title": "Feux de route ou feux de croisement ?",
+    "brief": "Vue de dessus, de nuit, route de campagne non éclairée à deux sens, aucun éclairage public. Voiture bleue à droite, roule à 80 km/h, ses feux de route éclairent un long cône (100 m). 150 m devant, une voiture rouge arrive en sens inverse (cône de ses feux visible). Une troisième voiture verte roule 30 m devant la voiture bleue, dans le même sens. T=0 s : la bleue avec feux de route. T=2 s : la rouge approche, la bleue passe en feux de croisement (cône raccourci à 30 m), légende 'Croisement d'un véhicule'. T=4 s : croisement des deux voitures. T=5-7 s : la bleue rattrape la verte et reste en feux de croisement, légende 'Suivi à faible distance'. Légendes finales : 'Croisement : on évite d'éblouir'.",
+    "correctAnswerSummary": "On utilise les feux de croisement quand on croise un véhicule, quand on en suit un à faible distance (hors dépassement) et sur route suffisamment éclairée ; seul sur une route de campagne non éclairée, on peut garder les feux de route."
+  },
+  {
+    "id": "mecanique-equipements-pluie-brouillard-arriere",
+    "kind": "scene",
+    "title": "Feu arrière de brouillard sous la pluie",
+    "brief": "Vue de dessus, route départementale à deux sens, forte pluie (traits de pluie, chaussée brillante), de jour. Une voiture noire roule à 80 km/h, ses deux feux arrière rouges et un feu de brouillard arrière intense visibles (halo agrandi). Une voiture blanche la suit à 25 m ; un halo d'éblouissement apparaît devant la blanche et un pictogramme '!' sur son conducteur. T=0 s : situation. T=3 s : la voiture noire éteint le feu de brouillard (halo disparaît). T=5-7 s : légende 'Pluie : feu arrière de brouillard interdit, il éblouit'.",
+    "correctAnswerSummary": "Faux : par temps de pluie, le feu arrière de brouillard est interdit car il éblouit ; il est réservé au brouillard ou à la chute de neige."
+  },
+  {
+    "id": "mecanique-equipements-brouillard-dense",
+    "kind": "clip",
+    "title": "Conduite dans un brouillard très dense",
+    "brief": "Vue conducteur, route de campagne hors agglomération, de jour, brouillard très dense, visibilité réduite à 40 m (fondu blanc au-delà). Compteur '50 km/h'. Les feux de croisement sont allumés. T=0-2 s : on devine à peine les feux arrière rouges d'un véhicule à 40 m. T=2-4 s : pictogramme de feu de brouillard arrière s'allume sur le tableau de bord, légende 'Feux de croisement + feu arrière de brouillard'. T=4-7 s : la distance avec le véhicule précédent est maintenue (repère '40 m'), la vitesse reste à 50 km/h. Légende finale : 'Visibilité réduite : croisement, brouillard autorisé, vitesse adaptée'.",
+    "correctAnswerSummary": "Feux de croisement (visibilité réduite) et feu arrière de brouillard autorisé en cas de brouillard ; les feux de position seuls ou les feux de détresse en continu ne conviennent pas."
+  },
+  {
+    "id": "mecanique-equipements-retroviseur-angle-mort",
+    "kind": "scene",
+    "title": "Moto dans la zone mal couverte par les rétroviseurs",
+    "brief": "Vue de dessus, route à deux voies dans le même sens, voiture grise sur la voie de droite à 70 km/h. Les champs de vision des rétroviseurs sont dessinés en cônes bleus translucides, avec une zone hachurée (angle mort) sur le côté gauche, à hauteur de la porte arrière. T=0 s : une moto jaune roule 60 m derrière sur la voie de gauche, visible dans le cône du rétroviseur intérieur. T=2-4 s : la moto accélère et entre dans la zone hachurée, disparaît des rétroviseurs. T=4-6 s : la voiture grise met son clignotant gauche, un pictogramme 'tête qui tourne' (contrôle de l'angle mort) apparaît et la moto est de nouveau vue. Légende finale : 'Système de vision indirecte : pas d'angle mort notable'.",
+    "correctAnswerSummary": "Les rétroviseurs doivent permettre de surveiller la route vers l'arrière sans angle mort notable susceptible de masquer un véhicule qui dépasse, quel que soit le chargement normal."
+  },
+  {
+    "id": "mecanique-equipements-coffre-vacances",
+    "kind": "scene",
+    "title": "Charger le coffre avant les vacances",
+    "brief": "Vue de dessus et légèrement inclinée, voiture familiale grise, coffre ouvert, trottoir devant une maison. Un conducteur dispose les bagages : T=0-2 s les deux valises lourdes sont glissées au fond du coffre, au plus bas, contre les sièges arrière (coche verte). T=2-4 s : les sacs légers sont posés au-dessus (coche verte). T=4-5 s : un sac lourd est posé sur la plage arrière puis retiré (croix rouge) ; la plage arrière reste dégagée. T=5-7 s : un coffre de toit vide est démonté et rangé (coche verte). Légendes : 'Lourd en bas', 'Poids répartis', 'Rien de lourd sur la plage arrière'.",
+    "correctAnswerSummary": "Placer les bagages lourds le plus bas possible, répartir les poids sur l'ensemble du véhicule, ne rien poser de lourd sur la plage arrière et enlever le coffre de toit inutile."
+  },
+  {
+    "id": "mecanique-equipements-remorque-900",
+    "kind": "scene",
+    "title": "Voiture et remorque : le permis B suffit-il ?",
+    "brief": "Vue de dessus, route nationale à deux sens. Voiture rouge, étiquette 'PTAC 1 700 kg', attelée à une remorque bâchée, étiquette 'PTAC 900 kg'. T=0 s : l'ensemble s'engage sur la route depuis un chemin à droite, clignotant droit. T=2-4 s : une addition apparaît au-dessus : '1 700 + 900 = 2 600 kg', avec un curseur '3 500 kg max (permis B)' qui n'est pas dépassé (jauge verte). T=4-7 s : l'ensemble roule dans sa voie à 80 km/h, légende 'Remorque > 750 kg, ensemble ≤ 3 500 kg : permis B'.",
+    "correctAnswerSummary": "Le permis B suffit : la remorque dépasse 750 kg mais la somme des PTAC (2 600 kg) ne dépasse pas 3 500 kg."
+  },
+  {
+    "id": "mecanique-equipements-regulateur-pluie",
+    "kind": "scene",
+    "title": "Régulateur de vitesse sur chaussée mouillée",
+    "brief": "Vue de dessus, route nationale à 2x2 voies sous une pluie battante, chaussée brillante. Berline blanche, régulateur actif (pictogramme et '110 km/h' fixés), sur la voie de droite. 80 m devant, un camion ralentit et allume ses feux stop. Une flaque d'eau (zone bleue) occupe la voie entre les deux. T=0 s : la berline roule à 110 km/h régulateur actif. T=2-3 s : elle aborde la flaque, les roues perdent un instant l'adhérence (pictogramme dérapage). T=3-6 s : le conducteur désactive le régulateur (pictogramme barré) et ralentit en levant le pied puis en freinant progressivement. Légende finale : 'Régulateur : à éviter sur chaussée mouillée ou glacée'.",
+    "correctAnswerSummary": "Faux : le régulateur de vitesse ne doit pas être activé sur chaussée mouillée ou glacée."
+  },
+  {
+    "id": "mecanique-equipements-acc-immobile",
+    "kind": "scene",
+    "title": "Régulateur adaptatif : véhicule immobile dévoilé",
+    "brief": "Vue de dessus, route à 2x2 voies. Voiture bleue avec régulateur adaptatif actif (pictogramme radar devant elle) suit un camion blanc à 90 km/h, à 40 m. 150 m devant le camion, une voiture rouge est arrêtée sur la voie, feux de détresse. T=0-2 s : tout est normal, le radar est calé sur le camion. T=2-3 s : le camion se déporte brutalement sur la voie de gauche. T=3-5 s : la voiture rouge immobile apparaît devant la bleue, le radar ne la détecte pas (pictogramme '?' gris). T=5-7 s : le conducteur de la bleue reprend la main (mains sur le volant, pied sur le frein) et s'arrête à temps. Légende : 'Le conducteur reste responsable'.",
+    "correctAnswerSummary": "Le conducteur reste responsable ; un régulateur adaptatif peut ne pas détecter les objets immobiles et n'est pas un système anticollision, il faut reprendre la main."
+  },
+  {
+    "id": "mecanique-equipements-planche-arriere",
+    "kind": "scene",
+    "title": "Planche qui dépasse de 1,50 m à l'arrière",
+    "brief": "Vue de dessus, route urbaine à deux sens, de jour puis tombée de la nuit en fin de scène. Voiture break verte, une longue planche en bois posée dans le coffre ouvert dépasse de 1,50 m à l'arrière. Une règle graduée '0 – 1 m – 1,50 m – 3 m max' est dessinée derrière la voiture. T=0-2 s : la voiture avance, un panneau carré rouge et blanc (signalisation du dépassement) est fixé à l'extrémité de la planche (coche verte). T=2-4 s : une voiture bleue la suit à 20 m. T=4-7 s : la scène passe à la nuit, un dispositif rétroréfléchissant s'éclaire dans les feux de la voiture bleue (coche verte). Légendes : 'Dépassement ≥ 1 m : signaler', 'Maximum 3 m à l'arrière'.",
+    "correctAnswerSummary": "Dépassement de 1,50 m : autorisé (3 m maximum à l'arrière) mais à signaler dès 1 m, avec un dispositif rétroréfléchissant la nuit ; 3,50 m serait interdit et aucun dépassement n'est admis à l'avant."
+  },
+  {
+    "id": "mecanique-equipements-depart-long-trajet",
+    "kind": "scene",
+    "title": "Contrôles avant un long trajet",
+    "brief": "Vue de dessus, parking devant un garage, matin. Voiture familiale grise, coffre chargé. Deux personnes : la conductrice (vêtement orange) s'accroupit devant la roue avant droite avec un manomètre, un pictogramme 'pression OK' apparaît (coche verte). Le passager vérifie les feux arrière : il actionne les clignotants et les feux stop, les trois feux s'allument (coche verte). T=4-6 s : la conductrice remplace un balai d'essuie-glace usé (coche verte). T=6-8 s : tous remontent en voiture. Légendes : 'Pression des pneus', 'Feux', 'Balais d'essuie-glace'.",
+    "correctAnswerSummary": "Avant un long trajet, vérifier la pression des pneus, les feux et les balais d'essuie-glace."
+  }
+]
