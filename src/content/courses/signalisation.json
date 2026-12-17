@@ -102,7 +102,7 @@
           "type": "truefalse",
           "prompt": "Un panneau carré à fond bleu avec pictogramme blanc donne, en règle générale, une simple indication (type C).",
           "answer": true,
-          "explanation": "Les panneaux de type C sont carrés (sauf quelques-uns rectangulaires), à fond bleu avec listel blanc, pictogrammes et inscriptions blancs : ils donnent des informations utiles pour la conduite.",
+          "explanation": "Les panneaux de type C sont carrés (sauf quelques-uns rectangulaires), à fond bleu avec listel blanc, pictogrammes et inscriptions blancs : ils donnent des informations utiles pour la conduite. Attention : B52 et B54 (zone de rencontre, aire piétonne) sont aussi carrés bleus à pictogrammes blancs mais notifient une prescription zonale.",
           "source": {
             "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
             "date": "2021-05-31",
@@ -808,7 +808,7 @@
           "media": {
             "kind": "sign",
             "ref": "AB3b",
-            "alt": "Triangle pointe vers le bas bordé de rouge, surmontant un panonceau blanc indiquant une distance."
+            "alt": "Triangle pointe vers le bas à fond blanc bordé de rouge (cédez le passage). Le panonceau de distance M1 qui l’accompagne sous le panneau n’est pas dessiné ici."
           }
         },
         {
@@ -1277,7 +1277,7 @@
             2,
             3
           ],
-          "explanation": "B22a est une obligation, C113 un conseil ; dans les deux cas l’aménagement est réservé aux cycles à deux ou trois roues. L’obligation d’emprunter les pistes est instituée par l’autorité de police (R431-9).",
+          "explanation": "B22a est une obligation, C113 un conseil ; dans les deux cas l’aménagement est réservé aux cycles à deux ou trois roues (R110-2 y admet aussi les cyclomobiles légers et les EDPM). L’obligation d’emprunter les pistes est instituée par l’autorité de police (R431-9).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851697",
             "date": "2015-07-04",
@@ -1539,7 +1539,7 @@
           "media": {
             "kind": "sign",
             "ref": "C12",
-            "alt": "Panneau carré à fond bleu avec une flèche blanche verticale pointant vers le haut."
+            "alt": "Panneau à fond bleu avec une grande flèche blanche horizontale pointant vers la droite."
           }
         },
         {
@@ -1809,7 +1809,7 @@
         "En agglomération la vitesse est limitée à 50 km/h, relevable à 70 km/h par arrêté (R413-3).",
         "Fond de direction : bleu (autoroute), vert (pôles verts, sorties d’autoroute), blanc (autres cas), jaune (indications temporaires).",
         "Balise J10 : bandes rouges obliques annonçant un passage à niveau ; J7 : manche à air (vent latéral).",
-        "Les panneaux D21/D20 de position se placent dans le carrefour, de sorte que la manœuvre soit effectuée devant eux."
+        "Les panneaux de position de type D20 (D21a, D21b), rectangulaires terminés en pointe de flèche, se placent dans le carrefour, de sorte que la manœuvre soit effectuée devant eux."
       ],
       "questions": [
         {
@@ -1990,7 +1990,7 @@
         {
           "id": "signalisation.6.8",
           "type": "mcq",
-          "prompt": "Un panneau de position D21 (rectangle terminé en pointe de flèche) est placé :",
+          "prompt": "Un panneau de position de type D20 (par exemple D21a, rectangle terminé en pointe de flèche) est placé :",
           "choices": [
             "Un kilomètre avant le carrefour, en présignalisation",
             "Dans le carrefour, la manœuvre se faisant devant le panneau",
@@ -1998,7 +1998,7 @@
             "Au-dessus de la chaussée uniquement, sur un portique"
           ],
           "answerIndex": 1,
-          "explanation": "Les panneaux de position D20 indiquent la direction à suivre et sont placés dans le carrefour de telle manière que la manœuvre éventuelle soit effectuée devant le panneau.",
+          "explanation": "Les panneaux de position de type D20 (D21a avec distance, D21b sans distance) indiquent la direction à suivre et sont placés dans le carrefour de telle manière que la manœuvre éventuelle soit effectuée devant le panneau.",
           "source": {
             "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
             "date": "2021-05-31",
@@ -2035,7 +2035,7 @@
         "M1 : distance ; M2 : étendue ; M8a/M8b/M8c : début, fin, rappel de section.",
         "M4 : catégorie. Sous une interdiction, il limite le panneau à cette catégorie ; sous une obligation ou indication, la catégorie est aussi autorisée.",
         "M9c « Cédez le passage » est exclusivement employé avec AB3a, sauf s’il est associé à des feux tricolores.",
-        "M12 : triangle pointe en bas, associé à un feu, qui autorise les cyclistes à franchir la ligne d’effet en cédant le passage."
+        "M12 : triangle pointe en bas, associé à un feu, qui autorise les cyclistes (et, depuis 2024, les EDPM et cyclomobiles légers) à franchir la ligne d’effet en cédant le passage."
       ],
       "questions": [
         {
@@ -2262,7 +2262,7 @@
           "prompt": "À propos du panonceau M12, quelles affirmations sont exactes ?",
           "choices": [
             "Il a la forme d’un triangle pointe vers le bas",
-            "Il concerne exclusivement les cyclistes",
+            "Il concerne les cyclistes, ainsi que les conducteurs d’EDPM et de cyclomobiles légers",
             "Il autorise tous les véhicules à franchir la ligne d’effet",
             "Il est toujours associé à un signal lumineux bicolore ou tricolore"
           ],
@@ -2271,11 +2271,11 @@
             1,
             3
           ],
-          "explanation": "M12 : autorisation conditionnelle de franchissement pour cycles ; signalisation distincte (R415-15).",
+          "explanation": "M12 : autorisation conditionnelle de franchissement, signalisation distincte au sens de R415-15 ; depuis l’arrêté du 15 mars 2024, elle vaut aussi pour les EDPM et les cyclomobiles légers. Elle n’autorise pas les autres véhicules à franchir la ligne d’effet.",
           "source": {
-            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
-            "date": "2021-05-31",
-            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "url": "https://equipementsdelaroute.cerema.fr/IMG/pdf/joe_20240323_0070_0008_cle7fb1ba.pdf",
+            "date": "2024-03-23",
+            "ref": "Arrêté du 15 mars 2024 (JO du 23 mars 2024), article 2 modifiant l’article 2-1 de l’arrêté du 24 novembre 1967",
             "verified": "2026-12-17"
           },
           "media": {
@@ -2338,7 +2338,7 @@
         "Vert : ne s’engager dans l’intersection que si l’on ne risque pas d’y être immobilisé (R412-33).",
         "Jaune clignotant : attire l’attention sur un danger ; le passage est autorisé sous réserve des règles de priorité (R412-32).",
         "R24 (feu rouge clignotant) : arrêt absolu pour tous. R17 (feux blancs) : transports en commun uniquement.",
-        "Les signaux pour cyclistes (R13c, R19, M12) ne s’adressent qu’aux cyclistes."
+        "Les signaux pour cycles (R13c, R19, M12) ne concernent pas les automobilistes : la voiture suit le feu tricolore circulaire R11. Depuis 2024, le pictogramme cycle vaut aussi pour les EDPM et cyclomobiles légers."
       ],
       "questions": [
         {
@@ -2589,7 +2589,7 @@
           "type": "multi",
           "prompt": "Un feu jaune clignotant avec un vélo et une flèche (R19) surmonte un feu rouge. Quelles affirmations sont exactes ?",
           "choices": [
-            "C’est une signalisation distincte destinée exclusivement aux cyclistes",
+            "C’est une signalisation distincte (R415-15) qui ne s’adresse pas aux automobilistes",
             "L’automobiliste à l’arrêt peut aussi franchir la ligne",
             "Il autorise les cyclistes à franchir la ligne d’effet dans la direction de la flèche, en cédant le passage aux piétons et aux véhicules ayant le feu vert",
             "C’est un feu jaune clignotant muni d’un pictogramme cycle et d’une ou plusieurs flèches"
@@ -2917,7 +2917,7 @@
         {
           "id": "signalisation.9.10",
           "type": "multi",
-          "prompt": "Des damiers rouge et blanc marquent le début d’une voie. Quelles affirmations sont exactes ?",
+          "prompt": "Ce panneau C26a annonce une voie de détresse, dont le début est marqué au sol par des damiers rouge et blanc. Quelles affirmations sont exactes sur ces damiers ?",
           "choices": [
             "Tout arrêt ou stationnement y est interdit",
             "Elle est réservée aux véhicules privés de freinage",
