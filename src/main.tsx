@@ -4,6 +4,7 @@ import App from './App';
 import { registerPwa } from './pwa/registerPwa';
 import { installCrossTabSync } from './store';
 import { applyTheme, readTheme } from './ui/lib/prefs';
+import './styles/fonts.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/layout.css';
