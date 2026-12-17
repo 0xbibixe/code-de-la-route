@@ -1,0 +1,303 @@
+[
+  {
+    "id": "priorites-croix-a-droite",
+    "kind": "scene",
+    "title": "Carrefour en croix sans signalisation",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour en croix, routes à double sens, aucun panneau, aucun feu, aucune ligne d'arrêt. V arrive du sud, départ (50,15), va tout droit vers le nord. A arrive de l'est, départ (85,47), va tout droit vers l'ouest. B arrive du nord, départ (50,85), va tout droit vers le sud. La branche ouest est vide. Les trois véhicules roulent à 20 km/h et atteignent la limite du carrefour au même instant t=2 s. Timing 7 s : t0-2 s approche synchronisée ; t2-3,5 s B traverse seul, A et V attendent ; t3,5-5 s A traverse, V attend ; t5-7 s V traverse. Légendes d'ordre de passage (affichées après la réponse) : 1 = B, 2 = A, 3 = V.",
+    "correctAnswerSummary": "Chacun cède à celui qui vient de sa droite : V cède à A (est), A cède à B (nord), B n'a personne à sa droite (ouest vide). Ordre : B, A, V (R415-5)."
+  },
+  {
+    "id": "priorites-t-gauche",
+    "kind": "scene",
+    "title": "Intersection en T, tourne-à-gauche",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Intersection en T sans panneau ni feu. La barre du T est la route est-ouest, la branche sud est la route d'où vient V. V arrive du sud, départ (53,15), et tourne à gauche pour partir vers l'ouest. A arrive de l'ouest sur la barre, départ (10,47), va tout droit vers l'est. B arrive de l'est sur la barre, départ (90,53), va tout droit vers l'ouest. A et B roulent à 30 km/h, V à 15 km/h. Timing 7 s : t0-3 s approche, V s'arrête à (53,42) ; t3-4,5 s B passe devant V ; t4,5-7 s V tourne à gauche (trajet (53,42) -> (47,52) -> (20,53)) ; A (qui doit céder à V) ralentit à t=3 s et ne repart qu'à t=6 s. Légendes : 1 = B (vient de la droite de V), 2 = V, 3 = A (V est à sa droite).",
+    "correctAnswerSummary": "V cède au véhicule vert B venant de sa droite ; le véhicule rouge A, qui a V à sa droite, doit lui céder le passage (R415-5)."
+  },
+  {
+    "id": "priorites-sortie-chemin",
+    "kind": "scene",
+    "title": "Sortie d'un chemin de terre",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route goudronnée est-ouest, à double sens, sans panneau. Un chemin de terre (couleur ocre) débouche par le sud en (50,35). V est arrêtée à l'extrémité du chemin, départ (50,30), et veut tourner à droite vers l'est. A roule sur la route d'ouest en est, départ (10,47), 50 km/h, arrive devant le chemin à t=3 s. B roule d'est en ouest, départ (90,53), 50 km/h, passe devant le chemin à t=2 s. Timing 7 s : t0-4 s A et B passent, V reste à l'arrêt ; t4-7 s V s'engage à vitesse très réduite et tourne vers l'est quand la route est libre. Légende : « V cède à tous les véhicules de la route ».",
+    "correctAnswerSummary": "Le conducteur qui débouche d'un chemin de terre cède le passage à tout autre véhicule, quel que soit le côté d'où il vient (R415-9)."
+  },
+  {
+    "id": "priorites-stop-deux-sens",
+    "kind": "scene",
+    "title": "STOP face à une route à double sens",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour en T : V arrive du sud, départ (50,12), 30 km/h, face à un panneau STOP AB4 en (46,40) et une ligne continue (stop) en y=42 ; la route est-ouest est à double sens, sans autre panneau. A roule d'ouest en est, départ (5,47), 50 km/h ; B roule d'est en ouest, départ (95,53), 50 km/h ; tous deux vont tout droit. Timing 8 s : t0-3 s V freine et s'immobilise à la ligne (y=42) à t=3 s ; t3-6 s A et B passent devant V ; t6-8 s V s'engage et tourne à droite vers l'est quand la route est libre. Légendes : « Arrêt marqué », « Je cède à A et à B ».",
+    "correctAnswerSummary": "V marque un temps d'arrêt à la limite de la chaussée abordée, puis cède le passage aux véhicules des deux sens de l'autre route (R415-6)."
+  },
+  {
+    "id": "priorites-cedez-deux-sens",
+    "kind": "scene",
+    "title": "Cédez-le-passage face à une route à double sens",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour en T : V arrive du sud, départ (50,12), 40 km/h, avec panneau cédez-le-passage AB3a en (46,40) et marquage de triangles au sol en y=42. La route est-ouest est à double sens. A roule d'ouest en est, départ (5,47), 50 km/h, passe devant V à t=3 s ; B roule d'est en ouest, départ (95,53), 50 km/h, passe devant V à t=5 s. Timing 8 s : V ralentit en approchant de la ligne (arrive à 10 km/h à t=3 s), laisse passer A puis B, puis tourne à gauche vers l'ouest à t=6 s une fois la route libre. Légendes : « Je cède aux deux sens », « Je m'engage quand c'est libre ».",
+    "correctAnswerSummary": "V cède le passage aux véhicules circulant sur l'autre route, dans les deux sens, et ne s'engage qu'après s'être assuré de le pouvoir sans danger (R415-7)."
+  },
+  {
+    "id": "priorites-apres-ab7",
+    "kind": "scene",
+    "title": "Fin de route prioritaire puis carrefour sans panneau",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route nord-sud. V arrive du sud, départ (53,5), 50 km/h, va tout droit. En (53,25), à droite de la chaussée, un panneau AB7 (losange jaune barré de noir) signale la fin de la route prioritaire. Le carrefour en (50,50) est une croix sans aucun panneau ni feu. A arrive de l'est, départ (90,47), 40 km/h, va tout droit vers l'ouest et arrive au carrefour à t=3 s en même temps que V. Timing 7 s : t0-2 s V passe le panneau AB7 ; t2-3 s V ralentit ; t3-5 s A traverse, V attend ; t5-7 s V traverse. Légendes : « Fin de route prioritaire (AB7) », « Priorité à droite : V cède à A ».",
+    "correctAnswerSummary": "Après le panneau AB7, la route n'est plus prioritaire : sans autre signalisation, la priorité à droite s'applique et V cède à A venant de sa droite (R415-5)."
+  },
+  {
+    "id": "priorites-giratoire-entree",
+    "kind": "scene",
+    "title": "Entrée dans un giratoire",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Giratoire à une voie, îlot central rond (centre (50,50), rayon 12), anneau à sens unique anti-horaire (sens inverse des aiguilles d'une montre). Quatre branches avec panneaux AB3a et AB25 (giratoire) ; V arrive par la branche sud, départ (53,10), 30 km/h, et veut sortir à la branche est. B (verte) circule déjà sur l'anneau, entrant par la branche ouest à t=0 puis passant devant l'entrée sud (50,38) à t=3 s en allant vers l'est. Timing 7 s : V ralentit et s'arrête à la ligne de cédez-le-passage à t=2,5 s ; B passe devant V de gauche à droite à t=3 s ; V s'engage à t=4 s, clignotant droit à t=6 s. Légendes : « B est sur l'anneau : il passe », « V cède puis s'engage ».",
+    "correctAnswerSummary": "Le conducteur qui aborde un giratoire cède le passage aux usagers qui circulent sur la chaussée qui ceinture le carrefour, ici B venant de sa gauche (R415-10)."
+  },
+  {
+    "id": "priorites-giratoire-2voies",
+    "kind": "scene",
+    "title": "Changement de voie dans un giratoire à deux voies",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Giratoire à deux voies (voie extérieure et voie intérieure), centre (50,50), anneau sens anti-horaire. V entre par la branche sud (53,10) sur la voie extérieure, 30 km/h, et doit sortir à la branche nord (3e sortie, 180°). A (rouge) circule sur la voie intérieure, à gauche de V, 25 km/h, et suit la même direction. Timing 8 s : V entre à t=2 s ; V longe l'anneau ; à t=5 s V met son clignotant gauche pour gagner la voie intérieure, A y est présent ; à t=6 s A passe devant V ; à t=7 s V change de voie sans gêner A. Légendes : « Changement de voie = règles de priorité + signal ».",
+    "correctAnswerSummary": "Un changement de voie dans le giratoire reste soumis aux règles de priorité et doit être signalé (R412-9)."
+  },
+  {
+    "id": "priorites-giratoire-pieton",
+    "kind": "scene",
+    "title": "Sortie de giratoire avec piéton engagé",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Giratoire à une voie, centre (50,50), anneau sens anti-horaire, passage piétons (bandes blanches) sur la branche est à 10 m de l'anneau. V est sur l'anneau, départ (50,35), 20 km/h, et sort par la branche est. Un piéton P est engagé sur le passage, il traverse du nord vers le sud (départ (65,60)). Timing 6 s : t0-2 s V approche de la sortie ; t2-4 s V ralentit et s'immobilise avant le passage (65,52) ; t4-6 s P achève la traversée. Légende : « Je cède au piéton engagé ».",
+    "correctAnswerSummary": "Tout conducteur cède le passage, au besoin en s'arrêtant, au piéton qui s'engage régulièrement dans la traversée, y compris à la sortie d'un giratoire (R415-11)."
+  },
+  {
+    "id": "priorites-feu-rouge-ligne",
+    "kind": "scene",
+    "title": "Feu rouge et ligne d'arrêt",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour à feux, V arrive du sud, départ (53,10), 40 km/h. Feu tricolore côté droit en (56,38) passe au rouge à t=1 s. Ligne d'arrêt blanche continue en y=40, passage piétons (bandes) au-delà de la ligne, de y=41 à y=45. Timing 6 s : t0-1 s V roule, feu rouge à t=1 s ; t1-4 s V freine ; t4 s V est immobile, pare-chocs avant juste avant la ligne d'arrêt (y=39). Légendes : « Arrêt absolu avant la ligne d'arrêt ».",
+    "correctAnswerSummary": "L'arrêt au feu rouge se fait avant la ligne d'arrêt matérialisée (R412-30)."
+  },
+  {
+    "id": "priorites-feu-jaune",
+    "kind": "scene",
+    "title": "Feu jaune fixe à distance d'arrêt confortable",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour à feux, V arrive du sud, départ (53,5), 50 km/h, route sèche, sans véhicule derrière. Le feu (56,40) passe au jaune fixe à t=1 s alors que V est à (53,15), soit 25 m avant la ligne d'arrêt en y=40 (échelle : 1 unité = 1 m). Timing 6 s : t0-1 s approche ; t1-5 s V freine progressivement et s'arrête avant la ligne (y=39) ; le feu passe au rouge à t=4 s. Légende : « Arrêt possible en sécurité : je m'arrête ».",
+    "correctAnswerSummary": "Au feu jaune fixe, on s'arrête sauf si l'on ne peut plus arrêter son véhicule dans des conditions de sécurité suffisantes (R412-31)."
+  },
+  {
+    "id": "priorites-feu-jaune-clignotant",
+    "kind": "scene",
+    "title": "Carrefour à feux jaunes clignotants",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour en croix dont les feux tricolores sont éteints au vert/rouge et affichent un feu jaune clignotant sur chaque branche ; aucun panneau de priorité (ni AB1, ni AB3a, ni AB4, ni AB6), aucun agent. V arrive du sud, départ (53,10), 30 km/h, et va tout droit. A arrive de l'est, départ (90,47), 30 km/h, et va tout droit vers l'ouest, à droite de V. Timing 6 s : t0-2 s approche ; t2-4 s V ralentit et laisse A traverser ; t4-6 s V traverse. Légendes : « Jaune clignotant = prudence, pas de priorité particulière », « V cède à A (priorité à droite) ».",
+    "correctAnswerSummary": "Le feu jaune clignotant autorise le passage sous réserve des règles de priorité : sans panneau, V cède au véhicule A venant de sa droite (R412-32, R415-5)."
+  },
+  {
+    "id": "priorites-feu-vert-pieton",
+    "kind": "scene",
+    "title": "Feu vert, tourne-à-droite et piéton engagé",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour à feux, V arrive du sud, départ (53,10), 25 km/h, feu vert devant lui, et tourne à droite vers l'est. Sur la branche est, passage piétons à 5 m du carrefour : un piéton P est engagé sur ce passage (départ (62,49)) et traverse du sud vers le nord à 4 km/h. De l'autre côté du carrefour la file est à l'arrêt sans espace libre. Timing 7 s : t0-3 s V approche et ralentit ; t3-5 s V s'arrête avant le passage ; t5-7 s P finit de traverser. Légende : « Je cède au piéton malgré le feu vert ».",
+    "correctAnswerSummary": "Le feu vert autorise le passage mais n'enlève pas l'obligation de céder au piéton engagé (R415-11) ni celle de ne pas s'engager si l'on risque d'être immobilisé (R412-33)."
+  },
+  {
+    "id": "priorites-agent-feu-vert",
+    "kind": "scene",
+    "title": "Agent de la circulation face à un feu vert",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour à feux, V arrive du sud, départ (53,10), 40 km/h ; le feu qui lui fait face est vert. Un agent de police en uniforme est debout au centre du carrefour (50,50), face à V, le bras tendu paume levée (signe d'arrêt). A et B (rouge, verte) attendent sur les branches est et ouest. Timing 6 s : t0-3 s V avance ; t3-5 s V s'immobilise avant la ligne d'arrêt (y=40) ; t5-6 s l'agent fait passer A et B. Légende : « L'agent prime sur le feu ».",
+    "correctAnswerSummary": "Les indications de l'agent qui règle la circulation prévalent sur les feux et la signalisation (R411-28)."
+  },
+  {
+    "id": "priorites-pompiers-ab6",
+    "kind": "scene",
+    "title": "Pompiers sur la route transversale d'une route prioritaire",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route nord-sud signalée route prioritaire (panneau AB6, losange jaune, en (45,20)). V roule vers le nord, départ (53,5), 50 km/h. La route est-ouest est dotée de cédez-le-passage AB3a pour ses usagers. Un camion de pompiers (rouge, gyrophare bleu allumé, deux-tons) arrive de l'ouest, départ (5,47), va tout droit vers l'est, 60 km/h, et ne s'arrête pas. Timing 7 s : t0-3 s V approche ; t3 s les avertisseurs (ondes sonores animées) deviennent audibles ; t3-5 s V ralentit et se range à droite ; t5-6 s le camion traverse l'intersection ; t6-7 s V repart. Légende : « J'ai la priorité, mais je cède au véhicule d'urgence ».",
+    "correctAnswerSummary": "Tout conducteur cède en toutes circonstances le passage au véhicule d'intérêt général prioritaire qui annonce son approche par ses avertisseurs spéciaux, même s'il est lui-même prioritaire (R415-12)."
+  },
+  {
+    "id": "priorites-pn-barrieres",
+    "kind": "scene",
+    "title": "Passage à niveau, feux clignotants et barrières qui descendent",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route est-ouest croisant une voie ferrée nord-sud en (50,50). Panneau A7 en amont, croix de Saint-André, deux feux rouges clignotants alternés en (45,53) et barrières qui descendent à t=1 s. V arrive de l'ouest, départ (10,47), 50 km/h. Un train (loin au nord, (50,100)) roule vers le sud à 100 km/h et arrive au passage à t=7 s. Timing 8 s : t0-1 s V roule ; t1-3 s V freine ; t3 s V est immobile avant la croix de Saint-André (x=42) ; t3-7 s les barrières sont fermées ; t7 s le train traverse. Légendes : « Feux clignotants + barrières : arrêt », « Ne jamais contourner ».",
+    "correctAnswerSummary": "Quand les barrières sont fermées ou en cours de fermeture, aucun usager ne doit s'engager sur le passage à niveau (R422-3)."
+  },
+  {
+    "id": "priorites-pn-panne",
+    "kind": "scene",
+    "title": "Véhicule immobilisé sur un passage à niveau",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Passage à niveau avec barrières ouvertes, voie ferrée nord-sud en (50,50), route est-ouest. V (bleue) est immobilisée en panne sur les rails en (50,47), capot ouvert, feux de détresse. Le conducteur V est dehors, côté droit. Panneau d'information du gestionnaire (numéro à appeler) à droite de la route en (44,43). Timing 7 s : t0-2 s V coincée ; t2-4 s le conducteur tente de dégager le véhicule et ne peut pas ; t4-6 s il prévient les agents du chemin de fer (pictogramme téléphone) ; t6-7 s le feu du PN passe au rouge clignotant. Légendes : « Faire cesser l'obstruction », « Sinon prévenir sans délai ».",
+    "correctAnswerSummary": "En cas d'immobilisation forcée sur un passage à niveau, le conducteur prend toutes les mesures pour faire cesser l'obstruction au plus vite ou, à défaut, prévenir sans délai les agents du chemin de fer (R422-3)."
+  },
+  {
+    "id": "priorites-tram-arret",
+    "kind": "scene",
+    "title": "Tramway à l'arrêt à une station en voie banalisée",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Rue en agglomération à deux voies, un tramway T (long rectangle jaune) circule sur rails encastrés dans la chaussée de la voie de droite ; il est à l'arrêt à une station (50,50), portes ouvertes côté droit (côté de la chaussée de V), voyageurs qui montent et descendent sur la chaussée. V roule derrière lui, départ (53,15), 30 km/h, voie de gauche libre. Timing 6 s : t0-3 s V approche et ralentit ; t3-6 s V s'arrête derrière le tramway. Légende : « Pas de dépassement : voyageurs côté chaussée ».",
+    "correctAnswerSummary": "Il est interdit de dépasser un tramway à l'arrêt, du côté où s'effectue la montée ou la descente des voyageurs (R414-13)."
+  },
+  {
+    "id": "priorites-depassement-virage",
+    "kind": "scene",
+    "title": "Dépassement avant un virage sans visibilité",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route à double sens hors agglomération, ligne axiale discontinue. V roule vers le nord, départ (53,5), 80 km/h, derrière un camion A à 60 km/h en (53,25). À 40 m devant, la route entre dans un virage à gauche masqué par un talus boisé : la visibilité vers l'avant est inférieure à 50 m. Timing 6 s : t0-3 s V se rapproche de A et déboîte à t=3 s pour commencer à dépasser ; t3-4 s un véhicule B (vert) apparaît en sens inverse à la sortie du virage ; Légende : « Pas de visibilité : pas de dépassement ». Image fixe : V derrière A, virage masqué, ligne discontinue.",
+    "correctAnswerSummary": "Tout dépassement est interdit sur une route à double sens lorsque la visibilité vers l'avant est insuffisante, notamment dans un virage, sauf si l'on reste à gauche d'une ligne continue ; ici la ligne est discontinue (R414-11)."
+  },
+  {
+    "id": "priorites-depassement-velo-agglo",
+    "kind": "scene",
+    "title": "Dépassement d'un cycliste en agglomération",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Rue droite en agglomération à double sens, limitée à 50 km/h, ligne axiale discontinue, chaussée sèche, visibilité longue sans véhicule en sens inverse. Un cycliste C roule sur le bord droit de la chaussée à 15 km/h, départ (55,20). V arrive derrière, départ (53,5), 40 km/h. Timing 7 s : t0-2 s V approche ; t2 s V met son clignotant gauche (avertissement) ; t2-4,5 s V déboîte et dépasse en laissant 1,2 m de distance latérale (cote affichée) ; t4,5-6 s V se rabat à droite devant C sans le gêner. Légendes : « Clignotant », « ≥ 1 m en agglomération ».",
+    "correctAnswerSummary": "Avant de dépasser, on avertit l'usager dépassé, et on laisse au moins 1 m de distance latérale à un cycliste en agglomération, 1,5 m hors agglomération (R414-4)."
+  },
+  {
+    "id": "priorites-depassement-droite",
+    "kind": "scene",
+    "title": "Dépassement par la droite d'un véhicule qui tourne à gauche",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route à double sens hors agglomération en ligne droite, bonne visibilité, ligne axiale discontinue. A (rouge) roule vers le nord, départ (53,15), 40 km/h, clignotant gauche allumé, et se déporte vers l'axe à y=30 pour tourner à gauche vers un chemin en (47,45). V (bleue) arrive derrière, départ (53,3), 50 km/h, avec la voie de droite libre (accotement stabilisé). Timing 6 s : t0-2 s A ralentit et se déporte ; t2-4 s V dépasse par la droite, sans mordre l'accotement ; t4-6 s A tourne. Légende : « Clignotant gauche = dépassement par la droite ».",
+    "correctAnswerSummary": "Un conducteur qui a signalé qu'il va tourner à gauche doit être dépassé par la droite (R414-6)."
+  },
+  {
+    "id": "priorites-velo-ligne-continue",
+    "kind": "scene",
+    "title": "Dépassement d'un cycliste sur une ligne continue",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route hors agglomération à double sens, ligne axiale continue, ligne de rive à droite, visibilité totale sur 300 m, aucune circulation en sens inverse. Un cycliste C roule à 15 km/h sur le bord droit, départ (55,20). V arrive derrière, départ (53,3), 70 km/h. Timing 7 s : t0-2 s V approche ; t2-5 s V chevauche la ligne continue pour dépasser C en laissant 1,5 m de distance latérale (cote affichée), personne en face ; t5-7 s V se rabat. Légende : « Chevauchement toléré pour dépasser un cycle, sans danger ».",
+    "correctAnswerSummary": "Le chevauchement d'une ligne continue est autorisé pour dépasser un cycle dans les conditions de sécurité de l'article R414-4 (R412-19)."
+  },
+  {
+    "id": "priorites-depassement-carrefour",
+    "kind": "scene",
+    "title": "Dépassement à l'approche d'une intersection sans priorité",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route nord-sud en agglomération, 50 km/h, ligne axiale discontinue. V roule vers le nord, départ (53,5), 45 km/h, derrière une voiture A (rouge) à 35 km/h en (53,25). L'intersection en croix en (50,50) n'a ni feu, ni panneau, ni agent ; les voies transversales ne sont pas soumises à un cédez-le-passage ni à un stop. Timing 6 s : V se rapproche de A et clignote à gauche à t=3 s ; une voiture B (verte) débouche de l'est à t=4 s. Image fixe : V derrière A à 20 m de l'intersection. Légende : « Intersection sans priorité : pas de dépassement ».",
+    "correctAnswerSummary": "À une intersection, tout dépassement (sauf d'un deux-roues) est interdit, sauf si les autres routes doivent céder (stop, cédez, route à grande circulation) ou si l'intersection est réglée par feux ou agent (R414-11)."
+  },
+  {
+    "id": "priorites-croisement-montagne",
+    "kind": "scene",
+    "title": "Croisement difficile sur une route de montagne",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route de montagne étroite, pente de 8 %, lacet, pas de place d'évitement à proximité ni de refuge. V (voiture bleue) descend, départ (53,80), 30 km/h. B (voiture verte, même catégorie) monte vers V, départ (47,20), 30 km/h. La largeur libre ne permet pas de croiser sans que l'un s'arrête. Timing 7 s : t0-3 s les deux véhicules s'approchent ; t3 s V s'immobilise en retrait, dans un élargissement latéral à (55,50) ; t3-6 s B passe ; t6-7 s V repart. Légende : « Le véhicule descendant s'arrête à temps le premier ».",
+    "correctAnswerSummary": "Sur route de montagne ou à forte déclivité, le véhicule descendant doit s'arrêter à temps le premier ; si l'un doit reculer, c'est en principe le descendant, sauf si c'est manifestement plus facile pour le montant (R414-3)."
+  },
+  {
+    "id": "priorites-pieton-tourne-droite",
+    "kind": "scene",
+    "title": "Tourne-à-droite et piéton sur le passage",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Intersection en agglomération entre une avenue nord-sud et une rue est, sans feux. V arrive du sud, départ (53,10), 25 km/h, et tourne à droite dans la rue est. Passage piétons (bandes blanches) à 5 m de l'angle sur la rue est. Un piéton P s'avance sur le passage depuis le trottoir nord (départ (60,53)), il est déjà engagé sur la chaussée au centre du passage. Timing 6 s : t0-2 s V approche ; t2-4 s V ralentit et s'arrête avant le passage ; t4-6 s P finit de traverser, V repart. Légende : « Je cède au piéton ».",
+    "correctAnswerSummary": "Le conducteur cède le passage, au besoin en s'arrêtant, au piéton qui s'engage régulièrement dans la traversée de la chaussée (R415-11)."
+  },
+  {
+    "id": "priorites-piste-cyclable-droite",
+    "kind": "scene",
+    "title": "Tourne-à-droite avec piste cyclable",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Avenue nord-sud en agglomération, avec piste cyclable (marquage vert) séparée à droite de la chaussée, qui traverse la rue latérale est en (53,50) (piste cyclable traversant la chaussée de la rue latérale). V roule vers le nord, départ (50,10), 25 km/h, et veut tourner à droite dans la rue est. Un cycliste C roule sur la piste cyclable, à droite de V, dans le même sens, départ (60,10), 20 km/h, et va tout droit. Pas de feux. Timing 6 s : t0-2 s V et C avancent côte à côte (C légèrement devant) ; t2-4 s V ralentit et laisse C traverser la rue latérale ; t4-6 s V tourne. Légende : « Je cède au cycliste de la piste ».",
+    "correctAnswerSummary": "Le conducteur qui tourne cède le passage aux cycles qui circulent sur les pistes cyclables traversant la chaussée dans laquelle il s'engage ; la piste est assimilée à une voie de la chaussée principale (R415-3, R415-14)."
+  },
+  {
+    "id": "priorites-zone-rencontre",
+    "kind": "scene",
+    "title": "Piéton qui traverse hors passage en zone de rencontre",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Rue étroite en agglomération, panneau B52 (entrée de zone de rencontre, 20 km/h) en (47,10), pas de passage piétons ni de trottoir surélevé, chaussée à double sens. V roule vers le nord, départ (53,5), 20 km/h. Un piéton P traverse la chaussée en diagonale de l'ouest vers l'est, départ (40,40), à 4 km/h, sans passage matérialisé. Timing 6 s : t0-3 s V approche ; t3-5 s V s'arrête à 5 m de P ; t5-6 s P a traversé, V repart. Légende : « Zone de rencontre : le piéton est prioritaire ».",
+    "correctAnswerSummary": "En zone de rencontre, la vitesse est limitée à 20 km/h et les piétons, qui peuvent circuler sur la chaussée, bénéficient de la priorité sur les véhicules (R110-2, R415-11)."
+  },
+  {
+    "id": "priorites-poids-lourds-50m",
+    "kind": "scene",
+    "title": "Deux poids lourds qui se suivent hors agglomération",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route nationale à 2 x 2 voies hors agglomération, chaussée sèche. Deux camions de 19 tonnes de PTAC (PL1 puis PL2) roulent dans la voie de droite à la même vitesse de 80 km/h, PL2 derrière PL1. V (bleue) est dans la voie de gauche. Une jauge en surimpression mesure l'espace entre PL1 et PL2 : 30 m. Timing 6 s : les camions avancent à vitesse constante, PL2 à 30 m de PL1 ; puis PL2 recule à 50 m à t=4 s. Légendes : « 30 m : insuffisant », « 50 m minimum ».",
+    "correctAnswerSummary": "Hors agglomération, deux véhicules dont le PTAC dépasse 3,5 t (ou de plus de 7 m) qui se suivent à la même vitesse doivent garder une distance d'au moins 50 m (R412-12 II)."
+  },
+  {
+    "id": "priorites-stationnement-virage",
+    "kind": "scene",
+    "title": "Véhicule garé juste avant un virage sans visibilité",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route de campagne à double sens, virage à droite masqué par une haie ; V (bleue) est garée sur le bord droit de la chaussée à 10 m avant l'entrée du virage, visibilité insuffisante (cône de vision affiché, 25 m). Un véhicule A (rouge) arrive derrière à 70 km/h, départ (53,3), et doit se déporter brusquement. Timing 6 s : t0-2 s V immobile, conducteur dehors ; t2-4 s A apparaît et freine ; t4-6 s A évite V de justesse en empiétant sur l'axe. Légende : « Stationnement dangereux ».",
+    "correctAnswerSummary": "Sont notamment considérés comme dangereux, lorsque la visibilité est insuffisante, l'arrêt et le stationnement à proximité des virages, intersections, sommets de côte et passages à niveau (R417-9)."
+  },
+  {
+    "id": "priorites-stationnement-passage-pieton",
+    "kind": "scene",
+    "title": "Véhicule garé juste avant un passage piétons",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Rue à sens unique en agglomération, passage piétons (bandes blanches) en (50,50), trottoir de chaque côté. V (bleue) est garée dans le sens de la circulation sur le bord droit de la chaussée, à 3 m en amont du passage piétons, en dehors de tout emplacement de stationnement matérialisé (pas de marquage de place). Un piéton P attend sur le trottoir, masqué par V. Timing 5 s : t0-2 s V garée, P hésite ; t2-5 s une voiture A (rouge) arrive et ne voit P qu'au dernier moment. Cote affichée : « 3 m ». Légende : « < 5 m en amont du passage ».",
+    "correctAnswerSummary": "Est très gênant l'arrêt ou le stationnement d'un véhicule motorisé à moins de 5 m en amont d'un passage piétons, hors emplacement matérialisé (R417-11)."
+  },
+  {
+    "id": "priorites-gauche-face",
+    "kind": "scene",
+    "title": "Tourne-à-gauche avec un véhicule en face et un à droite",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Carrefour en croix sans panneau ni feu. V arrive du sud, départ (53,12), 25 km/h, et tourne à gauche vers l'ouest. B (verte) arrive en face, du nord, départ (47,85), 40 km/h, et va tout droit vers le sud. A (rouge) arrive de l'est, à droite de V, départ (90,47), 40 km/h, et va tout droit vers l'ouest. Timing 8 s : t0-3 s approche, V s'arrête à (53,42) ; t3-4,5 s A passe, B passe ; t4,5-8 s V tourne à gauche et sort par l'ouest. Légendes : 1 = A (V cède à sa droite), 1 = B (V cède au véhicule en face), 2 = V.",
+    "correctAnswerSummary": "V cède au véhicule venant de sa droite (R415-5) et aux véhicules qui viennent en sens inverse sur la chaussée qu'il s'apprête à quitter (R415-4)."
+  },
+  {
+    "id": "priorites-pn-depassement",
+    "kind": "scene",
+    "title": "Tracteur lent avant un passage à niveau sans barrière",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route droite hors agglomération, 80 km/h, ligne axiale discontinue, bonne visibilité. À 60 m devant, un passage à niveau sans barrière ni demi-barrière (panneau A8, croix de Saint-André en (50,60)). V roule vers le nord, départ (53,5), 70 km/h. Un tracteur agricole A roule à 25 km/h devant V, en (53,30). Aucun train visible, aucune voiture en face. Timing 6 s : t0-3 s V se rapproche de A, clignote à gauche à t=3 s ; image fixe : V derrière A à 30 m du passage à niveau. Légende : « Pas de dépassement à la traversée d'une voie ferrée sans barrière ».",
+    "correctAnswerSummary": "Tout dépassement est interdit aux traversées de voies ferrées non munies de barrières ou de demi-barrières (R414-12)."
+  },
+  {
+    "id": "priorites-distance-90",
+    "kind": "scene",
+    "title": "Distance de sécurité à 90 km/h",
+    "brief": "Repère : vue de dessus, plan 100 x 100 (x vers l'est, y vers le nord, origine en bas à gauche), carrefour centré en (50,50), circulation à droite (voie est-ouest : sens est sur y≈47, sens ouest sur y≈53 ; voie nord-sud : sens nord sur x≈53, sens sud sur x≈47). V = voiture bleue du candidat surlignée en jaune, A = voiture rouge, B = voiture verte, C = cycliste, P = piéton. Route nationale à 2 voies hors agglomération, 90 km/h, chaussée sèche. V roule à 90 km/h derrière une voiture A à la même vitesse. Une jauge en surimpression affiche la distance entre A et V ; chaque trait vaut 10 m. Timing 6 s : t0-2 s V à 20 m de A ; t2-4 s V ralentit pour reculer à 50 m de A ; t4-6 s la jauge affiche « 50 m = 2 s à 90 km/h ». Légendes : « 25 m/s à 90 km/h », « 2 s = 50 m ».",
+    "correctAnswerSummary": "À 90 km/h (25 m/s), la distance parcourue en deux secondes est de 50 m : c'est la distance de sécurité minimale du Code (R412-12)."
+  },
+  {
+    "id": "priorites-clip-rue-droite",
+    "kind": "clip",
+    "title": "Rue débouchant à droite en agglomération",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Rue résidentielle à 50 km/h limitée, ciel couvert. La voiture du candidat roule à 40 km/h ; à 25 m, une rue débouche sur la droite entre deux immeubles, sans aucun panneau, feu ni marquage ; une voiture rouge (A) arrive de cette rue et approche de l'intersection à 20 km/h. Durée 7 s : t0-2 s approche ; t2-4 s la voiture rouge apparaît à droite, le conducteur ralentit ; t4-6 s le conducteur s'arrête avant l'intersection, la voiture rouge traverse ; t6-7 s il repart. Légende : « Priorité à droite : je cède ».",
+    "correctAnswerSummary": "Sans signalisation, le conducteur venant de la gauche cède au véhicule venant de sa droite (R415-5)."
+  },
+  {
+    "id": "priorites-clip-stop",
+    "kind": "clip",
+    "title": "Approche d'un STOP, voie libre",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Route de campagne, hors agglomération. Panneau STOP AB4 à droite, ligne continue au sol, route transversale libre dans les deux sens (aucun véhicule visible). Durée 7 s : t0-3 s le conducteur freine ; t3 s la voiture est immobile avec le capot à la ligne continue ; t3-5 s le conducteur tourne la tête, regarde à gauche puis à droite (pictogramme œil) ; t5-7 s il s'engage. Légendes : « Arrêt marqué à la ligne », « Je m'engage quand c'est libre ».",
+    "correctAnswerSummary": "Au STOP, on marque un temps d'arrêt à la limite de la chaussée abordée, même quand la voie est libre, puis on cède le passage et on s'engage sans danger (R415-6)."
+  },
+  {
+    "id": "priorites-clip-giratoire-entree",
+    "kind": "clip",
+    "title": "Approche d'un giratoire avec véhicule sur l'anneau",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Giratoire en périphérie urbaine à une voie, panneaux AB25 et AB3a (cédez-le-passage) à l'entrée. La voiture du candidat arrive à 40 km/h, ralentit. Une voiture grise est sur l'anneau, à gauche, et passe devant l'entrée à 25 km/h. Durée 8 s : t0-3 s approche et ralentissement ; t3-5 s la voiture grise passe de gauche à droite devant le capot ; t5-6 s le conducteur s'engage ; t6-8 s il suit l'anneau. Légendes : « Je cède à l'anneau », « Je m'engage quand c'est libre ».",
+    "correctAnswerSummary": "Le conducteur qui aborde un carrefour à sens giratoire cède le passage aux usagers circulant sur la chaussée qui le ceinture (R415-10)."
+  },
+  {
+    "id": "priorites-clip-giratoire-sortie",
+    "kind": "clip",
+    "title": "Sortie d'un giratoire à deux voies",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Giratoire à deux voies, le conducteur est dans la voie de droite de l'anneau, à 25 km/h, et veut prendre la deuxième sortie ; il dépasse la première sortie sans signaler. Durée 7 s : t0-3 s il passe devant la première sortie (clignotant éteint) ; t3 s clignotant droit mis en route, rétroviseur droit regardé ; t3-6 s il quitte l'anneau par la deuxième sortie ; t6-7 s clignotant éteint. Légende : « Clignotant à droite avant la sortie voulue ».",
+    "correctAnswerSummary": "Le conducteur doit avertir les autres usagers de son intention de changer de direction, donc signaler avant de quitter l'anneau (R412-10)."
+  },
+  {
+    "id": "priorites-clip-carrefour-bouchon",
+    "kind": "clip",
+    "title": "Feu vert devant une file arrêtée au-delà du carrefour",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Avenue à deux voies en ville, grand carrefour à feux ; le feu est vert pour la voiture du candidat. De l'autre côté du carrefour, la file de voitures est à l'arrêt, pare-chocs contre pare-chocs : il n'y a pas assez d'espace libre pour que la voiture du candidat dégage le carrefour. Une voiture rouge attend de pouvoir traverser de la droite. Durée 7 s : t0-3 s le conducteur approche à 20 km/h ; t3-5 s il s'arrête avant la limite du carrefour ; t5 s le feu passe à l'orange puis rouge ; t5-7 s les voitures transversales passent. Légende : « Je ne m'engage pas : risque d'être immobilisé ».",
+    "correctAnswerSummary": "Aucun conducteur ne doit s'engager dans une intersection si son véhicule risque d'y être immobilisé et d'empêcher le passage des véhicules circulant sur les autres voies (R415-2, R412-33)."
+  },
+  {
+    "id": "priorites-clip-ambulance",
+    "kind": "clip",
+    "title": "Ambulance du SAMU qui arrive par l'arrière",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Avenue urbaine à une voie par sens, circulation fluide à 40 km/h. Le rétroviseur intérieur montre à t=2 s une ambulance blanche et orange, gyrophare bleu et deux-tons audibles, qui s'approche rapidement par l'arrière. Durée 7 s : t0-2 s le conducteur roule normalement ; t2-4 s il regarde dans le rétroviseur et ralentit ; t4-6 s il se range à droite sans danger et s'arrête, l'ambulance passe à gauche ; t6-7 s il repart. Légendes : « Gyrophare + deux-tons : je cède le passage ».",
+    "correctAnswerSummary": "Tout conducteur cède le passage aux véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux (R415-12) ; il ralentit et se range sans danger (R414-9)."
+  },
+  {
+    "id": "priorites-clip-pn-file",
+    "kind": "clip",
+    "title": "File d'attente à l'approche d'un passage à niveau",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Route en ville avec passage à niveau muni de barrières (barrières levées, feux éteints), panneau A7 puis croix de Saint-André. La file de voitures de l'autre côté des rails est arrêtée : il reste moins de la longueur d'une voiture entre le dernier véhicule de la file et les rails. La voiture du candidat est à 30 m avant la première croix de Saint-André à 20 km/h. Durée 8 s : t0-4 s elle ralentit ; t4 s elle s'arrête avant la première croix ; t4-8 s la file avance de 5 m, le conducteur ne s'engage que lorsque l'espace libre derrière les rails dépasse la longueur de sa voiture. Légende : « Je ne m'engage pas si la sortie est bouchée ».",
+    "correctAnswerSummary": "Aucun conducteur ne doit s'engager sur un passage à niveau si son véhicule risque d'y être immobilisé du fait des conditions de circulation (R422-3)."
+  },
+  {
+    "id": "priorites-clip-depassement-velo",
+    "kind": "clip",
+    "title": "Dépassement d'un cycliste hors agglomération",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Route départementale à double sens, 80 km/h, bonne visibilité, ligne axiale discontinue, accotement herbeux. Un cycliste roule sur le bord droit à 20 km/h. La voiture du candidat arrive à 70 km/h. Durée 8 s : t0-2 s approche, vérification du rétroviseur ; t2 s clignotant gauche ; t2-5 s dépassement avec une règle en surimpression qui mesure 1,6 m d'écart latéral ; t5-7 s la voiture se rabat à droite, clignotant droit. Légendes : « ≥ 1,5 m hors agglomération ».",
+    "correctAnswerSummary": "Hors agglomération, on ne s'approche pas latéralement à moins de 1,5 m d'un deux-roues (cycliste compris) en le dépassant (R414-4)."
+  },
+  {
+    "id": "priorites-clip-insertion-autoroute",
+    "kind": "clip",
+    "title": "Insertion sur l'autoroute par une bretelle",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Bretelle d'accès à une autoroute 2 x 2 voies, voie d'insertion de 200 m, cédez-le-passage AB3a en bout de voie. La voiture du candidat roule à 70 km/h, accélère. Sur la voie de droite de l'autoroute, un camion à 85 km/h passe, puis un espace de 4 s, puis une voiture grise. Durée 8 s : t0-3 s accélération sur la voie d'insertion ; t3-5 s le camion passe ; t5 s clignotant gauche ; t5-8 s la voiture s'insère dans l'espace libre derrière le camion en s'alignant à 100 km/h. Légendes : « Je cède aux véhicules de l'autoroute », « J'accélère puis je m'insère ».",
+    "correctAnswerSummary": "Tout conducteur qui emprunte une bretelle de raccordement autoroutière cède le passage aux véhicules qui circulent sur l'autoroute (R421-3)."
+  },
+  {
+    "id": "priorites-clip-distance-securite",
+    "kind": "clip",
+    "title": "Distance de sécurité sur autoroute avec repère fixe",
+    "brief": "Vue conducteur (caméra à hauteur des yeux derrière le pare-brise, capot de la voiture du candidat visible, rétroviseur intérieur visible), rendu de synthèse sobre. Autoroute 2 x 2 voies, 130 km/h, chaussée sèche. La voiture du candidat suit une voiture blanche. Un panneau fixe (poteau de balise) défile en bord de route. Un chronomètre en surimpression se déclenche quand l'arrière de la voiture blanche passe le poteau et s'arrête quand le capot du candidat le passe. Durée 7 s : t0-2 s approche ; t2 s la voiture blanche passe le poteau ; t3 s le capot du candidat passe le poteau (chrono : 1,0 s) ; t3-7 s le conducteur lève le pied et rétablit un intervalle de 2,0 s. Légendes : « 1 s : trop court », « 2 s minimum ».",
+    "correctAnswerSummary": "La distance de sécurité correspond à la distance parcourue pendant au moins deux secondes ; 1 s est insuffisant (R412-12)."
+  }
+]

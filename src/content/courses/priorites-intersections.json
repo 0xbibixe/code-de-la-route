@@ -1,0 +1,1866 @@
+{
+  "slug": "priorites-intersections",
+  "title": "Priorités et intersections",
+  "theme": 12,
+  "track": "route",
+  "level": "intermediaire",
+  "description": "Qui passe en premier ? Priorité à droite, STOP, giratoires, feux, passages à niveau, dépassement, stationnement et distances.",
+  "lessons": [
+    {
+      "id": "priorites-intersections.0",
+      "title": "La priorité à droite",
+      "summary": "La règle de base aux intersections sans signalisation : qui cède à qui, y compris quand on tourne, et les cas où l'on cède à tout le monde.",
+      "keyPoints": [
+        "Sans signalisation de priorité, le conducteur qui vient de la gauche cède le passage à celui qui vient de sa droite (R415-5).",
+        "Le panneau AB1 rappelle que la priorité à droite s'applique à l'intersection.",
+        "Tourner à gauche : on cède aux véhicules qui viennent en sens inverse sur la chaussée que l'on quitte (R415-4).",
+        "Débouchant d'un chemin de terre, d'un accès non ouvert à la circulation, d'une aire de stationnement ou en franchissant un trottoir : on cède à tout autre véhicule (R415-9).",
+        "Avant toute intersection : vérifier que la chaussée est libre et modérer l'allure selon la visibilité (R415-1)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.0.1",
+          "type": "mcq",
+          "prompt": "Ce panneau est placé avant une intersection. Que signale-t-il ?",
+          "choices": [
+            "Une intersection où vous devez céder le passage aux véhicules venant de la droite",
+            "Une intersection où vous devez marquer un arrêt",
+            "Une route à sens unique",
+            "Une intersection où vous êtes prioritaire sur toutes les routes"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le panneau AB1 signale une intersection où le conducteur est tenu de céder le passage aux véhicules débouchant de la ou des routes situées à sa droite : c'est la priorité à droite (R415-5). Il ne crée pas de règle nouvelle, il la rappelle.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes (panneaux de priorité) ; Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB1",
+            "alt": "Panneau AB1 : triangle à bordure rouge portant une croix noire, signalant une intersection avec priorité à droite."
+          }
+        },
+        {
+          "id": "priorites-intersections.0.2",
+          "type": "truefalse",
+          "prompt": "Vous tournez à gauche à une intersection sans signalisation de priorité. Comme vous tournez, vous n'avez pas à céder le passage aux véhicules qui viennent en face.",
+          "answer": false,
+          "explanation": "Faux. Le conducteur qui s'apprête à quitter la route par la gauche doit céder le passage aux véhicules venant en sens inverse sur la chaussée qu'il s'apprête à quitter (R415-4 III) ; il cède aussi à celui qui vient de sa droite (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025541",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-4, R415-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.0.3",
+          "type": "mcq",
+          "prompt": "Aucun panneau, aucun feu. Vous arrivez par le sud et vous allez tout droit. Un véhicule rouge arrive par l'est, un vert par le nord. Que faites-vous ?",
+          "choices": [
+            "Je passe avant le rouge s'il me semble plus lent",
+            "Je passe en premier : je vais tout droit",
+            "Je cède le passage au véhicule vert, qui vient en face",
+            "Je cède le passage au véhicule rouge, qui vient de ma droite"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sans signalisation, on cède à celui qui vient de sa droite : ici le véhicule rouge (est). Le véhicule vert, en face et allant tout droit, ne vous gêne pas (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-croix-a-droite",
+            "alt": "Vue de dessus d'un carrefour en croix sans signalisation : votre voiture bleue arrive par le sud, une voiture rouge par l'est (à votre droite) et une voiture verte par le nord ; tous vont tout droit."
+          }
+        },
+        {
+          "id": "priorites-intersections.0.4",
+          "type": "multi",
+          "prompt": "Vous arrivez du sud et tournez à gauche pour partir vers l'ouest. Aucun panneau, aucun feu. Une voiture rouge arrive de l'ouest et va tout droit. Une voiture verte arrive de l'est et va tout droit. Quelles affirmations sont exactes ?",
+          "choices": [
+            "La voiture rouge est prioritaire car elle roule sur la grande route",
+            "Je passe avant tout le monde puisque je tourne à gauche",
+            "La voiture rouge doit me céder le passage, car je viens de sa droite",
+            "Je dois céder le passage à la voiture verte, qui vient de ma droite"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Chacun cède à celui qui vient de sa droite : vous cédez à la voiture verte (votre droite), et la voiture rouge, qui vous a à sa droite, doit vous céder le passage. Aucun panneau ne donne de caractère prioritaire à l'une des routes (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-t-gauche",
+            "alt": "Vue de dessus d'une intersection en T : votre voiture bleue arrive par la branche sud et tourne à gauche ; une voiture rouge arrive de l'ouest et une voiture verte de l'est, toutes deux tout droit sur la route est-ouest."
+          }
+        },
+        {
+          "id": "priorites-intersections.0.5",
+          "type": "multi",
+          "prompt": "Sans aucun panneau, dans lesquels de ces cas devez-vous céder le passage à tous les véhicules de la route que vous rejoignez ?",
+          "choices": [
+            "Vous sortez d'un chemin de terre",
+            "Vous quittez une route goudronnée pour une autre route de même largeur",
+            "Vous franchissez un trottoir pour sortir d'un garage",
+            "Vous sortez d'une aire de stationnement"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Le conducteur qui débouche en franchissant un trottoir, d'un accès non ouvert à la circulation publique, d'un chemin de terre ou d'une aire de stationnement doit s'engager à vitesse réduite et céder le passage à tout autre véhicule (R415-9). Entre deux routes ordinaires, la priorité à droite s'applique.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023095968",
+            "date": "2010-11-16",
+            "ref": "Code de la route R415-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-sortie-chemin",
+            "alt": "Vue de dessus : votre voiture bleue est arrêtée au bout d'un chemin de terre qui débouche sur une route goudronnée ; une voiture rouge arrive de l'ouest et une voiture verte de l'est."
+          }
+        },
+        {
+          "id": "priorites-intersections.0.6",
+          "type": "multi",
+          "prompt": "À l'approche d'une intersection, que devez-vous faire, même si vous pensez être prioritaire ?",
+          "choices": [
+            "Modérer l'allure d'autant plus que la visibilité est mauvaise",
+            "Annoncer votre approche si nécessaire",
+            "Accélérer pour dégager l'intersection plus vite",
+            "Vérifier que la chaussée que vous allez croiser est libre"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Tout conducteur qui s'approche d'une intersection doit vérifier que la chaussée qu'il va croiser est libre, circuler à une allure d'autant plus modérée que la visibilité est mauvaise et, si nécessaire, annoncer son approche (R415-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842239",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.0.7",
+          "type": "mcq",
+          "prompt": "Vous roulez en ville, sans aucun panneau. Une voiture surgit de la rue de droite. Que faites-vous ?",
+          "choices": [
+            "J'accélère pour passer avant elle",
+            "Je klaxonne et je maintiens mon allure",
+            "Je ralentis et je lui cède le passage",
+            "Je passe : j'étais là le premier"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sans signalisation, la priorité à droite s'applique : le conducteur qui vient de la gauche cède le passage à celui qui vient de sa droite (R415-5). La prudence d'approche (R415-1) impose de ralentir.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5, R415-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-rue-droite",
+            "alt": "Vue conducteur en agglomération : une rue débouche à droite sans aucun panneau et une voiture rouge s'apprête à s'engager dans l'intersection."
+          }
+        },
+        {
+          "id": "priorites-intersections.0.8",
+          "type": "order",
+          "prompt": "Les trois véhicules arrivent en même temps au carrefour en croix, tous vont tout droit, la branche ouest est vide, aucun panneau. Classez-les dans l'ordre de passage : voiture verte (nord), voiture rouge (est), voiture bleue (sud).",
+          "items": [
+            "Voiture verte, venant du nord",
+            "Voiture rouge, venant de l'est",
+            "Voiture bleue, venant du sud"
+          ],
+          "explanation": "La voiture bleue cède à la rouge (à sa droite), la rouge cède à la verte (à sa droite), et la verte n'a personne à sa droite puisque la branche ouest est vide : ordre vert, rouge, bleu (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-croix-a-droite",
+            "alt": "Vue de dessus d'un carrefour en croix sans signalisation, branche ouest vide : une voiture verte arrive du nord, une rouge de l'est et la bleue du sud."
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.1",
+      "title": "STOP, cédez-le-passage et route prioritaire",
+      "summary": "Les panneaux de priorité l'emportent sur la priorité à droite : arrêt au STOP, cédez-le-passage, route prioritaire et fin de priorité.",
+      "keyPoints": [
+        "STOP (AB4) : temps d'arrêt à la limite de la chaussée abordée, même si la voie est libre, puis céder le passage (R415-6).",
+        "Cédez-le-passage (AB3a) : céder le passage aux véhicules des autres routes ; pas d'arrêt obligatoire si l'on peut s'engager sans danger (R415-7).",
+        "Ne pas respecter un STOP ou un cédez-le-passage : contravention de 4e classe et retrait de 4 points (R415-6, R415-7).",
+        "Route à caractère prioritaire (AB6) : priorité aux intersections jusqu'au panneau de fin AB7, après lequel la priorité à droite reprend.",
+        "Hors agglomération, on cède le passage sur une route à grande circulation que l'on aborde (R415-8)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.1.1",
+          "type": "multi",
+          "prompt": "Au panneau STOP, quelles affirmations sont exactes ?",
+          "choices": [
+            "Il faut ensuite céder le passage aux véhicules des autres routes",
+            "Le temps d'arrêt se marque à la limite de la chaussée abordée",
+            "On peut passer sans s'arrêter si l'on voit que la voie est libre",
+            "Ne pas marquer l'arrêt est puni d'un retrait de 4 points"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "À une intersection signalée par un STOP, le conducteur marque un temps d'arrêt à la limite de la chaussée abordée, puis cède le passage et ne s'engage qu'après s'être assuré qu'il peut le faire sans danger. L'infraction coûte 4 points (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB4",
+            "alt": "Panneau AB4 : octogone rouge portant l'inscription STOP."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.2",
+          "type": "truefalse",
+          "prompt": "Au panneau cédez-le-passage, vous devez toujours vous arrêter complètement, même si aucun véhicule n'arrive.",
+          "answer": false,
+          "explanation": "Faux. Au cédez-le-passage, on cède le passage aux véhicules des autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger. L'arrêt n'est obligatoire que si la circulation l'impose (R415-7). L'arrêt systématique est propre au STOP.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB3a",
+            "alt": "Panneau AB3a : triangle à bordure rouge, pointe vers le bas, signalant un cédez-le-passage."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.3",
+          "type": "mcq",
+          "prompt": "Vous arrivez à un STOP. La route transversale est entièrement libre. Que faites-vous ?",
+          "choices": [
+            "Je m'avance sur la route transversale pour mieux voir, puis je m'arrête",
+            "Je m'arrête à la limite de la chaussée abordée, puis je m'engage si je peux le faire sans danger",
+            "Je m'arrête uniquement si un véhicule arrive",
+            "Je ralentis et je passe sans m'arrêter"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le STOP impose un temps d'arrêt à la limite de la chaussée abordée même si la voie est libre, puis de céder le passage et de s'engager sans danger (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-stop",
+            "alt": "Vue conducteur : une voiture approche d'un STOP avec ligne continue ; la route transversale est libre."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.4",
+          "type": "multi",
+          "prompt": "Vous êtes arrêté au STOP. Une voiture rouge arrive de votre gauche et une voiture verte de votre droite sur la route transversale, toutes deux tout droit. Que devez-vous faire ?",
+          "choices": [
+            "Passer avant elles, car vous avez marqué l'arrêt",
+            "Céder le passage à la voiture verte",
+            "Passer avant la rouge, car elle est plus loin que la verte",
+            "Céder le passage à la voiture rouge"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "Après le temps d'arrêt, le conducteur au STOP cède le passage aux véhicules circulant sur l'autre route, dans les deux sens (R415-6). Avoir marqué l'arrêt ne donne aucune priorité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-stop-deux-sens",
+            "alt": "Vue de dessus : votre voiture bleue est arrêtée à la ligne d'un STOP ; une voiture rouge arrive de l'ouest et une voiture verte de l'est sur la route transversale."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.5",
+          "type": "multi",
+          "prompt": "Vous abordez une intersection signalée par un cédez-le-passage. Des voitures arrivent des deux côtés de la route transversale. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous passez en premier si vous êtes plus près du carrefour",
+            "Vous devez vous arrêter obligatoirement même si la route est libre",
+            "Vous devez céder aux véhicules des deux sens de la route transversale",
+            "Vous ne vous engagez que si vous pouvez le faire sans danger"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Au cédez-le-passage, on cède le passage aux véhicules circulant sur l'autre ou les autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger (R415-7). L'arrêt n'est pas systématique.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-cedez-deux-sens",
+            "alt": "Vue de dessus : votre voiture bleue approche d'un cédez-le-passage ; une voiture rouge arrive de l'ouest et une voiture verte de l'est sur la route transversale."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.6",
+          "type": "multi",
+          "prompt": "Vous roulez sur une route portant ce panneau. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Cette priorité vaut aux intersections jusqu'au panneau de fin de route prioritaire",
+            "Vous êtes sur une route à caractère prioritaire",
+            "Le panneau limite la vitesse à 50 km/h",
+            "Vous devez céder le passage à droite à chaque intersection"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Le panneau AB6 (losange jaune) indique le caractère prioritaire de la route : on est prioritaire aux intersections jusqu'au panneau AB7 de fin de priorité. Il ne limite pas la vitesse.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes (panneaux de priorité) ; Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB6",
+            "alt": "Panneau AB6 : losange jaune, route à caractère prioritaire."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.7",
+          "type": "mcq",
+          "prompt": "Vous roulez sur une route prioritaire et vous passez le panneau de fin de route prioritaire (AB7). Le carrefour suivant est une croix sans aucun panneau. Une voiture arrive de votre droite. Que faites-vous ?",
+          "choices": [
+            "Je m'arrête et j'attends un signe du conducteur",
+            "Je passe : j'étais sur une route prioritaire",
+            "Je klaxonne et je passe",
+            "Je cède le passage à la voiture : la priorité à droite s'applique"
+          ],
+          "answerIndex": 3,
+          "explanation": "Après le panneau AB7, la route n'est plus prioritaire. Sans autre signalisation, la règle générale reprend : on cède le passage à celui qui vient de sa droite (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-apres-ab7",
+            "alt": "Vue de dessus : votre voiture bleue vient de passer un panneau de fin de route prioritaire et arrive à un carrefour en croix sans panneau ; une voiture rouge arrive de l'est, à votre droite."
+          }
+        },
+        {
+          "id": "priorites-intersections.1.8",
+          "type": "match",
+          "prompt": "Associez chaque panneau à la règle qu'il exprime.",
+          "pairs": [
+            {
+              "left": "STOP (AB4)",
+              "right": "Temps d'arrêt puis céder le passage"
+            },
+            {
+              "left": "Cédez-le-passage (AB3a)",
+              "right": "Céder, sans arrêt obligatoire si la voie est libre"
+            },
+            {
+              "left": "Priorité à droite (AB1)",
+              "right": "Céder aux véhicules venant de la droite"
+            },
+            {
+              "left": "Route prioritaire (AB6)",
+              "right": "Priorité aux intersections jusqu'à AB7"
+            }
+          ],
+          "explanation": "STOP : arrêt marqué puis cession (R415-6). Cédez-le-passage : cession sans arrêt systématique (R415-7). AB1 : priorité à droite (R415-5). AB6 : route à caractère prioritaire jusqu'à la fin de priorité AB7.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6, R415-7, R415-5",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.2",
+      "title": "Ronds-points et carrefours à sens giratoire",
+      "summary": "Entrer, circuler et sortir d'un giratoire : qui est prioritaire, comment changer de voie, quand signaler et comment traiter les piétons à la sortie.",
+      "keyPoints": [
+        "On cède le passage aux usagers qui circulent sur la chaussée qui ceinture le giratoire, quel que soit le classement de la route que l'on quitte (R415-10).",
+        "Un giratoire a une chaussée à sens unique, un îlot central et une signalisation spécifique (R110-2).",
+        "Sur un giratoire à plusieurs voies, tout changement de voie reste soumis aux règles de priorité et doit être signalé (R412-9).",
+        "On avertit les autres usagers avant de changer de direction, donc avant de quitter l'anneau (R412-10).",
+        "Le piéton engagé sur un passage à la sortie est prioritaire (R415-11)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.2.1",
+          "type": "mcq",
+          "prompt": "Vous abordez un carrefour à sens giratoire signalé par ce panneau. Que devez-vous faire ?",
+          "choices": [
+            "Céder uniquement aux véhicules venant de la droite",
+            "Céder le passage aux usagers qui circulent sur l'anneau",
+            "Passer en premier : vous êtes à droite des usagers de l'anneau",
+            "Vous arrêter obligatoirement avant de vous engager"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tout conducteur qui aborde un carrefour à sens giratoire cède le passage aux usagers qui circulent sur la chaussée qui le ceinture (R415-10). L'arrêt n'est pas systématique : on ne s'arrête que si l'anneau est occupé.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB25",
+            "alt": "Panneau AB25 : triangle à bordure rouge portant trois flèches blanches formant un cercle, annonçant un giratoire."
+          }
+        },
+        {
+          "id": "priorites-intersections.2.2",
+          "type": "mcq",
+          "prompt": "Vous entrez dans un giratoire par le sud. Une voiture verte est déjà sur l'anneau et arrive de votre gauche. Qui passe en premier ?",
+          "choices": [
+            "Le plus rapide des deux",
+            "La voiture verte, car elle circule déjà sur l'anneau",
+            "Le premier qui klaxonne",
+            "Vous, car vous êtes à droite de la voiture verte"
+          ],
+          "answerIndex": 1,
+          "explanation": "C'est celui qui entre qui cède : la voiture verte circule sur l'anneau et reste prioritaire (R415-10). La priorité à droite ne s'applique pas à l'entrée d'un giratoire.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-giratoire-entree",
+            "alt": "Vue de dessus d'un giratoire à une voie : votre voiture bleue approche de l'entrée sud ; une voiture verte circule sur l'anneau et arrive de votre gauche."
+          }
+        },
+        {
+          "id": "priorites-intersections.2.3",
+          "type": "multi",
+          "prompt": "Vous abordez un giratoire. Vous devez céder le passage aux usagers de l'anneau :",
+          "choices": [
+            "même si vous circulez sur une route à grande circulation",
+            "seulement s'ils sont plus nombreux que vous",
+            "uniquement s'ils arrivent de votre droite",
+            "y compris s'ils arrivent de votre gauche"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "L'obligation de céder aux usagers de l'anneau s'applique quel que soit le classement de la route que l'on s'apprête à quitter, ; ils viennent par construction de la gauche de celui qui entre (R415-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.2.4",
+          "type": "multi",
+          "prompt": "Vous approchez d'un giratoire. Une voiture grise circule sur l'anneau. Que devez-vous faire ?",
+          "choices": [
+            "Ralentir et observer l'anneau",
+            "Vous arrêter sur l'anneau pour laisser entrer les autres",
+            "Vous engager dès que vous êtes à sa hauteur",
+            "Céder le passage à la voiture grise"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "On ralentit, on observe et on cède le passage aux usagers de l'anneau (R415-10, R415-1). On n'a pas à s'arrêter sur l'anneau, et s'engager devant un usager engagé est une infraction.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10, R415-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-giratoire-entree",
+            "alt": "Vue conducteur : une voiture approche de l'entrée d'un giratoire ; une voiture grise passe sur l'anneau, de gauche à droite."
+          }
+        },
+        {
+          "id": "priorites-intersections.2.5",
+          "type": "multi",
+          "prompt": "Vous êtes dans un giratoire à deux voies et vous changez de voie pour préparer votre sortie. Quelles règles s'appliquent ?",
+          "choices": [
+            "Vous pouvez changer de voie sans clignotant s'il n'y a personne",
+            "Vous êtes toujours prioritaire sur ceux de l'autre voie, car vous êtes dans l'anneau",
+            "Le changement de voie doit être signalé aux autres conducteurs",
+            "Le changement de voie reste soumis aux règles de priorité"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Dans un giratoire à plusieurs voies, chaque changement de voie reste soumis aux règles de la priorité et doit être signalé (R412-9). Être dans l'anneau ne dispense ni de céder ni de signaler.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965688",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-giratoire-2voies",
+            "alt": "Vue de dessus d'un giratoire à deux voies : votre voiture bleue est sur la voie extérieure et une voiture rouge circule sur la voie intérieure, à sa gauche."
+          }
+        },
+        {
+          "id": "priorites-intersections.2.6",
+          "type": "multi",
+          "prompt": "Vous sortez d'un giratoire. Un piéton est déjà engagé sur le passage piétons de la sortie. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous klaxonnez pour qu'il accélère",
+            "Vous passez, car vous sortez d'un giratoire",
+            "Vous devez lui céder le passage",
+            "Vous vous arrêtez si c'est nécessaire"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Tout conducteur est tenu de céder le passage, au besoin en s'arrêtant, au piéton qui s'engage régulièrement dans la traversée (R415-11). Sortir d'un giratoire ne donne aucune priorité sur lui.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-giratoire-pieton",
+            "alt": "Vue de dessus : votre voiture bleue sort d'un giratoire par la branche est ; un piéton est engagé sur le passage piétons situé juste après la sortie."
+          }
+        },
+        {
+          "id": "priorites-intersections.2.7",
+          "type": "truefalse",
+          "prompt": "Dans un carrefour à sens giratoire dont le terre-plein central est franchissable, les conducteurs peuvent le chevaucher quand l'encombrement de leur véhicule rend cette manœuvre indispensable.",
+          "answer": true,
+          "explanation": "Vrai. Le giratoire peut comporter un terre-plein central matériellement franchissable, que les conducteurs peuvent chevaucher lorsque l'encombrement de leur véhicule rend la manœuvre indispensable (R110-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.2.8",
+          "type": "mcq",
+          "prompt": "Vous êtes sur la voie de droite d'un giratoire et vous voulez prendre la deuxième sortie. Quand signalez-vous votre intention ?",
+          "choices": [
+            "Après avoir quitté l'anneau",
+            "Jamais : vous suivez l'anneau",
+            "Avant de quitter l'anneau, avec le clignotant droit",
+            "Seulement à l'entrée du giratoire"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tout conducteur qui va changer la direction de son véhicule doit avertir les autres usagers de son intention (R412-10) : on signale à droite avant de quitter l'anneau, après avoir dépassé la sortie précédente.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842127",
+            "date": "2003-04-01",
+            "ref": "Code de la route R412-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-giratoire-sortie",
+            "alt": "Vue conducteur sur la voie de droite d'un giratoire à deux voies ; la voiture dépasse la première sortie puis met son clignotant droit pour prendre la deuxième."
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.3",
+      "title": "Feux de signalisation et agents",
+      "summary": "Rouge, jaune fixe, jaune clignotant, vert, agent : ce que chaque signal impose, et pourquoi il ne faut jamais s'engager dans un carrefour que l'on ne peut pas dégager.",
+      "keyPoints": [
+        "Feu rouge, fixe ou clignotant : arrêt absolu, avant la ligne d'arrêt matérialisée (R412-30).",
+        "Feu jaune fixe : arrêt, sauf si l'on ne peut plus arrêter son véhicule dans des conditions de sécurité suffisantes (R412-31).",
+        "Feu jaune clignotant : attention à un danger, passage autorisé sous réserve des règles de priorité (R412-32).",
+        "Feu vert : passage autorisé, mais on ne s'engage pas si l'on risque d'être immobilisé dans le carrefour (R412-33, R415-2).",
+        "Les indications d'un agent qui règle la circulation prévalent sur les feux, les panneaux et les règles (R411-28)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.3.1",
+          "type": "mcq",
+          "prompt": "Le feu est rouge. Où vous arrêtez-vous quand une ligne d'arrêt est marquée au sol ?",
+          "choices": [
+            "À l'aplomb du feu, quelle que soit la ligne",
+            "Au milieu du passage piétons",
+            "Sur la ligne d'arrêt, roues avant dessus",
+            "Avant la ligne d'arrêt"
+          ],
+          "answerIndex": 3,
+          "explanation": "Devant un feu rouge, l'arrêt est absolu et se fait, lorsqu'une ligne d'arrêt est matérialisée, en respectant la limite de cette ligne (R412-30).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-feu-rouge-ligne",
+            "alt": "Vue de dessus : votre voiture bleue s'arrête devant la ligne d'arrêt d'un feu qui vient de passer au rouge ; le passage piétons est situé au-delà de la ligne."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.2",
+          "type": "multi",
+          "prompt": "Le feu passe au jaune fixe. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous pouvez continuer si, à l'allumage du feu, vous ne pouvez plus vous arrêter dans des conditions de sécurité suffisantes",
+            "Le jaune fixe équivaut au vert",
+            "Le jaune fixe oblige à accélérer",
+            "Vous devez vous arrêter si vous pouvez le faire en sécurité"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "Devant un feu jaune fixe, tout conducteur doit marquer l'arrêt, sauf si, lors de l'allumage du feu, il ne peut plus arrêter son véhicule dans des conditions de sécurité suffisantes (R412-31).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842154",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-31",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-feu-jaune",
+            "alt": "Vue de dessus : votre voiture bleue roule à 50 km/h à 25 m d'un feu qui vient de passer au jaune fixe ; la chaussée est sèche et aucun véhicule ne vous suit."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.3",
+          "type": "mcq",
+          "prompt": "Les feux d'un carrefour clignotent jaune, sans aucun panneau de priorité. Une voiture arrive de votre droite. Que faites-vous ?",
+          "choices": [
+            "Je passe : le jaune clignotant me donne la priorité",
+            "Je passe sans ralentir si je suis plus rapide qu'elle",
+            "Je klaxonne et je passe",
+            "Je cède le passage à la voiture de droite : les règles de priorité s'appliquent"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le feu jaune clignotant attire l'attention sur un danger et autorise le passage sous réserve du respect des règles de priorité (R412-32). Sans panneau, la priorité à droite s'applique (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842155",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-32, R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-feu-jaune-clignotant",
+            "alt": "Vue de dessus d'un carrefour en croix dont les feux clignotent au jaune sur chaque branche, sans panneau : votre voiture bleue arrive par le sud, une voiture rouge par l'est, à votre droite."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.4",
+          "type": "multi",
+          "prompt": "Votre feu est vert et vous tournez à droite. Un piéton est engagé sur le passage de la rue dans laquelle vous entrez. Que devez-vous faire ?",
+          "choices": [
+            "Passer devant lui : le vert vous donne la priorité",
+            "Céder le passage au piéton",
+            "Accélérer pour passer avant lui",
+            "Ne vous engager que si vous ne risquez pas d'être immobilisé et de gêner les autres voies"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "Le feu vert autorise le passage mais ne supprime pas l'obligation de céder au piéton engagé (R415-11), et on ne s'engage dans l'intersection que si l'on ne risque pas d'y être immobilisé (R412-33).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11, R412-33",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-feu-vert-pieton",
+            "alt": "Vue de dessus : votre voiture bleue, feu vert, tourne à droite ; un piéton est déjà engagé sur le passage piétons de la rue de droite."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.5",
+          "type": "mcq",
+          "prompt": "Votre feu est vert. Un agent de la circulation, face à vous, vous fait signe de vous arrêter. Que faites-vous ?",
+          "choices": [
+            "Je ralentis et je passe si personne ne vient",
+            "Je continue : le feu est vert",
+            "Je klaxonne pour demander à passer",
+            "Je m'arrête : les indications de l'agent prévalent sur le feu"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les indications données par les agents qui règlent la circulation prévalent sur toutes les signalisations, feux et règles de circulation (R411-28).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842090",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-28",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-agent-feu-vert",
+            "alt": "Vue de dessus : votre voiture bleue approche d'un carrefour dont le feu est vert pour vous ; un agent de police au centre du carrefour, face à vous, fait un signe d'arrêt."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.6",
+          "type": "truefalse",
+          "prompt": "Un feu rouge clignotant impose, comme un feu rouge fixe, l'arrêt absolu.",
+          "answer": true,
+          "explanation": "Vrai. Tout conducteur doit marquer l'arrêt absolu devant un feu rouge, fixe ou clignotant (R412-30). C'est le cas, par exemple, aux passages à niveau.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.3.7",
+          "type": "multi",
+          "prompt": "Votre feu est vert, mais la file de voitures est arrêtée de l'autre côté du carrefour, sans espace pour vous. Que faites-vous ?",
+          "choices": [
+            "Je m'engage : j'ai le feu vert",
+            "Je ne m'engage pas : je risquerais d'y être immobilisé",
+            "Je m'arrête avant l'intersection malgré le feu vert",
+            "Je m'engage et je bloque les voies transversales, c'est toléré au vert"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "On ne s'engage dans une intersection que si l'on ne risque pas d'y être immobilisé et d'empêcher le passage des véhicules des autres voies, même au feu vert (R415-2, R412-33).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025530",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-2, R412-33",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-carrefour-bouchon",
+            "alt": "Vue conducteur : une voiture approche d'un carrefour au feu vert ; la file de l'autre côté est à l'arrêt, sans espace libre."
+          }
+        },
+        {
+          "id": "priorites-intersections.3.8",
+          "type": "match",
+          "prompt": "Associez chaque feu à ce qu'il impose.",
+          "pairs": [
+            {
+              "left": "Feu rouge fixe",
+              "right": "Arrêt absolu avant la ligne d'arrêt"
+            },
+            {
+              "left": "Feu jaune fixe",
+              "right": "Arrêt, sauf si impossible en sécurité"
+            },
+            {
+              "left": "Feu jaune clignotant",
+              "right": "Passage autorisé, priorités à respecter"
+            },
+            {
+              "left": "Feu vert",
+              "right": "Passage sauf risque d'immobilisation dans le carrefour"
+            }
+          ],
+          "explanation": "Rouge : arrêt absolu (R412-30). Jaune fixe : arrêt sauf impossibilité de s'arrêter en sécurité (R412-31). Jaune clignotant : passage sous réserve des priorités (R412-32). Vert : passage sauf immobilisation dans l'intersection (R412-33).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30, R412-31, R412-32, R412-33",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.4",
+      "title": "Véhicules prioritaires, tramways et passages à niveau",
+      "summary": "Céder aux véhicules d'urgence, ne pas dépasser un tramway à l'arrêt et franchir un passage à niveau sans prendre de risque.",
+      "keyPoints": [
+        "On cède en toutes circonstances le passage aux véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux (R415-12).",
+        "Le véhicule prioritaire reste tenu de ne pas mettre en danger les autres usagers (R432-1).",
+        "Passage à niveau : on ne s'engage pas si les barrières sont fermées ou en cours de fermeture ou d'ouverture (R422-3).",
+        "Sans barrière ni signal lumineux, on s'assure qu'aucun train n'approche ; on ne s'engage jamais si l'on risque d'y être immobilisé (R422-3).",
+        "Il est interdit de dépasser un tramway à l'arrêt du côté où s'effectue la montée ou la descente des voyageurs (R414-13)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.4.1",
+          "type": "multi",
+          "prompt": "Une ambulance du SAMU annonce son approche avec sa sirène et son gyrophare. Que devez-vous faire ?",
+          "choices": [
+            "Franchir un feu rouge pour lui faire de la place",
+            "Réduire votre vitesse et vous ranger sans danger si nécessaire",
+            "Lui céder le passage",
+            "Accélérer pour dégager rapidement la voie"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "Tout conducteur cède en toutes circonstances le passage aux véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux (R415-12) et facilite leur passage en réduisant sa vitesse et, au besoin, en se garant (R414-9). Franchir un feu rouge reste interdit (R412-30).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12, R414-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-ambulance",
+            "alt": "Vue conducteur : dans le rétroviseur, une ambulance gyrophare allumé arrive par l'arrière ; la voiture se range à droite pour la laisser passer."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.2",
+          "type": "mcq",
+          "prompt": "Vous roulez sur une route prioritaire (panneau AB6). Un camion de pompiers, gyrophare et deux-tons en marche, arrive de la route transversale à gauche et ne s'arrête pas. Que faites-vous ?",
+          "choices": [
+            "Je passe : je suis prioritaire",
+            "Je ralentis et je lui cède le passage",
+            "Je klaxonne pour qu'il s'arrête",
+            "J'accélère pour passer avant lui"
+          ],
+          "answerIndex": 1,
+          "explanation": "On cède en toutes circonstances le passage à un véhicule d'intérêt général prioritaire qui annonce son approche, même quand on est soi-même prioritaire (R415-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-pompiers-ab6",
+            "alt": "Vue de dessus : votre voiture bleue roule sur une route prioritaire ; un camion de pompiers, gyrophare allumé, arrive de la route transversale, à gauche."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.3",
+          "type": "truefalse",
+          "prompt": "Le conducteur d'un véhicule d'intérêt général prioritaire qui utilise ses avertisseurs spéciaux n'a pas à se soucier des autres usagers.",
+          "answer": false,
+          "explanation": "Faux. Il peut déroger aux règles de circulation dans les cas justifiés par l'urgence de sa mission, mais sous réserve de ne pas mettre en danger les autres usagers de la route (R432-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842345",
+            "date": "2001-03-25",
+            "ref": "Code de la route R432-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.4.4",
+          "type": "multi",
+          "prompt": "Les feux rouges d'un passage à niveau clignotent et les barrières commencent à descendre. Que devez-vous faire ?",
+          "choices": [
+            "Passer rapidement, vous avez le temps",
+            "Vous arrêter avant le passage à niveau",
+            "Ne pas vous engager : les barrières sont en cours de fermeture",
+            "Contourner la barrière par la voie opposée"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "Aucun usager ne doit s'engager sur un passage à niveau muni de barrières lorsque celles-ci sont fermées, en cours de fermeture ou d'ouverture (R422-3). Le feu rouge clignotant impose l'arrêt absolu (R412-30).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692431",
+            "date": "2024-06-11",
+            "ref": "Code de la route R422-3, R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-pn-barrieres",
+            "alt": "Vue de dessus : votre voiture bleue arrive à un passage à niveau dont les feux rouges clignotent et dont les barrières descendent ; un train approche."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.5",
+          "type": "multi",
+          "prompt": "Vous abordez un passage à niveau sans barrière ni demi-barrière ni signal lumineux. Que devez-vous faire ?",
+          "choices": [
+            "Ne pas vous engager si votre véhicule risque d'y être immobilisé",
+            "Dépasser le véhicule qui vous précède pour gagner du temps",
+            "Vous assurer qu'aucun train n'approche avant de vous engager",
+            "Traverser sans regarder : il n'y a pas de barrière donc pas de danger"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "Sans barrière, demi-barrière ni signal lumineux, aucun usager ne s'engage sans s'être assuré qu'aucun train n'approche ; on ne s'engage jamais si l'on risque d'y être immobilisé (R422-3). Dépasser est interdit à cet endroit (R414-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692431",
+            "date": "2024-06-11",
+            "ref": "Code de la route R422-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A8",
+            "alt": "Panneau A8 : triangle à bordure rouge annonçant un passage à niveau sans barrière ni demi-barrière."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.6",
+          "type": "multi",
+          "prompt": "Votre véhicule cale sur un passage à niveau. Que devez-vous faire ?",
+          "choices": [
+            "Ne rien faire tant que les barrières sont ouvertes",
+            "Prendre toutes les mesures pour faire cesser l'obstruction de la voie ferrée le plus rapidement possible",
+            "Rester dans le véhicule en attendant les secours",
+            "À défaut, faire prévenir sans délai les agents responsables du chemin de fer"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "En cas d'immobilisation forcée, le conducteur prend toutes les mesures en son pouvoir pour faire cesser le plus rapidement possible l'obstruction ou, à défaut, pour que les agents du chemin de fer soient prévenus sans délai ; à l'approche d'un train il dégage immédiatement la voie (R422-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692431",
+            "date": "2024-06-11",
+            "ref": "Code de la route R422-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-pn-panne",
+            "alt": "Vue de dessus : votre voiture bleue est immobilisée en panne sur les rails d'un passage à niveau ; le conducteur est descendu et cherche à alerter."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.7",
+          "type": "mcq",
+          "prompt": "Le passage à niveau est ouvert, mais la file de voitures de l'autre côté des rails est arrêtée et il n'y a pas la place pour votre voiture. Que faites-vous ?",
+          "choices": [
+            "Je m'arrête avant le passage à niveau et j'attends que la place se libère",
+            "Je m'engage en doublant la file",
+            "Je m'engage vite, avant la fermeture des barrières",
+            "Je m'engage et je me colle au véhicule de devant"
+          ],
+          "answerIndex": 0,
+          "explanation": "Aucun conducteur ne doit s'engager sur un passage à niveau si son véhicule risque, du fait des conditions de circulation, d'y être immobilisé (R422-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049692431",
+            "date": "2024-06-11",
+            "ref": "Code de la route R422-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-pn-file",
+            "alt": "Vue conducteur : une voiture approche d'un passage à niveau barrières levées ; la file de l'autre côté des rails est arrêtée, sans espace libre."
+          }
+        },
+        {
+          "id": "priorites-intersections.4.8",
+          "type": "mcq",
+          "prompt": "Un tramway est à l'arrêt à une station, au milieu de la rue ; les voyageurs montent et descendent du côté de votre voie. Pouvez-vous le dépasser ?",
+          "choices": [
+            "Oui, à moins de 20 km/h",
+            "Oui, en klaxonnant",
+            "Oui, par la gauche, si la voie est libre",
+            "Non : c'est interdit du côté où les voyageurs montent et descendent"
+          ],
+          "answerIndex": 3,
+          "explanation": "Il est interdit de dépasser un train ou un véhicule de transport public guidé sur rails, à l'arrêt pendant la montée ou la descente des voyageurs, du côté où elle s'effectue (R414-13).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842232",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-13",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-tram-arret",
+            "alt": "Vue de dessus : un tramway est à l'arrêt à une station, portes ouvertes côté chaussée, voyageurs qui montent et descendent ; votre voiture bleue arrive derrière lui."
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.5",
+      "title": "Dépassement et croisement",
+      "summary": "Quand dépasser, quand l'interdire, quelle distance latérale laisser aux deux-roues et comment se croiser en sécurité.",
+      "keyPoints": [
+        "Avant de dépasser : s'assurer que c'est sans danger, avertir l'usager, pouvoir reprendre sa place sans gêner (R414-4).",
+        "Distance latérale vis-à-vis d'un deux-roues, d'un piéton ou d'un cavalier : au moins 1 m en agglomération, 1,5 m hors agglomération (R414-4).",
+        "Dépassement interdit quand la visibilité est insuffisante (virage, sommet de côte) et aux intersections sans priorité (R414-11).",
+        "Dépassement interdit aux passages à niveau sans barrière et d'un tramway à l'arrêt côté voyageurs (R414-12, R414-13).",
+        "Les croisements s'effectuent à droite ; en montagne, le véhicule descendant s'arrête le premier (R414-1, R414-3)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.5.1",
+          "type": "mcq",
+          "prompt": "Vous voulez dépasser un camion lent. À 40 m devant vous commence un virage masqué par un talus ; la ligne axiale est discontinue. Pouvez-vous dépasser ?",
+          "choices": [
+            "Oui : la ligne est discontinue",
+            "Oui, si vous klaxonnez avant",
+            "Oui, si vous roulez plus vite que 80 km/h",
+            "Non : la visibilité vers l'avant est insuffisante"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tout dépassement est interdit sur une route à double sens lorsque la visibilité vers l'avant est insuffisante, notamment dans un virage ou au sommet d'une côte, sauf si l'on reste à gauche d'une ligne continue (R414-11). Une ligne discontinue n'autorise rien à elle seule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-depassement-virage",
+            "alt": "Vue de dessus : votre voiture bleue suit un camion sur une route à double sens à ligne axiale discontinue ; un virage masqué par un talus commence 40 m devant."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.2",
+          "type": "multi",
+          "prompt": "Vous dépassez un cycliste en agglomération, sur une route droite à double sens, la visibilité est excellente. Que devez-vous faire ?",
+          "choices": [
+            "Avertir le cycliste de votre intention",
+            "Laisser au moins 1 m de distance latérale",
+            "Vous contenter de le frôler s'il roule lentement",
+            "Laisser 50 cm seulement s'il roule lentement"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Avant de dépasser, on avertit l'usager que l'on veut dépasser et on ne s'en approche pas latéralement à moins d'un mètre en agglomération (un mètre et demi hors agglomération) lorsqu'il s'agit d'un engin à deux roues, d'un piéton, d'un cavalier ou d'un animal (R414-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-depassement-velo-agglo",
+            "alt": "Vue de dessus : votre voiture bleue dépasse un cycliste sur une route droite en agglomération, ligne discontinue, avec une cote de 1,2 m d'écart latéral."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.3",
+          "type": "mcq",
+          "prompt": "Hors agglomération, vous dépassez un cycliste. Quelle distance latérale minimale devez-vous laisser ?",
+          "choices": [
+            "1 m",
+            "2 m",
+            "1,5 m",
+            "0,5 m"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hors agglomération, on ne doit pas s'approcher latéralement à moins d'un mètre et demi d'un engin à deux roues ; en agglomération, la distance est d'un mètre (R414-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-depassement-velo",
+            "alt": "Vue conducteur : une voiture dépasse un cycliste sur une route départementale, avec une règle en surimpression indiquant 1,6 m d'écart."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.4",
+          "type": "mcq",
+          "prompt": "Le véhicule qui vous précède a mis son clignotant gauche, ralentit et se déporte vers l'axe pour tourner à gauche. La route est droite, la visibilité excellente. Si vous le dépassez, de quel côté le faites-vous ?",
+          "choices": [
+            "Je klaxonne pour qu'il se rabatte",
+            "Par la droite",
+            "Par la gauche, comme toujours",
+            "Des deux côtés, indifféremment"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les dépassements s'effectuent à gauche, mais tout conducteur doit dépasser par la droite un véhicule dont le conducteur a signalé qu'il se disposait à changer de direction vers la gauche (R414-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842219",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-depassement-droite",
+            "alt": "Vue de dessus : une voiture rouge, clignotant gauche allumé, se déporte vers l'axe pour tourner à gauche ; votre voiture bleue arrive derrière elle."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.5",
+          "type": "multi",
+          "prompt": "Dans lesquels de ces cas le dépassement est-il interdit ?",
+          "choices": [
+            "À la traversée d'une voie ferrée sans barrière ni demi-barrière",
+            "Au sommet d'une côte où la visibilité vers l'avant est insuffisante, sur route à double sens",
+            "D'un tramway à l'arrêt, du côté où les voyageurs montent ou descendent",
+            "D'une voiture qui roule lentement sur une ligne droite dégagée, sans circulation en face"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le dépassement est interdit quand la visibilité vers l'avant est insuffisante (R414-11), aux traversées de voies ferrées non munies de barrières (R414-12) et pour un tramway à l'arrêt côté voyageurs (R414-13). Sur ligne droite dégagée et sans circulation en face, il reste possible.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-11, R414-12, R414-13",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.5.6",
+          "type": "truefalse",
+          "prompt": "Vous pouvez chevaucher une ligne continue axiale pour dépasser un cycliste, si la visibilité est excellente, personne ne vient en face et vous laissez la distance latérale requise.",
+          "answer": true,
+          "explanation": "Vrai. Les lignes continues interdisent le franchissement et le chevauchement, mais le chevauchement est autorisé pour dépasser un engin de déplacement personnel motorisé, un cyclomobile léger ou un cycle dans les conditions de l'article R414-4 (R412-19).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-velo-ligne-continue",
+            "alt": "Vue de dessus : votre voiture bleue chevauche une ligne axiale continue pour dépasser un cycliste, visibilité totale et personne en face ; la distance latérale est de 1,5 m."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.7",
+          "type": "mcq",
+          "prompt": "Vous suivez une voiture à l'approche d'une intersection en croix sans feu, sans panneau et sans agent. Pouvez-vous la dépasser ?",
+          "choices": [
+            "Non : le dépassement est interdit aux intersections sans priorité pour vous",
+            "Oui, si vous clignotez à gauche",
+            "Oui, si la voiture roule très lentement",
+            "Oui, à moins de 30 km/h"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hors deux-roues, tout dépassement est interdit aux intersections, sauf si les conducteurs des autres routes doivent céder le passage (STOP, cédez-le-passage, route à grande circulation) ou si l'intersection est réglée par feux ou par un agent (R414-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-depassement-carrefour",
+            "alt": "Vue de dessus : votre voiture bleue suit une voiture rouge à 20 m d'une intersection en croix sans feu ni panneau ; une voiture verte s'approche par l'est."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.8",
+          "type": "multi",
+          "prompt": "Sur une route de montagne étroite, le croisement est difficile ; vous descendez, une voiture de même catégorie monte vers vous. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Si l'un des deux doit reculer, c'est en principe le descendant, sauf si c'est manifestement plus facile pour le montant",
+            "Le véhicule descendant doit s'arrêter à temps le premier",
+            "Le véhicule montant doit toujours reculer",
+            "Le véhicule descendant est toujours prioritaire"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Sur les routes de montagne ou à forte déclivité, quand le croisement est difficile, le véhicule descendant s'arrête à temps le premier ; pour des véhicules de même catégorie, c'est le descendant qui recule, sauf s'il est manifestement plus facile pour le montant de le faire (R414-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842213",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-croisement-montagne",
+            "alt": "Vue de dessus : votre voiture bleue descend une route de montagne étroite ; une voiture verte monte vers vous, sans place d'évitement proche."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.9",
+          "type": "blank",
+          "prompt": "Les croisements s'effectuent ___ : chaque conducteur serre sur sa droite autant que la présence d'autres usagers le permet.",
+          "options": [
+            "indifféremment",
+            "à gauche",
+            "à droite"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les croisements s'effectuent à droite, chaque conducteur serrant sur sa droite autant que le lui permet la présence d'autres usagers (R414-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842211",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.6",
+      "title": "Insertion, piétons et cyclistes",
+      "summary": "S'insérer sur l'autoroute, céder aux piétons et aux cyclistes quand on tourne, et respecter les zones où le piéton est prioritaire.",
+      "keyPoints": [
+        "Sur une bretelle de raccordement autoroutière, on cède le passage aux véhicules qui circulent sur l'autoroute (R421-3).",
+        "Une sortie annoncée : on gagne la voie utile au plus tard aux signaux du début de la bretelle (R421-4).",
+        "On cède au piéton qui s'engage régulièrement ou manifeste clairement l'intention de traverser, et à celui qui circule en aire piétonne ou en zone de rencontre (R415-11).",
+        "En tournant, on cède aux cycles et aux engins de déplacement personnel qui circulent sur les pistes cyclables traversant la chaussée où l'on s'engage (R415-3, R415-4).",
+        "Zone de rencontre : 20 km/h, piétons prioritaires ; zone 30 : 30 km/h ; aire piétonne : allure du pas (R110-2)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.6.1",
+          "type": "multi",
+          "prompt": "Vous vous insérez sur l'autoroute par la bretelle d'accès. Que devez-vous faire ?",
+          "choices": [
+            "Céder le passage aux véhicules qui circulent sur l'autoroute",
+            "Vous insérer en priorité : la voie d'insertion vous donne la priorité",
+            "Vous insérer juste devant un véhicule rapide, il freinera",
+            "Signaler votre intention avant de vous insérer"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "Tout conducteur qui emprunte une bretelle de raccordement autoroutière cède le passage aux véhicules qui circulent sur l'autoroute (R421-3) ; il avertit de son intention avant de reprendre sa place dans le courant de la circulation (R412-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3, R412-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-insertion-autoroute",
+            "alt": "Vue conducteur sur une voie d'insertion d'autoroute : un camion passe sur la voie de droite, un espace libre le suit, puis une voiture grise."
+          }
+        },
+        {
+          "id": "priorites-intersections.6.2",
+          "type": "mcq",
+          "prompt": "Vous tournez à droite dans une rue sans feux. Un piéton est engagé sur le passage piétons de cette rue. Que faites-vous ?",
+          "choices": [
+            "Je lui cède le passage, au besoin en m'arrêtant",
+            "Je passe devant lui en klaxonnant",
+            "Je passe si je suis lent",
+            "Je passe : je suis déjà engagé dans le virage"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tout conducteur est tenu de céder le passage, au besoin en s'arrêtant, au piéton qui s'engage régulièrement dans la traversée d'une chaussée ; c'est vrai aussi pour la rue dans laquelle on tourne (R415-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-pieton-tourne-droite",
+            "alt": "Vue de dessus : votre voiture bleue tourne à droite ; un piéton est déjà engagé sur le passage piétons de la rue dans laquelle vous entrez."
+          }
+        },
+        {
+          "id": "priorites-intersections.6.3",
+          "type": "multi",
+          "prompt": "Vous devez céder le passage, au besoin en vous arrêtant, au piéton :",
+          "choices": [
+            "qui manifeste clairement l'intention de traverser",
+            "qui attend sur le trottoir, sans regarder la chaussée",
+            "qui s'engage régulièrement dans la traversée de la chaussée",
+            "qui circule dans une aire piétonne ou une zone de rencontre"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Le conducteur cède au piéton qui s'engage régulièrement dans la traversée, qui manifeste clairement l'intention de le faire ou qui circule dans une aire piétonne ou une zone de rencontre (R415-11). Un piéton qui attend sans intention de traverser n'est pas concerné.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.6.4",
+          "type": "multi",
+          "prompt": "Vous roulez vers le nord et vous tournez à droite. Un cycliste arrive sur la piste cyclable à votre droite, dans le même sens, et va tout droit. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il doit vous céder, car vous êtes un véhicule motorisé",
+            "Vous êtes prioritaire car vous avez commencé à tourner",
+            "La piste cyclable est traitée comme une voie de la chaussée principale pour les règles de priorité",
+            "Vous devez lui céder le passage"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Le conducteur qui tourne cède aux cycles qui circulent sur les pistes cyclables traversant la chaussée dans laquelle il s'engage (R415-3) ; pour l'application des règles de priorité, la piste est considérée comme une voie de la chaussée principale qu'elle longe (R415-14).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278135",
+            "date": "2019-10-25",
+            "ref": "Code de la route R415-3, R415-14",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-piste-cyclable-droite",
+            "alt": "Vue de dessus : votre voiture bleue tourne à droite dans une rue latérale ; un cycliste roule sur la piste cyclable verte à votre droite, dans le même sens, et va tout droit."
+          }
+        },
+        {
+          "id": "priorites-intersections.6.5",
+          "type": "truefalse",
+          "prompt": "Un automobiliste peut s'engager dans l'espace situé entre les deux lignes d'arrêt d'un feu (sas pour cyclistes) même s'il risque d'y être immobilisé.",
+          "answer": false,
+          "explanation": "Faux. Un conducteur d'un véhicule autre qu'un engin de déplacement personnel motorisé, un cyclomobile léger ou un cycle ne doit pas s'engager dans l'espace compris entre les deux lignes d'arrêt lorsque son véhicule risque d'y être immobilisé (R415-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025530",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.6.6",
+          "type": "multi",
+          "prompt": "Vous entrez dans une zone de rencontre ; un piéton traverse la chaussée en dehors de tout passage. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous passez devant lui : il n'y a pas de passage piétons",
+            "Les piétons n'ont pas le droit de circuler sur la chaussée",
+            "La vitesse est limitée à 20 km/h",
+            "Le piéton est prioritaire sur les véhicules"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "En zone de rencontre, les piétons sont autorisés à circuler sur la chaussée et bénéficient de la priorité sur les véhicules, dont la vitesse est limitée à 20 km/h (R110-2, R415-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2, R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-zone-rencontre",
+            "alt": "Vue de dessus : votre voiture bleue roule dans une zone de rencontre (panneau B52) ; un piéton traverse la chaussée en diagonale, sans passage matérialisé."
+          }
+        },
+        {
+          "id": "priorites-intersections.6.7",
+          "type": "match",
+          "prompt": "Associez chaque zone à sa règle.",
+          "pairs": [
+            {
+              "left": "Zone 30",
+              "right": "Vitesse limitée à 30 km/h"
+            },
+            {
+              "left": "Zone de rencontre",
+              "right": "20 km/h, piétons prioritaires"
+            },
+            {
+              "left": "Aire piétonne",
+              "right": "Allure du pas, piétons prioritaires"
+            }
+          ],
+          "explanation": "Zone 30 : 30 km/h ; zone de rencontre : 20 km/h et priorité aux piétons ; aire piétonne : seuls les véhicules nécessaires à la desserte interne y circulent, à l'allure du pas, les piétons étant prioritaires (R110-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.6.8",
+          "type": "blank",
+          "prompt": "Dès qu'une bretelle de sortie d'autoroute est annoncée, la manœuvre pour gagner la voie utile doit être achevée au plus tard au moment où l'on atteint les ___ placés au début de la bretelle.",
+          "options": [
+            "glissières",
+            "signaux",
+            "feux de détresse"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sur autoroute, la manœuvre pour gagner la voie de sortie (ou la bonne branche d'une bifurcation) doit être achevée au plus tard au moment où le conducteur atteint les signaux placés au début de la bretelle (R421-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842315",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-4",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.7",
+      "title": "Distances de sécurité, arrêt et stationnement",
+      "summary": "Garder deux secondes derrière le véhicule qui précède et savoir qualifier un arrêt ou un stationnement : gênant, très gênant, dangereux ou abusif.",
+      "keyPoints": [
+        "La distance de sécurité est celle parcourue en au moins deux secondes (R412-12) ; la contravention coûte 3 points.",
+        "Hors agglomération, deux véhicules de PTAC supérieur à 3,5 t (ou de plus de 7 m) qui se suivent à la même vitesse : au moins 50 m (R412-12).",
+        "Arrêt ou stationnement dangereux : visibilité insuffisante près des intersections, virages, sommets de côte, passages à niveau (R417-9).",
+        "Très gênant : passage piétons, trottoir, 5 m en amont d'un passage piétons hors emplacement matérialisé, bouche d'incendie (R417-11).",
+        "Stationnement abusif : au-delà de sept jours consécutifs au même point (R417-12)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.7.1",
+          "type": "multi",
+          "prompt": "Vous suivez une voiture sur autoroute. Elle passe devant un poteau fixe, et vous passez devant le même poteau une seconde plus tard. Que dire de votre distance de sécurité ?",
+          "choices": [
+            "Elle est correcte tant que vous roulez à moins de 130 km/h",
+            "Une seconde suffit sur autoroute",
+            "Vous devez augmenter l'intervalle",
+            "Elle est insuffisante : le Code impose au moins deux secondes"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "La distance de sécurité correspond à la distance parcourue pendant au moins deux secondes ; elle est d'autant plus grande que la vitesse est élevée (R412-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "priorites-clip-distance-securite",
+            "alt": "Vue conducteur sur autoroute : un chronomètre en surimpression mesure 1,0 s entre le passage de la voiture de devant et celui du capot devant un poteau fixe."
+          }
+        },
+        {
+          "id": "priorites-intersections.7.2",
+          "type": "blank",
+          "prompt": "La distance de sécurité correspond à la distance parcourue par le véhicule pendant un délai d'au moins ___ secondes.",
+          "options": [
+            "cinq",
+            "deux",
+            "une"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le Code de la route précise que la distance de sécurité correspond à la distance parcourue par le véhicule pendant un délai d'au moins deux secondes (R412-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.7.3",
+          "type": "mcq",
+          "prompt": "Hors agglomération, deux poids lourds de plus de 3,5 tonnes se suivent à la même vitesse. Quelle distance de sécurité minimale le Code impose-t-il ?",
+          "choices": [
+            "25 m",
+            "2 m",
+            "100 m",
+            "50 m"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hors agglomération, lorsque des véhicules dont le poids total autorisé en charge dépasse 3,5 tonnes (ou dont la longueur dépasse 7 m) se suivent à la même vitesse, la distance de sécurité est d'au moins 50 m (R412-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-poids-lourds-50m",
+            "alt": "Vue de dessus : deux camions de 19 tonnes roulent à 80 km/h dans la voie de droite d'une route à quatre voies ; une jauge mesure 30 m entre eux, puis 50 m."
+          }
+        },
+        {
+          "id": "priorites-intersections.7.4",
+          "type": "mcq",
+          "prompt": "Vous garez votre voiture sur le bord droit de la route, à 10 m avant l'entrée d'un virage masqué où la visibilité est de 25 m. Comment qualifie-t-on ce stationnement ?",
+          "choices": [
+            "Autorisé pour moins de 5 minutes",
+            "Autorisé si les feux de détresse sont allumés",
+            "Gênant",
+            "Dangereux"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sont notamment considérés comme dangereux, lorsque la visibilité est insuffisante, l'arrêt et le stationnement à proximité des intersections, des virages, des sommets de côte et des passages à niveau (R417-9).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842293",
+            "date": "2003-04-01",
+            "ref": "Code de la route R417-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-stationnement-virage",
+            "alt": "Vue de dessus : une voiture bleue est garée sur le bord droit à 10 m d'un virage masqué par une haie ; une voiture rouge arrive à 70 km/h et doit se déporter."
+          }
+        },
+        {
+          "id": "priorites-intersections.7.5",
+          "type": "multi",
+          "prompt": "Lesquels de ces arrêts ou stationnements sont considérés comme très gênants ?",
+          "choices": [
+            "En double file",
+            "Sur un passage piétons",
+            "Sur un trottoir, pour une voiture",
+            "Au droit d'une bouche d'incendie"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Sont très gênants l'arrêt ou le stationnement d'un véhicule sur un passage réservé aux piétons, d'un véhicule motorisé sur un trottoir (hors deux-roues motorisés) et au droit d'une bouche d'incendie (R417-11). La double file est gênante (R417-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11, R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.7.6",
+          "type": "mcq",
+          "prompt": "Vous vous garez à 3 m en amont d'un passage piétons, en dehors de tout emplacement matérialisé. Comment qualifie-t-on ce stationnement ?",
+          "choices": [
+            "Gênant seulement",
+            "Très gênant",
+            "Autorisé s'il n'y a pas de piéton",
+            "Autorisé : le passage est libre"
+          ],
+          "answerIndex": 1,
+          "explanation": "Est très gênant le stationnement d'un véhicule motorisé sur une distance de cinq mètres en amont des passages piétons, dans le sens de la circulation, en dehors des emplacements matérialisés (R417-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-stationnement-passage-pieton",
+            "alt": "Vue de dessus : votre voiture bleue est garée à 3 m en amont d'un passage piétons, hors emplacement matérialisé ; un piéton attend, masqué par elle."
+          }
+        },
+        {
+          "id": "priorites-intersections.7.7",
+          "type": "multi",
+          "prompt": "Concernant la position d'un véhicule à l'arrêt ou en stationnement, quelles affirmations sont exactes ?",
+          "choices": [
+            "En agglomération, sur une chaussée à double sens, on se place du côté droit, sauf disposition contraire de l'autorité",
+            "En agglomération, sur une chaussée à sens unique, on peut se placer à droite ou à gauche, sauf disposition contraire",
+            "Hors agglomération, sur la chaussée, on se place indifféremment à gauche ou à droite d'une route à double sens",
+            "Hors agglomération, on se place autant que possible hors de la chaussée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "En agglomération : côté droit sur chaussée à double sens, droite ou gauche sur chaussée à sens unique (R417-1). Hors agglomération : autant que possible hors de la chaussée, et sur la chaussée côté droit si elle est à double sens (R417-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851510",
+            "date": "2015-07-04",
+            "ref": "Code de la route R417-1, R417-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.7.8",
+          "type": "match",
+          "prompt": "Associez chaque situation à sa qualification.",
+          "pairs": [
+            {
+              "left": "Devant l'entrée carrossable d'un immeuble",
+              "right": "Stationnement gênant"
+            },
+            {
+              "left": "Sur un passage piétons",
+              "right": "Stationnement très gênant"
+            },
+            {
+              "left": "À proximité d'un virage sans visibilité",
+              "right": "Stationnement dangereux"
+            },
+            {
+              "left": "Plus de sept jours au même point de la voie publique",
+              "right": "Stationnement abusif"
+            }
+          ],
+          "explanation": "Devant une entrée carrossable : gênant (R417-10). Sur un passage piétons : très gênant (R417-11). Près d'un virage sans visibilité : dangereux (R417-9). Plus de sept jours consécutifs au même point : abusif (R417-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11, R417-10, R417-9, R417-12",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorites-intersections.8",
+      "title": "Révision : priorités et intersections",
+      "summary": "Un mélange de cas piégeux pour fixer les réflexes : priorité à droite, panneaux, tourne-à-gauche, passages à niveau, distances et sanctions.",
+      "keyPoints": [
+        "Les panneaux et feux l'emportent sur la priorité à droite ; sans eux, on cède à droite (R415-5).",
+        "Tourner à gauche : on cède à droite et en face (R415-5, R415-4).",
+        "STOP : arrêt puis cession ; cédez-le-passage et giratoire : on cède sans arrêt obligatoire (R415-6, R415-7, R415-10).",
+        "Aucun dépassement avant un passage à niveau sans barrière (R414-12).",
+        "Distance de sécurité : au moins 2 secondes, soit 50 m à 90 km/h (R412-12)."
+      ],
+      "questions": [
+        {
+          "id": "priorites-intersections.8.1",
+          "type": "mcq",
+          "prompt": "Vous venez de passer un panneau de fin de route prioritaire (AB7). Vous arrivez à un carrefour sans panneau ; une voiture arrive de la droite en même temps que vous. Que faites-vous ?",
+          "choices": [
+            "Je passe si je suis plus rapide",
+            "Je cède le passage à la voiture venant de ma droite",
+            "Je passe : je roulais sur une route prioritaire",
+            "Je m'arrête et j'attends un signe de l'autre conducteur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une fois la route prioritaire terminée, la règle générale s'applique : on cède le passage à celui qui vient de sa droite (R415-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-apres-ab7",
+            "alt": "Vue de dessus : votre voiture bleue vient de dépasser un panneau de fin de route prioritaire ; une voiture rouge arrive de la droite au carrefour sans panneau."
+          }
+        },
+        {
+          "id": "priorites-intersections.8.2",
+          "type": "multi",
+          "prompt": "Sans panneau ni feu, vous tournez à gauche. Une voiture arrive en face, tout droit, une autre de votre droite, tout droit. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous cédez à la voiture qui vient de votre droite",
+            "Vous passez avant celle d'en face, car elle est à votre gauche",
+            "Vous passez en premier, car vous avez le clignotant",
+            "Vous cédez à la voiture qui vient en face"
+          ],
+          "answerIndexes": [
+            0,
+            3
+          ],
+          "explanation": "On cède à celui qui vient de sa droite (R415-5) et, en tournant à gauche, aux véhicules qui viennent en sens inverse sur la chaussée que l'on quitte (R415-4). Le clignotant n'accorde aucune priorité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5, R415-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-gauche-face",
+            "alt": "Vue de dessus : votre voiture bleue tourne à gauche ; une voiture verte arrive en face et une voiture rouge arrive de la droite, toutes deux tout droit."
+          }
+        },
+        {
+          "id": "priorites-intersections.8.3",
+          "type": "truefalse",
+          "prompt": "Un conducteur qui sort d'un chemin de terre est prioritaire s'il arrive par la droite de la route goudronnée.",
+          "answer": false,
+          "explanation": "Faux. Le conducteur qui débouche d'un chemin de terre doit céder le passage à tout autre véhicule, quel que soit le côté d'où il arrive (R415-9).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023095968",
+            "date": "2010-11-16",
+            "ref": "Code de la route R415-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.8.4",
+          "type": "multi",
+          "prompt": "Lesquelles de ces situations n'imposent pas un arrêt obligatoire quand la voie est libre ?",
+          "choices": [
+            "Le STOP",
+            "Le cédez-le-passage",
+            "Une intersection à priorité à droite sans panneau",
+            "L'entrée d'un carrefour à sens giratoire"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Au cédez-le-passage, à l'entrée d'un giratoire et à une intersection à priorité à droite, on cède le passage mais on ne s'arrête que si c'est nécessaire (R415-7, R415-10, R415-5). Le STOP impose un temps d'arrêt dans tous les cas (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-7, R415-10, R415-5, R415-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.8.5",
+          "type": "mcq",
+          "prompt": "Vous voulez dépasser un tracteur lent à l'approche d'un passage à niveau sans barrière ; la route est droite et dégagée. Que faites-vous ?",
+          "choices": [
+            "Je dépasse vite avant les rails",
+            "Je ne dépasse pas : c'est interdit aux traversées de voies ferrées sans barrière",
+            "Je dépasse en klaxonnant",
+            "Je dépasse si aucun train n'est en vue"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tout dépassement est interdit aux traversées de voies ferrées non munies de barrières ou de demi-barrières (R414-12), même si aucun train n'est visible.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842230",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-pn-depassement",
+            "alt": "Vue de dessus : votre voiture bleue suit un tracteur à 30 m d'un passage à niveau sans barrière ; la route est droite et dégagée, aucun train n'est visible."
+          }
+        },
+        {
+          "id": "priorites-intersections.8.6",
+          "type": "order",
+          "prompt": "Classez dans l'ordre les actions à accomplir à un STOP.",
+          "items": [
+            "Marquer un temps d'arrêt à la limite de la chaussée abordée",
+            "Céder le passage aux véhicules des autres routes",
+            "S'assurer que l'on peut s'engager sans danger",
+            "S'engager dans l'intersection"
+          ],
+          "explanation": "Au STOP, on marque un temps d'arrêt à la limite de la chaussée abordée, on cède le passage aux véhicules des autres routes, on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.8.7",
+          "type": "mcq",
+          "prompt": "Vous roulez à 90 km/h derrière une voiture, sur route sèche. Quelle distance de sécurité minimale le Code impose-t-il ?",
+          "choices": [
+            "90 m",
+            "10 m",
+            "50 m, soit deux secondes",
+            "25 m, soit une seconde"
+          ],
+          "answerIndex": 2,
+          "explanation": "À 90 km/h, on parcourt 25 m par seconde : le Code impose une distance de sécurité correspondant à au moins deux secondes, soit 50 m (R412-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "priorites-distance-90",
+            "alt": "Vue de dessus : une voiture bleue roule à 90 km/h derrière une voiture rouge ; une jauge affiche l'écart (20 m, puis 50 m)."
+          }
+        },
+        {
+          "id": "priorites-intersections.8.8",
+          "type": "multi",
+          "prompt": "Lesquelles de ces infractions font perdre 4 points du permis ?",
+          "choices": [
+            "Ne pas respecter la distance de sécurité",
+            "Ne pas marquer l'arrêt à un STOP",
+            "Franchir un feu rouge fixe",
+            "Ne pas céder le passage à un véhicule venant de sa droite sans signalisation"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le non-respect de la priorité à droite (R415-5), du STOP (R415-6) et du feu rouge (R412-30) donne lieu de plein droit à la réduction de quatre points ; la distance de sécurité insuffisante en retire trois (R412-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-5, R415-6, R412-30, R412-12",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}
