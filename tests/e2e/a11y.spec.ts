@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { firstAvailableCourse, hashUrl, learnerState, seedStore, skipWelcome } from './helpers';
+import { firstAvailableCourse, hashUrl, learnerState, playSession, seedStore, skipWelcome } from './helpers';
 
 const course = firstAvailableCourse();
 
@@ -47,9 +47,69 @@ for (const viewport of VIEWPORTS) {
   }
 }
 
-test('axe: welcome screen', async ({ page }) => {
-  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
-  await page.goto('./');
-  await page.waitForLoadState('networkidle');
-  expect(await violations(page)).toEqual([]);
-});
+for (const scheme of SCHEMES) {
+  test(`axe: onboarding screens, ${scheme}`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
+    await page.goto('./');
+    const next = page.getByRole('button', { name: 'Continuer', exact: true });
+    const found: string[] = [];
+    const check = async (name: string) => {
+      await page.waitForTimeout(150);
+      found.push(...(await violations(page)).map((v) => `[${name}] ${v}`));
+    };
+    await expect(page.getByRole('button', { name: 'Commencer', exact: true })).toBeVisible();
+    await check('welcome');
+    await page.getByRole('button', { name: 'Commencer', exact: true }).click();
+    await page.getByRole('radio', { name: /Ce mois-ci/ }).check();
+    await check('exam');
+    await next.click();
+    await page.getByRole('radio', { name: /déjà des notions/ }).check();
+    await check('level');
+    await next.click();
+    await page.getByRole('checkbox', { name: /travail/ }).check();
+    await check('reasons');
+    await next.click();
+    await check('name');
+    await next.click();
+    await page.getByRole('radio', { name: /15 min/ }).check();
+    await check('goal');
+    await next.click();
+    await expect(page.getByRole('button', { name: 'Commencer à apprendre' })).toBeVisible();
+    await check('ready');
+    expect(found).toEqual([]);
+  });
+}
+
+for (const scheme of SCHEMES) {
+  test(`axe: end-of-lesson sequence, phone, ${scheme}`, async ({ page }) => {
+    test.skip(course === null, 'aucun thème de contenu pour le moment');
+    test.setTimeout(180_000);
+    const theme = course!;
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
+    await skipWelcome(page);
+    await page.goto('./');
+    // Every lesson but the first is done, and the goal is tiny: streak, goal, achievements and chest all show.
+    const done = Object.fromEntries(theme.lessons.slice(1).map((l) => [l.id, { score: 1, at: Date.now() }]));
+    await seedStore(page, JSON.stringify({ state: learnerState({ lessonDone: done, settings: { dailyGoalXp: 10, sound: false, reducedMotion: false } }), version: 1 }));
+    await page.goto(hashUrl(`/lecon/${theme.slug}/${theme.lessons[0]!.id}`));
+    await playSession(page, theme.lessons[0]!.questions);
+    const found: string[] = [];
+    for (let step = 0; step < 14; step += 1) {
+      const heading = (await page.getByRole('heading', { level: 1 }).first().textContent()) ?? `step ${step}`;
+      found.push(...(await violations(page)).map((v) => `[${heading}] ${v}`));
+      const final = page.getByRole('link', { name: 'Continuer' });
+      if (await final.isVisible()) break;
+      for (const name of ['Allumer ma série', 'Ouvrir le coffre']) {
+        const special = page.getByRole('button', { name });
+        if (await special.isVisible()) {
+          await special.click();
+          found.push(...(await violations(page)).map((v) => `[${heading} (après)] ${v}`));
+        }
+      }
+      await page.getByRole('button', { name: /^(Récupérer mes XP|Continuer)$/ }).click();
+    }
+    expect(found).toEqual([]);
+  });
+}

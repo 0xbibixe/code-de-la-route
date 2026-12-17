@@ -81,3 +81,40 @@ describe('store rehydrate keeps a backup of dropped data', () => {
     expect(localStorage.getItem(BACKUP_KEY)).toBeNull();
   });
 });
+
+describe('migrateWithReport: onboarding profile (additive)', () => {
+  const profile = {
+    examWhen: 'month',
+    level: 'novice',
+    reasons: ['job'],
+    completedAt: 1000,
+    recommended: ['signalisation'],
+  };
+
+  it('a blob without profile is valid and stays without', () => {
+    const { state, lossy } = migrateWithReport(valid());
+    expect(lossy).toBe(false);
+    expect(state).not.toHaveProperty('profile');
+  });
+
+  it('keeps a valid profile', () => {
+    const { state, lossy } = migrateWithReport({ ...valid(), profile });
+    expect(lossy).toBe(false);
+    expect(state.profile).toEqual(profile);
+  });
+
+  it('drops a corrupt profile, reports it and keeps the rest', () => {
+    const { state, lossy } = migrateWithReport({ ...valid(), profile: { ...profile, level: 'expert' } });
+    expect(lossy).toBe(true);
+    expect(state).not.toHaveProperty('profile');
+    expect(state.xp).toBe(120);
+  });
+});
+
+describe('resetAll clears the onboarding profile', () => {
+  it('forgets the profile with the rest of the progress', () => {
+    useLearner.setState({ profile: { examWhen: 'week', level: 'novice', reasons: [], completedAt: 1, recommended: [] } });
+    useLearner.getState().resetAll();
+    expect(useLearner.getState().profile).toBeUndefined();
+  });
+});

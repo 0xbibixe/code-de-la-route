@@ -111,7 +111,8 @@ export interface PlayOptions {
   inspect?: (q: Question, phase: 'question' | 'feedback') => Promise<void>;
 }
 
-const RESULT = /^(Leçon|Entraînement) terminé/;
+/** First screen of the end-of-lesson sequence (or the out-of-hearts screen). */
+const RESULT = /^(Leçon|Entraînement) terminé|^Plus de cœurs$/;
 
 /** Plays the open session to its result screen; returns every answer given, in order. */
 export async function playSession(page: Page, pool: readonly Question[], opts: PlayOptions = {}): Promise<Played[]> {
@@ -177,4 +178,18 @@ export function learnerState(patch: Record<string, unknown> = {}) {
 export async function seedStore(page: Page, value: string): Promise<void> {
   await page.evaluate(([k, v]) => localStorage.setItem(k!, v!), [STORE_KEY, value]);
   await page.reload();
+}
+
+/** Goes through the whole first-run onboarding (month, notions, 15 min) down to the home screen. */
+export async function completeOnboarding(page: Page): Promise<void> {
+  await page.getByRole('button', { name: 'Commencer', exact: true }).click();
+  await page.getByRole('radio', { name: /Ce mois-ci/ }).check();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
+  await page.getByRole('radio', { name: /déjà des notions/ }).check();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click(); // reasons (optional)
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click(); // name (optional)
+  await page.getByRole('radio', { name: /15 min/ }).check();
+  await page.getByRole('button', { name: 'Continuer', exact: true }).click();
+  await page.getByRole('button', { name: 'Commencer à apprendre' }).click();
 }

@@ -1,4 +1,5 @@
 import type { ExamRecord, ExamSeconds } from './exam';
+import type { LearnerProfile } from './profile';
 import { freshHearts, type Hearts } from './hearts';
 import type { Box } from './srs';
 import { freshStreak, type Streak } from './streak';
@@ -30,6 +31,8 @@ export interface LearnerState {
   /** Mock exam attempts, oldest first, at most EXAM_HISTORY_MAX. */
   exams: ExamRecord[];
   settings: LearnerSettings;
+  /** Onboarding answers; additive (absent on older blobs and when onboarding was skipped). */
+  profile?: LearnerProfile;
 }
 
 export const DEFAULT_DAILY_GOAL_XP = 30;

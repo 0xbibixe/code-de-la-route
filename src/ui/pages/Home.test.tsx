@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, screen, within } from '@testing-library/react';
+import { cleanup, screen } from '@testing-library/react';
 import { renderApp, seedLearner } from '../../../tests/ui/render';
 import { fixtureCourse, FIXTURE_SLUG } from '../../../tests/fixtures/course';
 import { completeOnboarding } from '../../../tests/ui/onboardingFlow';

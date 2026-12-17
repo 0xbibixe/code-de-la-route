@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { firstAvailableCourse, playSession } from './helpers';
+import { completeOnboarding, firstAvailableCourse, playSession } from './helpers';
 
 const course = firstAvailableCourse();
 
@@ -8,7 +8,7 @@ test('app loads and plays a lesson after going offline', async ({ page, context 
   const theme = course!;
   const lesson = theme.lessons[0]!;
   await page.goto('./');
-  await page.getByRole('button', { name: 'Commencer' }).click();
+  await completeOnboarding(page);
   await expect(page.getByRole('progressbar', { name: /objectif du jour/i })).toBeVisible();
 
   // The service worker is active once the precache (shell + every course chunk) is installed.
@@ -31,6 +31,8 @@ test('app loads and plays a lesson after going offline', async ({ page, context 
   await expect(page.getByRole('progressbar', { name: 'Progression de la leçon' })).toBeVisible();
   await playSession(page, lesson.questions);
   await expect(page.getByRole('heading', { name: 'Leçon terminée' })).toBeVisible();
+  await page.getByRole('button', { name: 'Continuer' }).click();
+  await page.getByRole('button', { name: 'Récupérer mes XP' }).click();
   await expect(page.getByTestId('result-xp')).toContainText('XP');
 });
 

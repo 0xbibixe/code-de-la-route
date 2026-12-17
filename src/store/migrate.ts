@@ -1,6 +1,7 @@
 import '../lib/zodConfig';
 import { z } from 'zod';
 import { EXAM_HISTORY_MAX, EXAM_SECONDS_CHOICES, type ExamRecord } from '../engine/exam';
+import { parseProfile } from '../engine/profile';
 import { createInitialState, type LearnerState } from '../engine/types';
 
 /** Version of the persisted learner state written by this build. */
@@ -116,6 +117,12 @@ function fieldParser(onLoss: () => void) {
       ...examSeconds(raw.examSeconds),
     };
   });
+  /** Additive onboarding profile: absent is not a loss, an unusable value is dropped. */
+  const profile = (v: unknown): Pick<LearnerState, 'profile'> => {
+    const parsed = parseProfile(v);
+    if (parsed.lossy) onLoss();
+    return parsed.profile ? { profile: parsed.profile } : {};
+  };
   return (blob: Readonly<Record<string, unknown>>): Omit<LearnerState, 'version'> => ({
     xp: field(z.number().min(0), fresh.xp).parse(blob.xp),
     hearts: field(HeartsSchema, fresh.hearts).parse(blob.hearts),
@@ -127,6 +134,7 @@ function fieldParser(onLoss: () => void) {
     achievements: strings.parse(blob.achievements),
     exams: exams.parse(blob.exams),
     settings: settings.parse(blob.settings),
+    ...profile(blob.profile),
   });
 }
 

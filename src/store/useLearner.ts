@@ -144,6 +144,7 @@ const stateOf = (s: LearnerStore): LearnerState => ({
   achievements: s.achievements,
   exams: s.exams,
   settings: s.settings,
+  ...(s.profile ? { profile: s.profile } : {}),
 });
 
 const withAchievements = (s: LearnerState, tracks?: TrackCourses): LearnerState => {
@@ -242,7 +243,7 @@ export const useLearner = create<LearnerStore>()(
 
       resetAll: () => {
         sessionAnswered = new Set();
-        set(createInitialState());
+        set({ ...createInitialState(), profile: undefined });
       },
     }),
     {

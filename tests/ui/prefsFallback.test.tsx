@@ -1,6 +1,7 @@
 import { act, fireEvent, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { renderApp } from './render';
+import { completeOnboarding } from './onboardingFlow';
 import { fixtureCourse } from '../fixtures/course';
 import { createInitialState } from '../../src/engine/types';
 import { useLearner } from '../../src/store';
@@ -26,13 +27,13 @@ function stubStorage({ readThrows, writeThrows }: { readThrows: boolean; writeTh
 afterEach(() => vi.unstubAllGlobals());
 
 describe('prefs when storage is unavailable', () => {
-  it("Welcome 'Commencer' leaves Welcome even if localStorage throws", () => {
+  it('the onboarding can be completed even if localStorage throws', async () => {
     stubStorage({ readThrows: true, writeThrows: true });
     writePref(PREF_KEYS.onboarded, null);
     renderApp('/', [fixtureCourse]);
     expect(screen.queryByRole('navigation', { name: /navigation principale/i })).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: /commencer/i }));
-    expect(screen.getByRole('navigation', { name: /navigation principale/i })).toBeInTheDocument();
+    await completeOnboarding();
+    expect(await screen.findByRole('navigation', { name: /navigation principale/i })).toBeInTheDocument();
     expect(screen.getByRole('progressbar', { name: /objectif du jour/i })).toBeInTheDocument();
   });
 
