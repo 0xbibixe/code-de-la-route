@@ -1,0 +1,114 @@
+[
+  {
+    "id": "dispositions-legales-remorque-b96",
+    "kind": "scene",
+    "title": "Voiture et caravane, ensemble de 3 900 kg",
+    "brief": "Route à double sens vue de dessus, de jour. Une voiture blanche (étiquette « PTAC 2 000 kg ») tracte une caravane (étiquette « PTAC 1 900 kg ») ; un total « 3 900 kg » s'affiche au-dessus de l'ensemble. L'ensemble avance de gauche à droite sur 6 s à vitesse constante. Légendes : 2 000 + 1 900 = 3 900 kg.",
+    "correctAnswerSummary": "Somme des PTAC entre 3 500 et 4 250 kg avec remorque > 750 kg : mention B96."
+  },
+  {
+    "id": "dispositions-legales-autoroute-pluie",
+    "kind": "scene",
+    "title": "Autoroute sous la pluie",
+    "brief": "Autoroute à 3 voies par sens vue de dessus, gouttes de pluie animées. Voiture bleue sur la voie centrale, trajet continu de gauche à droite sur 6 s, compteur « ? km/h ». Panneau « 130 » visible à gauche au début de la scène ; deux autres voitures dans la voie de droite et de gauche. Légende : « Il pleut ».",
+    "correctAnswerSummary": "Sous la pluie, la limite de 130 km/h devient 110 km/h."
+  },
+  {
+    "id": "dispositions-legales-brouillard-50m",
+    "kind": "clip",
+    "title": "Brouillard dense, visibilité inférieure à 50 m",
+    "brief": "Vue conducteur, route départementale à double sens, de jour, brouillard épais. Une balise de 50 m (marquage visuel « 50 m ») est visible : seule la ligne blanche de rive est perceptible jusqu'à environ 40 m, au-delà tout est blanc. Les feux arrière d'une voiture apparaissent seulement à 40 m. Durée 6 s, approche lente. Légende : « Visibilité < 50 m ».",
+    "correctAnswerSummary": "Visibilité inférieure à 50 m : 50 km/h sur tous les réseaux."
+  },
+  {
+    "id": "dispositions-legales-agglo-pluie",
+    "kind": "scene",
+    "title": "Traversée d'agglomération sous la pluie",
+    "brief": "Rue principale d'une commune vue de dessus, pluie légère animée. Panneau d'entrée d'agglomération (EB10) à gauche. Une voiture rouge entre en ville de gauche à droite en 6 s, passe devant une boulangerie, un passage piétons et un arrêt de bus. Légende : « Il pleut – limite ? ».",
+    "correctAnswerSummary": "La limite reste 50 km/h en agglomération ; le conducteur adapte sa vitesse."
+  },
+  {
+    "id": "dispositions-legales-articule-12t",
+    "kind": "scene",
+    "title": "Camion articulé de plus de 12 tonnes",
+    "brief": "Route départementale à double sens vue de dessus, beau temps. Un camion articulé avec étiquette « 18 t » roule de gauche à droite, suivi à distance d'une voiture grise, trajet de 7 s. Aucun panneau de limitation. Légende : « Route ordinaire, hors agglomération ».",
+    "correctAnswerSummary": "Articulé de plus de 12 t sur route ordinaire : 60 km/h."
+  },
+  {
+    "id": "dispositions-legales-exces-25",
+    "kind": "scene",
+    "title": "Excès de 25 km/h sur route à 80",
+    "brief": "Route départementale à double sens vue de dessus, de jour. Panneau « 80 » sur le bas-côté droit dès le début. Voiture verte qui passe devant le panneau de gauche à droite en 5 s, avec un compteur flottant « 105 km/h ». Légende : « Vitesse maximale autorisée : 80 km/h ».",
+    "correctAnswerSummary": "105 − 80 = 25 km/h : 2 points retirés."
+  },
+  {
+    "id": "dispositions-legales-alcool-controle-06",
+    "kind": "scene",
+    "title": "Contrôle d'alcoolémie à 0,6 g/l",
+    "brief": "Route de nuit, vue de dessus, gyrophares bleus. Une voiture de gendarmerie et une voiture grise arrêtée. Un gendarme tend un éthylomètre au conducteur, qui souffle (animation 4 s), puis l'écran affiche « 0,6 g/l » en grand pendant 3 s. Légende : « Conducteur ordinaire, permis de 5 ans ».",
+    "correctAnswerSummary": "0,6 g/l : contravention de 4e classe, 6 points."
+  },
+  {
+    "id": "dispositions-legales-refus-depistage",
+    "kind": "scene",
+    "title": "Refus de souffler",
+    "brief": "Route en journée, vue de dessus. Voiture bleue arrêtée près d'une voiture de police. Un policier tend un éthylotest ; le conducteur secoue la tête et recule. Animation 5 s. Légende : « Le conducteur refuse de souffler ».",
+    "correctAnswerSummary": "Refus de vérification : délit (3 ans, 9 000 €, 6 points)."
+  },
+  {
+    "id": "dispositions-legales-ecouteurs",
+    "kind": "scene",
+    "title": "Conducteur avec oreillette",
+    "brief": "Rue d'agglomération vue de dessus (toit transparent), de jour. Une voiture grise roule 6 s de gauche à droite ; une bulle zoome sur le conducteur qui porte un écouteur à l'oreille droite et une icône de conversation. Légende : « Écouteur à l'oreille ».",
+    "correctAnswerSummary": "L'écouteur à l'oreille est interdit (4e classe, 3 points)."
+  },
+  {
+    "id": "dispositions-legales-passager-sans-ceinture",
+    "kind": "scene",
+    "title": "Passager arrière sans ceinture",
+    "brief": "Voiture vue de dessus (toit transparent), en circulation 5 s. Le conducteur a sa ceinture (ligne verte), le passager adulte assis à l'arrière gauche n'en a pas (ligne rouge clignotante). Légende : « Passager arrière non attaché ».",
+    "correctAnswerSummary": "Amende pour le passager ; les points ne concernent que le conducteur qui commet la faute."
+  },
+  {
+    "id": "dispositions-legales-enfants-avant",
+    "kind": "scene",
+    "title": "Trois enfants dans une voiture à cinq places",
+    "brief": "Voiture vue de dessus (toit transparent), arrêtée puis roulant 5 s. Conducteur adulte à gauche, enfant de 9 ans à l'avant droit avec ceinture seule, deux enfants (4 et 6 ans) à l'arrière dans des sièges adaptés, banquette arrière encore une place libre. Légende : « Enfant de 9 ans sur le siège avant ».",
+    "correctAnswerSummary": "Devant, un enfant de moins de 10 ans n'est admis que dans 3 cas précis (R412-3)."
+  },
+  {
+    "id": "dispositions-legales-controle-carte-grise",
+    "kind": "scene",
+    "title": "Contrôle routier, carte grise absente",
+    "brief": "Route en journée, vue de dessus. Gendarme près d'une voiture arrêtée, conducteur penché sur la boîte à gants, mains vides puis geste d'excuse. Une bulle « Carte grise ? » au-dessus du gendarme (5 s). Légende : « Carte grise oubliée à la maison ».",
+    "correctAnswerSummary": "Délai de 5 jours pour justifier ; au-delà, 4e classe."
+  },
+  {
+    "id": "dispositions-legales-distance-2s",
+    "kind": "clip",
+    "title": "Distance de sécurité de deux secondes",
+    "brief": "Vue conducteur sur route départementale de jour. Une voiture blanche roule devant à vitesse constante. Un repère (panneau) passe, le compteur d'une durée apparaît : la voiture de devant le dépasse à t = 0, notre véhicule le dépasse à t = 2 s. Durée 6 s. Légende : « Au moins 2 secondes ».",
+    "correctAnswerSummary": "Distance de sécurité : au moins 2 secondes."
+  },
+  {
+    "id": "dispositions-legales-feu-rouge-passage",
+    "kind": "scene",
+    "title": "Feu rouge avec passage piétons, sans ligne d'arrêt",
+    "brief": "Intersection vue de dessus, de jour. Feu tricolore au rouge à droite de la chaussée ; un passage pour piétons peint juste avant le feu ; pas de ligne d'arrêt. Voiture bleue qui approche de gauche à droite et décélère 6 s, deux piétons attendent sur le trottoir. Légende : « Feu rouge ».",
+    "correctAnswerSummary": "Arrêt avant le passage pour piétons."
+  },
+  {
+    "id": "dispositions-legales-retention-permis",
+    "kind": "scene",
+    "title": "Rétention du permis après un contrôle à 0,9 g/l",
+    "brief": "Route de nuit vue de dessus, gyrophares. Un gendarme tient un éthylomètre affichant « 0,9 g/l », puis prend le permis que lui tend le conducteur et le range dans une pochette. Animation 6 s. Légende : « Rétention du permis ».",
+    "correctAnswerSummary": "Le préfet décide de la suspension dans les 72 h (120 h) après la rétention."
+  },
+  {
+    "id": "dispositions-legales-jeune-pluie-120",
+    "kind": "scene",
+    "title": "Jeune conducteur à 120 km/h sous la pluie",
+    "brief": "Autoroute à 2 voies par sens vue de dessus, pluie animée. Voiture avec signe distinctif à l'arrière, compteur « 120 km/h » ; panneau « 130 » vu au début. Légende : « Permis depuis 14 mois, il pleut ». Trajet de 6 s.",
+    "correctAnswerSummary": "Limite 110 km/h ; excès de 10 km/h : 1 point."
+  }
+]

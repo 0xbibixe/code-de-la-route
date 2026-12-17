@@ -1,0 +1,1953 @@
+{
+  "slug": "dispositions-legales",
+  "title": "Dispositions légales en matière de circulation routière",
+  "theme": 1,
+  "track": "regles",
+  "level": "intermediaire",
+  "description": "Permis et points, vitesses, alcool et stupéfiants, équipements de sécurité, documents, assurance, contrôle technique et sanctions.",
+  "lessons": [
+    {
+      "id": "dispositions-legales.0",
+      "title": "Catégories, âges et conduite accompagnée",
+      "summary": "Les catégories du permis, l'âge minimal pour chacune et les règles de l'apprentissage anticipé de la conduite (AAC).",
+      "keyPoints": [
+        "Catégorie B : PTAC ≤ 3,5 t et 8 passagers maximum hors conducteur.",
+        "Âges minimaux : 16 ans (A1, B1), 17 ans (B), 18 ans (A2, BE), 21 ans (C, D1…), 24 ans (D).",
+        "Conduite accompagnée : dès 15 ans, au moins 1 an et 3 000 km, accompagnateur titulaire du permis B depuis 5 ans.",
+        "Remorque > 750 kg : B jusqu'à 3 500 kg au total, B96 entre 3 500 et 4 250 kg, BE au-delà.",
+        "Conduire sans le permis de la catégorie : délit (1 an d'emprisonnement, 15 000 €)."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.0.1",
+          "type": "mcq",
+          "prompt": "À partir de quel âge peut-on obtenir le permis de la catégorie B ?",
+          "choices": [
+            "16 ans révolus",
+            "17 ans révolus",
+            "18 ans révolus",
+            "21 ans révolus"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le Code de la route fixe l'âge minimal à 17 ans révolus pour la catégorie B (16 ans pour A1 et B1, 18 ans pour A2 et BE).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048644681",
+            "date": "2023-12-21",
+            "ref": "Code de la route R221-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.2",
+          "type": "truefalse",
+          "prompt": "Le permis B permet de conduire un véhicule de PTAC inférieur ou égal à 3,5 tonnes, conçu pour 8 passagers au maximum en plus du conducteur.",
+          "answer": true,
+          "explanation": "C'est la définition de la catégorie B (R221-4) : PTAC ≤ 3,5 t, huit passagers maximum non compris le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032468236",
+            "date": "2016-04-28",
+            "ref": "Code de la route R221-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.3",
+          "type": "multi",
+          "prompt": "Quelles catégories du permis peut-on obtenir à 16 ans révolus ?",
+          "choices": [
+            "Catégorie B",
+            "Catégorie A1",
+            "Catégorie A2",
+            "Catégorie B1"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R221-5 : 16 ans révolus pour A1 (moto légère 125 cm³) et B1 (quadricycles lourds). B demande 17 ans, A2 18 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048644681",
+            "date": "2023-12-21",
+            "ref": "Code de la route R221-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.4",
+          "type": "multi",
+          "prompt": "Pour quelles catégories l'âge minimal est-il de 21 ans révolus (hors règles du Code des transports) ?",
+          "choices": [
+            "Catégorie A2",
+            "Catégorie C",
+            "Catégorie D",
+            "Catégorie D1"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R221-5 : 21 ans pour C, CE, D1 et D1E. Les catégories D et DE demandent 24 ans ; A2 s'obtient à 18 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048644681",
+            "date": "2023-12-21",
+            "ref": "Code de la route R221-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.5",
+          "type": "blank",
+          "prompt": "Pour passer à la catégorie A (toutes motos), il faut détenir la catégorie A2 depuis au moins ___ ans.",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "5"
+          ],
+          "answerIndex": 2,
+          "explanation": "R221-5 : l'accès à la catégorie A suppose deux ans de permis A2.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048644681",
+            "date": "2023-12-21",
+            "ref": "Code de la route R221-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.6",
+          "type": "order",
+          "prompt": "Classez ces catégories de la moins exigeante à la plus exigeante en âge minimal.",
+          "items": [
+            "Catégorie A1",
+            "Catégorie B",
+            "Catégorie BE",
+            "Catégorie D"
+          ],
+          "explanation": "A1 : 16 ans ; B : 17 ans ; BE : 18 ans ; D : 24 ans (R221-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048644681",
+            "date": "2023-12-21",
+            "ref": "Code de la route R221-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.7",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur l'apprentissage anticipé de la conduite (conduite accompagnée) sont exactes ?",
+          "choices": [
+            "Il est ouvert dès 14 ans",
+            "Il est ouvert aux élèves âgés d'au moins 15 ans",
+            "Il dure au moins 1 an",
+            "Il comprend au moins 3 000 km de conduite accompagnée"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "L211-3 : élèves âgés d'au moins quinze ans. Durée minimale d'un an et distance minimale de 3 000 km (service-public) ; le délai probatoire est alors réduit à 2 ans.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2826",
+            "date": "2026-03-16",
+            "ref": "Code de la route L211-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.8",
+          "type": "multi",
+          "prompt": "Quelles conditions l'accompagnateur d'un élève en conduite accompagnée doit-il remplir ?",
+          "choices": [
+            "Avoir au moins 30 ans",
+            "Être titulaire du permis B depuis au moins 5 ans sans interruption",
+            "Être titulaire du permis depuis au moins 2 ans",
+            "Avoir l'accord écrit préalable de son assureur"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "R211-5 : permis B depuis au moins cinq ans sans interruption. L'accord écrit de l'assureur est également exigé (service-public). Aucune condition d'âge minimal de 30 ans.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2826",
+            "date": "2026-03-16",
+            "ref": "Code de la route R211-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.0.9",
+          "type": "mcq",
+          "prompt": "Une voiture de PTAC 2 000 kg tracte une caravane de PTAC 1 900 kg (ensemble : 3 900 kg). Que faut-il en plus du permis B ?",
+          "choices": [
+            "Rien, le permis B suffit",
+            "Le permis C1E",
+            "Le permis BE",
+            "La mention B96 (formation de 7 heures)"
+          ],
+          "answerIndex": 3,
+          "explanation": "Remorque > 750 kg et PTAC total entre 3 500 et 4 250 kg : mention B96 (formation de 7 h) sur le permis B. Au-delà de 4 250 kg, il faut le permis BE.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+            "date": "2026-03-09",
+            "ref": "Code de la route R221-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-remorque-b96",
+            "alt": "Vue de dessus d'une route : une voiture avec caravane attelée, pancarte indiquant PTAC voiture 2 000 kg et PTAC caravane 1 900 kg."
+          }
+        },
+        {
+          "id": "dispositions-legales.0.10",
+          "type": "truefalse",
+          "prompt": "Conduire un véhicule sans être titulaire du permis de la catégorie correspondante est un délit puni d'un an d'emprisonnement et de 15 000 euros d'amende.",
+          "answer": true,
+          "explanation": "L221-2 : un an d'emprisonnement et 15 000 € d'amende pour conduite sans le permis de la catégorie du véhicule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099784",
+            "date": "2019-09-13",
+            "ref": "Code de la route L221-2",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.1",
+      "title": "Le permis à points et la période probatoire",
+      "summary": "Le capital de points, le permis probatoire (6 points au départ), la majoration annuelle et le stage obligatoire.",
+      "keyPoints": [
+        "Capital maximal : 12 points ; permis neuf : 6 points (la moitié).",
+        "Délai probatoire : 3 ans (+2 points par an sans retrait), ou 2 ans après AAC (+3 points par an).",
+        "L'infraction est établie par le paiement de l'amende forfaitaire, la condamnation définitive ou la composition pénale.",
+        "Retrait de 3 points ou plus en probatoire : stage obligatoire dans les 4 mois.",
+        "Un signe distinctif doit être apposé à l'arrière pendant le délai probatoire (2e classe si oublié)."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.1.1",
+          "type": "mcq",
+          "prompt": "Quel est le nombre maximal de points d'un permis de conduire ?",
+          "choices": [
+            "10",
+            "12",
+            "15",
+            "20"
+          ],
+          "answerIndex": 1,
+          "explanation": "R223-1 : le permis est affecté d'un nombre maximal de douze points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037302633",
+            "date": "2018-08-08",
+            "ref": "Code de la route R223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.2",
+          "type": "truefalse",
+          "prompt": "Un permis de conduire tout juste obtenu est affecté de 12 points.",
+          "answer": false,
+          "explanation": "À la date d'obtention, le permis est affecté de la moitié du maximum, soit 6 points (L223-1, R223-1). Les points sont majorés chaque année sans infraction.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037302633",
+            "date": "2018-08-08",
+            "ref": "Code de la route R223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.3",
+          "type": "blank",
+          "prompt": "Sans conduite accompagnée, un permis probatoire gagne ___ points à chaque année sans retrait de points.",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answerIndex": 3,
+          "explanation": "R223-1 : majoration de 2 points par an (3 points si le titulaire a suivi l'AAC).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037302633",
+            "date": "2018-08-08",
+            "ref": "Code de la route R223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.4",
+          "type": "order",
+          "prompt": "Classez l'évolution du capital d'un permis probatoire classique, sans aucune infraction.",
+          "items": [
+            "6 points à l'obtention",
+            "8 points après 1 an",
+            "10 points après 2 ans",
+            "12 points après 3 ans"
+          ],
+          "explanation": "Délai probatoire de trois ans, majoration de 2 points chaque année : 6, 8, 10 puis 12 points (L223-1, R223-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037302633",
+            "date": "2018-08-08",
+            "ref": "Code de la route R223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.5",
+          "type": "multi",
+          "prompt": "Quelles affirmations sont exactes pour un conducteur qui a suivi la conduite accompagnée ?",
+          "choices": [
+            "Son délai probatoire est de 3 ans",
+            "Son délai probatoire est de 2 ans",
+            "Il gagne 3 points chaque année sans retrait",
+            "Il obtient 12 points dès l'obtention du permis"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "Après AAC : délai probatoire de 2 ans, majoration de 3 points par an (9 puis 12 points). Le permis est quand même délivré avec 6 points (L223-1, R223-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036749888",
+            "date": "2018-03-29",
+            "ref": "Code de la route L223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.6",
+          "type": "mcq",
+          "prompt": "Un conducteur ayant suivi la conduite accompagnée n'a commis aucune infraction. Combien de points a son permis après 1 an ?",
+          "choices": [
+            "8 points",
+            "9 points",
+            "10 points",
+            "12 points"
+          ],
+          "answerIndex": 1,
+          "explanation": "6 points au départ + 3 points au terme de la première année = 9 points ; 12 points après 2 ans (R223-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037302633",
+            "date": "2018-08-08",
+            "ref": "Code de la route R223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.7",
+          "type": "multi",
+          "prompt": "Comment la réalité d'une infraction entraînant un retrait de points est-elle établie ?",
+          "choices": [
+            "Par le paiement de l'amende forfaitaire",
+            "Par la simple constatation de l'infraction par un agent",
+            "Par une condamnation définitive",
+            "Par l'envoi de l'avis de contravention"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "L223-1 : paiement de l'amende forfaitaire, titre exécutoire de l'amende majorée, composition pénale ou condamnation définitive. Le constat seul ne retire pas de points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036749888",
+            "date": "2018-03-29",
+            "ref": "Code de la route L223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.8",
+          "type": "multi",
+          "prompt": "Un conducteur en période probatoire se voit retirer 3 points pour une infraction. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il doit suivre un stage de sensibilisation dans un délai de 4 mois",
+            "Le stage est facultatif",
+            "La notification lui est envoyée par lettre recommandée avec avis de réception",
+            "Son permis est suspendu immédiatement pour 3 ans"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R223-4 : retrait d'au moins 3 points en probatoire = stage obligatoire dans les 4 mois, notifié en recommandé. À défaut : contravention de 4e classe et suspension possible jusqu'à 3 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031823467",
+            "date": "2015-12-31",
+            "ref": "Code de la route R223-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.1.9",
+          "type": "truefalse",
+          "prompt": "Pendant le délai probatoire, le conducteur doit apposer un signe distinctif à l'arrière du véhicule ; son absence est punie d'une contravention de 2e classe.",
+          "answer": true,
+          "explanation": "R413-5 II et III : signe distinctif obligatoire pour le titulaire du permis pendant le délai probatoire ; amende de 2e classe en cas de manquement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842183",
+            "date": "2003-07-12",
+            "ref": "Code de la route R413-5",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.2",
+      "title": "Récupérer ses points, stage et invalidation",
+      "summary": "Les délais de récupération (6 mois, 2 ans, 3 ans), le stage volontaire et les conséquences d'un solde nul.",
+      "keyPoints": [
+        "1 point retiré : récupéré après 6 mois sans nouvelle infraction.",
+        "Tous les points : 2 ans, ou 3 ans si délit ou contravention de 4e ou 5e classe.",
+        "Stage volontaire : jusqu'à 4 points récupérés, une fois par an au plus.",
+        "Solde nul : invalidation, permis à remettre au préfet sous 10 jours francs.",
+        "Nouveau permis : au plus tôt 6 mois après la remise (1 an en cas de nouveau solde nul dans les 5 ans)."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.2.1",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la récupération des points sont exactes ?",
+          "choices": [
+            "Un point retiré est réattribué après 6 mois sans nouvelle infraction",
+            "Tous les points sont récupérés après 1 an sans infraction",
+            "Dans le cas général, tous les points sont récupérés après 2 ans sans nouvelle infraction",
+            "Le délai est de 3 ans si une infraction est un délit ou une contravention de 4e ou 5e classe"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "L223-6 : 6 mois pour un seul point, 2 ans pour la récupération totale, portés à 3 ans en cas de délit ou de contravention de 4e ou 5e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023718484",
+            "date": "2011-03-15",
+            "ref": "Code de la route L223-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.2",
+          "type": "multi",
+          "prompt": "Pour quelles infractions le délai de récupération de tous les points est-il de 3 ans ?",
+          "choices": [
+            "Une contravention de 2e classe",
+            "Un délit",
+            "Une contravention de 3e classe",
+            "Une contravention de 4e classe"
+          ],
+          "answerIndexes": [
+            1,
+            3
+          ],
+          "explanation": "L223-6 : le délai de deux ans est porté à trois ans si l'une des infractions est un délit ou une contravention de 4e ou 5e classe.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1685",
+            "date": "2025-09-17",
+            "ref": "Code de la route L223-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.3",
+          "type": "blank",
+          "prompt": "Un stage de sensibilisation volontaire permet de récupérer jusqu'à ___ points.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answerIndex": 2,
+          "explanation": "Jusqu'à 4 points peuvent être récupérés par stage, dans la limite de 12 points et une fois par an au plus (L223-6, service-public).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1685",
+            "date": "2025-09-17",
+            "ref": "Code de la route L223-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.4",
+          "type": "multi",
+          "prompt": "Lorsque le solde de points d'un permis devient nul, que se passe-t-il ?",
+          "choices": [
+            "Le permis perd sa validité",
+            "Le permis est suspendu pour 6 mois",
+            "Le conducteur doit remettre son permis au préfet",
+            "Le conducteur peut continuer à conduire jusqu'à la décision d'un juge"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "L223-1 : un solde nul rend le permis invalide ; l'intéressé reçoit l'injonction de le remettre au préfet et perd le droit de conduire (L223-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099768",
+            "date": "2019-09-13",
+            "ref": "Code de la route L223-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.5",
+          "type": "mcq",
+          "prompt": "Après invalidation de son permis (solde nul), dans quel délai le conducteur doit-il le remettre au préfet à compter de la réception de la lettre ?",
+          "choices": [
+            "48 heures",
+            "10 jours francs",
+            "1 mois",
+            "3 mois"
+          ],
+          "answerIndex": 1,
+          "explanation": "R223-3 : la lettre recommandée enjoint de restituer le permis au préfet dans un délai de dix jours francs à compter de sa réception.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039344234",
+            "date": "2019-09-19",
+            "ref": "Code de la route R223-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.6",
+          "type": "multi",
+          "prompt": "Après l'invalidation de son permis pour solde nul, quelles affirmations sont exactes ?",
+          "choices": [
+            "Il ne peut pas obtenir de nouveau permis avant 6 mois à compter de la remise au préfet",
+            "Il peut repasser immédiatement l'épreuve théorique et conduire",
+            "Il doit être reconnu apte après examens médical et psychotechnique, à ses frais",
+            "Le délai est porté à 1 an en cas de nouveau solde nul dans les 5 ans"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "L223-5 : délai de six mois, aptitude médicale et psychotechnique à ses frais, un an si nouveau retrait total dans les cinq ans. Refuser de remettre le permis est un délit (2 ans, 4 500 €).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099768",
+            "date": "2019-09-13",
+            "ref": "Code de la route L223-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.7",
+          "type": "match",
+          "prompt": "Associez chaque infraction au nombre de points retirés.",
+          "pairs": [
+            {
+              "left": "Ne pas respecter un feu rouge",
+              "right": "4 points"
+            },
+            {
+              "left": "Téléphone tenu en main",
+              "right": "3 points"
+            },
+            {
+              "left": "Refus de priorité à un piéton engagé",
+              "right": "6 points"
+            },
+            {
+              "left": "Excès de vitesse de 5 à moins de 20 km/h",
+              "right": "1 point"
+            }
+          ],
+          "explanation": "R412-30 : feu rouge = 4 points ; R412-6-1 : téléphone = 3 points ; R415-11 : priorité au piéton = 6 points ; R413-14 : 1 point de 5 à moins de 20 km/h d'excès.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.8",
+          "type": "truefalse",
+          "prompt": "Un assureur ou un employeur a le droit de demander à un conducteur son nombre de points.",
+          "answer": false,
+          "explanation": "L223-7 : les informations sur le nombre de points ne peuvent être collectées que par les autorités administratives et judiciaires, à l'exclusion des employeurs et des assureurs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006840969",
+            "date": "2003-06-13",
+            "ref": "Code de la route L223-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.2.9",
+          "type": "mcq",
+          "prompt": "Une personne refuse de remettre son permis invalidé au préfet. Que risque-t-elle ?",
+          "choices": [
+            "Une amende de 135 euros",
+            "3 ans de prison et 75 000 euros",
+            "2 ans d'emprisonnement et 4 500 euros d'amende",
+            "Uniquement la perte de 3 points"
+          ],
+          "answerIndex": 2,
+          "explanation": "L223-5 III : refuser de se soumettre à l'injonction de remettre le permis est un délit puni de deux ans d'emprisonnement et de 4 500 € d'amende.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099768",
+            "date": "2019-09-13",
+            "ref": "Code de la route L223-5",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.3",
+      "title": "Les limites de vitesse",
+      "summary": "Les vitesses maximales hors agglomération et en agglomération, par temps sec et sous la pluie, pour le jeune conducteur et les véhicules lourds.",
+      "keyPoints": [
+        "Hors agglomération, temps sec : 130 (autoroute), 110 (chaussées séparées), 80 (autres routes), 90 sur sections signalées à 2 voies par sens.",
+        "Pluie : 110 sur autoroute à 130, 100 sur chaussées séparées ou autoroute limitée plus bas, 80 ailleurs.",
+        "Visibilité inférieure à 50 m : 50 km/h partout.",
+        "Jeune conducteur et élève : 110 / 100 / 80 hors agglomération.",
+        "PTAC > 3,5 t : 90 (autoroute), 80 (autres routes), 60 pour articulé ou avec remorque de plus de 12 t, 50 en agglomération."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.3.1",
+          "type": "multi",
+          "prompt": "Quelles limites de vitesse s'appliquent hors agglomération, par temps sec, aux conducteurs ordinaires ?",
+          "choices": [
+            "90 km/h sur toutes les routes à double sens",
+            "130 km/h sur autoroute",
+            "80 km/h sur les autres routes",
+            "110 km/h sur les routes à deux chaussées séparées par un terre-plein central"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R413-2 I : 130 sur autoroute, 110 sur routes à chaussées séparées par un terre-plein central, 80 sur les autres routes (90 seulement sur sections signalées comportant au moins deux voies dans le même sens).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.2",
+          "type": "blank",
+          "prompt": "Sur une route à deux chaussées séparées par un terre-plein central, la vitesse maximale par temps sec est de ___ km/h.",
+          "options": [
+            "90",
+            "110",
+            "100",
+            "130"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-2 I 2° : 110 km/h sur les routes à deux chaussées séparées par un terre-plein central.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.3",
+          "type": "mcq",
+          "prompt": "Il pleut sur une autoroute dont la limite normale est de 130 km/h. Quelle est la vitesse maximale pour un conducteur ordinaire ?",
+          "choices": [
+            "130 km/h",
+            "120 km/h",
+            "110 km/h",
+            "100 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-2 II : en cas de pluie, la limite de 130 km/h est abaissée à 110 km/h sur autoroute.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-autoroute-pluie",
+            "alt": "Vue de dessus d'une autoroute à 3 voies sous la pluie, une voiture bleue roule sur la voie centrale ; panneau 130 en début de section."
+          }
+        },
+        {
+          "id": "dispositions-legales.3.4",
+          "type": "match",
+          "prompt": "Associez chaque situation à la vitesse maximale autorisée sous la pluie pour un conducteur ordinaire.",
+          "pairs": [
+            {
+              "left": "Autoroute (limite normale 130)",
+              "right": "110 km/h"
+            },
+            {
+              "left": "Route à chaussées séparées par un terre-plein central",
+              "right": "100 km/h"
+            },
+            {
+              "left": "Route à double sens ordinaire",
+              "right": "80 km/h"
+            },
+            {
+              "left": "Visibilité inférieure à 50 mètres",
+              "right": "50 km/h"
+            }
+          ],
+          "explanation": "R413-2 II : 110 / 100 / 80 sous la pluie. R413-4 : visibilité inférieure à 50 m = 50 km/h sur tous les réseaux.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.5",
+          "type": "mcq",
+          "prompt": "Dans un épais brouillard, vous ne voyez pas à plus de 40 mètres. Quelle est la vitesse maximale autorisée sur la route (hors agglomération) ?",
+          "choices": [
+            "50 km/h",
+            "70 km/h",
+            "80 km/h",
+            "90 km/h"
+          ],
+          "answerIndex": 0,
+          "explanation": "R413-4 : en cas de visibilité inférieure à 50 mètres, les vitesses maximales sont abaissées à 50 km/h sur l'ensemble des réseaux routier et autoroutier.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "dispositions-legales-brouillard-50m",
+            "alt": "Vue du conducteur sur une route de campagne dans un brouillard très épais : on distingue à peine un panneau et les feux d'un véhicule à environ 40 mètres."
+          }
+        },
+        {
+          "id": "dispositions-legales.3.6",
+          "type": "multi",
+          "prompt": "Quelles limites de vitesse s'appliquent à un élève conducteur ou à un conducteur en période probatoire ?",
+          "choices": [
+            "110 km/h sur autoroute (limite normale 130)",
+            "130 km/h sur autoroute",
+            "100 km/h sur routes à deux chaussées séparées par un terre-plein central",
+            "90 km/h sur toute route hors agglomération"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R413-5 : 110 km/h sur autoroute à 130, 100 km/h sur les autres autoroutes et routes à chaussées séparées, 80 km/h sur les autres routes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842183",
+            "date": "2003-07-12",
+            "ref": "Code de la route R413-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.7",
+          "type": "multi",
+          "prompt": "Que savez-vous de la vitesse en agglomération ?",
+          "choices": [
+            "Elle est limitée à 50 km/h, sauf signalisation contraire",
+            "Elle peut être relevée à 70 km/h sur certaines sections par arrêté de l'autorité de police",
+            "Elle est de 70 km/h sur le boulevard périphérique de Paris",
+            "Elle est de 30 km/h partout"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-3 : 50 km/h en agglomération ; relèvement possible à 70 km/h sur des sections où accès riverains et traversées de piétons sont limités et protégés ; 70 km/h sur le boulevard périphérique de Paris.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436430",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.8",
+          "type": "truefalse",
+          "prompt": "En agglomération, la limite de 50 km/h est abaissée lorsqu'il pleut.",
+          "answer": false,
+          "explanation": "Les limites abaissées par temps de pluie de R413-2 II visent les routes hors agglomération ; la limite de 50 km/h de R413-3 reste inchangée (mais la vitesse doit toujours être adaptée aux conditions, R413-17).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436430",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-agglo-pluie",
+            "alt": "Vue de dessus d'une rue d'agglomération sous la pluie : une voiture rouge entre dans une ville, panneau d'entrée d'agglomération visible."
+          }
+        },
+        {
+          "id": "dispositions-legales.3.9",
+          "type": "multi",
+          "prompt": "Pour un véhicule dont le PTAC dépasse 3,5 tonnes (hors transport en commun), quelles limites de vitesse sont exactes ?",
+          "choices": [
+            "90 km/h sur autoroute",
+            "110 km/h sur autoroute",
+            "80 km/h sur les autres routes (cas général)",
+            "50 km/h en agglomération"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R413-8 : 90 km/h sur autoroute, 80 km/h sur les autres routes, 50 km/h en agglomération (70 km/h sur le périphérique parisien).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436426",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.3.10",
+          "type": "mcq",
+          "prompt": "Sur une route ordinaire à double sens, quelle est la vitesse maximale d'un camion articulé de plus de 12 tonnes ?",
+          "choices": [
+            "90 km/h",
+            "80 km/h",
+            "70 km/h",
+            "60 km/h"
+          ],
+          "answerIndex": 3,
+          "explanation": "R413-8 3° : la limite de 80 km/h est abaissée à 60 km/h pour les véhicules articulés ou avec remorque dont le poids total est supérieur à 12 tonnes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436426",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-articule-12t",
+            "alt": "Vue de dessus d'une route ordinaire à double sens : un camion articulé de 18 tonnes roule suivi d'une voiture."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.4",
+      "title": "Excès de vitesse et adaptation de la vitesse",
+      "summary": "Le barème des points, le délit de grand excès (50 km/h et plus) et l'obligation d'adapter sa vitesse aux circonstances.",
+      "keyPoints": [
+        "Points retirés : 1 (5 à < 20 km/h), 2 (20 à < 30), 3 (30 à < 40), 4 (40 à < 50).",
+        "Excès de 50 km/h ou plus : délit (3 mois, 3 750 €, 6 points).",
+        "Moins de 5 km/h : pas de retrait de points, mais amende (3e classe si limite > 50 km/h et excès < 20 km/h).",
+        "Les limites valent dans des conditions optimales ; il faut toujours rester maître de sa vitesse.",
+        "Détenir ou utiliser un avertisseur de radars : 5e classe et 6 points."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.4.1",
+          "type": "mcq",
+          "prompt": "À partir de quel dépassement de la vitesse maximale autorisée l'excès de vitesse est-il un délit dès la première fois ?",
+          "choices": [
+            "30 km/h",
+            "40 km/h",
+            "50 km/h",
+            "60 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "L413-1 : dépasser de 50 km/h ou plus la vitesse maximale autorisée est un délit (3 mois d'emprisonnement, 3 750 €).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877176",
+            "date": "2025-07-10",
+            "ref": "Code de la route L413-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.2",
+          "type": "multi",
+          "prompt": "Un conducteur dépasse de 50 km/h ou plus la vitesse maximale autorisée. Quelles sanctions encourt-il ?",
+          "choices": [
+            "Trois mois d'emprisonnement",
+            "Une simple contravention de 4e classe",
+            "3 750 euros d'amende",
+            "Le retrait de 6 points (la moitié du capital)"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "L413-1 : 3 mois d'emprisonnement et 3 750 € d'amende ; le délit donne lieu à la réduction de la moitié du nombre maximal de points, soit 6 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877176",
+            "date": "2025-07-10",
+            "ref": "Code de la route L413-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.3",
+          "type": "mcq",
+          "prompt": "Un panneau limite la vitesse à 80 km/h. Un conducteur roule à 135 km/h. Quelle est sa situation ?",
+          "choices": [
+            "Délit puni de 3 mois d'emprisonnement et 3 750 €, retrait de 6 points",
+            "Contravention de 4e classe, retrait de 4 points",
+            "Contravention de 3e classe, retrait de 3 points",
+            "Simple avertissement"
+          ],
+          "answerIndex": 0,
+          "explanation": "135 − 80 = 55 km/h de dépassement : au moins 50 km/h, donc délit (L413-1), avec réduction de la moitié du capital de points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877176",
+            "date": "2025-07-10",
+            "ref": "Code de la route L413-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B14",
+            "alt": "Panneau de limitation de vitesse à 80 km/h (B14), disque à bordure rouge."
+          }
+        },
+        {
+          "id": "dispositions-legales.4.4",
+          "type": "match",
+          "prompt": "Associez chaque dépassement de la vitesse maximale autorisée au nombre de points retirés.",
+          "pairs": [
+            {
+              "left": "De 5 à moins de 20 km/h",
+              "right": "1 point"
+            },
+            {
+              "left": "De 20 à moins de 30 km/h",
+              "right": "2 points"
+            },
+            {
+              "left": "De 30 à moins de 40 km/h",
+              "right": "3 points"
+            },
+            {
+              "left": "De 40 à moins de 50 km/h",
+              "right": "4 points"
+            }
+          ],
+          "explanation": "R413-14 III : 1, 2, 3 puis 4 points selon l'excès, avant le délit à partir de 50 km/h (6 points).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.5",
+          "type": "mcq",
+          "prompt": "Un conducteur dépasse de 25 km/h la vitesse maximale autorisée sur une route limitée à 80 km/h. Combien de points perd-il ?",
+          "choices": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "4 points"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-14 III : de 20 km/h à moins de 30 km/h d'excès, réduction de 2 points ; contravention de 4e classe (135 € forfaitaire).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-exces-25",
+            "alt": "Vue de dessus d'une route départementale : une voiture verte roule à 105 km/h devant un panneau limité à 80 km/h."
+          }
+        },
+        {
+          "id": "dispositions-legales.4.6",
+          "type": "mcq",
+          "prompt": "Un conducteur roule à 95 km/h sur une route limitée à 80 km/h (dépassement de 15 km/h). Quelle amende forfaitaire encourt-il ?",
+          "choices": [
+            "11 euros",
+            "35 euros",
+            "68 euros",
+            "135 euros"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-14 : dépassement de moins de 20 km/h avec une limite supérieure à 50 km/h : contravention de 3e classe (68 € forfaitaire) et 1 point.",
+          "source": {
+            "url": "https://www.justice.fr/fiche/amende-forfaitaire-cas-contravention-code-route",
+            "date": "2025-01-11",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.7",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur les limites de vitesse sont exactes ?",
+          "choices": [
+            "Elles s'entendent dans des conditions optimales de circulation",
+            "Elles ne dispensent pas de rester maître de sa vitesse",
+            "Elles dispensent d'adapter sa vitesse à la pluie",
+            "Ne pas adapter sa vitesse est puni d'une contravention de 4e classe"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R413-17 : limites valables par bon temps, trafic fluide et véhicule en bon état ; le conducteur règle sa vitesse selon la chaussée et les difficultés ; manquement = 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.8",
+          "type": "multi",
+          "prompt": "Dans quels cas la vitesse doit-elle être réduite ?",
+          "choices": [
+            "Lors du croisement ou du dépassement de piétons ou de cyclistes",
+            "Dans les virages",
+            "Sur une ligne droite dégagée, par temps sec",
+            "À l'approche d'une intersection où la visibilité n'est pas assurée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R413-17 III : réduction de vitesse notamment lors du croisement de piétons et cyclistes, dans les virages, à l'approche de sommets de côte et d'intersections sans visibilité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.9",
+          "type": "truefalse",
+          "prompt": "Un excès de vitesse de moins de 5 km/h entraîne le retrait d'un point.",
+          "answer": false,
+          "explanation": "R413-14 III : le retrait de points commence à 5 km/h d'excès. En dessous, l'infraction reste une contravention (amende) sans retrait de point.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.4.10",
+          "type": "truefalse",
+          "prompt": "Utiliser un dispositif qui signale la position des radars est interdit et peut coûter 6 points.",
+          "answer": true,
+          "explanation": "R413-15 : détenir ou utiliser un dispositif destiné à avertir de la localisation des appareils de contrôle est puni de la 5e classe, avec saisie et réduction de 6 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111528",
+            "date": "2012-01-04",
+            "ref": "Code de la route R413-15",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.5",
+      "title": "Alcool et stupéfiants",
+      "summary": "Les taux légaux d'alcoolémie, la frontière entre contravention et délit, et la conduite après usage de stupéfiants.",
+      "keyPoints": [
+        "Taux : 0,5 g/l de sang (0,25 mg/l d'air) ; 0,2 g/l (0,10 mg/l) pour probatoire, élève, transport en commun.",
+        "De ce taux à moins de 0,8 g/l : contravention de 4e classe, 6 points.",
+        "À partir de 0,8 g/l (0,40 mg/l d'air) : délit, 3 ans et 9 000 €, 6 points.",
+        "Refus de dépistage ou de vérification : délit, 3 ans et 9 000 €.",
+        "Stupéfiants : délit (3 ans, 9 000 €) ; avec alcool : 5 ans, 15 000 €."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.5.1",
+          "type": "mcq",
+          "prompt": "Quel est le taux d'alcool dans le sang à partir duquel un conducteur ordinaire commet une infraction ?",
+          "choices": [
+            "0,2 g/l",
+            "0,3 g/l",
+            "0,5 g/l",
+            "0,8 g/l"
+          ],
+          "answerIndex": 2,
+          "explanation": "R234-1 I 2° : 0,50 g/l de sang (0,25 mg/l d'air expiré) pour les autres conducteurs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.2",
+          "type": "multi",
+          "prompt": "Quels conducteurs sont soumis au taux réduit de 0,2 g/l de sang ?",
+          "choices": [
+            "Le titulaire d'un permis en période probatoire",
+            "L'élève en apprentissage de la conduite",
+            "Le conducteur d'un véhicule de transport en commun",
+            "Tout conducteur de plus de 65 ans"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R234-1 I 1° : 0,20 g/l (0,10 mg/l d'air) pour le conducteur de transport en commun, le conducteur titulaire d'un permis en période probatoire ou en apprentissage, et celui qui doit utiliser un éthylotest antidémarrage.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.3",
+          "type": "mcq",
+          "prompt": "Un conducteur ordinaire est contrôlé à 0,6 g/l de sang. Quelle est sa situation ?",
+          "choices": [
+            "Aucune infraction",
+            "Délit avec retrait de 6 points",
+            "Contravention de 4e classe avec retrait de 6 points",
+            "Contravention de 3e classe avec retrait de 3 points"
+          ],
+          "answerIndex": 2,
+          "explanation": "De 0,5 g/l à moins de 0,8 g/l : contravention de 4e classe et réduction de 6 points (R234-1). Le délit commence à 0,8 g/l.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-alcool-controle-06",
+            "alt": "Vue de dessus d'un contrôle routier de nuit : un gendarme tend un éthylomètre à un conducteur sorti de sa voiture ; l'écran affiche 0,6."
+          }
+        },
+        {
+          "id": "dispositions-legales.5.4",
+          "type": "blank",
+          "prompt": "Le délit de conduite sous l'empire d'un état alcoolique commence à ___ g/l de sang (0,40 mg/l d'air expiré).",
+          "options": [
+            "0,5",
+            "0,6",
+            "1,0",
+            "0,8"
+          ],
+          "answerIndex": 3,
+          "explanation": "L234-1 : 0,80 g/l de sang ou 0,40 mg/l d'air expiré = délit puni de trois ans d'emprisonnement et de 9 000 €.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.5",
+          "type": "multi",
+          "prompt": "Un conducteur est contrôlé à 0,9 g/l de sang. Quelles sanctions encourt-il ?",
+          "choices": [
+            "Trois ans d'emprisonnement",
+            "9 000 euros d'amende",
+            "Le retrait de 6 points",
+            "Une amende forfaitaire de 135 euros seulement"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "L234-1 : trois ans d'emprisonnement et 9 000 € d'amende ; le délit donne lieu à la réduction de la moitié du nombre maximal de points (6 points). L234-2 prévoit aussi des peines complémentaires.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.6",
+          "type": "truefalse",
+          "prompt": "Un conducteur qui refuse de se soumettre au dépistage ou à la vérification de son taux d'alcool ne risque qu'une amende de 135 euros.",
+          "answer": false,
+          "explanation": "L234-8 : le refus de se soumettre aux vérifications est un délit puni de 3 ans d'emprisonnement et de 9 000 €, avec réduction de 6 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724456",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-refus-depistage",
+            "alt": "Vue de dessus d'un contrôle routier : un conducteur sorti de sa voiture écarte l'éthylotest que lui tend un policier."
+          }
+        },
+        {
+          "id": "dispositions-legales.5.7",
+          "type": "multi",
+          "prompt": "Conduire après avoir fait usage de stupéfiants (analyse sanguine ou salivaire positive) : quelles affirmations sont exactes ?",
+          "choices": [
+            "C'est un délit",
+            "Il est puni de 3 ans d'emprisonnement et de 9 000 euros d'amende",
+            "Il entraîne la réduction de la moitié du nombre maximal de points",
+            "Seule une amende forfaitaire est encourue"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "L235-1 : conduire après usage de stupéfiants est un délit (3 ans, 9 000 €) ; réduction de la moitié du nombre maximal de points (6 points).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.8",
+          "type": "multi",
+          "prompt": "Un conducteur a fait usage de stupéfiants et dépasse aussi le taux d'alcool autorisé. Quelles affirmations sont exactes ?",
+          "choices": [
+            "3 ans d'emprisonnement et 9 000 euros d'amende",
+            "Cinq ans d'emprisonnement",
+            "15 000 euros d'amende",
+            "Retrait des trois quarts du capital de points (9 points)"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "L235-1 : si la personne se trouvait aussi sous l'empire d'un état alcoolique, les peines sont portées à cinq ans d'emprisonnement et 15 000 € ; réduction des trois quarts du nombre maximal de points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.9",
+          "type": "order",
+          "prompt": "Classez ces situations de la plus faible à la plus élevée selon l'alcoolémie qui constitue l'infraction.",
+          "items": [
+            "Seuil de contravention du conducteur en période probatoire",
+            "Seuil de contravention du conducteur ordinaire",
+            "Seuil du délit"
+          ],
+          "explanation": "0,2 g/l (probatoire) puis 0,5 g/l (conducteur ordinaire) puis 0,8 g/l (délit) : R234-1 et L234-1.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2881",
+            "date": "2026-08-27",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.5.10",
+          "type": "truefalse",
+          "prompt": "L'accompagnateur d'un élève conducteur est soumis aux mêmes infractions d'alcoolémie que le conducteur.",
+          "answer": true,
+          "explanation": "L234-1 V et R234-1 V : les dispositions sur la conduite sous l'empire d'un état alcoolique s'appliquent aussi à l'accompagnateur d'un élève conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.6",
+      "title": "Téléphone, ceinture, casque et enfants",
+      "summary": "Les obligations de sécurité du conducteur et des passagers : téléphone et oreillettes, ceinture, casque, retenue des enfants.",
+      "keyPoints": [
+        "Téléphone tenu en main ou écouteur à l'oreille : 4e classe et 3 points.",
+        "Ceinture : conducteur et passagers dès que le siège en est équipé ; 3 points pour le seul conducteur.",
+        "Enfant de moins de 10 ans : système de retenue adapté ; devant seulement dans 3 cas.",
+        "Moins de 3 ans : interdit sur un siège sans ceinture.",
+        "Casque moto : homologué et attaché, conducteur et passager."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.6.1",
+          "type": "blank",
+          "prompt": "Utiliser un téléphone tenu en main pendant la conduite entraîne le retrait de ___ points.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-6-1 : usage du téléphone tenu en main = contravention de 4e classe et réduction de 3 points du permis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.6.2",
+          "type": "multi",
+          "prompt": "Un conducteur circule avec une oreillette (écouteur à l'oreille). Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le port à l'oreille de tout dispositif émettant du son est interdit",
+            "C'est autorisé s'il n'y a qu'un seul écouteur",
+            "La sanction est la même que pour le téléphone tenu en main (4e classe, 3 points)",
+            "Seuls les appareils électroniques correcteurs de surdité font exception"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R412-6-1 : le port à l'oreille de tout dispositif susceptible d'émettre du son est interdit, sauf appareils correcteurs de surdité ; même sanction que le téléphone tenu en main.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-ecouteurs",
+            "alt": "Vue de dessus d'une voiture roulant en ville : le conducteur porte une oreillette à l'oreille droite et parle."
+          }
+        },
+        {
+          "id": "dispositions-legales.6.3",
+          "type": "multi",
+          "prompt": "Dans quels cas le port de la ceinture de sécurité n'est-il pas obligatoire ?",
+          "choices": [
+            "Pour un conducteur de taxi en service",
+            "Pour une personne munie d'un certificat médical d'exemption",
+            "Pour un trajet de moins de 5 kilomètres",
+            "Pour un livreur effectuant du porte à porte en agglomération"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-1 II : dispenses pour morphologie inadaptée, certificat médical, véhicule d'urgence, taxi en service, véhicule des services publics ou de livraison porte à porte en agglomération. Aucune dispense pour un trajet court.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.6.4",
+          "type": "truefalse",
+          "prompt": "Un passager adulte qui ne porte pas sa ceinture à l'arrière fait perdre 3 points au conducteur.",
+          "answer": false,
+          "explanation": "R412-1 III-IV : l'amende de 4e classe vise le passager qui contrevient ; la réduction de 3 points ne s'applique que lorsque la contravention est commise par le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-passager-sans-ceinture",
+            "alt": "Vue de dessus d'une voiture : le conducteur est attaché, le passager arrière adulte n'est pas attaché."
+          }
+        },
+        {
+          "id": "dispositions-legales.6.5",
+          "type": "mcq",
+          "prompt": "Un enfant de 8 ans est transporté dans une voiture. Comment doit-il être retenu ?",
+          "choices": [
+            "Par la ceinture de sécurité adulte seule",
+            "Par une ceinture et un coussin quelconque",
+            "Par aucun dispositif s'il est assis à l'arrière",
+            "Par un système de retenue homologué adapté à sa morphologie et à son poids"
+          ],
+          "answerIndex": 3,
+          "explanation": "R412-2 II : tout enfant de moins de 10 ans doit être retenu par un système homologué de retenue pour enfant adapté à sa morphologie et à son poids (sauf cas du III : morphologie adaptée à la ceinture, certificat médical, taxi, transport en commun).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.6.6",
+          "type": "multi",
+          "prompt": "Dans quels cas peut-on transporter un enfant de moins de 10 ans sur le siège avant ?",
+          "choices": [
+            "Face à l'arrière, dans un système de retenue adapté, airbag frontal désactivé",
+            "Quand le véhicule n'a pas de siège arrière",
+            "Quand l'enfant est grand pour son âge et porte la ceinture",
+            "Quand les sièges arrière sont occupés par des enfants de moins de 10 ans, chacun étant retenu par un système adapté"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-3 I : trois exceptions seulement : siège avant face à l'arrière avec airbag désactivé ; véhicule sans siège arrière (ou sans ceinture arrière) ; sièges arrière inutilisables ou occupés par des enfants de moins de 10 ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-enfants-avant",
+            "alt": "Vue de dessus d'une voiture à 5 places : trois enfants à l'arrière dans des sièges adaptés, un enfant de 9 ans assis à l'avant à côté du conducteur."
+          }
+        },
+        {
+          "id": "dispositions-legales.6.7",
+          "type": "truefalse",
+          "prompt": "Dans une voiture, il est interdit de transporter un enfant de moins de 3 ans sur un siège qui n'est pas équipé de ceinture de sécurité.",
+          "answer": true,
+          "explanation": "R412-2 I : dans les véhicules de neuf places assises au plus, un enfant de moins de trois ans ne peut pas être transporté sur un siège sans ceinture.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.6.8",
+          "type": "multi",
+          "prompt": "Pour être en règle, le casque d'un motard doit être...",
+          "choices": [
+            "Intégral",
+            "De type homologué",
+            "Attaché",
+            "Porté uniquement par le conducteur"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "R431-1 : conducteur et passager doivent être coiffés d'un casque de type homologué et attaché (4e classe, 3 points pour le conducteur). Le casque intégral n'est pas exigé en tant que tel.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
+            "date": "2006-01-15",
+            "ref": "Code de la route R431-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.6.9",
+          "type": "multi",
+          "prompt": "Un conducteur ne porte pas sa ceinture de sécurité. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il commet une contravention de 4e classe",
+            "Il perd 1 point",
+            "Il perd 3 points",
+            "L'obligation s'applique aussi aux passagers dont le siège est équipé d'une ceinture"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R412-1 : ceinture obligatoire pour le conducteur et les passagers dès que le siège en est équipé ; 4e classe ; 3 points lorsque la contravention est commise par le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.7",
+      "title": "Documents, assurance, contrôle technique et immatriculation",
+      "summary": "Ce qu'il faut présenter lors d'un contrôle, l'obligation d'assurance, le contrôle technique et les démarches de carte grise.",
+      "keyPoints": [
+        "À présenter : titre de conduite (numérique ou physique) et certificat d'immatriculation ; plus d'attestation d'assurance depuis le 1er avril 2024.",
+        "Documents non présentés : amende de 1re classe, puis 4e classe si non justifiés sous 5 jours.",
+        "Circuler sans assurance : 3 750 € d'amende.",
+        "Contrôle technique : dans les 6 mois avant les 4 ans, puis tous les 2 ans ; contre-visite sous 2 mois.",
+        "Cession : déclaration sous 15 jours ; changement d'adresse : sous 1 mois."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.7.1",
+          "type": "multi",
+          "prompt": "Quels documents doit-on présenter lors d'un contrôle routier ?",
+          "choices": [
+            "Le titre de conduite (numérique ou physique)",
+            "L'attestation d'assurance",
+            "Le certificat d'immatriculation du véhicule (carte grise)",
+            "Le carnet d'entretien"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R233-1 : titre justifiant l'autorisation de conduire et certificat d'immatriculation. L'attestation d'assurance n'est plus à présenter depuis le 1er avril 2024 (fichier des véhicules assurés).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.2",
+          "type": "mcq",
+          "prompt": "Lors d'un contrôle, un conducteur n'a pas sa carte grise sur lui. Que prévoit la règle ?",
+          "choices": [
+            "Il est verbalisé et ne peut plus justifier du document",
+            "Il doit la présenter dans les 24 heures",
+            "Il peut justifier du document sous 5 jours ; à défaut, il encourt une contravention de 4e classe",
+            "Il n'encourt aucune sanction"
+          ],
+          "answerIndex": 2,
+          "explanation": "R233-1 III et V : défaut de présentation immédiate = 1re classe ; si le document n'est pas présenté dans le délai de 5 jours, contravention de 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-controle-carte-grise",
+            "alt": "Vue de dessus d'un contrôle de gendarmerie : le conducteur fouille sa boîte à gants et indique qu'il n'a pas sa carte grise."
+          }
+        },
+        {
+          "id": "dispositions-legales.7.3",
+          "type": "truefalse",
+          "prompt": "En cas de perte ou de vol du permis, le récépissé de déclaration tient lieu de titre pendant deux mois au plus.",
+          "answer": true,
+          "explanation": "R233-1 II : le récépissé de déclaration de perte ou de vol tient lieu de titre pendant un délai de deux mois au plus.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.4",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur l'assurance du véhicule sont exactes ?",
+          "choices": [
+            "Rouler sans assurance de responsabilité civile est puni de 3 750 euros d'amende",
+            "Depuis le 1er avril 2024, l'attestation d'assurance n'a plus à être présentée lors d'un contrôle",
+            "L'attestation papier reste exigée pour tout véhicule de plus de 4 ans",
+            "Les peines pour défaut d'assurance se cumulent, sans confusion, avec celles des autres infractions commises"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "L324-2 : 3 750 € d'amende et peines cumulées sans confusion avec les autres infractions. Les forces de l'ordre consultent le fichier des véhicules assurés depuis le 1er avril 2024 (service-public).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724558",
+            "date": "2026-08-19",
+            "ref": "Code de la route L324-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.5",
+          "type": "multi",
+          "prompt": "Que prévoit la réglementation pour le contrôle technique d'une voiture particulière ?",
+          "choices": [
+            "Un premier contrôle à 5 ans",
+            "Un premier contrôle dans les 6 mois précédant le 4e anniversaire de la première mise en circulation",
+            "Un renouvellement tous les 2 ans ensuite",
+            "Une contre-visite dans les 2 mois en cas de résultat défavorable"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R323-22 : premier contrôle dans les six mois précédant les quatre ans, puis tous les deux ans. Service-public : contre-visite obligatoire dans les 2 mois suivant un contrôle défavorable.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+            "date": "2026-01-01",
+            "ref": "Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.6",
+          "type": "match",
+          "prompt": "Associez chaque résultat de contrôle technique à ce qu'il implique.",
+          "pairs": [
+            {
+              "left": "Résultat favorable",
+              "right": "Valable 2 ans"
+            },
+            {
+              "left": "Défaillance majeure",
+              "right": "Contrôle valable 2 mois à partir de sa date (contre-visite)"
+            },
+            {
+              "left": "Défaillance critique",
+              "right": "Contrôle valable le jour même seulement"
+            }
+          ],
+          "explanation": "Service-public : résultat favorable = 2 ans ; défaillance majeure (S) = 2 mois pour la contre-visite ; défaillance critique (R) = valable seulement le jour du contrôle.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878",
+            "date": "2026-01-01",
+            "ref": "Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.7",
+          "type": "multi",
+          "prompt": "Un propriétaire circule avec un véhicule sans contrôle technique valide. Que peut-il encourir ?",
+          "choices": [
+            "Une contravention de 4e classe",
+            "L'immobilisation du véhicule",
+            "Le retrait de 3 points",
+            "La mise en fourrière"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R323-1 : 4e classe (135 € forfaitaire, max 750 €), immobilisation possible et fourrière à défaut de présentation aux contrôles obligatoires. Aucun retrait de point n'est prévu.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053003281",
+            "date": "2025-12-09",
+            "ref": "Code de la route R323-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.8",
+          "type": "mcq",
+          "prompt": "Dans quel délai l'ancien propriétaire doit-il déclarer la cession de son véhicule immatriculé ?",
+          "choices": [
+            "8 jours",
+            "15 jours",
+            "1 mois",
+            "2 mois"
+          ],
+          "answerIndex": 1,
+          "explanation": "R322-4 : l'ancien propriétaire déclare la cession dans les quinze jours suivant celle-ci ; sinon, contravention de 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740232",
+            "date": "2025-06-15",
+            "ref": "Code de la route R322-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.7.9",
+          "type": "truefalse",
+          "prompt": "Après un changement de domicile, le propriétaire d'un véhicule doit le déclarer dans le mois qui suit.",
+          "answer": true,
+          "explanation": "R322-7 : déclaration par voie électronique dans le mois qui suit le changement de domicile ; manquement = 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035433246",
+            "date": "2017-08-13",
+            "ref": "Code de la route R322-7",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dispositions-legales.8",
+      "title": "Distances, infractions graves, rétention et révision",
+      "summary": "Distance de sécurité, arrêt au feu rouge, délits graves, rétention et suspension du permis, puis révision mixte.",
+      "keyPoints": [
+        "Distance de sécurité : au moins 2 secondes ; au moins 50 m hors agglomération pour PTAC > 3,5 t ou longueur > 7 m.",
+        "Bande d'arrêt d'urgence : circulation interdite (3 points) ; feu rouge : arrêt absolu (4 points).",
+        "Délit de fuite : 3 ans et 75 000 €.",
+        "Rétention du permis par les forces de l'ordre ; suspension par le préfet sous 72 h (120 h), 6 mois maximum (1 an dans les cas graves).",
+        "Permis probatoire : 6 points retirés = solde nul pendant la 1re année."
+      ],
+      "questions": [
+        {
+          "id": "dispositions-legales.8.1",
+          "type": "multi",
+          "prompt": "Que savez-vous de la distance de sécurité ?",
+          "choices": [
+            "Elle correspond à la distance parcourue pendant au moins deux secondes",
+            "Elle est d'autant plus grande que la vitesse est élevée",
+            "Elle est d'une seconde sur autoroute",
+            "Ne pas la respecter est une contravention de 4e classe avec retrait de 3 points"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-12 : distance parcourue pendant un délai d'au moins deux secondes, d'autant plus grande que la vitesse est élevée ; contravention de 4e classe et 3 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "dispositions-legales-distance-2s",
+            "alt": "Vue du conducteur sur une route à deux voies : un véhicule vous précède, vous comptez le temps qui vous sépare du passage d'un repère fixe."
+          }
+        },
+        {
+          "id": "dispositions-legales.8.2",
+          "type": "blank",
+          "prompt": "Hors agglomération, pour des véhicules dont le PTAC dépasse 3,5 t qui se suivent, la distance de sécurité est d'au moins ___ mètres.",
+          "options": [
+            "30",
+            "100",
+            "50",
+            "150"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-12 II : au moins 50 mètres hors agglomération pour les véhicules ou ensembles dont le PTAC dépasse 3,5 t ou dont la longueur dépasse 7 m.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.3",
+          "type": "truefalse",
+          "prompt": "Circuler sur la bande d'arrêt d'urgence est interdit et fait perdre 3 points.",
+          "answer": true,
+          "explanation": "R412-8 : circulation sur les bandes d'arrêt d'urgence interdite ; contravention de 4e classe et réduction de 3 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111522",
+            "date": "2012-01-04",
+            "ref": "Code de la route R412-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.4",
+          "type": "mcq",
+          "prompt": "Le feu est rouge, il n'y a pas de ligne d'arrêt mais un passage pour piétons juste avant le feu. Où faut-il s'arrêter ?",
+          "choices": [
+            "Sur le passage pour piétons",
+            "À l'aplomb du feu",
+            "Avant le passage pour piétons",
+            "Au-delà du passage pour piétons, sans gêner"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-30 : sans ligne d'arrêt, on s'arrête en respectant la limite d'une ligne située avant le passage pour piétons s'il précède le feu. Franchir le feu rouge : 4e classe, 4 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-feu-rouge-passage",
+            "alt": "Vue de dessus d'un carrefour : feu rouge, passage pour piétons juste avant le feu, aucune ligne d'arrêt ; une voiture bleue s'approche."
+          }
+        },
+        {
+          "id": "dispositions-legales.8.5",
+          "type": "mcq",
+          "prompt": "Quelle peine est prévue pour le délit de fuite (conducteur qui sait avoir causé un accident et ne s'arrête pas) ?",
+          "choices": [
+            "1 an et 15 000 euros",
+            "3 ans d'emprisonnement et 75 000 euros",
+            "5 ans et 150 000 euros",
+            "2 ans et 30 000 euros"
+          ],
+          "answerIndex": 1,
+          "explanation": "L231-1 renvoyant à l'article 434-10 du Code pénal : trois ans d'emprisonnement et 75 000 € d'amende ; suspension du permis jusqu'à 5 ans (art. 434-45).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877424",
+            "date": "2025-07-10",
+            "ref": "Code de la route L231-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.6",
+          "type": "multi",
+          "prompt": "Dans quels cas les forces de l'ordre retiennent-elles à titre conservatoire le permis de conduire ?",
+          "choices": [
+            "Conduite avec un taux d'alcool d'au moins 0,8 g/l",
+            "Excès de vitesse de 40 km/h ou plus constaté sur un véhicule intercepté",
+            "Excès de vitesse de 15 km/h",
+            "Refus de se soumettre aux épreuves de dépistage de l'alcool"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "L224-1 : rétention notamment en cas d'état alcoolique (délit), de refus de se soumettre aux épreuves, de stupéfiants et d'excès de 40 km/h ou plus sur véhicule intercepté.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724338",
+            "date": "2026-08-19",
+            "ref": "Code de la route L224-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.7",
+          "type": "mcq",
+          "prompt": "Après la rétention du permis d'un conducteur à 0,9 g/l, qui peut prononcer la suspension administrative du permis ?",
+          "choices": [
+            "Le préfet du département",
+            "Le juge du tribunal correctionnel",
+            "L'agent qui a effectué le contrôle",
+            "Le procureur de la République"
+          ],
+          "answerIndex": 0,
+          "explanation": "L224-2 : le représentant de l'État dans le département prononce la suspension dans les 72 heures de la rétention (120 heures lorsque des vérifications ont été effectuées).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724528",
+            "date": "2026-08-19",
+            "ref": "Code de la route L224-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-retention-permis",
+            "alt": "Vue de dessus d'un contrôle : un gendarme retient le permis d'un conducteur dont l'éthylomètre indique 0,9."
+          }
+        },
+        {
+          "id": "dispositions-legales.8.8",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la suspension administrative du permis sont exactes ?",
+          "choices": [
+            "Sa durée ne peut pas dépasser 6 mois dans le cas général",
+            "Elle peut aller jusqu'à 1 an en cas d'accident mortel ou corporel, d'alcool ou de stupéfiants",
+            "Elle est décidée par le tribunal correctionnel",
+            "Sans décision du préfet dans le délai prévu, le permis est remis à la disposition de l'intéressé"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "L224-2 II et III : 6 mois maximum, portés à 1 an notamment pour accident mortel ou corporel, alcool et stupéfiants ; à défaut de décision dans les 72 h (120 h), le permis est restitué.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724528",
+            "date": "2026-08-19",
+            "ref": "Code de la route L224-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.9",
+          "type": "mcq",
+          "prompt": "Un conducteur dont le permis a 14 mois roule à 120 km/h sur une autoroute (limite normale 130) sous la pluie. Combien de points perd-il ?",
+          "choices": [
+            "0 point",
+            "1 point",
+            "2 points",
+            "3 points"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sous la pluie, la limite est de 110 km/h pour tous (R413-2 II) ; elle est aussi de 110 km/h pour le jeune conducteur (R413-5). 120 − 110 = 10 km/h : réduction d'1 point (R413-14).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "dispositions-legales-jeune-pluie-120",
+            "alt": "Vue de dessus d'une autoroute sous la pluie : une voiture portant le signe de permis probatoire roule à 120 km/h."
+          }
+        },
+        {
+          "id": "dispositions-legales.8.10",
+          "type": "multi",
+          "prompt": "Un conducteur qui a son permis depuis 8 mois, sans autre infraction, est contrôlé à 0,3 g/l. Quelles affirmations sont exactes ?",
+          "choices": [
+            "C'est une contravention de 4e classe",
+            "Elle entraîne le retrait de 6 points",
+            "Il n'a plus de points et son permis perd sa validité",
+            "Il n'encourt rien car il est en dessous de 0,5 g/l"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R234-1 I 1° : seuil de 0,2 g/l pour le permis probatoire ; contravention de 4e classe, 6 points. Pendant la 1re année, le capital est de 6 points : le solde devient nul et le permis perd sa validité (L223-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "dispositions-legales.8.11",
+          "type": "multi",
+          "prompt": "Le permis d'un conducteur est invalidé pour solde nul. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il perd le droit de conduire",
+            "Il doit remettre son permis au préfet",
+            "Il peut conduire jusqu'à la remise de son permis",
+            "Conduire malgré l'injonction est un délit puni de 2 ans d'emprisonnement et de 4 500 euros d'amende"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "L223-5 : le conducteur reçoit l'injonction de remettre son permis au préfet et perd le droit de conduire ; conduire malgré cette injonction est puni de deux ans d'emprisonnement et de 4 500 € d'amende (III et V).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039099768",
+            "date": "2019-09-13",
+            "ref": "Code de la route L223-5",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}
