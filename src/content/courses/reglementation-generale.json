@@ -451,7 +451,7 @@
         },
         {
           "id": "reglementation-generale.2.3",
-          "prompt": "Une voiture présentant une défaillance critique ne peut plus circuler dès ___.",
+          "prompt": "Une voiture « stop drive » (campagne de rappel grave) dont la défaillance critique n'est pas réparée ne peut plus circuler dès ___.",
           "explanation": "Pour un véhicule classé « stop drive » non réparé, la circulation est interdite dès le lendemain du contrôle ; le résultat est limité au jour du contrôle (service-public F33354).",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
@@ -463,7 +463,7 @@
           "options": [
             "l'expiration de 2 mois",
             "la fin de la semaine",
-            "le jour même à minuit",
+            "15 jours après le contrôle",
             "le lendemain du contrôle"
           ],
           "answerIndex": 3
@@ -1329,8 +1329,8 @@
           "explanation": "La sécurité routière indique que les sculptures doivent dépasser 1,6 mm ; les témoins d'usure matérialisent la limite légale. R314-1 interdit aussi toute toile apparente.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2022-05/checklist-voiture-2022_pdf_planche.pdf",
-            "date": "2022-05-01",
-            "ref": "Code de la route R314-1",
+            "date": "2022-03-24",
+            "ref": "Sécurité routière, checklist voiture 2022 (1,6 mm) ; Code de la route R314-1 (toile apparente)",
             "verified": "2026-12-17"
           },
           "type": "mcq",
