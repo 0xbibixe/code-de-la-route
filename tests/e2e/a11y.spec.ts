@@ -108,6 +108,7 @@ for (const scheme of SCHEMES) {
           found.push(...(await violations(page)).map((v) => `[${heading} (après)] ${v}`));
         }
       }
+      if (await final.isVisible()) break; // the chest was the last screen
       await page.getByRole('button', { name: /^(Récupérer mes XP|Continuer)$/ }).click();
     }
     expect(found).toEqual([]);
