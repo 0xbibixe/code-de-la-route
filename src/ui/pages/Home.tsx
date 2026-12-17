@@ -17,7 +17,7 @@ import { useCourses, useFirstAvailableSlug, type CourseView } from '../hooks/use
 import { plural, TRACK_LABELS } from '../lib/labels';
 import { PREF_KEYS, readPref, writePref } from '../lib/prefs';
 import { isStreakAtRisk, trackEmblemState } from '../motion/logic';
-import { coursePath, lessonPath } from '../player/routes';
+import { coursePath, EXAM, lessonPath } from '../player/routes';
 import { currentCourseView, doneCount, nextLessonIndex, startedViews } from '../lib/progress';
 
 /** The daily-goal burst plays the first time the goal is seen reached on a given local day. */
@@ -174,6 +174,26 @@ function ContinueCard({
   );
 }
 
+/** Entry to the mock exam, with the last score once one has been taken. */
+function ExamTeaser() {
+  const last = useLearner((s) => s.exams[s.exams.length - 1]);
+  return (
+    <Card className="exam-teaser" aria-labelledby="exam-teaser-title">
+      <h2 id="exam-teaser-title" className="section-title">
+        Examen blanc
+      </h2>
+      <p className="muted">
+        {last
+          ? `Dernier score : ${last.score}/${last.total}. 40 questions, 35 bonnes réponses minimum.`
+          : '40 questions dans les conditions de l’examen. Il faut 35 bonnes réponses pour réussir.'}
+      </p>
+      <ButtonLink to={EXAM} variant="secondary" icon="trophy" block>
+        {last ? 'Repasser un examen blanc' : 'Tenter un examen blanc'}
+      </ButtonLink>
+    </Card>
+  );
+}
+
 function StreakRow() {
   const streak = useDisplayStreak();
   const best = useLearner((s) => Math.max(s.streak.best, s.streak.count));
@@ -225,6 +245,7 @@ export default function Home() {
       <GoalPanel />
       <div className="home-grid">
         <ContinueCard view={current} views={views} loading={loading} hasContent={first !== null} />
+        <ExamTeaser />
         <InstallPrompt />
         <StreakRow />
         <ReadinessList views={startedViews(views, done)} />

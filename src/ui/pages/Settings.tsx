@@ -7,9 +7,15 @@ import { ChoiceGroup, Switch, type ChoiceOption } from '../components/Choice';
 import { Icon } from '../components/Icon';
 import { Sheet } from '../components/Sheet';
 import { updateSettings } from '../hooks/learner';
+import { EXAM_SECONDS_CHOICES, EXAM_SECONDS_PER_QUESTION, type ExamSeconds } from '../../engine/exam';
 import { applyTheme, PREF_KEYS, readTheme, writePref, type ThemeChoice } from '../lib/prefs';
 
 const GOALS: readonly ChoiceOption<number>[] = [10, 20, 30, 50].map((v) => ({ value: v, label: `${v} XP` }));
+
+const EXAM_TIMERS: readonly ChoiceOption<ExamSeconds>[] = EXAM_SECONDS_CHOICES.map((v) => ({
+  value: v,
+  label: v === 0 ? 'Illimité' : `${v} s`,
+}));
 
 const THEMES: readonly ChoiceOption<ThemeChoice>[] = [
   { value: 'auto', label: 'Auto' },
@@ -37,6 +43,7 @@ export default function Settings() {
     writePref(PREF_KEYS.onboarded, null);
     writePref(PREF_KEYS.daily, null);
     writePref(PREF_KEYS.goalBurst, null);
+    writePref(PREF_KEYS.examRun, null);
     setConfirming(false);
     setNotice('Progression effacée. Tu repars de zéro.');
   };
@@ -60,6 +67,22 @@ export default function Settings() {
           options={GOALS}
           value={settings.dailyGoalXp}
           onChange={(v) => updateSettings({ dailyGoalXp: v })}
+        />
+      </Card>
+
+      <Card aria-labelledby="set-exam">
+        <h2 id="set-exam" className="section-title">
+          Chrono de l’examen blanc
+        </h2>
+        <p className="muted small">
+          Temps par question. Le chrono officiel (environ 20 s) n’est pas confirmé par un texte : c’est une estimation.
+        </p>
+        <ChoiceGroup
+          legend="Chrono de l’examen blanc"
+          hideLegend
+          options={EXAM_TIMERS}
+          value={settings.examSeconds ?? EXAM_SECONDS_PER_QUESTION}
+          onChange={(v) => updateSettings({ examSeconds: v })}
         />
       </Card>
 

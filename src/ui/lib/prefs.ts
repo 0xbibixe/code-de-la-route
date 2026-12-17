@@ -9,6 +9,8 @@ export const PREF_KEYS = {
   daily: 'permis-pocket-daily',
   /** Local day (YYYY-MM-DD) on which the daily-goal burst last played, so it plays once per day. */
   goalBurst: 'permis-pocket-goal-burst',
+  /** Mock exam in progress (question ids, answers so far), so it can be resumed. */
+  examRun: 'permis-pocket-exam-run',
 } as const;
 
 export type ThemeChoice = 'auto' | 'clair' | 'sombre';

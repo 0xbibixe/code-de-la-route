@@ -1,0 +1,176 @@
+.root, .root *, .root *::before, .root *::after { box-sizing: border-box; }
+
+/* Timer strip under the progress header. Decorative for assistive tech: warnings go through a status. */
+.timer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3, 12px);
+  width: 100%;
+  max-width: var(--w, 640px);
+  margin: 0 auto;
+  padding: 0 var(--space-4, 16px);
+}
+.timerTrack {
+  flex: 1;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-surface-2, #f0eee8);
+  border: 2px solid var(--color-border, #d9d5cb);
+}
+.timerFill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--color-accent, #1899d6);
+  transition: width 220ms linear;
+}
+.timerFill[data-low='true'] { background: var(--color-danger, #d42b2b); }
+.timerText {
+  min-width: 3.5ch;
+  text-align: right;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text, #1c1b22);
+}
+.timerText[data-low='true'] { color: var(--color-danger, #b91c1c); }
+:global([data-motion='reduced']) .timerFill { transition: none; }
+@media (prefers-reduced-motion: reduce) { .timerFill { transition: none; } }
+
+.count {
+  flex: none;
+  min-width: 4.5ch;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted, #5d5a66);
+}
+.tag {
+  flex: none;
+  padding: 2px var(--space-2, 8px);
+  border: 2px solid var(--color-accent-ink, #0e6b9a);
+  border-radius: 999px;
+  color: var(--color-accent-ink, #0e6b9a);
+  font-size: 0.8125rem;
+  font-weight: 800;
+}
+
+.validate { display: flex; width: 100%; max-width: var(--w, 640px); margin: 0 auto; padding: var(--space-4, 16px); }
+.note {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-muted, #5d5a66);
+}
+
+/* Result */
+.result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4, 16px);
+  width: 100%;
+  max-width: 640px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: var(--space-6, 32px) var(--space-4, 16px) var(--space-5, 24px);
+  background: var(--color-bg, #faf9f6);
+  color: var(--color-text, #1c1b22);
+  font-family: var(--font-sans, system-ui, sans-serif);
+  text-align: center;
+}
+.verdict {
+  margin: 0;
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+  letter-spacing: -0.02em;
+}
+.verdict[data-passed='true'] { color: var(--color-primary-ink, #3b8500); }
+.verdict[data-passed='false'] { color: var(--color-danger, #b91c1c); }
+.score {
+  margin: 0;
+  font-family: var(--font-display, inherit);
+  font-size: clamp(3rem, 2.2rem + 4vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.score small { font-size: 0.5em; color: var(--color-text-muted, #5d5a66); }
+.hint { margin: 0; max-width: 40ch; color: var(--color-text-muted, #5d5a66); }
+.xp { margin: 0; font-weight: 800; color: var(--color-primary-ink, #3b8500); }
+
+.panel {
+  width: 100%;
+  padding: var(--space-3, 12px) var(--space-4, 16px);
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: var(--radius-md, 14px);
+  background: var(--color-surface, #fff);
+  text-align: left;
+}
+.panelTitle { margin: 0 0 var(--space-2, 8px); font-size: 1.0625rem; font-family: var(--font-display, inherit); }
+.rows { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-1, 4px); }
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, 12px);
+  min-height: 44px;
+  padding: var(--space-1, 4px) 0;
+  border-bottom: 1px solid var(--color-border, #d9d5cb);
+}
+.row:last-child { border-bottom: 0; }
+.rowTitle { flex: 1; min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.rowFaults { flex: none; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--color-danger, #b91c1c); }
+.rowLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-accent-ink, #0e6b9a);
+  font-weight: 700;
+}
+.badges { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2, 8px); }
+.badges li { display: flex; align-items: center; gap: var(--space-3, 12px); font-weight: 600; }
+
+.actions { display: grid; gap: var(--space-3, 12px); width: 100%; padding-top: var(--space-3, 12px); }
+.cta, .ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 var(--space-5, 20px);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md, 14px);
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.cta {
+  background: var(--color-primary, #58cc02);
+  color: var(--color-primary-contrast, #173300);
+  box-shadow: 0 4px 0 var(--color-primary-edge, #58a700);
+}
+.ghost { background: transparent; border-color: var(--color-border, #d9d5cb); color: var(--color-text, #1c1b22); }
+.cta:focus-visible, .ghost:focus-visible, .rowLink:focus-visible, .source:focus-visible {
+  outline: 3px solid var(--color-focus, #1899d6);
+  outline-offset: 2px;
+}
+
+/* Review of missed questions */
+.review { max-width: 640px; margin: 0 auto; padding: var(--space-4, 16px); display: grid; gap: var(--space-4, 16px); }
+.reviewHead { display: grid; gap: var(--space-2, 8px); }
+.reviewList { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-4, 16px); }
+.miss {
+  display: grid;
+  gap: var(--space-2, 8px);
+  padding: var(--space-4, 16px);
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: var(--radius-md, 14px);
+  background: var(--color-surface, #fff);
+}
+.missNum { margin: 0; font-size: 0.875rem; font-weight: 800; color: var(--color-text-muted, #5d5a66); }
+.missPrompt { margin: 0; font-size: 1.0625rem; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.given, .good, .why { margin: 0; line-height: 1.45; overflow-wrap: anywhere; }
+.given { color: var(--color-danger, #b91c1c); }
+.good strong { color: var(--color-primary-ink, #3b8500); }
+.source { color: var(--color-accent-ink, #0e6b9a); font-weight: 600; overflow-wrap: anywhere; }
+.sourceLine { margin: 0; font-size: 0.875rem; color: var(--color-text-muted, #5d5a66); }

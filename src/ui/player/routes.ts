@@ -8,3 +8,6 @@ export const COURSE_ROUTE = coursePath(':slug');
 export const lessonPath = (slug: string, lessonId: string): string => `/lecon/${slug}/${lessonId}`;
 /** React-router pattern for the lesson route (the integrator wires App to this). */
 export const LESSON_ROUTE = '/lecon/:slug/:lessonId';
+/** Mock exam: home (rules, scores) and the full-screen run. */
+export const EXAM = '/examen';
+export const EXAM_PLAY = '/examen/passage';
