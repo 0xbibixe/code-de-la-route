@@ -40,3 +40,28 @@ node docs/design/tools/build-assets.mjs   # régénère mascotte, emblèmes, suc
 - `src/styles/tokens.css` : palette et jetons (clair / sombre)
 - `src/pwa/` : invitation à installer, messages du service worker
 - `tests/e2e/` : Playwright (hors ligne, manifeste, axe, parcours)
+
+## Examen blanc
+
+`/examen` : 40 questions tirées selon le poids des thèmes, 35 bonnes réponses pour réussir (service-public.fr, vérifié le 27/04/2026), sans correction pendant l'épreuve. Une question à réponses multiples n'est juste que si l'ensemble exact est coché. Le chronomètre (30 s par défaut, réglable) et ce barème des réponses multiples sont des **estimations** : l'administration ne les publie pas. Elles sont signalées comme telles dans l'app.
+
+## Fiabilité du contenu et limites connues
+
+- Chaque question cite sa source (Code de la route consolidé via Légifrance, arrêtés, service-public.fr, sécurité routière) avec sa date. Audit question par question de tout le contenu, puis contre-vérification indépendante d'un échantillon aléatoire de 48 questions (48 correctes).
+- La banque officielle d'environ 1 000 questions n'est pas publique : l'app couvre le programme officiel avec des questions originales, elle ne reproduit pas l'examen.
+- Sujets volontairement absents faute de source officielle lisible : voyants du tableau de bord, vitesse engagée et roues braquées à l'arrêt en pente, ouverture « à la hollandaise », statut ZFE/bonus-malus. Détail : `docs/research/excluded-*.md`.
+- Les dates de source qui ne donnent que le mois portent un jour « 01 » par convention.
+- Scènes et panneaux sont schématiques (distances non à l'échelle) ; trois panneaux (B56, M12, C26a) sont décrits en texte faute de dessin vérifié.
+- Légifrance et service-public bloquent les robots : le Code consolidé se télécharge depuis codes.droit.org (`node scripts/legi.mjs R412-12`, voir `scripts/legi.mjs`).
+
+## Clips Blender
+
+`blender/` : kit de scène (Blender 5.3, EEVEE) et un script par clip dans `blender/scenes/`. `python blender/render_all.py` rend les clips absents ou modifiés vers `public/clips/` (MP4 540×960, 24 i/s, 0,15 à 0,8 Mo, + affiche JPG).
+
+## Publier sur GitHub
+
+```bash
+git remote add origin <url-du-depot>
+git push -u origin code-route
+```
+La branche `code-route` est orpheline : historique propre, sans lien avec l'ancienne app.
