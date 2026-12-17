@@ -19,7 +19,7 @@ export function readCourse(slug: string): Course {
 
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const option = (frame: Locator, text: string) =>
-  frame.getByRole('button', { name: new RegExp(`^\\d?\\s*${esc(text)}$`) });
+  frame.getByRole('radio', { name: new RegExp(`^\\d?\\s*${esc(text)}$`) });
 /** `multi` options are checkboxes (role="checkbox"), not buttons. */
 const checkbox = (frame: Locator, text: string) =>
   frame.getByRole('checkbox', { name: new RegExp(`^\\d?\\s*${esc(text)}$`) });
@@ -77,7 +77,7 @@ export async function answer(frame: Locator, q: Question, right: boolean): Promi
     case 'blank':
       return option(frame, q.options[right ? q.answerIndex : (q.answerIndex + 1) % q.options.length]!).click();
     case 'truefalse':
-      return frame.getByRole('button', { name: q.answer === right ? /Vrai/ : /Faux/ }).click();
+      return frame.getByRole('radio', { name: q.answer === right ? /Vrai/ : /Faux/ }).click();
     case 'order': {
       const items = right ? q.items : [...q.items].reverse();
       for (const item of items) await frame.getByRole('button', { name: `Ajouter : ${item}`, exact: true }).click();
@@ -128,7 +128,7 @@ export async function playSession(page: Page, pool: readonly Question[], opts: P
     const right = opts.decide?.(q, step) ?? true;
     await answer(frame, q, right);
     played.push({ question: q, right });
-    await feedback.getByRole('button', { name: 'Valider', exact: true }).click();
+    await feedback.getByRole('button', { name: 'Vérifier', exact: true }).click();
     await opts.inspect?.(q, 'feedback');
     if (await heartsSheet.isVisible()) {
       await (opts.onHeartsSheet ?? ((p) => p.getByRole('button', { name: 'Continuer quand même' }).click()))(page);
