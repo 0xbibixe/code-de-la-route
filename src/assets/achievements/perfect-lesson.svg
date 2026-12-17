@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" class="pa-achievement"><defs><radialGradient id="pa-ach-perfect-lesson" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><path d="M20 42L14 60 21 57 25 63 31 46Z" fill="#1899D6"/><path d="M44 42L50 60 43 57 39 63 33 46Z" fill="#FF8A2B"/><circle cx="32" cy="28" r="23" fill="#FFD84D"/><circle cx="32" cy="28" r="18.5" fill="#FF8A2B"/><circle cx="32" cy="28" r="18.5" fill="url(#pa-ach-perfect-lesson)"/><path d="M32 16L35.29 24.47L44.36 24.98L37.33 30.73L39.64 39.52L32 34.6L24.36 39.52L26.67 30.73L19.64 24.98L28.71 24.47Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 42L14 60L21 57L25 63L31 46L20 42Z" fill="#1899D6"/>
+<path d="M44 42L50 60L43 57L39 63L33 46L44 42Z" fill="#FF8A2B"/>
+<path d="M32 53.5C44.7025 53.5 55 43.2025 55 30.5C55 17.7975 44.7025 7.5 32 7.5C19.2975 7.5 9 17.7975 9 30.5C9 43.2025 19.2975 53.5 32 53.5Z" fill="#E5A800"/>
+<path d="M32 51C44.7025 51 55 40.7025 55 28C55 15.2975 44.7025 5 32 5C19.2975 5 9 15.2975 9 28C9 40.7025 19.2975 51 32 51Z" fill="#FFC800"/>
+<path d="M32 46.5C42.2173 46.5 50.5 38.2173 50.5 28C50.5 17.7827 42.2173 9.5 32 9.5C21.7827 9.5 13.5 17.7827 13.5 28C13.5 38.2173 21.7827 46.5 32 46.5Z" fill="#58CC02"/>
+<path d="M17.5 24C18.1884 21.4891 19.5185 19.2006 21.3596 17.3596C23.2006 15.5185 25.4891 14.1884 28 13.5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="white" stroke-opacity="0.4"/>
+<path d="M31 42C38.1797 42 44 36.1797 44 29C44 21.8203 38.1797 16 31 16C23.8203 16 18 21.8203 18 29C18 36.1797 23.8203 42 31 42Z" fill="white"/>
+<path d="M31 38C35.9706 38 40 33.9706 40 29C40 24.0294 35.9706 20 31 20C26.0294 20 22 24.0294 22 29C22 33.9706 26.0294 38 31 38Z" fill="#FF4B4B"/>
+<path d="M31 34C33.7614 34 36 31.7614 36 29C36 26.2386 33.7614 24 31 24C28.2386 24 26 26.2386 26 29C26 31.7614 28.2386 34 31 34Z" fill="white"/>
+<path d="M31 31.2C32.215 31.2 33.2 30.215 33.2 29C33.2 27.785 32.215 26.8 31 26.8C29.785 26.8 28.8 27.785 28.8 29C28.8 30.215 29.785 31.2 31 31.2Z" fill="#FF4B4B"/>
+<path d="M32 28L44 16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#FFC800"/>
+<path d="M41 14H46V19" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#FFC800"/>
+</svg>

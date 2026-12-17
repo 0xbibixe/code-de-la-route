@@ -18,7 +18,7 @@ Code that implements it:
 - `src/assets/motion/keyframes.css` — `@keyframes pa-*` + `.pa-anim-*` trigger classes + reduced-motion overrides
 - `src/assets/{mascot,tracks,achievements,motion}/index.ts` — typed asset URL maps
 - `dev/mascot-preview.html` — standalone preview (open the file in a browser)
-- `docs/design/tools/art.mjs` + `build-assets.mjs` — the SVG source of truth; `node docs/design/tools/build-assets.mjs` regenerates every SVG and asset index. The same code was pasted into Figma (`createNodeFromSvg`), so Figma and repo shapes match.
+- **Figma is the source of truth for the SVGs** (file `QYEKOt8jpyX7tzpRz5BiFB`, pages Mascot / Tracks / Achievements / Motion; frames named exactly like the files, exported with `exportAsync({format:'SVG_STRING'})`). `docs/design/tools/art.mjs` + `build-assets.mjs` are the legacy generator: it refuses to run without `FORCE_REGEN_ASSETS=1` because it would overwrite the Figma exports (the `index.ts` files are unchanged).
 
 Values were authored in Figma Motion and read back with `get_motion_context` (e.g. `4:455` returned
 `scale [1, 1.35, 0.95, 1]`, `times [0, .233, .433, .667]` over a 900 ms timeline and the

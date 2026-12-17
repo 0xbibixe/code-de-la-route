@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" class="pa-emblem pa-emblem--unlocked"><defs><linearGradient id="pa-regles-unlocked" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6BD91A"/><stop offset="1" stop-color="#58CC02"/></linearGradient></defs><rect x="6" y="9" width="84" height="84" rx="26" fill="#58A700"/><rect x="6" y="4" width="84" height="84" rx="26" fill="url(#pa-regles-unlocked)"/><path d="M20 12H76" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/><path d="M48 28V64M36 66H60" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M28 34H68" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="48" cy="26" r="4.5" fill="#FFC800"/><path d="M28 34L21 52M28 34L35 52M68 34L61 52M68 34L75 52" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M19 52H37Q37 60 28 60Q19 60 19 52Z" fill="#FFFFFF"/><path d="M59 52H77Q77 60 68 60Q59 60 59 52Z" fill="#FFFFFF"/></svg>
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M64 9H32C17.6406 9 6 20.6406 6 35V67C6 81.3594 17.6406 93 32 93H64C78.3594 93 90 81.3594 90 67V35C90 20.6406 78.3594 9 64 9Z" fill="#58A700"/>
+<path d="M64 4H32C17.6406 4 6 15.6406 6 30V62C6 76.3594 17.6406 88 32 88H64C78.3594 88 90 76.3594 90 62V30C90 15.6406 78.3594 4 64 4Z" fill="#58CC02"/>
+<path d="M74.3 9H21.7C20.7611 9 20 9.76112 20 10.7C20 11.6389 20.7611 12.4 21.7 12.4H74.3C75.2389 12.4 76 11.6389 76 10.7C76 9.76112 75.2389 9 74.3 9Z" fill="white" fill-opacity="0.25"/>
+<path d="M50 26C50 24.8954 49.1046 24 48 24C46.8954 24 46 24.8954 46 26V62C46 63.1046 46.8954 64 48 64C49.1046 64 50 63.1046 50 62V26Z" fill="white"/>
+<path d="M60 62H36C34.3431 62 33 63.3431 33 65C33 66.6569 34.3431 68 36 68H60C61.6569 68 63 66.6569 63 65C63 63.3431 61.6569 62 60 62Z" fill="white"/>
+<path d="M48 26.5C50.4853 26.5 52.5 24.4853 52.5 22C52.5 19.5147 50.4853 17.5 48 17.5C45.5147 17.5 43.5 19.5147 43.5 22C43.5 24.4853 45.5147 26.5 48 26.5Z" fill="#FFC800"/>
+<path d="M71.8 30H24.2C22.985 30 22 30.985 22 32.2V32.3C22 33.515 22.985 34.5 24.2 34.5H71.8C73.015 34.5 74 33.515 74 32.3V32.2C74 30.985 73.015 30 71.8 30Z" fill="white"/>
+<path d="M21 52L28 34L35 52M61 52L68 34L75 52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M17 51H39C39 58.3333 35.3333 62 28 62C20.6667 62 17 58.3333 17 51Z" fill="white"/>
+<path d="M57 51H79C79 58.3333 75.3333 62 68 62C60.6667 62 57 58.3333 57 51Z" fill="white"/>
+<path d="M34.8 53H21.2C20.5373 53 20 53.5373 20 54.2C20 54.8627 20.5373 55.4 21.2 55.4H34.8C35.4627 55.4 36 54.8627 36 54.2C36 53.5373 35.4627 53 34.8 53Z" fill="#D7F5B1"/>
+<path d="M74.8 53H61.2C60.5373 53 60 53.5373 60 54.2C60 54.8627 60.5373 55.4 61.2 55.4H74.8C75.4627 55.4 76 54.8627 76 54.2C76 53.5373 75.4627 53 74.8 53Z" fill="#D7F5B1"/>
+</svg>

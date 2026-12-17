@@ -1,3 +1,10 @@
+// WARNING: src/assets/{mascot,tracks,achievements,motion}/*.svg are now the FIGMA-DRAWN source of truth
+// (file QYEKOt8jpyX7tzpRz5BiFB, exported with exportAsync SVG_STRING). Running this script would OVERWRITE
+// them with the old script-generated art. It therefore refuses to run unless FORCE_REGEN_ASSETS=1 is set.
+if (process.env.FORCE_REGEN_ASSETS !== '1') {
+  console.error('build-assets: refusing to overwrite Figma-exported assets. Set FORCE_REGEN_ASSETS=1 to regenerate the legacy art.');
+  process.exit(1);
+}
 // Regenerates src/assets/{mascot,tracks,achievements,motion}/*.svg + index.ts from art.mjs.
 // Usage (from repo root): node docs/design/tools/build-assets.mjs
 import { mkdirSync, writeFileSync } from 'node:fs';

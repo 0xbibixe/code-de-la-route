@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" class="pa-emblem pa-emblem--unlocked"><defs><linearGradient id="pa-conducteur-unlocked" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6BD91A"/><stop offset="1" stop-color="#58CC02"/></linearGradient></defs><rect x="6" y="9" width="84" height="84" rx="26" fill="#58A700"/><rect x="6" y="4" width="84" height="84" rx="26" fill="url(#pa-conducteur-unlocked)"/><path d="M20 12H76" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/><circle cx="48" cy="46" r="20" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="48" cy="46" r="5.5" fill="#FFC800"/><path d="M28 46H42.5M53.5 46H68M48 51.5V66" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M64 9H32C17.6406 9 6 20.6406 6 35V67C6 81.3594 17.6406 93 32 93H64C78.3594 93 90 81.3594 90 67V35C90 20.6406 78.3594 9 64 9Z" fill="#58A700"/>
+<path d="M64 4H32C17.6406 4 6 15.6406 6 30V62C6 76.3594 17.6406 88 32 88H64C78.3594 88 90 76.3594 90 62V30C90 15.6406 78.3594 4 64 4Z" fill="#58CC02"/>
+<path d="M74.3 9H21.7C20.7611 9 20 9.76112 20 10.7C20 11.6389 20.7611 12.4 21.7 12.4H74.3C75.2389 12.4 76 11.6389 76 10.7C76 9.76112 75.2389 9 74.3 9Z" fill="white" fill-opacity="0.25"/>
+<path d="M70 46C70 58.1503 60.1503 68 48 68C35.8497 68 26 58.1503 26 46C26 33.8497 35.8497 24 48 24C60.1503 24 70 33.8497 70 46Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M28 46H42M54 46H68M48 52V64" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M48 53.5C52.1421 53.5 55.5 50.1421 55.5 46C55.5 41.8579 52.1421 38.5 48 38.5C43.8579 38.5 40.5 41.8579 40.5 46C40.5 50.1421 43.8579 53.5 48 53.5Z" fill="white"/>
+<path d="M48 49C49.6569 49 51 47.6569 51 46C51 44.3431 49.6569 43 48 43C46.3431 43 45 44.3431 45 46C45 47.6569 46.3431 49 48 49Z" fill="#D7F5B1"/>
+<path d="M48.8 20H47.2C45.985 20 45 20.985 45 22.2V26.8C45 28.015 45.985 29 47.2 29H48.8C50.015 29 51 28.015 51 26.8V22.2C51 20.985 50.015 20 48.8 20Z" fill="#FFC800"/>
+</svg>

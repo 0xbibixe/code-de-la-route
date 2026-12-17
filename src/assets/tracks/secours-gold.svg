@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" class="pa-emblem pa-emblem--gold"><defs><linearGradient id="pa-secours-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#FFC800"/></linearGradient></defs><rect x="6" y="9" width="84" height="84" rx="26" fill="#E5A800"/><rect x="6" y="4" width="84" height="84" rx="26" fill="url(#pa-secours-gold)"/><path d="M20 12H76" stroke="#fff" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/><path d="M41 24H55V39H70V53H55V68H41V53H26V39H41Z" fill="#6B4A00"/><circle cx="48" cy="46" r="5" fill="#FFFFFF"/><path d="M80 5Q80 14 89 14Q80 14 80 23Q80 14 71 14Q80 14 80 5Z" fill="#fff"/><path d="M14 75Q14 80 19 80Q14 80 14 85Q14 80 9 80Q14 80 14 75Z" fill="#FFF3C4"/></svg>
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M64 9H32C17.6406 9 6 20.6406 6 35V67C6 81.3594 17.6406 93 32 93H64C78.3594 93 90 81.3594 90 67V35C90 20.6406 78.3594 9 64 9Z" fill="#E5A800"/>
+<path d="M64 4H32C17.6406 4 6 15.6406 6 30V62C6 76.3594 17.6406 88 32 88H64C78.3594 88 90 76.3594 90 62V30C90 15.6406 78.3594 4 64 4Z" fill="#FFC800"/>
+<path d="M74.3 9H21.7C20.7611 9 20 9.76112 20 10.7C20 11.6389 20.7611 12.4 21.7 12.4H74.3C75.2389 12.4 76 11.6389 76 10.7C76 9.76112 75.2389 9 74.3 9Z" fill="white" fill-opacity="0.25"/>
+<path d="M37 33V29C37 25.6667 38.6667 24 42 24H54C57.3333 24 59 25.6667 59 29V33" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="#6B4A00"/>
+<path d="M66 32H30C25.0294 32 21 36.0294 21 41V59C21 63.9706 25.0294 68 30 68H66C70.9706 68 75 63.9706 75 59V41C75 36.0294 70.9706 32 66 32Z" fill="#6B4A00"/>
+<path d="M49.6 38H46.4C45.0745 38 44 39.0745 44 40.4V59.6C44 60.9255 45.0745 62 46.4 62H49.6C50.9255 62 52 60.9255 52 59.6V40.4C52 39.0745 50.9255 38 49.6 38Z" fill="white"/>
+<path d="M57.6 46H38.4C37.0745 46 36 47.0745 36 48.4V51.6C36 52.9255 37.0745 54 38.4 54H57.6C58.9255 54 60 52.9255 60 51.6V48.4C60 47.0745 58.9255 46 57.6 46Z" fill="white"/>
+<path d="M80 6C80 11.4 83.6 15 89 15C83.6 15 80 18.6 80 24C80 18.6 76.4 15 71 15C76.4 15 80 11.4 80 6Z" fill="white"/>
+<path d="M14 75C14 78 16 80 19 80C16 80 14 82 14 85C14 82 12 80 9 80C12 80 14 78 14 75Z" fill="#FFF3C4"/>
+</svg>
