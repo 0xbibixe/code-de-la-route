@@ -1,0 +1,58 @@
+[
+  {
+    "id": "precautions-quittant-vehicule-portiere-cycliste",
+    "title": "Portière et cycliste",
+    "brief": "Vue de dessus, rue droite horizontale, circulation à droite. Voiture bleue garée le long du bord droit (bas de l’écran), conducteur à bord, feux éteints. Un cycliste (rouge) part du bord gauche de l’écran à t=0 et roule vers la droite le long de la voiture, à 20 cm de sa carrosserie. À t=2 s la portière conducteur commence à s’ouvrir (arc de cercle) ; à t=3 s le cycliste est à hauteur de la portière et freine, bulle d’alerte rouge. Variante finale (t=4-7 s) : la portière se referme, le cycliste passe, puis la portière s’ouvre. Légende : « Je regarde derrière moi, j’attends ».",
+    "correctAnswerSummary": "Attendre que le cycliste soit passé et s’assurer qu’aucun usager n’arrive avant d’ouvrir (R417-7).",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-enfant-soleil",
+    "title": "Enfant seul au soleil",
+    "brief": "Vue de dessus, parking. Voiture garée sous un soleil jaune. t=0 : le parent sort de la voiture, laisse un bébé attaché sur la banquette arrière (silhouette visible). t=1-4 s : le parent marche vers la boulangerie (en haut à droite). Un thermomètre en légende grimpe de 20 °C à 45 °C ; le soleil pulse. t=6 s : bulle rouge « Jamais seul ». Durée 7 s.",
+    "correctAnswerSummary": "Emmener l’enfant avec soi : jamais seul dans une voiture immobilisée au soleil (sante.fr).",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-arret-ou-stationnement",
+    "title": "Arrêt ou stationnement",
+    "brief": "Vue de dessus, rue horizontale. Voiture A (bleue) arrive devant une école (bâtiment à droite) à t=0, s’immobilise à t=2 s, conducteur visible au volant, un enfant descend côté trottoir et entre dans l’école. Légende A : « Conducteur au volant ». Voiture B (verte) déjà garée 15 m plus loin ; à t=3 s son conducteur sort et s’éloigne à pied hors champ. Légende B : « Conducteur parti ». Durée 7 s.",
+    "correctAnswerSummary": "La voiture A (dépose de l’enfant, conducteur aux commandes) est un arrêt ; la voiture B est un stationnement (R110-2).",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-virage-visibilite",
+    "title": "Voiture garée dans un virage",
+    "brief": "Vue de dessus, route en courbe à droite sans visibilité (haie qui masque la sortie du virage). Voiture rouge garée sur la chaussée dans la courbe à t=0. Une voiture verte arrive de la gauche à vitesse constante et apparaît seulement à t=2 s au sortir du virage ; elle freine fortement et se rabat à t=4 s. Légende : « Visibilité insuffisante ». Durée 6 s.",
+    "correctAnswerSummary": "Arrêt ou stationnement dangereux lorsque la visibilité est insuffisante (R417-9) : 4e classe, 3 points.",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-passage-pieton-5m",
+    "title": "Voiture avant un passage piéton",
+    "brief": "Vue de dessus, rue horizontale à sens unique vers la droite, passage piéton (bandes blanches) au centre. Une voiture bleue arrive de la gauche et s’arrête à t=2 s à 3 m avant le passage (cote « 3 m » en légende, repère « 5 m » en pointillés). Un piéton jaune attend au bord de la chaussée, masqué par la voiture, puis s’avance à t=4 s. Durée 6 s.",
+    "correctAnswerSummary": "Stationnement très gênant à moins de 5 m en amont du passage piéton, hors emplacement matérialisé (R417-11), 4e classe.",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-panne-virage",
+    "title": "Panne après un virage",
+    "brief": "Vue de dessus, route en courbe. Voiture bleue immobilisée sur la chaussée juste après le virage à t=0, feux de détresse clignotants orange. À t=1-4 s le conducteur sort et pose un triangle rouge en amont dans le virage, côté arrivant ; un véhicule vert arrive de l’amont à t=3 s et ralentit en voyant le triangle. Légende : « Détresse + triangle ». Durée 6 s.",
+    "correctAnswerSummary": "Allumer les feux de détresse et placer le triangle de présignalisation (R416-19 I).",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-panne-bau",
+    "title": "Panne sur la bande d’arrêt d’urgence",
+    "brief": "Vue de dessus, autoroute à deux voies, bande d’arrêt d’urgence à droite. Voiture bleue en panne immobilisée sur la BAU à t=0, feux de détresse, triangle posé derrière elle. Des voitures passent sur la voie de droite à vitesse constante. Légende : « Nécessité absolue ». Durée 6 s.",
+    "correctAnswerSummary": "Immobiliser hors des voies (ou au plus près du bord droit), présignaler, et assurer le dégagement d’urgence si le véhicule ne repart pas (R421-7).",
+    "kind": "scene"
+  },
+  {
+    "id": "precautions-quittant-vehicule-trottoir-livraison",
+    "title": "Arrêt sur le trottoir",
+    "brief": "Vue de dessus, rue droite avec trottoir en bas. Camionnette blanche arrive à t=0 et s’arrête à t=2 s avec les deux roues droites sur le trottoir devant un commerce. Le conducteur descend, décharge un colis (t=3-5 s). Un piéton marchant sur le trottoir doit descendre sur la chaussée pour contourner (t=5-7 s). Légende : « Quelques secondes seulement ». Durée 7 s.",
+    "correctAnswerSummary": "Arrêt ou stationnement très gênant sur trottoir pour un véhicule motorisé (R417-11) : 4e classe, fourrière possible.",
+    "kind": "scene"
+  }
+]
