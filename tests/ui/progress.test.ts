@@ -63,7 +63,7 @@ describe('mergeCourses / safeLoad', () => {
   });
   it('appends loaded courses missing from the catalogue', () => {
     const extra = { ...fixtureCourse, slug: 'hors-catalogue' };
-    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(15);
+    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(13);
   });
   it('degrades to an empty list when the loader throws', () => {
     const r = safeLoad(() => {

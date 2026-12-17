@@ -63,8 +63,9 @@ export function ExamResult({ outcome, reducedMotion, onReview, onRetry }: ExamRe
       <h1 id="exam-result-title" ref={heading} tabIndex={-1} className={examStyles.verdict} data-passed={grade.passed}>
         {grade.passed ? 'Réussi' : 'Échec'}
       </h1>
-      <p className={examStyles.score} aria-label={`Score : ${grade.score} sur ${grade.total}`}>
+      <p className={examStyles.score} data-testid="exam-score">
         <span aria-hidden="true">{grade.score}<small>/{grade.total}</small></span>
+        <span className="visually-hidden">Score : {grade.score} sur {grade.total}</span>
       </p>
       <p className={examStyles.hint}>
         {grade.passed

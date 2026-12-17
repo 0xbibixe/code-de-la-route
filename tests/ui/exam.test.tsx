@@ -181,7 +181,7 @@ describe('result and review', () => {
       </MemoryRouter>,
     );
     expect(screen.getByRole('heading', { name: 'Échec' })).toBeInTheDocument();
-    expect(screen.getByLabelText('Score : 1 sur 3')).toBeInTheDocument();
+    expect(screen.getByText('Score : 1 sur 3')).toBeInTheDocument();
     expect(screen.getByText(/2 fautes sur 3/)).toBeInTheDocument();
     expect(screen.getByText('Premier examen blanc')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'demo' })).toHaveAttribute('href', '/cours/demo');

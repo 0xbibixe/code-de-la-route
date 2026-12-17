@@ -20,6 +20,9 @@ export function readCourse(slug: string): Course {
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const option = (frame: Locator, text: string) =>
   frame.getByRole('button', { name: new RegExp(`^\\d?\\s*${esc(text)}$`) });
+/** `multi` options are checkboxes (role="checkbox"), not buttons. */
+const checkbox = (frame: Locator, text: string) =>
+  frame.getByRole('checkbox', { name: new RegExp(`^\\d?\\s*${esc(text)}$`) });
 
 /** ExerciseFrame sections are labelled with the exercise kind. */
 const KIND_TYPE: Record<string, Question['type']> = {
@@ -68,7 +71,7 @@ export async function answer(frame: Locator, q: Question, right: boolean): Promi
       return option(frame, q.choices[right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length]!).click();
     case 'multi': {
       const wanted = right ? q.answerIndexes : [q.answerIndexes.length === q.choices.length ? 0 : q.choices.findIndex((_, i) => !q.answerIndexes.includes(i))];
-      for (const i of wanted) await option(frame, q.choices[i]!).click();
+      for (const i of wanted) await checkbox(frame, q.choices[i]!).click();
       return;
     }
     case 'blank':

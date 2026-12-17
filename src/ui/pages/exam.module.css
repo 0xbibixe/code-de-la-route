@@ -1,4 +1,4 @@
-.rules { margin: 0; padding-left: var(--space-5, 20px); display: grid; gap: var(--space-2, 8px); font-weight: 600; line-height: 1.4; }
+.rules { margin: 0; padding-left: var(--space-4, 16px); display: grid; gap: var(--space-2, 8px); font-weight: 600; line-height: 1.4; }
 .start { display: grid; gap: var(--space-3, 12px); justify-items: center; }
 .big { font-family: var(--font-display, inherit); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
 .ok { font-weight: 800; color: var(--color-primary-ink, #3b8500); }

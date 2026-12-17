@@ -55,7 +55,7 @@ describe('exam run page', () => {
       fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
     }
     expect(await screen.findByRole('heading', { name: 'Réussi' })).toBeInTheDocument();
-    expect(screen.getByLabelText('Score : 40 sur 40')).toBeInTheDocument();
+    expect(screen.getByText('Score : 40 sur 40')).toBeInTheDocument();
     const s = useLearner.getState();
     expect(s.exams).toHaveLength(1);
     expect(s.achievements).toEqual(expect.arrayContaining(['first-exam', 'exam-35']));
