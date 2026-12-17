@@ -14,6 +14,8 @@ export interface ExerciseFrameProps {
   question: Question;
   onAnswer: (a: Answer | null) => void;
   disabled: boolean;
+  /** Move focus to the exercise on mount (default true; the gallery turns it off). */
+  autoFocus?: boolean;
 }
 
 function renderExercise({ question, onAnswer, disabled }: ExerciseFrameProps) {
@@ -46,7 +48,8 @@ const KIND_LABEL: Record<Question['type'], string> = {
 export function ExerciseFrame(props: ExerciseFrameProps) {
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
-    ref.current?.focus({ preventScroll: true });
+    if (props.autoFocus !== false) ref.current?.focus({ preventScroll: true });
+    // Mount-only: the focus jump belongs to the entrance of a question.
   }, []);
   return (
     <section ref={ref} tabIndex={-1} className={styles.frame} aria-label={KIND_LABEL[props.question.type]}>

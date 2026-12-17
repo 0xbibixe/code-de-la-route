@@ -1,14 +1,16 @@
+import { lazy, Suspense } from 'react';
 import { HashRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import { PwaToast } from './pwa/PwaToast';
 import { useLearner } from './store';
 import { AppLayout } from './ui/components/AppLayout';
 import { ButtonLink } from './ui/components/Button';
+import { LoadingMascot } from './ui/components/LoadingMascot';
 import { Mascot } from './ui/components/Mascot';
 import { DailyBaselineKeeper } from './ui/hooks/dailyXp';
 import { IdPruner } from './ui/hooks/idPruning';
 import { CoursesProvider, useCourse } from './ui/hooks/useCourses';
 import { lessonStates } from './ui/lib/progress';
-import { CATALOGUE, COURSE_ROUTE, coursePath, EXAM, EXAM_PLAY, LESSON_ROUTE, QUESTS, REVIEW } from './ui/player/routes';
+import { CATALOGUE, COURSE_ROUTE, coursePath, EXAM, EXAM_PLAY, GALLERY, LESSON_ROUTE, QUESTS, REVIEW } from './ui/player/routes';
 import Achievements from './ui/pages/Achievements';
 import Catalogue from './ui/pages/Catalogue';
 import CoursePath from './ui/pages/CoursePath';
@@ -20,6 +22,9 @@ import Profile from './ui/pages/Profile';
 import Quests from './ui/pages/Quests';
 import Review from './ui/pages/Review';
 import Settings from './ui/pages/Settings';
+
+/** The gallery (scenes, clips, signs, artwork) is its own chunk: it never weighs on the first load. */
+const Gallery = lazy(() => import('./ui/pages/Gallery'));
 
 function NotFound() {
   return (
@@ -71,6 +76,14 @@ export function AppRoutes() {
           <Route path="/profil" element={<Profile />} />
           <Route path="/succes" element={<Achievements />} />
           <Route path="/reglages" element={<Settings />} />
+          <Route
+            path={GALLERY}
+            element={
+              <Suspense fallback={<LoadingMascot text="Chargement de la galerie…" />}>
+                <Gallery />
+              </Suspense>
+            }
+          />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

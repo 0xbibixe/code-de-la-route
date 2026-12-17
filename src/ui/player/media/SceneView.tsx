@@ -40,11 +40,11 @@ function useScene(ref: string): Loaded {
   return state;
 }
 
-/** An animated situation (SVG + framer-motion) with Play / Pause / Replay. No autoplay under reduced motion. */
-export function SceneView({ sceneRef, alt }: { sceneRef: string; alt: string }) {
+/** An animated situation (SVG + framer-motion) with Play / Pause / Replay. No autoplay under reduced motion, or when `autoPlay` is off. */
+export function SceneView({ sceneRef, alt, autoPlay = true }: { sceneRef: string; alt: string; autoPlay?: boolean }) {
   const reduced = useReducedMotion();
   const scene = useScene(sceneRef);
-  const [playing, setPlaying] = useState(!reduced);
+  const [playing, setPlaying] = useState(autoPlay && !reduced);
   const [ended, setEnded] = useState(false);
   const [run, setRun] = useState(0);
 

@@ -8,6 +8,7 @@ import { Icon } from '../components/Icon';
 import { Sheet } from '../components/Sheet';
 import { updateSettings } from '../hooks/learner';
 import { EXAM_SECONDS_CHOICES, EXAM_SECONDS_PER_QUESTION, type ExamSeconds } from '../../engine/exam';
+import { GALLERY } from '../player/routes';
 import { applyTheme, PREF_KEYS, readTheme, writePref, type ThemeChoice } from '../lib/prefs';
 
 const GOALS: readonly ChoiceOption<number>[] = [10, 20, 30, 50].map((v) => ({ value: v, label: `${v} XP` }));
@@ -119,6 +120,13 @@ export default function Settings() {
           {notice}
         </p>
       </Card>
+
+      <nav className="link-list" aria-label="Plus">
+        <Link to={GALLERY} className="link-row">
+          <Icon name="play" size={22} />
+          <span className="link-row__text">Galerie des exercices</span>
+        </Link>
+      </nav>
 
       <Sheet
         open={confirming}

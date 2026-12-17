@@ -13,3 +13,5 @@ export const EXAM = '/examen';
 export const EXAM_PLAY = '/examen/passage';
 /** Daily and weekly quests. */
 export const QUESTS = '/quetes';
+/** Gallery of exercise types, scenes, clips, signs and artwork (reached from the settings). */
+export const GALLERY = '/galerie';
