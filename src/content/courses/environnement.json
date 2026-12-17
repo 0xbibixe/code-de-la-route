@@ -338,11 +338,11 @@
           "id": "environnement.1.7",
           "type": "mcq",
           "prompt": "Pour une voiture particulière, quel est en général le montant de l'amende forfaitaire pour circulation en ZFE-m sans vignette ?",
-          "explanation": "En général, il s'agit d'une amende forfaitaire de 68 € (contravention de 3e classe pour les catégories M1, N1, L ; 4e classe pour les bus et poids lourds : R411-19, Service-Public F33371).",
+          "explanation": "En général, il s'agit d'une amende forfaitaire de 68 € (contravention de 3e classe pour les catégories M1, N1, L ; 4e classe pour les bus et poids lourds : R411-19-1, Service-Public F33371).",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
             "date": "2026-12-04",
-            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "ref": "Service-Public F33371 (vignette Crit'Air) ; Code de la route R411-19-1",
             "verified": "2026-12-17"
           },
           "choices": [
@@ -528,7 +528,7 @@
           "choices": [
             "Respecter la vitesse indiquée",
             "Considérer que c'est une simple recommandation",
-            "Accepter d'être sanctionné si je dépasse la limite",
+            "Je risque une sanction si je dépasse la vitesse indiquée",
             "Penser que seuls les poids lourds sont concernés"
           ],
           "answerIndexes": [
@@ -729,9 +729,9 @@
       "title": "Éco-conduite et entretien",
       "summary": "Conduite souple, pneus, charge et climatisation pour consommer et polluer moins.",
       "keyPoints": [
-        "Anticiper et utiliser le frein moteur",
+        "Anticiper et ralentir sans à-coups",
         "Passer les rapports sans régime élevé",
-        "Pression des pneus contrôlée régulièrement, à froid",
+        "Pression des pneus contrôlée chaque mois et avant un long trajet",
         "Retirer le coffre de toit inutile",
         "La climatisation consomme du carburant"
       ],
@@ -739,17 +739,17 @@
         {
           "id": "environnement.4.1",
           "type": "mcq",
-          "prompt": "Vous approchez d'un feu rouge éloigné. Quelle est la meilleure façon de ralentir pour réduire la consommation ?",
-          "explanation": "L'éco-conduite recommande d'anticiper et d'utiliser le frein moteur plutôt que la pédale de frein pour ralentir.",
+          "prompt": "Vous approchez d'un feu rouge éloigné. Quelle conduite réduit le plus la consommation ?",
+          "explanation": "Anticiper pour une conduite sans à-coups : une conduite saccadée peut entraîner jusqu'à 20 % de surconsommation (ADEME).",
           "source": {
-            "url": "https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/mieux-conduire-en-voiture/eco",
-            "date": "2026-12-17",
-            "ref": "Sécurité routière, éco-conduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
             "Accélérer puis freiner fort au dernier moment",
-            "Lever le pied et utiliser le frein moteur",
+            "Anticiper : lever le pied et ralentir progressivement, sans à-coups",
             "Passer au point mort",
             "Couper le moteur en roulant"
           ],
@@ -764,16 +764,16 @@
           "id": "environnement.4.2",
           "type": "multi",
           "prompt": "Quels gestes permettent de consommer moins de carburant ?",
-          "explanation": "Anticiper, utiliser le frein moteur et passer les rapports sans régime trop élevé réduisent la consommation ; un régime moteur trop élevé entraîne une surconsommation.",
+          "explanation": "Anticiper pour conduire sans à-coups (jusqu'à 20 % de surconsommation sinon) et ne pas rouler en sur-régime (jusqu'à 20 % de surconsommation) réduisent la consommation (ADEME). Rouler en 3e en ville maintient un régime élevé.",
           "source": {
-            "url": "https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/mieux-conduire-en-voiture/eco",
-            "date": "2026-12-17",
-            "ref": "Sécurité routière, éco-conduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
             "Anticiper les ralentissements",
-            "Lever le pied et utiliser le frein moteur",
+            "Ralentir progressivement, sans à-coups",
             "Passer les rapports sans attendre un régime moteur élevé",
             "Rouler en 3e en ville pour mieux accélérer"
           ],
@@ -787,11 +787,11 @@
           "id": "environnement.4.3",
           "type": "truefalse",
           "prompt": "Un régime moteur trop élevé entraîne une surconsommation de carburant.",
-          "explanation": "La Sécurité routière indique qu'un régime trop élevé surconsomme : il faut passer les rapports sans attendre.",
+          "explanation": "Garder le moteur en sur-régime peut entraîner jusqu'à 20 % de surconsommation : il faut passer les rapports sans attendre un régime élevé (ADEME).",
           "source": {
-            "url": "https://www.securite-routiere.gouv.fr/chacun-son-mode-de-deplacement/dangers-de-la-route-en-voiture/mieux-conduire-en-voiture/eco",
-            "date": "2026-12-17",
-            "ref": "Sécurité routière, éco-conduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "answer": true
@@ -799,19 +799,19 @@
         {
           "id": "environnement.4.4",
           "type": "multi",
-          "prompt": "Comment contrôler la pression des pneus ?",
-          "explanation": "L'ADEME recommande de vérifier régulièrement la pression, à froid (moins de 3 km parcourus).",
+          "prompt": "À quelle fréquence faut-il surveiller la pression des pneus ?",
+          "explanation": "La Sécurité routière conseille de surveiller la pression des pneus une fois par mois et avant chaque long trajet, selon la valeur indiquée sur le véhicule (portière, trappe de carburant) ou dans le manuel d'entretien.",
           "source": {
-            "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
-            "date": "2026-12-17",
-            "ref": "ADEME, écoconduite",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Guide du bon conducteur en voiture (septembre 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
-            "À froid, après moins de 3 km parcourus",
-            "Régulièrement",
-            "Juste après un long trajet autoroutier",
-            "Peu importe l'état des pneus"
+            "Une fois par mois",
+            "Avant chaque long trajet",
+            "Seulement lors du contrôle technique",
+            "Jamais : les pneus gardent leur pression"
           ],
           "answerIndexes": [
             0,
@@ -822,34 +822,33 @@
           "id": "environnement.4.5",
           "type": "multi",
           "prompt": "Des pneus sous-gonflés entraînent :",
-          "explanation": "Les pneus sous-gonflés s'usent prématurément et augmentent la consommation et les émissions de CO2 (ADEME).",
+          "explanation": "Un sous-gonflage de 0,3 bar augmente la consommation d'environ 1,2 % (2,4 % à 0,5 bar), donc aussi les émissions de CO2 (ADEME).",
           "source": {
-            "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
-            "date": "2026-12-17",
-            "ref": "ADEME, écoconduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
-            "Une usure plus rapide",
             "Une consommation de carburant plus élevée",
             "Des émissions de CO2 plus élevées",
-            "Une consommation réduite"
+            "Une consommation réduite",
+            "Aucun effet sur la consommation"
           ],
           "answerIndexes": [
             0,
-            1,
-            2
+            1
           ]
         },
         {
           "id": "environnement.4.6",
           "type": "multi",
           "prompt": "Vous avez un coffre de toit vide sur votre voiture. Quelles affirmations sont exactes ?",
-          "explanation": "Un coffre de toit ou une galerie augmente la consommation même vide : il faut le retirer dès qu'il ne sert plus (ADEME).",
+          "explanation": "Même vide, un coffre de toit ou un porte-vélo augmente la consommation de 10 à 20 % : il faut le retirer dès qu'il ne sert plus (ADEME).",
           "source": {
-            "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
-            "date": "2026-12-17",
-            "ref": "ADEME, écoconduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
@@ -871,11 +870,11 @@
           "id": "environnement.4.7",
           "type": "multi",
           "prompt": "Avant un départ en vacances avec une voiture chargée, quels gestes sont conseillés ?",
-          "explanation": "Pneus bien gonflés à froid, charges inutiles retirées, conduite souple et anticipée réduisent consommation et émissions (ADEME, Sécurité routière).",
+          "explanation": "Contrôler la pression des pneus avant chaque long trajet, supprimer toute charge inutile comme le coffre de toit et adopter une conduite souple et anticipée réduisent consommation et émissions (Sécurité routière, ADEME).",
           "source": {
-            "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
-            "date": "2026-12-17",
-            "ref": "ADEME, écoconduite",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-09-01",
+            "ref": "Sécurité routière, Guide du bon conducteur en voiture (septembre 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
@@ -899,11 +898,11 @@
           "id": "environnement.4.8",
           "type": "mcq",
           "prompt": "La climatisation d'un véhicule :",
-          "explanation": "La climatisation augmente la consommation de carburant selon le climat, le véhicule et l'usage (ADEME).",
+          "explanation": "La climatisation augmente la consommation de carburant de 1 à 7 % selon le climat et le véhicule (ADEME).",
           "source": {
-            "url": "https://agirpourlatransition.ademe.fr/particuliers/economiser/carburant/ecoconduite-solution-consommer-moins-carburant-limiter-emissions-co2",
-            "date": "2026-12-17",
-            "ref": "ADEME, écoconduite",
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
           "choices": [
