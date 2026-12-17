@@ -41,3 +41,22 @@ de 12 a 200 px et 48 px. Pictogrammes strictement identiques aux anciens SVG ; s
 - B52/B54 : carre arrondi bleu, liseré blanc, ombre portee pleine.
 Texte converti en trace (Arimo Bold, metrique Arial). Limites : le texte « ZONE » n'a plus l'ajustement
 textLength de l'ancien SVG (largeur naturelle) ; B31 a un diametre de rim de 47,75 au lieu de 48,5.
+
+## Lot « Panneaux 4 » (groupes C, M, R : 37 panneaux)
+Fichier Figma : « Permis Pocket — Panneaux 4 » (équipe Gnags), page « Panneaux C-M-R » : un composant par
+panneau (nom = code), planche auto-layout et aperçu 12 panneaux à 48 px / 200 px.
+- Pictogrammes, textes et sens inchangés : les chemins des SVG d'origine sont repris tels quels.
+- Finition ajoutée : ombre portée pleine, liseré de bord plus foncé (carrés C), rayon du liseré concentrique,
+  reflet plat sur les feux R11, panonceaux M légèrement réduits (0,96) pour loger l'ombre dans le même viewBox.
+- Textes (P, €, 50, TAXI, « 100 m », « 200 m », « Cédez le passage ») convertis en tracés (Arimo Bold, métriques
+  Arial ; `textLength` d'origine respecté). Pas de `<text>` restant dans ces 8 fichiers.
+- Les 29 fichiers sans texte sont régénérés à l'identique de la construction Figma (même chaîne SVG), pas
+  ré-exportés un par un ; les 8 avec texte reprennent les tracés exportés par `exportAsync`.
+- Limite connue : la flèche de C24a dépasse du liseré blanc (défaut du dessin d'origine, conservé par fidélité).
+
+## Groupe B (1re moitié, 34 panneaux B0 à B22c) : redessinés
+Fichier Figma « Permis Pocket — Panneaux 2 » : https://www.figma.com/design/uxsuZdbWkSfG6toX6B8Ysa
+- Pictogrammes inchangés (mêmes tracés, texte converti en tracés Arial Bold) ; finition seule : bordure rouge
+  14,5 % du diamètre, liseré blanc extérieur, filet intérieur et ombre portée en formes pleines.
+- Les 34 SVG de `public/signs/` sont remplacés (mêmes noms, viewBox 100, `<title>`/`<desc>` conservés, < 4 Ko).
+- Les chiffres B14-xx ont été recalculés avec la même transformation que l'export Figma de B14 (identique).
