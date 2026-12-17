@@ -1,3 +1,26 @@
 {
-  "rond-point-priorite": "9f08534000c9deed"
+  "autres-usagers-depasser-cycliste-ville": "75ceacf3a591aa3e",
+  "autres-usagers-distance-pl": "49feb9db7c23cae2",
+  "autres-usagers-tourner-droite-piste": "33257891b51cb20d",
+  "conducteur-arret-130": "3629f60cddb28600",
+  "conducteur-arret-50": "82fd322069d7ed82",
+  "conducteur-pluie-nuit-distance": "18c53d94a262df03",
+  "dispositions-legales-brouillard-50m": "b5c5e6eeb8f19ffe",
+  "dispositions-legales-distance-2s": "c7464e8209bb676b",
+  "la-route-brouillard-40m": "d1f73045f010936d",
+  "la-route-distance-2s": "3af52e533d40e16c",
+  "la-route-freinage-130": "13940598232e9837",
+  "mecanique-equipements-brouillard-dense": "dd979a254e84f02f",
+  "mecanique-equipements-distance-arret-110": "dc48f34f14bc51fd",
+  "priorites-clip-ambulance": "76d1f73305ab7ba6",
+  "priorites-clip-carrefour-bouchon": "5f924c4ab9e56365",
+  "priorites-clip-depassement-velo": "39d37dd1f470b5c1",
+  "priorites-clip-distance-securite": "5717e19fb39f0c2b",
+  "priorites-clip-giratoire-entree": "19e5a55c64f6ef9c",
+  "priorites-clip-giratoire-sortie": "c0358d783b30431d",
+  "priorites-clip-insertion-autoroute": "9535ed49249d9d80",
+  "priorites-clip-pn-file": "bea3cf9cbc3496b7",
+  "priorites-clip-rue-droite": "856e085d853f0a00",
+  "priorites-clip-stop": "4bc09449efea8978",
+  "rond-point-priorite": "adda739b8129be88"
 }
