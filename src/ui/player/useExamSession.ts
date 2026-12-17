@@ -25,7 +25,7 @@ function finishExam(questions: readonly Question[], answers: readonly (Answer | 
   const before = new Set(store.achievements);
   const entries = questions.map((question, i) => ({ question, answer: answers[i] ?? null }));
   const grade = gradeExam(entries);
-  const xp = store.completeExam(grade, Date.now());
+  const xp = store.completeExam(grade, Date.now(), undefined, run.secondsPerQuestion);
   clearRun();
   const after = useLearner.getState();
   playBlip('done', after.settings.sound);

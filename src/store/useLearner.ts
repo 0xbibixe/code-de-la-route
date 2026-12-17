@@ -53,7 +53,7 @@ export interface LearnerActions {
    * Records a finished mock exam: history (last 30), XP, streak, achievements, and the missed
    * questions go back to Leitner box 1 (due for review now). Returns the XP awarded.
    */
-  completeExam: (grade: ExamGrade, now?: number, tz?: string) => number;
+  completeExam: (grade: ExamGrade, now?: number, tz?: string, secondsPerQuestion?: number) => number;
   markCoursePassed: (slug: string, score?: number, tracks?: TrackCourses) => void;
   regen: (now?: number) => void;
   /** Start a new session: repeated questions then count once per session. */
@@ -201,13 +201,13 @@ export const useLearner = create<LearnerStore>()(
         return xp;
       },
 
-      completeExam: (grade, now = Date.now(), tz = localTz()) => {
+      completeExam: (grade, now = Date.now(), tz = localTz(), secondsPerQuestion) => {
         const s = get();
         const streak = touchStreak(s.streak, now, tz);
         const xp = xpForSession({ correct: grade.score, total: grade.total, streakDays: streak.count, practice: false });
         const missed = Object.fromEntries(grade.wrongIds.map((id) => [id, now]));
         const demoted = Object.fromEntries(grade.wrongIds.map((id) => [id, 1 as Box]));
-        const seconds = s.settings.examSeconds ?? EXAM_SECONDS_PER_QUESTION;
+        const seconds = secondsPerQuestion ?? s.settings.examSeconds ?? EXAM_SECONDS_PER_QUESTION;
         set(
           withAchievements({
             ...stateOf(s),

@@ -18,18 +18,23 @@ export function timerAnnouncement(remainingMs: number, seconds: number): string 
  * timers). Restarts whenever `resetKey` changes; calls `onExpire` once when it reaches zero.
  * With `seconds <= 0` (no timer) it stays idle and reports null.
  */
-export function useQuestionTimer(seconds: number, resetKey: string | number, onExpire: () => void): number | null {
+export function useQuestionTimer(seconds: number, resetKey: string | number, onExpire: () => void, paused = false): number | null {
   const [remaining, setRemaining] = useState(seconds * 1000);
+  const left = useRef(seconds * 1000);
   const expire = useRef(onExpire);
   expire.current = onExpire;
   useEffect(() => {
     if (seconds <= 0) return undefined;
-    const end = Date.now() + seconds * 1000;
-    setRemaining(seconds * 1000);
+    left.current = seconds * 1000;
+    setRemaining(left.current);
+  }, [seconds, resetKey]);
+  useEffect(() => {
+    if (seconds <= 0 || paused) return undefined;
+    const end = Date.now() + left.current;
     const id = setInterval(() => {
-      const left = end - Date.now();
-      if (left > 0) {
-        setRemaining(left);
+      left.current = end - Date.now();
+      if (left.current > 0) {
+        setRemaining(left.current);
         return;
       }
       clearInterval(id);
@@ -37,6 +42,6 @@ export function useQuestionTimer(seconds: number, resetKey: string | number, onE
       expire.current();
     }, TICK_MS);
     return () => clearInterval(id);
-  }, [seconds, resetKey]);
+  }, [seconds, resetKey, paused]);
   return seconds > 0 ? remaining : null;
 }

@@ -46,7 +46,7 @@ export function ExamPlayer({ questions, run, onFinish }: ExamPlayerProps) {
   const s = useExamSession({ questions, run });
   const [sheet, setSheet] = useState<SheetKind>('none');
   const seconds = run.secondsPerQuestion;
-  const remaining = useQuestionTimer(seconds, s.index, s.expire);
+  const remaining = useQuestionTimer(seconds, s.index, s.expire, sheet !== 'none');
   useSessionKeys({
     phase: 'answering',
     canCheck: s.pending !== null,
