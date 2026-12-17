@@ -1,12 +1,16 @@
 import { ACHIEVEMENT_URLS, type AchievementId } from '../../assets/achievements';
 import { TRACK_EMBLEM_URLS, type TrackId } from '../../assets/tracks';
 
+/** Achievements without their own artwork reuse a generated medal. */
+const MEDAL_ALIASES: Readonly<Record<string, AchievementId>> = { 'first-exam': 'first-course', 'exam-35': 'perfect-lesson' };
+
 const isMedal = (id: string): id is AchievementId => id in ACHIEVEMENT_URLS;
 const isTrack = (id: string): id is TrackId => id in TRACK_EMBLEM_URLS;
 
 /** Artwork for an achievement id: its medal, or the gold track emblem for `track-<id>`. */
 export function achievementArt(id: string): string | null {
-  if (isMedal(id)) return ACHIEVEMENT_URLS[id];
+  const medal = MEDAL_ALIASES[id] ?? id;
+  if (isMedal(medal)) return ACHIEVEMENT_URLS[medal];
   const track = id.startsWith('track-') ? id.slice('track-'.length) : '';
   return isTrack(track) ? TRACK_EMBLEM_URLS[track].gold : null;
 }

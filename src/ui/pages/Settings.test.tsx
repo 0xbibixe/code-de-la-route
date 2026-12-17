@@ -75,7 +75,7 @@ describe('Profile and achievements', () => {
     seedLearner({ achievements: ['first-lesson', 'streak-3'] });
     renderApp('/succes', []);
     const list = screen.getByRole('list', { name: /liste des succès/i });
-    expect(within(list).getAllByRole('listitem')).toHaveLength(13);
+    expect(within(list).getAllByRole('listitem')).toHaveLength(15);
     const first = within(list).getByRole('listitem', { name: /première leçon/i });
     expect(within(first).getByText('Débloqué')).toBeInTheDocument();
     const perfect = within(list).getByRole('listitem', { name: /sans faute/i });

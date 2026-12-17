@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { persist, type PersistStorage, type StorageValue } from 'zustand/middleware';
 import { evaluateAchievements, type TrackCourses } from '../engine/achievements';
+import { EXAM_SECONDS_PER_QUESTION, examRecord, pushExamRecord, type ExamGrade } from '../engine/exam';
 import { gradeAnswer, type Answer } from '../engine/grade';
 import { loseHeart, practiceReward, regenHearts } from '../engine/hearts';
 import { pruneIds } from '../engine/prune';
@@ -48,6 +49,11 @@ export interface LearnerActions {
   answerQuestion: (q: Question, a: Answer, now?: number, practice?: boolean) => boolean;
   /** Records a finished session; returns the XP awarded. */
   completeLesson: (r: LessonCompletion, now?: number, tz?: string) => number;
+  /**
+   * Records a finished mock exam: history (last 30), XP, streak, achievements, and the missed
+   * questions go back to Leitner box 1 (due for review now). Returns the XP awarded.
+   */
+  completeExam: (grade: ExamGrade, now?: number, tz?: string) => number;
   markCoursePassed: (slug: string, score?: number, tracks?: TrackCourses) => void;
   regen: (now?: number) => void;
   /** Start a new session: repeated questions then count once per session. */
@@ -136,6 +142,7 @@ const stateOf = (s: LearnerStore): LearnerState => ({
   lessonDone: s.lessonDone,
   coursePassed: s.coursePassed,
   achievements: s.achievements,
+  exams: s.exams,
   settings: s.settings,
 });
 
@@ -191,6 +198,26 @@ export const useLearner = create<LearnerStore>()(
             : { ...s.lessonDone, [r.lessonId]: { score: Math.max(score, prev?.score ?? 0), at: now } },
         });
         set(next);
+        return xp;
+      },
+
+      completeExam: (grade, now = Date.now(), tz = localTz()) => {
+        const s = get();
+        const streak = touchStreak(s.streak, now, tz);
+        const xp = xpForSession({ correct: grade.score, total: grade.total, streakDays: streak.count, practice: false });
+        const missed = Object.fromEntries(grade.wrongIds.map((id) => [id, now]));
+        const demoted = Object.fromEntries(grade.wrongIds.map((id) => [id, 1 as Box]));
+        const seconds = s.settings.examSeconds ?? EXAM_SECONDS_PER_QUESTION;
+        set(
+          withAchievements({
+            ...stateOf(s),
+            xp: s.xp + xp,
+            streak,
+            boxes: { ...s.boxes, ...demoted },
+            lastSeen: { ...s.lastSeen, ...missed },
+            exams: pushExamRecord(s.exams, examRecord(grade, now, seconds)),
+          }),
+        );
         return xp;
       },
 

@@ -1,5 +1,6 @@
 import '../lib/zodConfig';
 import { z } from 'zod';
+import { EXAM_HISTORY_MAX, EXAM_SECONDS_CHOICES, type ExamRecord } from '../engine/exam';
 import { createInitialState, type LearnerState } from '../engine/types';
 
 /** Version of the persisted learner state written by this build. */
@@ -29,6 +30,15 @@ const StreakSchema = z.object({
   lastDay: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
   freezes: z.number().int().min(0),
   graceUsedAt: z.number().nullable(),
+});
+
+const ExamRecordSchema = z.object({
+  at: z.number(),
+  score: z.number().int().min(0),
+  total: z.number().int().min(0),
+  passed: z.boolean(),
+  secondsPerQuestion: z.number().min(0),
+  faultsByTheme: z.record(z.string(), z.number().int().min(0)),
 });
 
 const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -74,6 +84,28 @@ function fieldParser(onLoss: () => void) {
     if (kept.length !== v.length) onLoss();
     return [...new Set(kept)];
   });
+  /** Exam history is additive (v1 blobs written before it have none): absent is not a loss. */
+  const exams = z.unknown().transform((v): ExamRecord[] => {
+    if (v === undefined) return [];
+    if (!Array.isArray(v)) {
+      onLoss();
+      return [];
+    }
+    const kept = v.flatMap((item) => {
+      const parsed = ExamRecordSchema.safeParse(item);
+      if (parsed.success) return [parsed.data];
+      onLoss();
+      return [];
+    });
+    return kept.slice(-EXAM_HISTORY_MAX);
+  });
+  /** Additive setting: absent (older blobs) stays absent, an invalid value is a loss. */
+  const examSeconds = (v: unknown): Pick<LearnerState['settings'], 'examSeconds'> => {
+    if (v === undefined) return {};
+    const found = EXAM_SECONDS_CHOICES.find((c) => c === v);
+    if (found === undefined) onLoss();
+    return found === undefined ? {} : { examSeconds: found };
+  };
   const settings = z.unknown().transform((v): LearnerState['settings'] => {
     const raw = isRecord(v) ? v : {};
     if (!isRecord(v)) onLoss();
@@ -81,6 +113,7 @@ function fieldParser(onLoss: () => void) {
       dailyGoalXp: field(z.number().positive(), fresh.settings.dailyGoalXp).parse(raw.dailyGoalXp),
       sound: field(z.boolean(), fresh.settings.sound).parse(raw.sound),
       reducedMotion: field(z.boolean(), fresh.settings.reducedMotion).parse(raw.reducedMotion),
+      ...examSeconds(raw.examSeconds),
     };
   });
   return (blob: Readonly<Record<string, unknown>>): Omit<LearnerState, 'version'> => ({
@@ -92,6 +125,7 @@ function fieldParser(onLoss: () => void) {
     lessonDone: entries(LessonRecordSchema).parse(blob.lessonDone),
     coursePassed: entries(z.number()).parse(blob.coursePassed),
     achievements: strings.parse(blob.achievements),
+    exams: exams.parse(blob.exams),
     settings: settings.parse(blob.settings),
   });
 }

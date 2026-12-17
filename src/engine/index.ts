@@ -22,3 +22,4 @@ export * from './streak';
 export * from './types';
 export * from './xp';
 export * from './prune';
+export * from './exam';

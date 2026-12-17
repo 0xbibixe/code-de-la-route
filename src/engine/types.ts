@@ -1,3 +1,4 @@
+import type { ExamRecord, ExamSeconds } from './exam';
 import { freshHearts, type Hearts } from './hearts';
 import type { Box } from './srs';
 import { freshStreak, type Streak } from './streak';
@@ -6,6 +7,8 @@ export interface LearnerSettings {
   dailyGoalXp: number;
   sound: boolean;
   reducedMotion: boolean;
+  /** Seconds per question in a mock exam, 0 = no timer; absent = EXAM_SECONDS_PER_QUESTION. */
+  examSeconds?: ExamSeconds;
 }
 
 /** `score` is the ratio correct/total in 0..1 (1 = perfect lesson). */
@@ -24,6 +27,8 @@ export interface LearnerState {
   lessonDone: Record<string, LessonRecord>;
   coursePassed: Record<string, number>;
   achievements: string[];
+  /** Mock exam attempts, oldest first, at most EXAM_HISTORY_MAX. */
+  exams: ExamRecord[];
   settings: LearnerSettings;
 }
 
@@ -40,6 +45,7 @@ export function createInitialState(): LearnerState {
     lessonDone: {},
     coursePassed: {},
     achievements: [],
+    exams: [],
     settings: { dailyGoalXp: DEFAULT_DAILY_GOAL_XP, sound: true, reducedMotion: false },
   };
 }

@@ -63,7 +63,7 @@ describe('mergeCourses / safeLoad', () => {
   });
   it('appends loaded courses missing from the catalogue', () => {
     const extra = { ...fixtureCourse, slug: 'hors-catalogue' };
-    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(13);
+    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(15);
   });
   it('degrades to an empty list when the loader throws', () => {
     const r = safeLoad(() => {
@@ -87,7 +87,7 @@ describe('currentCourseView', () => {
 
 describe('labels', () => {
   it('has a French title for each achievement id', () => {
-    expect(achievementIds()).toHaveLength(13);
+    expect(achievementIds()).toHaveLength(15);
     achievementIds().forEach((a) => expect(ACHIEVEMENTS[a]?.title).toBeTruthy());
   });
 });

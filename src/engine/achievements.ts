@@ -1,3 +1,4 @@
+import { EXAM_PASS_SCORE } from './exam';
 import type { LearnerState } from './types';
 
 const QUESTIONS_GOAL = 100;
@@ -18,6 +19,8 @@ export function evaluateAchievements(state: LearnerState, tracks: TrackCourses =
   if (passed.length > 0) earned.push('first-course');
   // Distinct questions answered at least once.
   if (Object.keys(state.lastSeen).length >= QUESTIONS_GOAL) earned.push('questions-100');
+  if (state.exams.length > 0) earned.push('first-exam');
+  if (state.exams.some((e) => e.score >= EXAM_PASS_SCORE)) earned.push('exam-35');
   for (const [track, slugs] of Object.entries(tracks)) {
     if (slugs.length > 0 && slugs.every((s) => s in state.coursePassed)) earned.push(`track-${track}`);
   }

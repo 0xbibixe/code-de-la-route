@@ -32,6 +32,8 @@ const BASE_ACHIEVEMENTS: Record<string, AchievementLabel> = {
   'streak-30': { title: 'Un mois de constance', description: 'Apprendre trente jours d’affilée.' },
   'first-course': { title: 'Premier thème terminé', description: 'Terminer toutes les leçons d’un premier thème.' },
   'questions-100': { title: 'Cent questions', description: 'Répondre à cent questions différentes.' },
+  'first-exam': { title: 'Premier examen blanc', description: 'Terminer un premier examen blanc de 40 questions.' },
+  'exam-35': { title: '35/40 ou plus', description: 'Obtenir au moins 35 bonnes réponses sur 40 à un examen blanc.' },
 };
 
 const TRACK_ACHIEVEMENTS: Record<string, AchievementLabel> = Object.fromEntries(
