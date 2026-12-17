@@ -23,7 +23,7 @@ const decode = (s) =>
 
 const articles = [...xml.matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/g)].map((m) => {
   const attr = (n) => new RegExp(`${n}="([^"]*)"`).exec(m[1])?.[1] ?? '';
-  return { num: attr('num'), etat: attr('etat'), date: attr('date'), text: decode(m[2]).trim() };
+  return { id: attr('id'), num: attr('num'), etat: attr('etat'), date: attr('date'), text: decode(m[2]).trim() };
 });
 
 const args = process.argv.slice(2);
@@ -34,6 +34,6 @@ if (args[0] === '--grep') {
   for (const num of args) {
     const hits = articles.filter((a) => a.num === num);
     if (hits.length === 0) console.log(`## ${num}: INTROUVABLE (données consolidées au ${lastup})`);
-    for (const a of hits) console.log(`## ${a.num} [${a.etat}, en vigueur depuis ${a.date}, base consolidée ${lastup}]\n${a.text}\n`);
+    for (const a of hits) console.log(`## ${a.num} [${a.etat}, en vigueur depuis ${a.date}, base consolidée ${lastup}]\nURL: https://www.legifrance.gouv.fr/codes/article_lc/${a.id}\n${a.text}\n`);
   }
 }
