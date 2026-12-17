@@ -1,0 +1,114 @@
+[
+  {
+    "id": "la-route-bretelle",
+    "kind": "scene",
+    "title": "Entrée sur autoroute par une bretelle",
+    "brief": "Vue de dessus, autoroute à 2x2 voies. Voie de droite : voiture grise (A) à 110 km/h et camionnette blanche (B) 40 m derrière elle. Une bretelle d'accès rejoint la voie de droite par une voie d'insertion ; voiture bleue (C, véhicule du candidat, surlignée en jaune) y roule à 70 km/h. Panneau de cédez-le-passage sur la bretelle. Timing 6 s : t0-2 s C approche de la fin de l'insertion ; t2-4 s A et B passent devant C ; t4-6 s C accélère et s'insère derrière B. Légendes : « Je cède le passage », « Je m'insère ».",
+    "correctAnswerSummary": "On cède le passage aux véhicules de l'autoroute et on s'insère quand l'espace le permet (R421-3)."
+  },
+  {
+    "id": "la-route-pluie-autoroute",
+    "kind": "scene",
+    "title": "Autoroute sous forte pluie",
+    "brief": "Vue de dessus, autoroute 2x2, pluie battante (traînées sur la chaussée, spray derrière les roues). Voie de droite : camion blanc (PL) à 80 km/h. Voie de gauche : voiture bleue du candidat (surlignée) à 110 km/h, feux de croisement allumés, suivie à 2 s par une voiture grise. Panneau « 130 » avec pictogramme pluie rappelant 110. Timing 6 s : les trois véhicules avancent à vitesse constante ; compteur affiché 110. Légendes : « 110 km/h max », « feux de croisement », « feux arrière de brouillard interdits ».",
+    "correctAnswerSummary": "110 km/h, feux de croisement allumés, feux avant de brouillard possibles, feux arrière de brouillard interdits."
+  },
+  {
+    "id": "la-route-brouillard-40m",
+    "kind": "clip",
+    "title": "Brouillard dense sur autoroute",
+    "brief": "Vue conducteur depuis une voiture, autoroute 2 voies, brouillard très dense : les feux rouges d'une voiture ne deviennent visibles qu'à environ 40 m (repère matérialisé par une jauge en surimpression). Feux de croisement et feux de brouillard avant allumés. Durée 7 s : compteur de 110 vers 50 km/h progressivement, la distance avec le véhicule devant augmente. Légende : « Visibilité < 50 m : 50 km/h ».",
+    "correctAnswerSummary": "50 km/h maximum, sur tous les réseaux, autoroute comprise."
+  },
+  {
+    "id": "la-route-freinage-130",
+    "kind": "clip",
+    "title": "Distance d'arrêt à 130 km/h",
+    "brief": "Vue conducteur sur autoroute sèche à 130 km/h. À t=1 s un véhicule arrêté apparaît loin devant ; tronçon vert = réaction 36 m (1 s), tronçon orange = freinage 93 m, total 129 m affiché sur la chaussée ; le véhicule s'immobilise juste avant l'obstacle. Durée 7 s. Légendes : « 36 m + 93 m = 129 m ».",
+    "correctAnswerSummary": "129 m (36 m de réaction + 93 m de freinage)."
+  },
+  {
+    "id": "la-route-distance-2s",
+    "kind": "clip",
+    "title": "Distance de sécurité de deux secondes",
+    "brief": "Vue conducteur sur route dégagée à 90 km/h, voiture grise devant. Un poteau blanc fixe au bord de la route. t0 : la voiture grise passe le poteau ; compteur « 1 s, 2 s » en surimpression ; à t=2 s votre véhicule atteint le poteau, distance mesurée 50 m affichée au sol. Durée 6 s. Légende : « 2 secondes = 50 m à 90 km/h ».",
+    "correctAnswerSummary": "Environ 50 m (2 s x 25 m/s)."
+  },
+  {
+    "id": "la-route-ligne-accolee",
+    "kind": "scene",
+    "title": "Ligne continue accolée à une discontinue",
+    "brief": "Vue de dessus, route à double sens. Axe : ligne continue accolée à une ligne discontinue côté voiture bleue (candidat, surlignée) qui roule à 50 km/h, cycliste à 15 km/h devant elle à droite. Timing 6 s : t0-2 s la bleue est côté discontinue, clignotant gauche ; t2-4 s elle se déporte et dépasse alors que la discontinue court encore ; t4-6 s elle se rabat avant la fin de la discontinue. Légende : « Manoeuvre terminée avant la fin de la discontinue ».",
+    "correctAnswerSummary": "Franchissement possible : discontinue côté véhicule au départ, manoeuvre achevée avant la fin de la discontinue."
+  },
+  {
+    "id": "la-route-pl-3-voies",
+    "kind": "scene",
+    "title": "Camion sur une route à trois voies",
+    "brief": "Vue de dessus, chaussée à 3 voies même sens, trafic fluide. Voie de droite : fourgon à 80 km/h. Voie centrale : camion blanc (PTAC 19 t, surligné jaune) à 80 km/h. Voie de gauche : voiture rouge à 110 km/h qui double. Timing 6 s. Légende : « PL > 3,5 t : 2 voies de droite ».",
+    "correctAnswerSummary": "Le camion peut utiliser la voie de droite et la voie centrale, pas la voie de gauche."
+  },
+  {
+    "id": "la-route-inter-files",
+    "kind": "scene",
+    "title": "Moto en inter-files",
+    "brief": "Vue de dessus, autoroute 2x2 en bouchon, voitures en files ininterrompues sur deux voies de même sens. Une moto (surlignée) circule entre les deux files à 30 km/h, clignotant avant de s'engager. Timing 6 s. Légende : « Inter-files : motos L3e/L5e uniquement ».",
+    "correctAnswerSummary": "Seules les motos L3e/L5e (1 m maxi) peuvent circuler en inter-files."
+  },
+  {
+    "id": "la-route-sortie-annoncee",
+    "kind": "scene",
+    "title": "Sortie d'autoroute annoncée",
+    "brief": "Vue de dessus, autoroute 3 voies, sortie à droite. Panneaux d'annonce à 1000, 500 et 300 m puis signaux de début de bretelle. Voiture bleue (surlignée) sur voie de gauche à 110 km/h au panneau 1000 m. Timing 8 s : elle se rabat voie par voie avec clignotant et atteint la voie de droite avant les signaux de début de bretelle, puis s'engage. Légende : « Voie de droite avant les signaux de début de bretelle ».",
+    "correctAnswerSummary": "La manoeuvre doit être achevée au plus tard aux signaux de début de bretelle."
+  },
+  {
+    "id": "la-route-sortie-manquee",
+    "kind": "scene",
+    "title": "Sortie manquée",
+    "brief": "Vue de dessus, autoroute, sortie à droite. Voiture bleue (surlignée) à 110 km/h sur la voie de droite passe devant la bretelle sans s'y engager ; un panneau « Sortie suivante 8 km » apparaît. Timing 6 s. Légendes : « Demi-tour interdit », « Marche arrière interdite ».",
+    "correctAnswerSummary": "Il faut continuer jusqu'à la sortie suivante."
+  },
+  {
+    "id": "la-route-arret-bau",
+    "kind": "scene",
+    "title": "Arrêt sur la bande d'arrêt d'urgence",
+    "brief": "Vue de dessus, autoroute, BAU à droite. Voiture bleue (surlignée) quitte la voie de droite, s'arrête sur la BAU, conducteur avec téléphone en main, aucune panne visible. Timing 5 s. Légende : « Pas de nécessité absolue : arrêt interdit ».",
+    "correctAnswerSummary": "Non : l'arrêt sur la BAU n'est admis qu'en cas de nécessité absolue."
+  },
+  {
+    "id": "la-route-bouchon-detresse",
+    "kind": "scene",
+    "title": "Queue de bouchon sur autoroute",
+    "brief": "Vue de dessus, autoroute, voie de droite : cinq véhicules en file qui ralentissent de 110 à 30 km/h. Le dernier (surligné, voiture bleue) allume ses feux de détresse (halo orange) ; les autres non. Timing 6 s. Légende : « Dernier véhicule de la file : feux de détresse ».",
+    "correctAnswerSummary": "Le dernier véhicule de la file allume ses feux de détresse ; les autres n'y sont pas tenus."
+  },
+  {
+    "id": "la-route-croisement-nuit",
+    "kind": "scene",
+    "title": "Croisement de nuit sur route non éclairée",
+    "brief": "Vue de dessus, nuit, route à double sens non éclairée. Voiture bleue (surlignée) à 80 km/h, cône de feux de route (100 m). Voiture rouge arrive en sens inverse, distance 300 m. Timing 7 s : à t=2 s (≈ 150 m) la bleue passe en croisement (cône 30 m) ; elles se croisent à t=6 s. Légende : « Croisement assez tôt ».",
+    "correctAnswerSummary": "On passe en feux de croisement suffisamment à l'avance, avant de croiser."
+  },
+  {
+    "id": "la-route-cortege",
+    "kind": "scene",
+    "title": "Cortège en marche à un carrefour",
+    "brief": "Vue de dessus, carrefour en croix. Cortège de 6 voitures avec feux allumés qui traverse de gauche à droite à 30 km/h. Voiture bleue (surlignée) arrêtée à la ligne du cédez-le-passage sur la route transversale, avec un espace entre la 3e et la 4e voiture. Timing 6 s : la bleue reste à l'arrêt jusqu'à la fin du cortège. Légende : « Ne pas couper le cortège ».",
+    "correctAnswerSummary": "Vrai : on ne coupe pas le cortège en marche, même si un espace apparaît."
+  },
+  {
+    "id": "la-route-vehicule-bau",
+    "kind": "scene",
+    "title": "Véhicule à feux spéciaux sur la BAU",
+    "brief": "Vue de dessus, autoroute 2 voies, dépanneuse avec gyrophares orange arrêtée sur la BAU. Voiture bleue (surlignée) sur voie de droite à 110 km/h : t0-3 s elle ralentit à 90 ; t3-6 s elle se déporte sur la voie de gauche libre (clignotant) après contrôle du rétroviseur. Légende : « Ralentir, changer de voie ».",
+    "correctAnswerSummary": "On réduit sa vitesse et on change de voie si possible sans danger."
+  },
+  {
+    "id": "la-route-brouillard-chaussees-separees",
+    "kind": "scene",
+    "title": "Brouillard sur chaussées séparées",
+    "brief": "Vue de dessus, route à 2x2 voies séparée par un terre-plein, brouillard dense (halo gris, visibilité matérialisée 40 m). Voiture bleue (surlignée) à 50 km/h, feux de croisement et feux arrière de brouillard allumés, camion à 50 km/h devant à 60 m. Timing 6 s. Légendes : « < 50 m : 50 km/h », « croisement + brouillard ».",
+    "correctAnswerSummary": "50 km/h, feux de croisement, feux arrière de brouillard autorisés."
+  }
+]

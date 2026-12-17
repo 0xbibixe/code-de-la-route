@@ -1,0 +1,1943 @@
+{
+  "slug": "la-route",
+  "title": "La route",
+  "theme": 3,
+  "track": "route",
+  "level": "intermediaire",
+  "description": "Vitesses, visibilité, distances de sécurité, voies, autoroute, nuit et neige : les règles de la route à l'ETG.",
+  "lessons": [
+    {
+      "id": "la-route.0",
+      "title": "Types de routes et définitions",
+      "summary": "Agglomération, chaussée, voie, bande d'arrêt d'urgence, zones 30 et de rencontre, accès à l'autoroute : le vocabulaire du Code.",
+      "keyPoints": [
+        "Zone 30 : 30 km/h ; zone de rencontre : 20 km/h, piétons prioritaires sur la chaussée.",
+        "La bande d'arrêt d'urgence est réservée à l'arrêt en cas de nécessité absolue ; y circuler est interdit.",
+        "Les piétons, cyclomoteurs et quadricycles à moteur n'ont pas accès aux autoroutes.",
+        "Sur une bretelle de raccordement autoroutière, on cède le passage à ceux qui circulent sur l'autoroute."
+      ],
+      "questions": [
+        {
+          "id": "la-route.0.1",
+          "type": "mcq",
+          "prompt": "Quelle est la vitesse maximale autorisée dans une zone de rencontre ?",
+          "choices": [
+            "30 km/h",
+            "20 km/h",
+            "50 km/h",
+            "10 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dans une zone de rencontre, la vitesse des véhicules est limitée à 20 km/h et les piétons bénéficient de la priorité sur la chaussée (R110-2). La zone 30 est, elle, limitée à 30 km/h.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.2",
+          "type": "truefalse",
+          "prompt": "Dans une zone 30, la vitesse de tous les véhicules est limitée à 30 km/h.",
+          "answer": true,
+          "explanation": "R110-2 : dans une zone 30, la vitesse des véhicules est limitée à 30 km/h, sur une zone dont les entrées et sorties sont annoncées par une signalisation.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.3",
+          "type": "multi",
+          "prompt": "Quelles zones ont une vitesse maximale inférieure ou égale à 30 km/h ?",
+          "choices": [
+            "Zone 30",
+            "Zone de rencontre",
+            "Agglomération sans signalisation particulière",
+            "Route hors agglomération limitée à 80 km/h"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Zone 30 : 30 km/h ; zone de rencontre : 20 km/h (R110-2). En agglomération, la limite générale est 50 km/h (R413-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.4",
+          "type": "multi",
+          "prompt": "À propos de la bande d'arrêt d'urgence (BAU), quelles affirmations sont exactes ?",
+          "choices": [
+            "Y circuler est interdit",
+            "On ne peut s'y arrêter qu'en cas de nécessité absolue",
+            "On peut y rouler pour éviter un bouchon",
+            "On peut s'y arrêter pour téléphoner"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "La circulation sur la BAU est interdite (R412-8) et l'arrêt n'y est admis qu'en cas de nécessité absolue (R110-2, R421-7).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111522",
+            "date": "2012-01-04",
+            "ref": "Code de la route R412-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.5",
+          "type": "multi",
+          "prompt": "Lesquels de ces usagers n'ont pas accès à l'autoroute ?",
+          "choices": [
+            "Un piéton",
+            "Un cyclomoteur",
+            "Une motocyclette immatriculée",
+            "Un quadricycle à moteur"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R421-2 interdit l'accès aux piétons, cyclomoteurs et quadricycles à moteur, entre autres. Une motocyclette immatriculée y est admise.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842313",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.6",
+          "type": "match",
+          "prompt": "Associez chaque terme à sa définition.",
+          "pairs": [
+            {
+              "left": "Agglomération",
+              "right": "Espace d'immeubles bâtis rapprochés dont l'entrée et la sortie sont signalées par des panneaux"
+            },
+            {
+              "left": "Chaussée",
+              "right": "Partie(s) de la route normalement utilisée(s) pour la circulation des véhicules"
+            },
+            {
+              "left": "Voie de circulation",
+              "right": "Subdivision de la chaussée permettant la circulation d'une file de véhicules"
+            },
+            {
+              "left": "Bande d'arrêt d'urgence",
+              "right": "Partie de l'accotement en bordure de chaussée, pour l'arrêt en cas de nécessité absolue"
+            }
+          ],
+          "explanation": "Définitions de l'article R110-2 du Code de la route.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.7",
+          "type": "mcq",
+          "prompt": "Vous entrez sur l'autoroute par la bretelle de raccordement. Que devez-vous faire ?",
+          "choices": [
+            "Céder le passage aux véhicules qui circulent sur l'autoroute",
+            "Vous avez la priorité : vous êtes déjà engagé",
+            "Passer en premier si vous roulez plus vite",
+            "Appliquer la priorité à droite"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tout conducteur qui emprunte une bretelle de raccordement autoroutière doit céder le passage aux véhicules circulant sur l'autoroute (R421-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-bretelle",
+            "alt": "Vue de dessus : une voiture bleue s'engage sur la bretelle d'accès pendant que deux voitures roulent sur la voie de droite de l'autoroute."
+          }
+        },
+        {
+          "id": "la-route.0.8",
+          "type": "truefalse",
+          "prompt": "Un piéton qui circule sur l'autoroute est passible d'une contravention de 1re classe.",
+          "answer": true,
+          "explanation": "R421-2 II : le fait pour un piéton de circuler sur une autoroute est puni de l'amende des contraventions de la 1re classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842313",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.0.9",
+          "type": "mcq",
+          "prompt": "Que désigne une « bretelle de raccordement autoroutière » ?",
+          "choices": [
+            "Une route reliant les autoroutes au reste du réseau routier",
+            "La voie de gauche d'une autoroute",
+            "Un parking d'aire de repos",
+            "La bande centrale séparative"
+          ],
+          "answerIndex": 0,
+          "explanation": "R110-2 : route reliant les autoroutes au reste du réseau routier ; les règles de circulation de l'autoroute s'y appliquent aussi (R421-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.1",
+      "title": "Les limitations de vitesse",
+      "summary": "Les limites hors agglomération, en agglomération et pour les jeunes conducteurs, et ce qu'elles supposent.",
+      "keyPoints": [
+        "Hors agglomération : 130 (autoroute), 110 (2 chaussées séparées), 80 (autres routes) ; 90 sur les voies d'une section à 2 voies de même sens, signalée.",
+        "En agglomération : 50 km/h, relevable à 70 par arrêté.",
+        "Jeune conducteur (probatoire) : 110 / 100 / 80 km/h.",
+        "Les limites valent pour de bonnes conditions ; une limite plus restrictive de l'autorité de police prévaut."
+      ],
+      "questions": [
+        {
+          "id": "la-route.1.1",
+          "type": "mcq",
+          "prompt": "Quelle est la vitesse maximale sur autoroute, par temps sec ?",
+          "choices": [
+            "110 km/h",
+            "130 km/h",
+            "90 km/h",
+            "100 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-2 I 1° : 130 km/h sur les autoroutes (sauf limitation plus basse signalée).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.2",
+          "type": "mcq",
+          "prompt": "Hors agglomération, quelle est la limite sur une route à deux chaussées séparées par un terre-plein central ?",
+          "choices": [
+            "130 km/h",
+            "80 km/h",
+            "110 km/h",
+            "90 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-2 I 2° : 110 km/h sur les routes à deux chaussées séparées par un terre-plein central.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.3",
+          "type": "mcq",
+          "prompt": "Hors agglomération, quelle est la limite sur une route à double sens, sans terre-plein central et sans signalisation particulière ?",
+          "choices": [
+            "70 km/h",
+            "80 km/h",
+            "90 km/h",
+            "100 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-2 I 3° : 80 km/h sur les autres routes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.4",
+          "type": "multi",
+          "prompt": "Hors agglomération, sur une route à 80 km/h, quelles affirmations sur le relèvement à 90 km/h sont exactes ?",
+          "choices": [
+            "Il concerne les sections comportant au moins deux voies dans un même sens",
+            "Il s'applique aussi à toutes les routes à double sens non signalées",
+            "Il ne vaut que sur ces voies et fait l'objet d'une signalisation",
+            "Il est automatique, même sans panneau"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R413-2 I 3° : la vitesse est relevée à 90 km/h « sur ces seules voies », et ces sections sont signalées (R411-25).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.5",
+          "type": "blank",
+          "prompt": "En agglomération, la vitesse est limitée à ___ km/h sauf signalisation contraire.",
+          "options": [
+            "30",
+            "50",
+            "70",
+            "90"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-3 : 50 km/h en agglomération, relevable à 70 km/h par arrêté sur certaines sections.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436430",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.6",
+          "type": "multi",
+          "prompt": "Un conducteur en période probatoire roule par temps sec. Quelles limites doit-il respecter ?",
+          "choices": [
+            "110 km/h sur une autoroute limitée à 130",
+            "100 km/h sur une route à deux chaussées séparées par un terre-plein",
+            "80 km/h sur les autres routes hors agglomération",
+            "130 km/h sur autoroute"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-5 I : 110 km/h, 100 km/h et 80 km/h selon le cas. Il doit aussi apposer le signe distinctif « A » à l'arrière.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842183",
+            "date": "2003-07-12",
+            "ref": "Code de la route R413-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.7",
+          "type": "mcq",
+          "prompt": "Après un apprentissage anticipé de la conduite (AAC), le délai probatoire est de :",
+          "choices": [
+            "1 an",
+            "2 ans",
+            "3 ans",
+            "6 mois"
+          ],
+          "answerIndex": 1,
+          "explanation": "L223-1 : délai probatoire de 3 ans, réduit à 2 ans après un apprentissage anticipé de la conduite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036749888",
+            "date": "2018-03-29",
+            "ref": "Code de la route L223-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.8",
+          "type": "multi",
+          "prompt": "Les vitesses maximales du Code supposent quelles conditions ?",
+          "choices": [
+            "De bonnes conditions atmosphériques",
+            "Un trafic fluide",
+            "Un véhicule en bon état",
+            "Un conducteur titulaire du permis depuis plus de 3 ans"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-17 I : elles ne s'entendent que dans des conditions optimales (bonnes conditions atmosphériques, trafic fluide, véhicule en bon état).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.9",
+          "type": "mcq",
+          "prompt": "Le Code autorise 80 km/h sur la route où vous roulez, mais un panneau de l'autorité de police affiche 70 km/h. Quelle vitesse respectez-vous ?",
+          "choices": [
+            "80 km/h",
+            "70 km/h",
+            "90 km/h",
+            "60 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-1 : lorsqu'elles sont plus restrictives, les vitesses édictées par l'autorité de police prévalent sur celles du Code.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842177",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.1.10",
+          "type": "multi",
+          "prompt": "Quels excès de vitesse entraînent un retrait de points ?",
+          "choices": [
+            "De 5 km/h à moins de 20 km/h : 1 point",
+            "De 20 km/h à moins de 30 km/h : 2 points",
+            "De 30 km/h à moins de 40 km/h : 3 points",
+            "De moins de 5 km/h : 1 point"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-14 III : 1 point de 5 à <20 km/h, 2 de 20 à <30, 3 de 30 à <40, 4 de 40 à <50. Aucun retrait n'est prévu sous 5 km/h.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.2",
+      "title": "Pluie, brouillard et visibilité",
+      "summary": "Vitesses sous la pluie, visibilité réduite, feux de brouillard : les règles à ne pas confondre.",
+      "keyPoints": [
+        "Pluie : 110 sur autoroute (limite 130), 100 sur chaussées séparées, 80 sur les autres routes.",
+        "Visibilité inférieure à 50 m : 50 km/h sur tous les réseaux, autoroute comprise.",
+        "Feux arrière de brouillard : seulement en cas de brouillard ou de chute de neige.",
+        "Feux avant de brouillard : brouillard, neige ou forte pluie."
+      ],
+      "questions": [
+        {
+          "id": "la-route.2.1",
+          "type": "mcq",
+          "prompt": "Sur une autoroute limitée à 130 km/h, quelle est la vitesse maximale sous la pluie ?",
+          "choices": [
+            "130 km/h",
+            "100 km/h",
+            "110 km/h",
+            "90 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-2 II 1° : 110 km/h sur les sections d'autoroutes où la limite normale est de 130 km/h.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.2",
+          "type": "multi",
+          "prompt": "Sous la pluie, quelles routes sont limitées à 100 km/h ?",
+          "choices": [
+            "Une autoroute dont la limite normale est inférieure à 130 km/h",
+            "Une route à deux chaussées séparées par un terre-plein central",
+            "Une autoroute limitée à 130 km/h",
+            "Une route à 80 km/h"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R413-2 II 2° : 100 km/h sur les autoroutes à limite plus basse et sur les routes à chaussées séparées. L'autoroute à 130 passe à 110 ; la route à 80 reste à 80.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.3",
+          "type": "mcq",
+          "prompt": "Une route à deux voies de même sens signalée à 90 km/h par temps sec : quelle est la vitesse maximale sous la pluie ?",
+          "choices": [
+            "90 km/h",
+            "70 km/h",
+            "80 km/h",
+            "100 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-2 II 3° : 80 km/h sur les sections des autres routes, y compris celles relevées à 90 km/h par temps sec.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.4",
+          "type": "multi",
+          "prompt": "Vous roulez sur une autoroute limitée à 130 km/h sous une forte pluie qui réduit la visibilité. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Votre vitesse maximale est de 110 km/h",
+            "Les feux de croisement doivent être allumés",
+            "Les feux arrière de brouillard sont autorisés",
+            "Les feux avant de brouillard peuvent compléter les feux de croisement"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R413-2 II : 110 km/h. R416-6 II 3° : croisement si la visibilité est réduite. R416-7 I : feux avant de brouillard admis en forte pluie ; R416-7 II : feux arrière seulement en brouillard ou chute de neige.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-pluie-autoroute",
+            "alt": "Vue de dessus : trois voitures et un camion roulent sous une forte pluie sur une autoroute à deux voies, la vôtre est surlignée en jaune."
+          }
+        },
+        {
+          "id": "la-route.2.5",
+          "type": "mcq",
+          "prompt": "Visibilité d'environ 40 m dans un brouillard dense, sur une autoroute. Quelle est la vitesse maximale ?",
+          "choices": [
+            "110 km/h",
+            "80 km/h",
+            "70 km/h",
+            "50 km/h"
+          ],
+          "answerIndex": 3,
+          "explanation": "R413-4 : en cas de visibilité inférieure à 50 mètres, la vitesse est abaissée à 50 km/h sur l'ensemble des réseaux routier et autoroutier.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "la-route-brouillard-40m",
+            "alt": "Vue conducteur : autoroute dans un brouillard très dense, les feux arrière d'une voiture apparaissent à environ 40 m."
+          }
+        },
+        {
+          "id": "la-route.2.6",
+          "type": "multi",
+          "prompt": "Dans quels cas les feux arrière de brouillard peuvent-ils être utilisés ?",
+          "choices": [
+            "En cas de brouillard",
+            "En cas de chute de neige",
+            "Sous une forte pluie",
+            "De nuit sans précipitation"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-7 II : ils ne peuvent être utilisés qu'en cas de brouillard ou de chute de neige. Sous la pluie, ils éblouissent les autres usagers.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.7",
+          "type": "truefalse",
+          "prompt": "Les feux avant de brouillard peuvent être utilisés en cas de forte pluie.",
+          "answer": true,
+          "explanation": "R416-7 I : en cas de brouillard, de chute de neige ou de forte pluie, les feux avant de brouillard peuvent remplacer ou compléter les feux de croisement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.8",
+          "type": "blank",
+          "prompt": "Les feux arrière de brouillard ne peuvent être utilisés qu'en cas de brouillard ou de chute de ___.",
+          "options": [
+            "pluie",
+            "nuit",
+            "neige",
+            "vent"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-7 II : brouillard ou chute de neige uniquement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.9",
+          "type": "multi",
+          "prompt": "Dans quels cas devez-vous réduire votre vitesse ?",
+          "choices": [
+            "Dans les virages",
+            "Dans les descentes rapides",
+            "À l'approche d'une intersection où la visibilité n'est pas assurée",
+            "Sur autoroute, en ligne droite, par temps sec et trafic fluide"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-17 III 6°, 7°, 9° : virages, descentes rapides et intersections sans visibilité imposent de réduire la vitesse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.2.10",
+          "type": "mcq",
+          "prompt": "Ne pas rester maître de sa vitesse ou ne pas la réduire dans les cas prévus est puni d'une contravention de quelle classe ?",
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "4e classe"
+          ],
+          "answerIndex": 3,
+          "explanation": "R413-17 IV : contravention de la quatrième classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.3",
+      "title": "Distances de sécurité et distance d’arrêt",
+      "summary": "Deux secondes, 50 mètres pour les poids lourds, réaction + freinage : ne pas mélanger les distances.",
+      "keyPoints": [
+        "Distance de sécurité : au moins la distance parcourue en deux secondes.",
+        "Hors agglomération, poids lourds > 3,5 t ou > 7 m : au moins 50 m entre eux.",
+        "Distance d'arrêt = distance de réaction (1 s) + distance de freinage ; à 130 km/h : 36 + 93 = 129 m.",
+        "Non-respect : 4e classe, 3 points, suspension possible jusqu'à 3 ans."
+      ],
+      "questions": [
+        {
+          "id": "la-route.3.1",
+          "type": "mcq",
+          "prompt": "La distance de sécurité correspond à la distance parcourue pendant un délai d'au moins :",
+          "choices": [
+            "1 seconde",
+            "2 secondes",
+            "3 secondes",
+            "4 secondes"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-12 I : au moins deux secondes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.2",
+          "type": "mcq",
+          "prompt": "Hors agglomération, deux poids lourds de plus de 3,5 tonnes se suivent à la même vitesse. Quelle distance minimale doit les séparer ?",
+          "choices": [
+            "30 mètres",
+            "100 mètres",
+            "50 mètres",
+            "70 mètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "R412-12 II : au moins 50 mètres pour les véhicules de plus de 3,5 t de PTAC ou de plus de 7 m de long.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.3",
+          "type": "multi",
+          "prompt": "Quels éléments composent la distance d'arrêt ?",
+          "choices": [
+            "La distance parcourue pendant le temps de réaction",
+            "La distance de freinage",
+            "La distance de sécurité",
+            "La distance de visibilité"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Selon le tableau de la Sécurité routière, distance d'arrêt = distance de réaction (1 s) + distance de freinage.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.4",
+          "type": "order",
+          "prompt": "Classez ces distances d'arrêt, de la plus courte à la plus longue.",
+          "items": [
+            "50 km/h : 28 m",
+            "80 km/h : 57 m",
+            "110 km/h : 97 m",
+            "130 km/h : 129 m"
+          ],
+          "explanation": "Distances d'arrêt du guide de la Sécurité routière (réaction 1 s, décélération 7 m/s²) : 28, 57, 97 et 129 m.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.5",
+          "type": "mcq",
+          "prompt": "Sur route sèche à 130 km/h, quelle est la distance d'arrêt d'après la Sécurité routière ?",
+          "choices": [
+            "97 m",
+            "129 m",
+            "93 m",
+            "36 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "36 m de réaction + 93 m de freinage = 129 m. 93 m n'est que le freinage, 36 m que la réaction.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "la-route-freinage-130",
+            "alt": "Vue conducteur : sur autoroute à 130 km/h, un obstacle apparaît sur la voie, la distance d'arrêt s'affiche par tronçons."
+          }
+        },
+        {
+          "id": "la-route.3.6",
+          "type": "multi",
+          "prompt": "À 130 km/h sur route sèche, quelles valeurs sont exactes ?",
+          "choices": [
+            "Distance de réaction : 36 m",
+            "Distance de freinage : 93 m",
+            "Distance d'arrêt : 129 m",
+            "Distance d'arrêt : 97 m"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Guide de la Sécurité routière : 36 m + 93 m = 129 m. 97 m est la distance d'arrêt à 110 km/h.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.7",
+          "type": "multi",
+          "prompt": "Le non-respect de la distance de sécurité entraîne :",
+          "choices": [
+            "Une contravention de 4e classe",
+            "Un retrait de 3 points",
+            "Une suspension du permis possible jusqu'à 3 ans",
+            "Un retrait de 6 points"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R412-12 V à VII : 4e classe, peine complémentaire de suspension (3 ans au plus), retrait de 3 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.8",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la distance de sécurité sont exactes ?",
+          "choices": [
+            "Elle est d'autant plus grande que la vitesse est élevée",
+            "Elle doit permettre d'éviter la collision en cas de ralentissement brusque du véhicule qui précède",
+            "Elle est de 10 m en agglomération",
+            "Elle correspond à au moins deux secondes"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-12 I. Aucune distance fixe de 10 m n'existe : elle dépend de la vitesse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.9",
+          "type": "blank",
+          "prompt": "Sur autoroute, repère des lignes : 1 trait = danger, 2 traits = ___.",
+          "options": [
+            "interdiction de dépasser",
+            "sécurité",
+            "obligation de ralentir"
+          ],
+          "answerIndex": 1,
+          "explanation": "Repère du guide de la Sécurité routière : deux traits de la bande d'arrêt d'urgence entre vous et le véhicule qui précède = distance de sécurité suffisante.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.3.10",
+          "type": "mcq",
+          "prompt": "Vous roulez à 90 km/h (25 m/s). Une distance de sécurité de deux secondes correspond à environ :",
+          "choices": [
+            "90 m",
+            "25 m",
+            "50 m",
+            "13 m"
+          ],
+          "answerIndex": 2,
+          "explanation": "Deux secondes à 25 m/s font 50 m (R412-12 I). Les chiffres 90 et 25 sont des pièges liés à la vitesse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "la-route-distance-2s",
+            "alt": "Vue conducteur : sur une route, vous suivez une voiture à 90 km/h ; le véhicule qui précède passe devant un poteau, vous comptez deux secondes avant de l'atteindre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.4",
+      "title": "Voies, lignes et files de circulation",
+      "summary": "Lignes continues et discontinues, marche normale, poids lourds, inter-files et voies réservées.",
+      "keyPoints": [
+        "Ligne continue : franchissement et chevauchement interdits (3 points / 1 point).",
+        "Marche normale : près du bord droit ; voie la plus à droite si voies discontinues.",
+        "Inter-files : motos L3e/L5e (1 m maxi), 50 km/h max (30 si une file à l'arrêt).",
+        "Poids lourds > 3,5 t sur 3 voies ou plus : seulement les deux voies de droite."
+      ],
+      "questions": [
+        {
+          "id": "la-route.4.1",
+          "type": "mcq",
+          "prompt": "Que interdit une ligne continue séparant deux voies ?",
+          "choices": [
+            "Uniquement son franchissement",
+            "Son franchissement et son chevauchement",
+            "Uniquement le stationnement",
+            "Aucune manoeuvre"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-19 : les lignes continues interdisent leur franchissement ou leur chevauchement (hors cas des cycles et EDPM à dépasser).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.2",
+          "type": "multi",
+          "prompt": "Franchir ou chevaucher une ligne continue entraîne :",
+          "choices": [
+            "Un retrait de 3 points pour un franchissement",
+            "Un retrait de 1 point pour un chevauchement",
+            "Une contravention de 4e classe",
+            "Une contravention de 1re classe"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R412-19 : 4e classe ; 3 points pour le franchissement, 1 point pour le chevauchement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.3",
+          "type": "multi",
+          "prompt": "Une ligne continue est accolée à une ligne discontinue. Dans quelles conditions pouvez-vous la franchir ?",
+          "choices": [
+            "La ligne discontinue doit être la plus proche de votre véhicule au début de la manoeuvre",
+            "La manoeuvre doit être terminée avant la fin de la ligne discontinue",
+            "La ligne continue est toujours infranchissable",
+            "Il suffit de klaxonner"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-20 : franchissement possible si la discontinue est la plus proche au début de la manoeuvre et si la manoeuvre s'achève avant la fin de la discontinue.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842140",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-20",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-ligne-accolee",
+            "alt": "Vue de dessus : une route à double sens, ligne continue accolée à une discontinue ; la voiture bleue est du côté de la ligne discontinue et dépasse un cycliste."
+          }
+        },
+        {
+          "id": "la-route.4.4",
+          "type": "multi",
+          "prompt": "Sur une route à trois voies affectées au même sens, un camion de plus de 3,5 tonnes peut en principe circuler sur :",
+          "choices": [
+            "La voie la plus à droite",
+            "La voie centrale",
+            "La voie la plus à gauche",
+            "Aucune des trois"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-25 : les véhicules de plus de 3,5 t ne peuvent emprunter que les deux voies les plus proches du bord droit (sauf changement de direction ou voie réservée).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794472",
+            "date": "2023-07-07",
+            "ref": "Code de la route R412-25",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-pl-3-voies",
+            "alt": "Vue de dessus : route à trois voies dans le même sens, un camion en voie centrale, une voiture en voie de gauche."
+          }
+        },
+        {
+          "id": "la-route.4.5",
+          "type": "mcq",
+          "prompt": "Qui peut circuler en inter-files dans les conditions prévues par le Code ?",
+          "choices": [
+            "Une voiture de tourisme",
+            "Une motocyclette de catégorie L3e d'une largeur d'un mètre maximum",
+            "Un camion",
+            "Un autocar"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-11-3 : conducteur d'un véhicule d'un mètre de large maximum de catégorie L3e ou L5e, sur autoroute ou routes à chaussées séparées, en files ininterrompues.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050963583",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-11-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-inter-files",
+            "alt": "Vue de dessus : autoroute en bouchon, une moto passe entre deux files de voitures."
+          }
+        },
+        {
+          "id": "la-route.4.6",
+          "type": "mcq",
+          "prompt": "Quelle est la vitesse maximale en inter-files lorsque les files de voitures roulent ?",
+          "choices": [
+            "30 km/h",
+            "50 km/h",
+            "70 km/h",
+            "90 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-11-3 I 4° : 50 km/h ; 30 km/h si l'une des files est à l'arrêt (5°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050963583",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-11-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.7",
+          "type": "truefalse",
+          "prompt": "Sur une route à sens unique où la circulation s'établit en files ininterrompues sur toutes les voies, on doit rester dans sa file.",
+          "answer": true,
+          "explanation": "R412-24 : les conducteurs doivent rester dans leur file, sauf pour préparer un changement de direction.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965715",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-24",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.8",
+          "type": "multi",
+          "prompt": "Une voie est réservée à certaines catégories de véhicules (bus, par exemple). Quelles affirmations sont exactes ?",
+          "choices": [
+            "Les autres catégories ne doivent pas y circuler",
+            "Les autres catégories ne franchissent la ligne que pour quitter ou aborder la chaussée",
+            "Un automobiliste peut l'emprunter pour éviter un bouchon",
+            "Elle est ouverte à tous si l'on roule vite"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-7 II et R412-23 I 2° : voie réservée interdite aux autres catégories ; ligne franchie seulement pour quitter ou aborder la chaussée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794459",
+            "date": "2023-07-07",
+            "ref": "Code de la route R412-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.9",
+          "type": "mcq",
+          "prompt": "En marche normale, où placez-vous votre véhicule sur la chaussée ?",
+          "choices": [
+            "Au centre de la chaussée",
+            "Près du bord droit, autant que l'état ou le profil de la chaussée le permet",
+            "Sur l'accotement",
+            "Sur la voie de gauche"
+          ],
+          "answerIndex": 1,
+          "explanation": "R412-9 : maintenir son véhicule près du bord droit de la chaussée, autant que le permet l'état ou le profil de celle-ci.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965688",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.4.10",
+          "type": "truefalse",
+          "prompt": "Lorsque des lignes discontinues délimitent des voies de circulation générale, le conducteur emprunte en marche normale la voie la plus à droite.",
+          "answer": true,
+          "explanation": "R412-23 I 1° : voie la plus à droite en marche normale ; on ne franchit les lignes que pour dépasser ou traverser la chaussée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965709",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-23",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.5",
+      "title": "L'autoroute",
+      "summary": "Entrée, sortie, demi-tour interdit, panne, vitesse minimale : les règles propres aux autoroutes.",
+      "keyPoints": [
+        "Sortie annoncée : gagner la bonne voie dès l'annonce, au plus tard aux signaux du début de la bretelle.",
+        "Demi-tour et marche arrière interdits en tout cas.",
+        "Vitesse minimale de 80 km/h sur la voie la plus à gauche seulement, si circulation fluide et conditions correctes.",
+        "Panne : s'arrêter hors des voies ou au plus près du bord droit, présignaliser, gilet avant de sortir."
+      ],
+      "questions": [
+        {
+          "id": "la-route.5.1",
+          "type": "mcq",
+          "prompt": "Une sortie d'autoroute est annoncée. À quel moment la manoeuvre pour gagner la voie de sortie doit-elle être achevée au plus tard ?",
+          "choices": [
+            "Après avoir parcouru la bretelle",
+            "200 mètres après le panneau",
+            "Lorsque vous atteignez les signaux placés au début de la bretelle",
+            "Au premier feu de la sortie"
+          ],
+          "answerIndex": 2,
+          "explanation": "R421-4 : on gagne la bonne voie aussitôt la sortie annoncée, manoeuvre achevée au plus tard aux signaux du début de la bretelle.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842315",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-sortie-annoncee",
+            "alt": "Vue de dessus : autoroute, la voiture bleue quitte la voie de gauche pour rejoindre la voie de droite avant la sortie annoncée."
+          }
+        },
+        {
+          "id": "la-route.5.2",
+          "type": "mcq",
+          "prompt": "Vous avez dépassé votre sortie d'autoroute. Que faites-vous ?",
+          "choices": [
+            "Marche arrière sur la bande d'arrêt d'urgence",
+            "Demi-tour par une interruption de la bande centrale",
+            "Continuer jusqu'à la sortie suivante",
+            "S'arrêter sur la bande d'arrêt d'urgence et revenir à pied"
+          ],
+          "answerIndex": 2,
+          "explanation": "R421-6 : demi-tour et marche arrière sont interdits en tout cas, même en empruntant une interruption de la bande centrale.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842318",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-sortie-manquee",
+            "alt": "Vue de dessus : une voiture bleue dépasse la sortie, le conducteur continue tout droit."
+          }
+        },
+        {
+          "id": "la-route.5.3",
+          "type": "multi",
+          "prompt": "Sur autoroute, qu'est-il interdit de faire ?",
+          "choices": [
+            "Un demi-tour",
+            "Une marche arrière",
+            "Circuler sur la bande centrale séparative",
+            "Rouler à 100 km/h sur la voie de gauche"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R421-6 : demi-tour et marche arrière interdits ; R421-5 : bande centrale interdite à la circulation, à l'arrêt et au stationnement.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842318",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.5.4",
+          "type": "truefalse",
+          "prompt": "Sur autoroute, la vitesse minimale de 80 km/h ne s'applique qu'à la voie la plus à gauche, quand la circulation est fluide et les conditions de visibilité et d'adhérence suffisantes.",
+          "answer": true,
+          "explanation": "R413-19 : les conducteurs de la voie la plus à gauche ne peuvent circuler sous 80 km/h dans ces conditions.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842210",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.5.5",
+          "type": "multi",
+          "prompt": "Votre véhicule tombe en panne sur autoroute. Quelles obligations sont exactes ?",
+          "choices": [
+            "L'immobiliser hors des voies de circulation ou, sinon, au plus près du bord droit",
+            "Assurer la présignalisation du véhicule",
+            "Revêtir le gilet de haute visibilité avant de quitter le véhicule",
+            "Faire demi-tour pour retourner à la dernière sortie"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R421-7 (immobilisation et présignalisation) et R416-19 (gilet avant de quitter le véhicule immobilisé).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
+            "date": "2023-07-07",
+            "ref": "Code de la route R421-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.5.6",
+          "type": "blank",
+          "prompt": "Après un arrêt d'urgence, le conducteur doit revêtir son ___ avant de quitter le véhicule immobilisé.",
+          "options": [
+            "triangle de présignalisation",
+            "gilet de haute visibilité",
+            "casque"
+          ],
+          "answerIndex": 1,
+          "explanation": "R416-19 II : gilet de haute visibilité avant de quitter un véhicule immobilisé sur la chaussée ou ses abords.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.5.7",
+          "type": "mcq",
+          "prompt": "Pouvez-vous vous arrêter sur la bande d'arrêt d'urgence pour téléphoner ?",
+          "choices": [
+            "Oui, s'il n'y a pas de danger",
+            "Non, sauf nécessité absolue",
+            "Oui, moins de 5 minutes",
+            "Oui, avec les feux de détresse"
+          ],
+          "answerIndex": 1,
+          "explanation": "R421-7 : arrêt et stationnement interdits sur chaussées et accotements, BAU comprises, sauf nécessité absolue.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
+            "date": "2023-07-07",
+            "ref": "Code de la route R421-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-arret-bau",
+            "alt": "Vue de dessus : une voiture ralentit et s'immobilise sur la bande d'arrêt d'urgence, le conducteur téléphone."
+          }
+        },
+        {
+          "id": "la-route.5.8",
+          "type": "multi",
+          "prompt": "Ne pas céder le passage en entrant sur l'autoroute par la bretelle entraîne :",
+          "choices": [
+            "Une contravention de 4e classe",
+            "Un retrait de 4 points",
+            "Une suspension du permis possible jusqu'à 3 ans",
+            "Un simple avertissement"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R421-3 : 4e classe, retrait de 4 points et peine complémentaire de suspension.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.5.9",
+          "type": "multi",
+          "prompt": "Un conducteur est contraint de rouler à allure fortement réduite. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il avertit les autres usagers avec ses feux de détresse",
+            "En file ininterrompue, seul le dernier véhicule de la file y est tenu",
+            "Tous les véhicules de la file doivent allumer leurs feux de détresse",
+            "Les feux de détresse sont alors interdits"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-18 : feux de détresse ; en file ininterrompue, l'obligation ne s'applique qu'au dernier véhicule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842278",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-18",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-bouchon-detresse",
+            "alt": "Vue de dessus : file de voitures qui ralentit sur autoroute, le dernier véhicule de la file allume ses feux de détresse."
+          }
+        },
+        {
+          "id": "la-route.5.10",
+          "type": "mcq",
+          "prompt": "Sur un long trajet, la Sécurité routière recommande une pause de 10 à 20 minutes :",
+          "choices": [
+            "toutes les heures",
+            "toutes les 2 heures",
+            "toutes les 4 heures",
+            "toutes les 30 minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "Guide du bon conducteur : pause de 10 à 20 minutes toutes les 2 heures.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.6",
+      "title": "La nuit et l’éclairage",
+      "summary": "Feux de croisement, feux de route, avertissements de nuit : portées et règles d'usage.",
+      "keyPoints": [
+        "Feux de croisement : portée d'au moins 30 m ; feux de route : au moins 100 m.",
+        "Les feux de route sont le principe ; on passe en croisement assez tôt pour ne pas éblouir.",
+        "Avertissement de nuit : appel de phares ; avertisseur sonore seulement en cas d'absolue nécessité.",
+        "Feux de route interdits à l'arrêt et en stationnement."
+      ],
+      "questions": [
+        {
+          "id": "la-route.6.1",
+          "type": "mcq",
+          "prompt": "Les feux de croisement doivent éclairer efficacement la route sur au moins :",
+          "choices": [
+            "100 m",
+            "50 m",
+            "30 m",
+            "150 m"
+          ],
+          "answerIndex": 2,
+          "explanation": "R313-3 I : distance minimale de 30 mètres sans éblouir les autres conducteurs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.2",
+          "type": "mcq",
+          "prompt": "Les feux de route doivent éclairer efficacement la route sur au moins :",
+          "choices": [
+            "100 m",
+            "200 m",
+            "50 m",
+            "30 m"
+          ],
+          "answerIndex": 0,
+          "explanation": "R313-2 I : distance minimale de 100 mètres.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266184",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.3",
+          "type": "multi",
+          "prompt": "Quand les feux de croisement doivent-ils être allumés (à l'exclusion des feux de route) ?",
+          "choices": [
+            "Quand vous vous apprêtez à croiser un autre véhicule et risquez de l'éblouir",
+            "Quand vous suivez de près un autre véhicule, hors dépassement",
+            "Hors agglomération, sur une route éclairée en continu",
+            "Sur une route non éclairée sans aucun autre usager"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R416-6 II 1° et 2° : risque d'éblouissement, ou route suffisamment éclairée. Sur route non éclairée et vide, les feux de route restent le principe (R416-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.4",
+          "type": "truefalse",
+          "prompt": "À l'arrêt ou en stationnement, l'usage des feux de route est interdit.",
+          "answer": true,
+          "explanation": "R416-5 : à l'arrêt ou en stationnement, l'usage des feux de route est interdit (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842261",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.5",
+          "type": "multi",
+          "prompt": "De nuit, comment peut-on avertir un autre usager ?",
+          "choices": [
+            "Par l'allumage intermittent des feux de croisement",
+            "Par l'allumage intermittent des feux de route",
+            "Par un signal sonore, seulement en cas d'absolue nécessité",
+            "Par des coups de klaxon répétés pour le saluer"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R416-2 : avertissements de nuit par allumage intermittent des feux ; signaux sonores seulement en cas d'absolue nécessité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842258",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.6",
+          "type": "mcq",
+          "prompt": "En agglomération, l'avertisseur sonore peut être utilisé :",
+          "choices": [
+            "Pour saluer un autre conducteur",
+            "Pour demander le passage",
+            "Uniquement en cas de danger immédiat",
+            "Librement de jour"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-1 : en agglomération, l'avertisseur n'est autorisé qu'en cas de danger immédiat.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.7",
+          "type": "multi",
+          "prompt": "De nuit, sur une route non éclairée, un véhicule arrive en sens inverse. Que devez-vous faire ?",
+          "choices": [
+            "Passer en feux de croisement avant de le croiser",
+            "Effectuer ce changement suffisamment à l'avance pour ne pas le gêner",
+            "Rester en feux de route jusqu'au dernier moment",
+            "Éteindre tous vos feux"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R416-6 II 1° a) et III : la substitution des feux de croisement aux feux de route doit se faire suffisamment à l'avance.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-croisement-nuit",
+            "alt": "Vue de dessus, de nuit : la voiture bleue passe de feux de route à feux de croisement à l'approche d'une voiture venant en sens inverse."
+          }
+        },
+        {
+          "id": "la-route.6.8",
+          "type": "blank",
+          "prompt": "De nuit, sur route non éclairée, sans autre usager à proximité, les véhicules à moteur circulent en principe avec les feux de ___ allumés.",
+          "options": [
+            "croisement",
+            "route",
+            "détresse",
+            "brouillard"
+          ],
+          "answerIndex": 1,
+          "explanation": "R416-5 : sauf dispositions contraires, les véhicules à moteur circulent feux de route allumés (feux de croisement dès qu'il y a risque d'éblouir).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842261",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.6.9",
+          "type": "multi",
+          "prompt": "Circuler la nuit sans éclairage ni signalisation en un lieu non éclairé entraîne :",
+          "choices": [
+            "Une contravention de 4e classe",
+            "Un retrait de 4 points",
+            "Une suspension du permis possible jusqu'à 3 ans",
+            "Une simple amende de 1re classe"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R416-11 : 4e classe, peine complémentaire de suspension, retrait de 4 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842269",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-11",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.7",
+      "title": "Neige, tunnel, travaux et convois",
+      "summary": "Équipements hivernaux, conduite sur neige et verglas, puis situations particulières : tunnels, véhicules d'intervention, convois.",
+      "keyPoints": [
+        "Période hivernale : du 1er novembre au 31 mars ; pneus hiver = symbole alpin + M+S.",
+        "Chaînes : seulement sur routes enneigées.",
+        "Neige ou verglas : dépassement d'un engin de service hivernal en action interdit.",
+        "Convoi ou cortège en marche : ne pas le couper."
+      ],
+      "questions": [
+        {
+          "id": "la-route.7.1",
+          "type": "truefalse",
+          "prompt": "L'usage des chaînes n'est autorisé que sur les routes enneigées.",
+          "answer": true,
+          "explanation": "R314-3 : l'usage des chaînes n'est autorisé que sur les routes enneigées (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266104",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.2",
+          "type": "mcq",
+          "prompt": "La période hivernale des obligations d'équipement en montagne s'étend :",
+          "choices": [
+            "Du 1er octobre au 30 avril",
+            "Du 15 novembre au 15 mars",
+            "Du 1er novembre au 31 mars",
+            "Du 1er décembre au 28 février"
+          ],
+          "answerIndex": 2,
+          "explanation": "D314-8 IV : du 1er novembre au 31 mars de l'année suivante.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042436965",
+            "date": "2020-10-18",
+            "ref": "Code de la route D314-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.3",
+          "type": "multi",
+          "prompt": "Dans une commune soumise à l'obligation hivernale, quelles options satisfont l'obligation pour une voiture de tourisme ?",
+          "choices": [
+            "Détenir des dispositifs antidérapants amovibles pour au moins deux roues motrices",
+            "Porter des pneus hiver sur au moins deux roues de chaque essieu",
+            "Porter des pneus marqués M+S seulement",
+            "Ne rien faire s'il ne neige pas"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "D314-8 II 1° : dispositifs antidérapants OU pneus hiver. Un pneu hiver porte conjointement le symbole alpin et M+S (V) : M+S seul ne suffit pas.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042436965",
+            "date": "2020-10-18",
+            "ref": "Code de la route D314-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.4",
+          "type": "mcq",
+          "prompt": "Sur route enneigée ou verglacée, de combien le ministère conseille-t-il de réduire sa vitesse ?",
+          "choices": [
+            "D'un quart",
+            "Du tiers",
+            "D'au moins la moitié",
+            "De 10 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ministères Écologie/Transports : « une vitesse réduite d'au moins la moitié permet de garder la maîtrise de son véhicule ».",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/actualites/vrai-du-faux-circulation-cas-neige-verglas",
+            "date": "2026-12-01",
+            "ref": "Ministères Écologie/Transports, Le vrai du faux : neige et verglas",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.5",
+          "type": "multi",
+          "prompt": "Selon les ministères, quelles affirmations sur la neige et le verglas sont exactes ?",
+          "choices": [
+            "Le véhicule doit être déneigé : pare-brise, toit, vitres, phares et plaques",
+            "Le sel préventif évite le verglas jusqu'à environ -7/-8 °C",
+            "Seul le pare-brise doit être dégagé",
+            "Une fois la neige installée, le sel seul reste efficace"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Vrai du faux ministériel : tout doit être dégagé ; le sel est efficace jusqu'à -7/-8 °C mais « le sel seul est inefficace » une fois l'épisode installé.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/actualites/vrai-du-faux-circulation-cas-neige-verglas",
+            "date": "2026-12-01",
+            "ref": "Ministères Écologie/Transports, Le vrai du faux : neige et verglas",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.6",
+          "type": "multi",
+          "prompt": "Une voie au moins est couverte de neige ou de verglas. Qu'est-il interdit de faire ?",
+          "choices": [
+            "Dépasser un engin de service hivernal en action, pour tout véhicule",
+            "Dépasser ou changer de file, pour un véhicule de plus de 3,5 t",
+            "Dépasser une voiture pour une voiture de tourisme",
+            "Circuler sur la voie de droite"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R414-17 I : dépassement ou changement de file interdit aux véhicules > 3,5 t ou ensembles > 7 m, et dépassement des engins de service hivernal en action interdit à tous.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842238",
+            "date": "2002-04-18",
+            "ref": "Code de la route R414-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.7",
+          "type": "truefalse",
+          "prompt": "Il est interdit de couper un cortège en marche.",
+          "answer": true,
+          "explanation": "R412-15 : interdiction de couper les éléments de colonnes militaires, de forces de police ou de cortèges en marche (2e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842134",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-15",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-cortege",
+            "alt": "Vue de dessus : un cortège de voitures traverse un carrefour, une voiture bleue attend au stop."
+          }
+        },
+        {
+          "id": "la-route.7.8",
+          "type": "multi",
+          "prompt": "Vous approchez d'un véhicule muni de feux spéciaux, immobilisé sur la bande d'arrêt d'urgence. Que devez-vous faire ?",
+          "choices": [
+            "Réduire votre vitesse",
+            "Changer de voie si vous pouvez le faire sans danger",
+            "Accélérer pour le dépasser vite",
+            "Klaxonner pour l'avertir"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-11-1 : réduire la vitesse (R413-17) et changer de voie après s'être assuré que c'est possible sans danger.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037408335",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-11-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-vehicule-bau",
+            "alt": "Vue de dessus : une dépanneuse à feux orange est arrêtée sur la bande d'arrêt d'urgence, la voiture bleue sur la voie de droite se déporte à gauche."
+          }
+        },
+        {
+          "id": "la-route.7.9",
+          "type": "mcq",
+          "prompt": "Dans un tunnel, un conducteur ne respecte pas la distance de sécurité et récidive dans l'année. Quelle peine est prévue ?",
+          "choices": [
+            "Une amende forfaitaire de 135 euros seulement",
+            "6 mois d'emprisonnement et 3 750 euros d'amende",
+            "Un retrait d'un point",
+            "Un simple rappel à la loi"
+          ],
+          "answerIndex": 1,
+          "explanation": "L412-2 : récidive dans un délai d'un an en tunnel : 6 mois d'emprisonnement, 3 750 euros d'amende et réduction de moitié du nombre initial de points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841236",
+            "date": "2003-06-13",
+            "ref": "Code de la route L412-2",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-route.8",
+      "title": "Révision : la route",
+      "summary": "Révision mixte : vitesses, visibilité, distances, autoroute et équipements, avec les pièges classiques.",
+      "keyPoints": [
+        "Ne pas confondre 110 (autoroute sous pluie) et 100 (chaussées séparées sous pluie).",
+        "Visibilité < 50 m : 50 km/h partout.",
+        "2 s, 50 m (poids lourds), 129 m (arrêt à 130 km/h) : trois distances différentes.",
+        "Poids lourds > 3,5 t : 90 km/h sur autoroute, 50 en agglomération."
+      ],
+      "questions": [
+        {
+          "id": "la-route.8.1",
+          "type": "multi",
+          "prompt": "Par temps sec, hors agglomération, quelles limites sont exactes pour une voiture ?",
+          "choices": [
+            "130 km/h sur autoroute",
+            "110 km/h sur une route à chaussées séparées par un terre-plein",
+            "90 km/h sur toutes les routes à double sens non signalées",
+            "80 km/h sur les autres routes"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R413-2 I : 130, 110 et 80 km/h. Le 90 km/h n'existe que sur les voies d'une section à deux voies de même sens, signalée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.2",
+          "type": "mcq",
+          "prompt": "À 130 km/h (36 m/s), deux secondes de distance de sécurité représentent environ :",
+          "choices": [
+            "36 m",
+            "72 m",
+            "129 m",
+            "90 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "36 m/s x 2 s = 72 m (R412-12 I). 129 m est la distance d'arrêt, pas la distance de sécurité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.3",
+          "type": "multi",
+          "prompt": "Brouillard dense, visibilité de 40 m, route à chaussées séparées. Quelles affirmations sont exactes ?",
+          "choices": [
+            "La vitesse est limitée à 50 km/h",
+            "Les feux de croisement sont obligatoires",
+            "Les feux arrière de brouillard sont autorisés",
+            "On peut rouler à 80 km/h"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-4 : 50 km/h sous 50 m de visibilité ; R416-6 II 3° : croisement ; R416-7 II : feux arrière de brouillard admis en brouillard.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-brouillard-chaussees-separees",
+            "alt": "Vue de dessus : route à deux chaussées séparées, brouillard dense, la voiture bleue roule feux allumés à 50 km/h."
+          }
+        },
+        {
+          "id": "la-route.8.4",
+          "type": "order",
+          "prompt": "Classez ces vitesses maximales, de la plus basse à la plus haute.",
+          "items": [
+            "Zone de rencontre : 20 km/h",
+            "Zone 30 : 30 km/h",
+            "Agglomération : 50 km/h",
+            "Route à 80 km/h hors agglomération",
+            "Autoroute (limite 130) sous la pluie : 110 km/h"
+          ],
+          "explanation": "R110-2 (20 et 30), R413-3 (50), R413-2 (80 et 110 sous pluie).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.5",
+          "type": "match",
+          "prompt": "Associez chaque situation à sa vitesse maximale.",
+          "pairs": [
+            {
+              "left": "Zone de rencontre",
+              "right": "20 km/h"
+            },
+            {
+              "left": "Zone 30",
+              "right": "30 km/h"
+            },
+            {
+              "left": "Agglomération",
+              "right": "50 km/h"
+            },
+            {
+              "left": "Autoroute limitée à 130 sous la pluie",
+              "right": "110 km/h"
+            }
+          ],
+          "explanation": "R110-2, R413-3 et R413-2 II 1°.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.6",
+          "type": "truefalse",
+          "prompt": "Si la limite est de 80 km/h, vous pouvez toujours rouler à 80 km/h quelles que soient les conditions.",
+          "answer": false,
+          "explanation": "R413-17 I et II : les limites ne valent que dans des conditions optimales et ne dispensent jamais de rester maître de sa vitesse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.7",
+          "type": "multi",
+          "prompt": "Vous devez réduire votre vitesse lors du croisement ou du dépassement :",
+          "choices": [
+            "De cyclistes",
+            "D'animaux",
+            "D'un transport en commun signalé, au moment de la montée ou descente des voyageurs",
+            "D'un véhicule sur une ligne droite dégagée et sèche"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R413-17 III 1°, 3° et 11°.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.8",
+          "type": "mcq",
+          "prompt": "Circuler ou s'arrêter sur la bande centrale séparative d'une autoroute entraîne un retrait de :",
+          "choices": [
+            "1 point",
+            "2 points",
+            "3 points",
+            "4 points"
+          ],
+          "answerIndex": 1,
+          "explanation": "R421-5 : 4e classe et réduction de deux points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842317",
+            "date": "2003-04-01",
+            "ref": "Code de la route R421-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.9",
+          "type": "blank",
+          "prompt": "L'usage des chaînes n'est autorisé que sur les routes ___.",
+          "options": [
+            "mouillées",
+            "enneigées",
+            "verglacées",
+            "de montagne"
+          ],
+          "answerIndex": 1,
+          "explanation": "R314-3 : seulement sur routes enneigées.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266104",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.8.10",
+          "type": "multi",
+          "prompt": "Quelles limites sont exactes pour un poids lourd de plus de 3,5 t (hors transport en commun) ?",
+          "choices": [
+            "90 km/h sur autoroute",
+            "50 km/h en agglomération",
+            "110 km/h sur autoroute",
+            "130 km/h sur autoroute"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R413-8 : 90 km/h sur autoroute, 50 km/h en agglomération (70 sur le boulevard périphérique de Paris).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436426",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-8",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}
