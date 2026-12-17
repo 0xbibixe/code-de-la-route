@@ -1,0 +1,3502 @@
+{
+  "slug": "signalisation",
+  "title": "Signalisation",
+  "theme": 11,
+  "track": "route",
+  "level": "debutant",
+  "description": "Panneaux, feux, marquages au sol et signaux des agents : savoir tout lire, du danger à la priorité.",
+  "lessons": [
+    {
+      "id": "signalisation.0",
+      "title": "Forme et couleur : le premier réflexe",
+      "summary": "Avant de lire le pictogramme, la forme et la couleur d’un panneau donnent sa famille : danger, priorité, interdiction, obligation ou indication.",
+      "keyPoints": [
+        "Danger : triangle à fond blanc bordé de rouge, symbole noir ; il impose en règle générale une vigilance spéciale avec ralentissement adapté.",
+        "Interdiction : rond à fond blanc bordé de rouge, sauf B1 (fond rouge) et B6a/B6d (fond bleu, barre(s) rouge(s)).",
+        "Obligation : rond à fond bleu, symboles blancs. Indication : carré bleu à symboles blancs (type C).",
+        "STOP : octogone rouge ; cédez le passage (AB3a) : triangle pointe vers le bas.",
+        "Fin d’interdiction : rond blanc bordé de noir, barre noire ; fin d’obligation : rond bleu, pictogramme barré de rouge."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.0.1",
+          "type": "multi",
+          "prompt": "Ce panneau triangulaire montre un virage à droite. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il donne la priorité au conducteur",
+            "Il annonce un virage à droite",
+            "C’est un panneau de danger",
+            "Il est placé en règle générale à distance du danger"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Les panneaux de danger (triangle, fond blanc bordé de rouge) signalent à distance un danger et imposent une vigilance spéciale avec ralentissement adapté ; ils ne donnent aucune priorité.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A1a",
+            "alt": "Triangle à fond blanc bordé de rouge, pointe vers le haut, avec une flèche noire qui indique un virage à droite."
+          }
+        },
+        {
+          "id": "signalisation.0.2",
+          "type": "mcq",
+          "prompt": "Un panneau rond à fond blanc, bordé de rouge, pictogramme noir. Que notifie-t-il en règle générale ?",
+          "choices": [
+            "Une interdiction",
+            "Une simple indication",
+            "Un danger",
+            "Une obligation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les signaux d’interdiction sont circulaires, à fond blanc, avec une bordure rouge et un pictogramme noir (exceptions : B1 à fond rouge, B6a et B6d à fond bleu).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B9b",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec un cycle noir : accès interdit aux cycles."
+          }
+        },
+        {
+          "id": "signalisation.0.3",
+          "type": "multi",
+          "prompt": "Ce panneau rond à fond bleu porte une flèche blanche courbée vers la droite. Quelles affirmations sont exactes ?",
+          "choices": [
+            "C’est un panneau d’obligation",
+            "Il impose de tourner à droite à la prochaine intersection",
+            "Il est à fond blanc bordé de rouge",
+            "Il interdit de tourner à droite"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "B21c1 : direction obligatoire à la prochaine intersection : à droite. L’interdiction de tourner à droite est B2b (rond blanc bordé de rouge).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B21c1",
+            "alt": "Panneau rond à fond bleu avec une flèche blanche courbée vers la droite."
+          }
+        },
+        {
+          "id": "signalisation.0.4",
+          "type": "truefalse",
+          "prompt": "Un panneau carré à fond bleu avec pictogramme blanc donne, en règle générale, une simple indication (type C).",
+          "answer": true,
+          "explanation": "Les panneaux de type C sont carrés (sauf quelques-uns rectangulaires), à fond bleu avec listel blanc, pictogrammes et inscriptions blancs : ils donnent des informations utiles pour la conduite.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.0.5",
+          "type": "multi",
+          "prompt": "Quels panneaux sont de forme triangulaire ?",
+          "choices": [
+            "AB3a : cédez le passage",
+            "AB25 : carrefour à sens giratoire",
+            "AB1 : intersection avec priorité à droite",
+            "B1 : sens interdit",
+            "AB4 : STOP"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "AB1, AB2 et AB25 sont triangulaires ; AB3a est un triangle pointe vers le bas. Le STOP (AB4) est un octogone et B1 est rond.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.0.6",
+          "type": "multi",
+          "prompt": "Quelles affirmations sont exactes pour le panneau STOP ?",
+          "choices": [
+            "Il porte l’inscription STOP en lettres blanches",
+            "Il est à fond rouge",
+            "Il est à fond bleu",
+            "Il est de forme octogonale"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Le panneau AB4 est octogonal, à fond rouge, bordé d’un listel blanc, avec l’inscription STOP en lettres blanches.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB4",
+            "alt": "Panneau octogonal à fond rouge avec l’inscription STOP en lettres blanches."
+          }
+        },
+        {
+          "id": "signalisation.0.7",
+          "type": "multi",
+          "prompt": "Parmi ces panneaux d’interdiction, lesquels n’ont PAS un fond blanc ?",
+          "choices": [
+            "B6d : arrêt et stationnement interdits",
+            "B1 : sens interdit",
+            "B14 : limitation de vitesse",
+            "B7b : accès interdit aux véhicules à moteur"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "B1 est à fond rouge avec pictogramme blanc ; B6a et B6d sont à fond bleu avec bordure rouge et barre(s) rouge(s). Les autres signaux d’interdiction ont un fond blanc.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.0.8",
+          "type": "match",
+          "prompt": "Associez chaque famille de panneaux à son aspect général.",
+          "pairs": [
+            {
+              "left": "Danger",
+              "right": "Triangle bordé de rouge"
+            },
+            {
+              "left": "Interdiction",
+              "right": "Rond à fond blanc bordé de rouge"
+            },
+            {
+              "left": "Obligation",
+              "right": "Rond à fond bleu, symboles blancs"
+            },
+            {
+              "left": "Indication",
+              "right": "Carré à fond bleu, symboles blancs"
+            }
+          ],
+          "explanation": "Forme et couleur renseignent sur la famille du panneau avant même la lecture du pictogramme (arrêté du 24 novembre 1967, articles 3, 4 et 5).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.0.9",
+          "type": "blank",
+          "prompt": "Un panneau de fin d’obligation est un rond à fond ___ dont les pictogrammes blancs sont barrés de rouge.",
+          "options": [
+            "blanc",
+            "jaune",
+            "rouge",
+            "bleu"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les signaux de fin d’obligation sont circulaires, à fond bleu, bordés d’un listel blanc, avec des pictogrammes blancs barrés de rouge.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.0.10",
+          "type": "mcq",
+          "prompt": "Comment reconnaît-on un panneau de fin d’interdiction, comme la fin de limitation de vitesse ?",
+          "choices": [
+            "Triangle blanc bordé de rouge, pictogramme noir",
+            "Rond blanc bordé de rouge, pictogramme noir",
+            "Rond blanc bordé de noir, barre oblique noire",
+            "Carré à fond bleu, pictogramme blanc"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les signaux de fin d’interdiction sont circulaires, à fond blanc, bordés d’un listel noir ; les pictogrammes et la barre sont noirs.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B33",
+            "alt": "Panneau rond à fond blanc bordé de noir, avec un chiffre gris et une barre oblique noire : fin de limitation de vitesse."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.1",
+      "title": "Les panneaux de danger",
+      "summary": "Les panneaux A annoncent un danger à distance. Ils ne donnent aucune priorité : ils demandent de la vigilance et un ralentissement adapté.",
+      "keyPoints": [
+        "Les panneaux de danger imposent en règle générale une vigilance spéciale avec ralentissement adapté au danger signalé.",
+        "A13b (triangle) annonce un passage pour piétons ; C20a (carré bleu) indique le passage lui-même.",
+        "A7 : passage à niveau avec barrières ; A8 : sans barrière ni demi-barrière ; A9b : traversée de voie de tramway.",
+        "A14 « autres dangers » : la nature du danger peut être précisée par un panonceau.",
+        "A18 (circulation dans les deux sens) est placé au début de la zone signalée, contrairement aux autres signaux de danger."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.1.1",
+          "type": "mcq",
+          "prompt": "Ce panneau annonce un passage pour piétons. Que devez-vous faire en l’abordant ?",
+          "choices": [
+            "Accélérer pour dégager rapidement le passage avant les piétons",
+            "Ralentir et céder au piéton qui s’engage ou veut manifestement traverser",
+            "Klaxonner pour prévenir les piétons et passer sans ralentir",
+            "Vous arrêter systématiquement, même sans piéton en vue"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tout conducteur doit céder le passage, au besoin en s’arrêtant, au piéton qui s’engage régulièrement ou manifeste clairement l’intention de traverser (R415-11). Le panneau de danger impose de ralentir.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A13b",
+            "alt": "Triangle à fond blanc bordé de rouge avec un piéton qui traverse sur un passage, symbole noir."
+          }
+        },
+        {
+          "id": "signalisation.1.2",
+          "type": "multi",
+          "prompt": "À propos du triangle A13b et du carré bleu C20a, quelles affirmations sont exactes ?",
+          "choices": [
+            "A13b est un panneau de danger qui annonce le passage pour piétons",
+            "A13b est placé sur le passage lui-même",
+            "C20a est un panneau d’indication carré à fond bleu",
+            "Les deux panneaux donnent la priorité au conducteur"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "A13b est un signal de danger placé à distance ; C20a, carré bleu, est un panneau d’indication de type C. Aucun ne donne la priorité au conducteur ; le piéton engagé reste prioritaire (R415-11).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.1.3",
+          "type": "match",
+          "prompt": "Associez chaque panneau de virage à sa signification.",
+          "pairs": [
+            {
+              "left": "A1a",
+              "right": "Virage à droite"
+            },
+            {
+              "left": "A1b",
+              "right": "Virage à gauche"
+            },
+            {
+              "left": "A1c",
+              "right": "Succession de virages dont le premier est à droite"
+            },
+            {
+              "left": "A1d",
+              "right": "Succession de virages dont le premier est à gauche"
+            }
+          ],
+          "explanation": "Le sens du coude indique le côté du virage ; pour une succession de virages, il indique le côté du premier.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.1.4",
+          "type": "multi",
+          "prompt": "Ce panneau triangulaire montre un ralentisseur de type dos-d’âne. Quelles affirmations sont exactes ?",
+          "choices": [
+            "C’est un panneau d’indication",
+            "Il est de forme triangulaire",
+            "C’est un panneau de danger",
+            "Il annonce un ralentisseur de type dos-d’âne"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "A2b : ralentisseur de type dos-d’âne ; A2a : cassis ou dos-d’âne. Ce sont des panneaux de danger.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A2b",
+            "alt": "Triangle à fond blanc bordé de rouge avec le profil noir d’une bosse sur la chaussée."
+          }
+        },
+        {
+          "id": "signalisation.1.5",
+          "type": "match",
+          "prompt": "Associez chaque panneau de danger à sa signification.",
+          "pairs": [
+            {
+              "left": "A3a",
+              "right": "Chaussée rétrécie par la droite"
+            },
+            {
+              "left": "A3b",
+              "right": "Chaussée rétrécie par la gauche"
+            },
+            {
+              "left": "A4",
+              "right": "Chaussée particulièrement glissante"
+            },
+            {
+              "left": "A16",
+              "right": "Descente dangereuse"
+            }
+          ],
+          "explanation": "Libellés officiels du catalogue des panneaux de danger.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.1.6",
+          "type": "multi",
+          "prompt": "Ce panneau triangulaire montre une locomotive. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le passage à niveau est muni de barrières",
+            "Le passage à niveau n’a ni barrière ni demi-barrière",
+            "Il annonce un passage à niveau",
+            "C’est un panneau de danger"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "A8 : passage à niveau sans barrière ni demi-barrière ; A7 : avec barrières ou demi-barrières.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A8",
+            "alt": "Triangle à fond blanc bordé de rouge avec une locomotive noire : passage à niveau sans barrière."
+          }
+        },
+        {
+          "id": "signalisation.1.7",
+          "type": "multi",
+          "prompt": "Parmi ces affirmations sur les panneaux de danger, lesquelles sont exactes ?",
+          "choices": [
+            "Ils imposent en règle générale une vigilance spéciale avec ralentissement adapté",
+            "Ils sont triangulaires, à fond blanc bordé de rouge",
+            "Ils sont en principe placés à distance du danger",
+            "Ils donnent la priorité au conducteur qui les rencontre"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Les signaux de danger signalent à distance un danger (sauf A18, placé au début de la zone). Ils ne règlent pas la priorité, rôle des panneaux AB.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.1.8",
+          "type": "mcq",
+          "prompt": "Ce panneau A17 annonce :",
+          "choices": [
+            "Un feu tricolore à proximité",
+            "Une intersection à priorité à droite",
+            "Un radar",
+            "Un passage à niveau"
+          ],
+          "answerIndex": 0,
+          "explanation": "A17 : annonce de feux tricolores ; son symbole est tricolore. Il faut se préparer à s’arrêter.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A17",
+            "alt": "Triangle à fond blanc bordé de rouge avec un feu tricolore (rouge, jaune, vert) au centre."
+          }
+        },
+        {
+          "id": "signalisation.1.9",
+          "type": "multi",
+          "prompt": "Quels dangers sont signalés par un panneau de danger du catalogue (type A) ?",
+          "choices": [
+            "Chute de pierres (A19)",
+            "Descente dangereuse (A16)",
+            "Entrée d’agglomération (EB10)",
+            "Vent latéral (A24)"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "A19, A24 et A16 sont des panneaux de danger. EB10 est un panneau de localisation (entrée d’agglomération).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.1.10",
+          "type": "multi",
+          "prompt": "Ce panneau A14 porte un point d’exclamation. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il est de forme ronde",
+            "Il est toujours accompagné d’une limitation de vitesse",
+            "Il signale d’autres dangers",
+            "La nature du danger peut être précisée par un panonceau"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "A14 : autres dangers, dont la nature peut ou non être précisée par un panonceau.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A14",
+            "alt": "Triangle à fond blanc bordé de rouge avec un point d’exclamation noir."
+          }
+        },
+        {
+          "id": "signalisation.1.11",
+          "type": "truefalse",
+          "prompt": "Le panneau A21 (débouché de cyclistes) donne la priorité aux cyclistes qui débouchent.",
+          "answer": false,
+          "explanation": "A21 est un panneau de danger : il annonce un débouché de cyclistes et impose la vigilance. Il ne règle pas la priorité, qui dépend des panneaux AB ou des règles générales.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A21",
+            "alt": "Triangle à fond blanc bordé de rouge avec un cycliste noir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.2",
+      "title": "Priorité, STOP et cédez le passage",
+      "summary": "Les panneaux AB règlent la priorité aux intersections. Ils prévalent sur la règle générale de la priorité à droite ; les feux prévalent sur eux.",
+      "keyPoints": [
+        "STOP (AB4) : marquer un temps d’arrêt à la limite de la chaussée abordée, puis céder et s’engager sans danger (R415-6).",
+        "Cédez le passage (AB3a) : céder, sans arrêt obligatoire si la voie est libre (R415-7).",
+        "AB1 : priorité à droite ; AB6 : route prioritaire ; AB7 : fin de route prioritaire.",
+        "Giratoire (AB25) : céder aux usagers circulant sur la chaussée qui ceinture le carrefour (R415-10).",
+        "Les feux de signalisation prévalent sur les signaux de priorité (R411-25)."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.2.1",
+          "type": "mcq",
+          "prompt": "Ce panneau octogonal rouge impose :",
+          "choices": [
+            "La priorité sur toutes les routes qui se croisent ici",
+            "Un arrêt seulement si un véhicule est visible sur l’autre route",
+            "Un simple ralentissement si la route est libre et visible",
+            "Un temps d’arrêt à la limite de la chaussée, puis de céder"
+          ],
+          "answerIndex": 3,
+          "explanation": "Au STOP, tout conducteur marque un temps d’arrêt à la limite de la chaussée abordée, cède le passage aux véhicules des autres routes et ne s’engage qu’après s’être assuré qu’il peut le faire sans danger (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB4",
+            "alt": "Panneau octogonal à fond rouge avec l’inscription STOP en lettres blanches."
+          }
+        },
+        {
+          "id": "signalisation.2.2",
+          "type": "multi",
+          "prompt": "Ce triangle pointe vers le bas est un cédez le passage. Quelles affirmations sont exactes ?",
+          "choices": [
+            "L’arrêt n’est pas obligatoire si la voie est libre",
+            "Un arrêt complet est toujours obligatoire",
+            "Vous ne vous engagez qu’après vous être assuré que vous le pouvez sans danger",
+            "Vous devez céder le passage aux véhicules des autres routes"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R415-7 : au cédez le passage, on cède le passage et on ne s’engage qu’après s’être assuré qu’on le peut sans danger. L’arrêt systématique est propre au STOP.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB3a",
+            "alt": "Triangle pointe vers le bas à fond blanc bordé de rouge, sans pictogramme."
+          }
+        },
+        {
+          "id": "signalisation.2.3",
+          "type": "multi",
+          "prompt": "À une intersection signalée par un STOP, que devez-vous faire ?",
+          "choices": [
+            "Marquer un temps d’arrêt à la limite de la chaussée abordée",
+            "Céder le passage aux véhicules circulant sur l’autre ou les autres routes",
+            "Vous arrêter seulement si un véhicule arrive",
+            "Vous engager seulement après vous être assuré que vous pouvez le faire sans danger"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "L’arrêt au STOP est obligatoire même si la route est visiblement libre. Contravention de 4e classe et retrait de 4 points (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.2.4",
+          "type": "multi",
+          "prompt": "Ce triangle portant une croix noire est le panneau AB1. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous êtes prioritaire sur les routes situées à droite",
+            "Vous devez céder le passage aux véhicules venant de la droite",
+            "C’est un signal d’intersection",
+            "Il est de forme triangulaire, bordé de rouge"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "AB1 : intersection où le conducteur est tenu de céder le passage aux véhicules débouchant de la ou des routes situées à sa droite (R415-5).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB1",
+            "alt": "Triangle à fond blanc bordé de rouge avec une croix noire représentant une intersection."
+          }
+        },
+        {
+          "id": "signalisation.2.5",
+          "type": "mcq",
+          "prompt": "Carré posé sur la pointe, avec un centre jaune. Que signale ce panneau ?",
+          "choices": [
+            "La fin de l’agglomération",
+            "Une route à sens unique",
+            "Une route prioritaire",
+            "Une zone de danger"
+          ],
+          "answerIndex": 2,
+          "explanation": "AB6 indique le caractère prioritaire d’une route ; AB7 (même losange barré d’une bande noire) en indique la fin.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB6",
+            "alt": "Carré posé sur la pointe (losange), bordé de noir, avec un carré jaune au centre."
+          }
+        },
+        {
+          "id": "signalisation.2.6",
+          "type": "blank",
+          "prompt": "Le panneau AB7, losange jaune barré d’une bande noire, signale la ___ du caractère prioritaire d’une route.",
+          "options": [
+            "reprise",
+            "fin",
+            "limite de vitesse",
+            "annonce"
+          ],
+          "answerIndex": 1,
+          "explanation": "AB7 : fin du caractère prioritaire d’une route.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB7",
+            "alt": "Losange bordé de noir, centre jaune, barré d’une bande noire oblique."
+          }
+        },
+        {
+          "id": "signalisation.2.7",
+          "type": "multi",
+          "prompt": "Ce triangle portant trois flèches en cercle est le panneau AB25. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il donne la priorité aux véhicules qui entrent",
+            "Il constitue la signalisation spécifique mentionnée à l’article R110-2",
+            "Il annonce un carrefour à sens giratoire",
+            "Il faut céder le passage aux usagers circulant sur l’anneau"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "AB25 est la signalisation spécifique du giratoire (R110-2) ; on y cède aux usagers de l’anneau (R415-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB25",
+            "alt": "Triangle à fond blanc bordé de rouge avec trois flèches noires disposées en cercle."
+          }
+        },
+        {
+          "id": "signalisation.2.8",
+          "type": "multi",
+          "prompt": "Au carrefour à sens giratoire :",
+          "choices": [
+            "Il faut céder le passage aux usagers circulant sur l’anneau, quel que soit le classement de la route quittée",
+            "Le terre-plein central est toujours franchissable",
+            "Le panneau AB25 constitue la signalisation spécifique qui définit le giratoire",
+            "Le conducteur sur l’anneau doit céder à celui qui entre"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R415-10 donne la priorité à l’anneau ; R110-2 précise que le giratoire est annoncé par une signalisation spécifique (AB25). Le terre-plein est en principe infranchissable ; s’il est franchissable il ne peut être chevauché que si l’encombrement du véhicule rend la manœuvre indispensable.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.2.9",
+          "type": "mcq",
+          "prompt": "Que représente le trait large sur un panonceau M7 « schéma » placé sous un panneau de priorité ?",
+          "choices": [
+            "Les branches prioritaires",
+            "La route sur laquelle on se trouve uniquement",
+            "Les routes à sens unique",
+            "Les routes interdites"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le panonceau M7 représente l’intersection abordée et indique par un trait large les branches prioritaires.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M7",
+            "alt": "Panonceau rectangulaire blanc représentant un schéma d’intersection avec des branches tracées en trait large et d’autres en trait fin."
+          }
+        },
+        {
+          "id": "signalisation.2.10",
+          "type": "mcq",
+          "prompt": "Un cédez le passage est complété d’un panonceau de distance : il s’agit du signal avancé AB3b. Il vous indique :",
+          "choices": [
+            "Une fin de priorité sur la distance indiquée",
+            "Un cédez le passage plus loin, à la distance indiquée",
+            "Que vous êtes prioritaire pendant la distance indiquée",
+            "Un arrêt obligatoire à la distance indiquée par le panonceau"
+          ],
+          "answerIndex": 1,
+          "explanation": "AB3b est le signal avancé de AB3a (AB3a + panonceau de distance M1) : il prévient qu’il faudra céder le passage plus loin.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "AB3b",
+            "alt": "Triangle pointe vers le bas bordé de rouge, surmontant un panonceau blanc indiquant une distance."
+          }
+        },
+        {
+          "id": "signalisation.2.11",
+          "type": "mcq",
+          "prompt": "Un feu tricolore fonctionne à une intersection où se trouve aussi un panneau de priorité. Lequel doit être respecté ?",
+          "choices": [
+            "Le plus restrictif des deux, selon votre appréciation",
+            "Aucun des deux tant qu’aucun véhicule n’arrive",
+            "Le panneau, car il est fixe et plus ancien que le feu",
+            "Le feu, qui prévaut sur le panneau de priorité"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les indications des feux de signalisation lumineux prévalent sur celles données par les signaux routiers réglementant la priorité (R411-25).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842087",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-25",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.2.12",
+          "type": "multi",
+          "prompt": "Quelles affirmations sont exactes ?",
+          "choices": [
+            "La ligne transversale du STOP est continue",
+            "Au STOP, l’arrêt est obligatoire même si la route est libre",
+            "Au cédez le passage, l’arrêt n’est pas toujours obligatoire",
+            "La ligne transversale du cédez le passage est continue"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Ligne continue de 0,50 m pour le STOP ; ligne discontinue de 0,50 m pour le cédez le passage (arrêté de 1967, art. 8).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.3",
+      "title": "Les panneaux d’interdiction",
+      "summary": "Les panneaux B interdisent une manœuvre, l’accès à certains véhicules ou l’arrêt. Une barre de plus ou de moins change tout : B6a1, B6d, B1, B0.",
+      "keyPoints": [
+        "B1 (fond rouge) : sens interdit ; B0 : circulation interdite dans les deux sens à tout véhicule.",
+        "B6a1 (une barre) : stationnement interdit, arrêt permis ; B6d (croix) : arrêt et stationnement interdits.",
+        "B3 : interdiction de dépasser tous les véhicules à moteur sauf deux-roues sans side-car ; B3a vise les poids lourds de plus de 3,5 t.",
+        "B7b : accès interdit à tous les véhicules à moteur ; B9g : seulement les cyclomoteurs.",
+        "B2a/B2b/B2c s’appliquent à la prochaine intersection."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.3.1",
+          "type": "multi",
+          "prompt": "Ce panneau rond à fond rouge barré d’une bande blanche est le panneau B1. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il est à fond rouge avec un pictogramme blanc",
+            "Circuler en sens interdit entraîne un retrait de 4 points",
+            "Il interdit la circulation dans les deux sens",
+            "Il signifie sens interdit à tout véhicule"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "B1 : sens interdit (R412-28 : 4e classe, 4 points). L’interdiction dans les deux sens est B0.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B1",
+            "alt": "Panneau rond à fond rouge avec une barre horizontale blanche."
+          }
+        },
+        {
+          "id": "signalisation.3.2",
+          "type": "blank",
+          "prompt": "Circuler en sens interdit entraîne le retrait de ___ points du permis de conduire.",
+          "options": [
+            "6",
+            "3",
+            "4",
+            "1"
+          ],
+          "answerIndex": 2,
+          "explanation": "Contravention de 4e classe et réduction de 4 points (R412-28).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842149",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-28",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.3.3",
+          "type": "mcq",
+          "prompt": "Ce panneau rond à fond blanc entièrement vide, bordé de rouge, signifie :",
+          "choices": [
+            "Circulation interdite dans les deux sens",
+            "Sens interdit à tout véhicule",
+            "Interdiction de dépasser tout véhicule",
+            "Accès interdit à tous les véhicules à moteur"
+          ],
+          "answerIndex": 0,
+          "explanation": "B0 : circulation interdite à tout véhicule dans les deux sens. Ne pas le confondre avec B1 (sens interdit, fond rouge).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B0",
+            "alt": "Panneau rond à fond blanc bordé de rouge, sans pictogramme."
+          }
+        },
+        {
+          "id": "signalisation.3.4",
+          "type": "multi",
+          "prompt": "À propos de B6a1 (une barre oblique) et B6d (croix), quelles affirmations sont exactes ?",
+          "choices": [
+            "Sous B6d, un arrêt d’une minute est permis",
+            "Sous B6a1, déposer un passager (simple arrêt) reste permis",
+            "B6a1 interdit le stationnement",
+            "B6d interdit l’arrêt et le stationnement"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "L’arrêt est l’immobilisation momentanée pour monter ou descendre des personnes ; le stationnement est toute autre immobilisation (R110-2). B6a1 ne vise que le stationnement ; B6d vise les deux.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.3.5",
+          "type": "mcq",
+          "prompt": "Vous voulez déposer un passager devant ce panneau (fond bleu, croix rouge). Pouvez-vous vous arrêter ?",
+          "choices": [
+            "Oui, à condition de couper le moteur et de rester au volant",
+            "Non : arrêt et stationnement sont interdits",
+            "Oui, l’arrêt reste autorisé, seul le stationnement est interdit",
+            "Oui, pour une durée inférieure à cinq minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "B6d : arrêt et stationnement interdits. Seul le stationnement est interdit sous B6a1.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B6d",
+            "alt": "Panneau rond à fond bleu bordé de rouge avec une croix rouge."
+          }
+        },
+        {
+          "id": "signalisation.3.6",
+          "type": "multi",
+          "prompt": "Sous le panneau B3 (interdiction de dépasser), quelles affirmations sont exactes ?",
+          "choices": [
+            "Il est interdit de dépasser les véhicules à moteur autres que les deux-roues sans side-car",
+            "Une moto sans side-car peut être dépassée",
+            "La fin de l’interdiction est signalée par B34",
+            "Une voiture peut être dépassée"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "B3 interdit de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car ; sa fin est B34.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B3",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec une voiture rouge à côté d’une voiture noire."
+          }
+        },
+        {
+          "id": "signalisation.3.7",
+          "type": "multi",
+          "prompt": "Concernant B3a (interdiction de dépasser pour certains poids lourds), quelles affirmations sont exactes ?",
+          "choices": [
+            "Il s’adresse aux voitures particulières",
+            "Sa fin est signalée par B34a",
+            "Il interdit de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car",
+            "Il vise les véhicules affectés au transport de marchandises de plus de 3,5 t (PTAC ou PTRA)"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "B3a vise les véhicules de transport de marchandises dont le poids total autorisé en charge ou roulant excède 3,5 t. Il est annulé par B34a.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B3a",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec un camion rouge à côté d’une voiture noire."
+          }
+        },
+        {
+          "id": "signalisation.3.8",
+          "type": "mcq",
+          "prompt": "Ce panneau B15 est placé à un rétrécissement de chaussée. Vous devez :",
+          "choices": [
+            "Vous arrêter systématiquement avant de vous engager",
+            "Ne pas dépasser jusqu’à la fin du rétrécissement",
+            "Passer en priorité sur la circulation en sens inverse",
+            "Céder à la circulation venant en sens inverse"
+          ],
+          "answerIndex": 3,
+          "explanation": "B15 : cédez le passage à la circulation venant en sens inverse. Le contraire (priorité) est C18.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B15",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec deux flèches verticales de sens opposés, dont l’une est rouge."
+          }
+        },
+        {
+          "id": "signalisation.3.9",
+          "type": "match",
+          "prompt": "Associez chaque panneau à l’interdiction qu’il notifie.",
+          "pairs": [
+            {
+              "left": "B7b",
+              "right": "Accès interdit à tous les véhicules à moteur"
+            },
+            {
+              "left": "B7a",
+              "right": "Accès interdit aux véhicules à moteur sauf cyclomoteurs"
+            },
+            {
+              "left": "B9g",
+              "right": "Accès interdit aux cyclomoteurs"
+            },
+            {
+              "left": "B9b",
+              "right": "Accès interdit aux cycles"
+            }
+          ],
+          "explanation": "Les panneaux B7 et B9 se distinguent par la catégorie visée ; B7a laisse passer les cyclomoteurs.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.3.10",
+          "type": "multi",
+          "prompt": "Ce panneau rond blanc bordé de rouge montre une flèche courbée à gauche barrée (B2a). Quelles affirmations sont exactes ?",
+          "choices": [
+            "L’interdiction vaut pour tout l’itinéraire",
+            "Il interdit de tourner à gauche",
+            "C’est un panneau d’interdiction",
+            "L’interdiction vaut pour la prochaine intersection"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "B2a : interdiction de tourner à gauche à la prochaine intersection.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B2a",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec une flèche noire courbée vers la gauche barrée de rouge."
+          }
+        },
+        {
+          "id": "signalisation.3.11",
+          "type": "truefalse",
+          "prompt": "Le panneau B2c interdit de faire demi-tour sur l’ensemble de la route suivie, quel que soit le nombre d’intersections traversées.",
+          "answer": false,
+          "explanation": "B2c interdit le demi-tour sur la route suivie seulement jusqu’à la prochaine intersection.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B2c",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec une flèche noire en U barrée de rouge."
+          }
+        },
+        {
+          "id": "signalisation.3.12",
+          "type": "mcq",
+          "prompt": "Ce panneau B8 est complété par un panonceau M4f indiquant « 3,5 t ». L’interdiction vise :",
+          "choices": [
+            "Tous les camions et camionnettes, quel que soit leur poids",
+            "Les véhicules de transport de personnes de plus de 3,5 t",
+            "Les transports de marchandises de plus de 3,5 t de PTAC",
+            "Les véhicules de plus de 3,5 mètres de longueur ou de hauteur"
+          ],
+          "answerIndex": 2,
+          "explanation": "Si B8 est complété par M4f, l’interdiction ne s’applique que si le PTAC ou PTRA excède le nombre indiqué.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B8",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec un camion noir."
+          }
+        },
+        {
+          "id": "signalisation.3.13",
+          "type": "mcq",
+          "prompt": "Ce panneau B12 interdit l’accès aux véhicules dont :",
+          "choices": [
+            "La hauteur, chargement compris, dépasse le nombre indiqué",
+            "La largeur, chargement compris, dépasse le nombre indiqué",
+            "Le poids total autorisé en charge dépasse le nombre indiqué",
+            "La longueur, chargement compris, dépasse le nombre indiqué"
+          ],
+          "answerIndex": 0,
+          "explanation": "B12 : hauteur (chargement compris) ; B11 : largeur ; B10a : longueur ; B13 : poids total.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B12",
+            "alt": "Panneau rond à fond blanc bordé de rouge avec deux flèches verticales encadrant un nombre en mètres."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.4",
+      "title": "Obligations et fins de prescription",
+      "summary": "Rond bleu : on doit faire ce qu’il indique. Et chaque interdiction ou obligation a son panneau de fin, à lire avec attention.",
+      "keyPoints": [
+        "Les panneaux B21 (direction obligatoire) valent pour la prochaine intersection ; B21-1 et B21-2 imposent de tourner avant le panneau.",
+        "B22a : piste ou bande cyclable obligatoire ; C113 (carré bleu) : piste conseillée.",
+        "B25 : vitesse minimale obligatoire ; B26 : chaînes à neige obligatoires sur au moins deux roues motrices.",
+        "B27a : voie réservée aux transports en commun ; l’arrêt ou le stationnement des autres véhicules y est très gênant, sauf nécessité absolue (R417-11).",
+        "B33 : fin de limitation de vitesse ; B34 : fin d’interdiction de dépasser (B3) ; B31 : fin de toutes les interdictions imposées aux véhicules en mouvement."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.4.1",
+          "type": "mcq",
+          "prompt": "Ce panneau rond bleu à flèche vers la droite (B21c1) vous impose :",
+          "choices": [
+            "De céder le passage aux véhicules venant de la droite",
+            "D’aller tout droit à la prochaine intersection",
+            "D’éviter de tourner à droite à la prochaine intersection",
+            "De tourner à droite à la prochaine intersection"
+          ],
+          "answerIndex": 3,
+          "explanation": "B21c1 : direction obligatoire à la prochaine intersection : à droite. Ne pas le confondre avec B2b (interdiction de tourner à droite, rond blanc bordé de rouge).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B21c1",
+            "alt": "Panneau rond à fond bleu avec une flèche blanche courbée vers la droite."
+          }
+        },
+        {
+          "id": "signalisation.4.2",
+          "type": "multi",
+          "prompt": "À propos des panneaux de direction obligatoire, quelles affirmations sont exactes ?",
+          "choices": [
+            "B21d1 autorise tout droit ou à gauche",
+            "B21e autorise à droite ou à gauche",
+            "B21b impose d’aller tout droit à la prochaine intersection",
+            "B21d1 autorise tout droit ou à droite"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "B21d1 : tout droit ou à droite ; B21d2 : tout droit ou à gauche ; B21e : à droite ou à gauche.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.4.3",
+          "type": "truefalse",
+          "prompt": "Les panneaux d’obligation de type B21 marquent, comme les autres panneaux de prescription, la limite à partir de laquelle l’obligation s’applique.",
+          "answer": false,
+          "explanation": "L’arrêté fait exception pour les panneaux de type B21 : la direction obligatoire vaut à la prochaine intersection, alors que les autres panneaux marquent la limite à partir de laquelle la prescription s’observe.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.4.4",
+          "type": "multi",
+          "prompt": "À propos de B22a et de C113, quelles affirmations sont exactes ?",
+          "choices": [
+            "B22a est un simple conseil",
+            "C113 permet aux piétons et aux autres véhicules d’emprunter la piste",
+            "B22a (rond bleu) rend la piste ou bande cyclable obligatoire pour les cycles",
+            "C113 (carré bleu) indique une piste ou bande cyclable conseillée"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "B22a est une obligation, C113 un conseil ; dans les deux cas l’aménagement est réservé aux cycles à deux ou trois roues. L’obligation d’emprunter les pistes est instituée par l’autorité de police (R431-9).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851697",
+            "date": "2015-07-04",
+            "ref": "Code de la route R431-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C113",
+            "alt": "Panneau carré à fond bleu avec un cycle blanc : piste ou bande cyclable conseillée."
+          }
+        },
+        {
+          "id": "signalisation.4.5",
+          "type": "mcq",
+          "prompt": "Ce chemin obligatoire est réservé aux piétons (B22b). Pouvez-vous l’emprunter en voiture ?",
+          "choices": [
+            "Oui, en roulant à 30 km/h maximum",
+            "Oui, s’il n’y a aucun piéton sur le chemin",
+            "Non, il est réservé aux piétons",
+            "Oui, en klaxonnant avant de passer"
+          ],
+          "answerIndex": 2,
+          "explanation": "B22b : chemin obligatoire pour piétons et réservé aux piétons.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B22b",
+            "alt": "Panneau rond à fond bleu avec deux silhouettes blanches de piétons."
+          }
+        },
+        {
+          "id": "signalisation.4.6",
+          "type": "multi",
+          "prompt": "Ce panneau rond bleu porte un chiffre blanc (B25). Quelles affirmations sont exactes ?",
+          "choices": [
+            "C’est une vitesse maximale",
+            "C’est une vitesse minimale obligatoire",
+            "C’est un panneau d’obligation (rond bleu)",
+            "Sa fin est signalée par B43"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "B25 : vitesse minimale obligatoire ; B43 : fin de vitesse minimale obligatoire.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B25",
+            "alt": "Panneau rond à fond bleu avec un nombre blanc en km/h."
+          }
+        },
+        {
+          "id": "signalisation.4.7",
+          "type": "multi",
+          "prompt": "Ce panneau carré bleu porte un nombre (C4a). Quelles affirmations sont exactes ?",
+          "choices": [
+            "C’est un panneau d’indication",
+            "Il indique une vitesse conseillée, si les circonstances le permettent",
+            "C’est une limite à ne pas dépasser",
+            "L’usager doit rester maître de sa vitesse en toutes circonstances"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "C4a : vitesse conseillée ; en toutes circonstances l’usager reste maître de sa vitesse (R413-17).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C4a",
+            "alt": "Panneau carré à fond bleu avec un nombre blanc et la mention km/h."
+          }
+        },
+        {
+          "id": "signalisation.4.8",
+          "type": "multi",
+          "prompt": "Ce panneau rond bleu montre un pneu à chaînes (B26). Quelles affirmations sont exactes ?",
+          "choices": [
+            "Sa fin est signalée par B44",
+            "C’est un panneau d’obligation",
+            "Les pneus neige sont interdits",
+            "Chaînes à neige obligatoires sur au moins deux roues motrices"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "B26 : chaînes à neige obligatoires sur au moins deux roues motrices ; B44 : fin de cette obligation.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B26",
+            "alt": "Panneau rond à fond bleu avec un pneu blanc entouré de chaînes."
+          }
+        },
+        {
+          "id": "signalisation.4.9",
+          "type": "mcq",
+          "prompt": "Au-dessus d’une voie, ce panneau B27a est affiché. En voiture ordinaire, vous :",
+          "choices": [
+            "L’empruntez de préférence aux heures creuses",
+            "Ne pas l’emprunter, ni vous y arrêter sauf nécessité absolue",
+            "Pouvez y stationner moins de cinq minutes avec les feux de détresse",
+            "Pouvez l’emprunter à vitesse réduite, en laissant la priorité aux bus"
+          ],
+          "answerIndex": 1,
+          "explanation": "B27a : voie réservée aux transports en commun des lignes régulières. L’arrêt ou le stationnement sur une voie réservée est très gênant, sauf nécessité absolue (R417-11 I 1°). Seul un panonceau peut étendre l’accès à d’autres catégories.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B27a",
+            "alt": "Panneau rond à fond bleu avec un autobus blanc."
+          }
+        },
+        {
+          "id": "signalisation.4.10",
+          "type": "multi",
+          "prompt": "Quels panneaux marquent la fin d’une prescription ?",
+          "choices": [
+            "B31 : fin de toutes les interdictions imposées aux véhicules en mouvement",
+            "B34 : fin d’interdiction de dépasser notifiée par B3",
+            "B33 : fin de limitation de vitesse",
+            "B14 : limitation de vitesse"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "B14 notifie une limitation ; B33, B34 et B31 mettent fin à des interdictions.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.4.11",
+          "type": "mcq",
+          "prompt": "Le panneau B31 met fin :",
+          "choices": [
+            "Uniquement à la limitation de vitesse précédemment signalée",
+            "À toutes les interdictions signalées aux véhicules en mouvement",
+            "À toutes les obligations précédemment signalées aux véhicules",
+            "À toutes les zones de stationnement réglementé précédemment signalées"
+          ],
+          "answerIndex": 1,
+          "explanation": "B31 : fin de toutes les interdictions précédemment signalées, imposées aux véhicules en mouvement.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B31",
+            "alt": "Panneau rond à fond blanc bordé de noir, barré d’une barre oblique noire, sans pictogramme."
+          }
+        },
+        {
+          "id": "signalisation.4.12",
+          "type": "match",
+          "prompt": "Associez chaque panneau de fin à ce qu’il termine.",
+          "pairs": [
+            {
+              "left": "B33",
+              "right": "Limitation de vitesse"
+            },
+            {
+              "left": "B34",
+              "right": "Interdiction de dépasser notifiée par B3"
+            },
+            {
+              "left": "B43",
+              "right": "Vitesse minimale obligatoire"
+            },
+            {
+              "left": "B44",
+              "right": "Obligation des chaînes à neige"
+            },
+            {
+              "left": "B40",
+              "right": "Piste ou bande obligatoire pour cycles"
+            }
+          ],
+          "explanation": "Chaque fin d’interdiction ou d’obligation reprend le pictogramme du panneau concerné, barré.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.5",
+      "title": "Indications et zones apaisées",
+      "summary": "Les panneaux carrés bleus informent. Les zones 30, de rencontre et les aires piétonnes ont chacune leur régime, défini par le Code de la route.",
+      "keyPoints": [
+        "C12 : circulation à sens unique ; C13a : impasse ; C20a : passage pour piétons.",
+        "Zone 30 (B30) : 30 km/h, chaussées à double sens pour les cyclistes sauf décision contraire.",
+        "Zone de rencontre (B52) : 20 km/h, piétons autorisés sur la chaussée et prioritaires.",
+        "Aire piétonne (B54) : seuls les véhicules de desserte interne, à l’allure du pas ; piétons prioritaires.",
+        "Tunnel (C111) : demi-tour, arrêt et stationnement interdits hors emplacements d’arrêt d’urgence ; feux de croisement obligatoires.",
+        "Piéton engagé régulièrement : céder, au besoin en s’arrêtant (R415-11, 6 points)."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.5.1",
+          "type": "mcq",
+          "prompt": "Ce panneau carré bleu à flèche indique :",
+          "choices": [
+            "Une direction obligatoire",
+            "Une impasse",
+            "Une rue à sens unique",
+            "Un sens interdit"
+          ],
+          "answerIndex": 2,
+          "explanation": "C12 : circulation à sens unique (indication). Le sens interdit est B1.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C12",
+            "alt": "Panneau carré à fond bleu avec une flèche blanche verticale pointant vers le haut."
+          }
+        },
+        {
+          "id": "signalisation.5.2",
+          "type": "multi",
+          "prompt": "Ce panneau carré bleu avec un T à barre rouge est le panneau C13a. Quelles affirmations sont exactes ?",
+          "choices": [
+            "C13b en est la présignalisation",
+            "Il signale une impasse",
+            "C’est un panneau de danger",
+            "C’est un panneau d’indication"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "C13a : impasse ; C13b : présignalisation d’une impasse.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C13a",
+            "alt": "Panneau carré à fond bleu avec un T dont la barre transversale est rouge et la tige blanche : impasse."
+          }
+        },
+        {
+          "id": "signalisation.5.3",
+          "type": "mcq",
+          "prompt": "Un piéton s’engage régulièrement sur ce passage (C20a). Vous devez :",
+          "choices": [
+            "Céder le passage, au besoin en vous arrêtant",
+            "Accélérer pour passer avant lui sans vous arrêter",
+            "Passer en priorité car vous avez le vert",
+            "Klaxonner"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tout conducteur cède le passage, au besoin en s’arrêtant, au piéton qui s’engage régulièrement (R415-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C20a",
+            "alt": "Panneau carré à fond bleu avec un triangle blanc contenant un piéton noir sur un passage."
+          }
+        },
+        {
+          "id": "signalisation.5.4",
+          "type": "blank",
+          "prompt": "Ne pas céder le passage à un piéton engagé régulièrement entraîne le retrait de ___ points.",
+          "options": [
+            "8",
+            "2",
+            "4",
+            "6"
+          ],
+          "answerIndex": 3,
+          "explanation": "R415-11 : contravention de 4e classe et réduction de six points du permis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.5.5",
+          "type": "multi",
+          "prompt": "Ce panneau rectangulaire blanc bordé de rouge (B30) annonce une zone 30. Quelles affirmations sont exactes ?",
+          "choices": [
+            "La vitesse y est limitée à 30 km/h",
+            "La limite vaut jusqu’au panneau de sortie B51",
+            "La limite ne vaut que sur 100 m",
+            "C’est un panneau rectangulaire à fond blanc bordé de rouge"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Zone 30 : 30 km/h sur toute la zone, de B30 à B51 (R110-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B30",
+            "alt": "Panneau rectangulaire à fond blanc bordé de rouge portant la mention zone 30 et un rond limite 30."
+          }
+        },
+        {
+          "id": "signalisation.5.6",
+          "type": "multi",
+          "prompt": "Dans une zone 30, quelles affirmations sont exactes ?",
+          "choices": [
+            "L’entrée et la sortie de la zone sont annoncées par une signalisation",
+            "La vitesse y est limitée à 30 km/h",
+            "Les piétons y sont prioritaires sur les véhicules en toute circonstance",
+            "Toutes les chaussées sont à double sens pour les cyclistes, sauf décision contraire de l’autorité de police"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R110-2 : la priorité systématique du piéton sur la chaussée concerne la zone de rencontre et l’aire piétonne, pas la zone 30.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.5.7",
+          "type": "multi",
+          "prompt": "Dans une zone de rencontre, quelles affirmations sont exactes ?",
+          "choices": [
+            "Les piétons n’ont pas le droit d’être sur la chaussée",
+            "Toutes les chaussées sont à double sens pour les cyclistes, sauf décision contraire",
+            "Les piétons peuvent circuler sur la chaussée sans y stationner et sont prioritaires",
+            "La vitesse des véhicules y est limitée à 20 km/h"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Zone de rencontre (R110-2) : 20 km/h, piétons autorisés sur la chaussée et prioritaires, double sens cyclable sauf décision contraire.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B52",
+            "alt": "Panneau carré à fond bleu bordé de blanc avec des silhouettes blanches (piéton, enfant, voiture, vélo) et un rond limite 20."
+          }
+        },
+        {
+          "id": "signalisation.5.8",
+          "type": "multi",
+          "prompt": "Ce panneau carré bleu à silhouettes de piétons (B54) signale une aire piétonne. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Ils circulent à l’allure du pas",
+            "Seuls les véhicules nécessaires à la desserte interne y sont autorisés",
+            "Les piétons y sont prioritaires",
+            "La vitesse y est limitée à 20 km/h"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R110-2 : aire piétonne : desserte interne seulement, allure du pas, piétons prioritaires. Les 20 km/h concernent la zone de rencontre.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B54",
+            "alt": "Panneau carré à fond bleu avec des silhouettes blanches de piétons."
+          }
+        },
+        {
+          "id": "signalisation.5.9",
+          "type": "match",
+          "prompt": "Associez chaque zone à sa règle principale.",
+          "pairs": [
+            {
+              "left": "Zone 30",
+              "right": "Vitesse limitée à 30 km/h"
+            },
+            {
+              "left": "Zone de rencontre",
+              "right": "Vitesse limitée à 20 km/h, piétons prioritaires"
+            },
+            {
+              "left": "Aire piétonne",
+              "right": "Seuls les véhicules de desserte, à l’allure du pas"
+            }
+          ],
+          "explanation": "Trois régimes différents, définis par l’article R110-2.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.5.10",
+          "type": "mcq",
+          "prompt": "Ce panneau (rectangle blanc bordé de rouge reprenant B0) est complété par un panonceau M11d. Il signale :",
+          "choices": [
+            "Une aire piétonne réservée aux piétons et aux véhicules de desserte",
+            "Une circulation interdite à tous les véhicules, sans aucune dérogation",
+            "Une zone 30 avec limitation de la vitesse à 30 km/h",
+            "Une zone de circulation restreinte à certaines catégories de véhicules"
+          ],
+          "answerIndex": 3,
+          "explanation": "B56 : entrée de zone de circulation restreinte ; M11d précise les catégories de véhicules visés et les dérogations.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B56",
+            "alt": "Panneau rectangulaire à fond blanc bordé de rouge reprenant le symbole B0 (rond blanc bordé de rouge) avec une inscription."
+          }
+        },
+        {
+          "id": "signalisation.5.11",
+          "type": "multi",
+          "prompt": "Ce panneau C111 signale l’entrée d’un tunnel. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Le demi-tour y est interdit",
+            "L’arrêt et le stationnement y sont interdits hors emplacements d’arrêt d’urgence",
+            "L’allumage des feux de croisement y est obligatoire",
+            "Le dépassement y est toujours autorisé"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "C111 : tunnel où il est interdit de faire demi-tour, de s’arrêter et de stationner hors emplacements d’arrêt d’urgence (R417-10), et où les feux de croisement sont obligatoires.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C111",
+            "alt": "Panneau carré à fond bleu avec l’entrée blanche d’un tunnel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.6",
+      "title": "Direction, localisation et balisage",
+      "summary": "Panneaux de direction, de localisation et balises : on retient surtout les couleurs, les entrées d’agglomération et le rôle de chaque balise.",
+      "keyPoints": [
+        "EB10 : entrée d’agglomération (rectangle blanc bordé de rouge) ; EB20 : sortie, barre oblique rouge.",
+        "En agglomération la vitesse est limitée à 50 km/h, relevable à 70 km/h par arrêté (R413-3).",
+        "Fond de direction : bleu (autoroute), vert (pôles verts, sorties d’autoroute), blanc (autres cas), jaune (indications temporaires).",
+        "Balise J10 : bandes rouges obliques annonçant un passage à niveau ; J7 : manche à air (vent latéral).",
+        "Les panneaux D21/D20 de position se placent dans le carrefour, de sorte que la manœuvre soit effectuée devant eux."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.6.1",
+          "type": "multi",
+          "prompt": "Ce panneau rectangulaire blanc bordé de rouge porte le nom d’une ville (EB10). Quelles affirmations sont exactes ?",
+          "choices": [
+            "Il indique l’entrée d’une agglomération",
+            "Il indique la sortie de l’agglomération",
+            "Il est de fond blanc bordé de rouge",
+            "Les règles particulières aux agglomérations s’appliquent à l’intérieur de ses limites"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "EB10 : entrée d’agglomération ; EB20 : sortie, avec barre oblique rouge (arrêté de 1967, art. 5-8).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "EB10",
+            "alt": "Panneau rectangulaire à fond blanc bordé de rouge portant le nom d’une agglomération en lettres noires."
+          }
+        },
+        {
+          "id": "signalisation.6.2",
+          "type": "multi",
+          "prompt": "À propos de l’agglomération, quelles affirmations sont exactes ?",
+          "choices": [
+            "Cette limite peut être relevée à 70 km/h sur certaines sections, par arrêté",
+            "La vitesse y est limitée à 50 km/h",
+            "L’entrée et la sortie sont signalées par des panneaux placés le long de la route",
+            "Elle est limitée à 30 km/h partout"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R110-2 définit l’agglomération par ses panneaux d’entrée et de sortie ; R413-3 fixe 50 km/h, relevable à 70 km/h dans des cas précis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436430",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.6.3",
+          "type": "mcq",
+          "prompt": "Sur un panneau de direction, un fond jaune sert à :",
+          "choices": [
+            "Des indications temporaires (entretien, gestion de trafic)",
+            "Des services hospitaliers et d’urgence à proximité",
+            "Des itinéraires touristiques et culturels remarquables",
+            "La desserte de l’autoroute et des aires de repos"
+          ],
+          "answerIndex": 0,
+          "explanation": "Fond jaune : indications de direction temporaires dans le cadre de mesures d’exploitation (entretien ou gestion de trafic).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.6.4",
+          "type": "match",
+          "prompt": "Associez chaque fond de panneau de direction à son emploi.",
+          "pairs": [
+            {
+              "left": "Bleu",
+              "right": "Mentions desservies par l’autoroute"
+            },
+            {
+              "left": "Vert",
+              "right": "Pôles verts sur les itinéraires routiers, sorties d’autoroute"
+            },
+            {
+              "left": "Blanc",
+              "right": "Autres cas"
+            },
+            {
+              "left": "Jaune",
+              "right": "Indications temporaires"
+            }
+          ],
+          "explanation": "Couleurs de fond de la signalisation de direction.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.6.5",
+          "type": "multi",
+          "prompt": "À propos des balises, quelles affirmations sont exactes ?",
+          "choices": [
+            "J10 comporte des bandes rouges obliques et présignale un passage à niveau",
+            "J1 est une balise cylindrique blanche de balisage des virages",
+            "J7 est une manche à air signalant un vent latéral violent",
+            "J12 renforce un marquage continu permanent"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "J11 (blanche) renforce un marquage continu ; J12 (verte) renforce un marquage en divergent.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.6.6",
+          "type": "mcq",
+          "prompt": "Cette balise blanche à bandes rouges obliques, au bord de la route, annonce :",
+          "choices": [
+            "Un virage dangereux",
+            "Une intersection",
+            "Un passage à niveau",
+            "Un obstacle"
+          ],
+          "answerIndex": 2,
+          "explanation": "J10 : présignalisation d’un passage à niveau, blanche avec une à trois bandes rouges obliques.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 6-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "J10",
+            "alt": "Balise rectangulaire blanche portant trois bandes rouges obliques."
+          }
+        },
+        {
+          "id": "signalisation.6.7",
+          "type": "multi",
+          "prompt": "Cette manche à air à bandes rouges et blanches (J7) :",
+          "choices": [
+            "Signale un vent latéral violent fréquent",
+            "Est une balise de signalisation",
+            "Annonce un aérodrome",
+            "Indique l’intensité et la direction du vent"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "J7 : manche à air indiquant l’endroit où souffle fréquemment un vent latéral violent, son intensité et sa direction.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 6-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "J7",
+            "alt": "Manche à air tronconique à bandes alternées rouges et blanches fixée sur un mât."
+          }
+        },
+        {
+          "id": "signalisation.6.8",
+          "type": "mcq",
+          "prompt": "Un panneau de position D21 (rectangle terminé en pointe de flèche) est placé :",
+          "choices": [
+            "Un kilomètre avant le carrefour, en présignalisation",
+            "Dans le carrefour, la manœuvre se faisant devant le panneau",
+            "À la sortie de l’agglomération, avant le premier carrefour",
+            "Au-dessus de la chaussée uniquement, sur un portique"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les panneaux de position D20 indiquent la direction à suivre et sont placés dans le carrefour de telle manière que la manœuvre éventuelle soit effectuée devant le panneau.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "D21a",
+            "alt": "Panneau rectangulaire terminé en pointe de flèche, avec une mention de destination et une distance."
+          }
+        },
+        {
+          "id": "signalisation.6.9",
+          "type": "truefalse",
+          "prompt": "Les panneaux d’information locale de type Dc (services et équipements) sont interdits sur autoroute et route à chaussées séparées.",
+          "answer": true,
+          "explanation": "Cette signalisation est interdite sur autoroute, route à chaussées séparées et leurs bretelles d’accès.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-4",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.7",
+      "title": "Les panonceaux",
+      "summary": "Un panonceau précise ou limite le panneau qu’il accompagne : distance, étendue, catégorie, stationnement. Seuls les M10 se placent au-dessus.",
+      "keyPoints": [
+        "Les panonceaux sont placés sous le panneau, sauf les M10 (identification d’une route, d’un échangeur) placés au-dessus.",
+        "M1 : distance ; M2 : étendue ; M8a/M8b/M8c : début, fin, rappel de section.",
+        "M4 : catégorie. Sous une interdiction, il limite le panneau à cette catégorie ; sous une obligation ou indication, la catégorie est aussi autorisée.",
+        "M9c « Cédez le passage » est exclusivement employé avec AB3a, sauf s’il est associé à des feux tricolores.",
+        "M12 : triangle pointe en bas, associé à un feu, qui autorise les cyclistes à franchir la ligne d’effet en cédant le passage."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.7.1",
+          "type": "mcq",
+          "prompt": "Ce panonceau M1 sous un panneau indique :",
+          "choices": [
+            "La vitesse maximale conseillée dans la zone",
+            "La longueur de la section dangereuse ou réglementée",
+            "La distance jusqu’au début du danger ou de la zone",
+            "La durée d’application de la prescription"
+          ],
+          "answerIndex": 2,
+          "explanation": "M1 : distance ; M2 : étendue (longueur de la section dangereuse ou réglementée).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M1",
+            "alt": "Panonceau rectangulaire blanc avec un nombre de mètres en noir."
+          }
+        },
+        {
+          "id": "signalisation.7.2",
+          "type": "match",
+          "prompt": "Associez chaque panonceau à sa signification.",
+          "pairs": [
+            {
+              "left": "M1",
+              "right": "Distance jusqu’au début du danger ou de la zone"
+            },
+            {
+              "left": "M2",
+              "right": "Longueur de la section concernée"
+            },
+            {
+              "left": "M8a",
+              "right": "La prescription s’étend après le panneau"
+            },
+            {
+              "left": "M8b",
+              "right": "La prescription s’étend avant le panneau"
+            },
+            {
+              "left": "M8c",
+              "right": "La prescription s’étend de part et d’autre (rappel)"
+            }
+          ],
+          "explanation": "Panonceaux de distance, d’étendue et d’application des prescriptions de stationnement.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.7.3",
+          "type": "multi",
+          "prompt": "À propos des panonceaux de catégorie M4, quelles affirmations sont exactes ?",
+          "choices": [
+            "Sous un panneau d’interdiction, ils limitent l’interdiction à la catégorie désignée",
+            "Sous un panneau d’obligation ou d’indication, la catégorie désignée est également autorisée",
+            "Ils sont toujours placés au-dessus du panneau",
+            "Ils annulent le panneau qu’ils complètent"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Un panonceau M4 désigne une catégorie d’usagers : il restreint une interdiction ou étend une obligation ou une indication.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.7.4",
+          "type": "multi",
+          "prompt": "Un panonceau « Cédez le passage » (M9c) :",
+          "choices": [
+            "Est exclusivement employé avec AB3a",
+            "Est employé avec le STOP",
+            "Peut être absent quand AB3a est associé à des feux tricolores",
+            "Porte l’inscription « Cédez le passage »"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "M9c est exclusivement employé avec AB3a ; il n’est pas requis lorsque AB3a est associé aux feux tricolores.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M9c",
+            "alt": "Panonceau rectangulaire blanc avec l’inscription Cédez le passage en noir."
+          }
+        },
+        {
+          "id": "signalisation.7.5",
+          "type": "mcq",
+          "prompt": "Sous un passage pour piétons, ce panonceau M9d indique que :",
+          "choices": [
+            "Le passage est fermé",
+            "Les piétons sont prioritaires de nuit",
+            "Le passage est réservé aux enfants",
+            "Le passage pour piétons est surélevé"
+          ],
+          "answerIndex": 3,
+          "explanation": "M9d : le passage pour piétons est surélevé.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M9d",
+            "alt": "Panonceau rectangulaire blanc avec un trapèze noir représentant un plateau surélevé."
+          }
+        },
+        {
+          "id": "signalisation.7.6",
+          "type": "blank",
+          "prompt": "Le panonceau M9b signale, à un passage à niveau, que les fils de contact de la voie ferrée sont à moins de ___ mètres de hauteur.",
+          "options": [
+            "5",
+            "6",
+            "4",
+            "8"
+          ],
+          "answerIndex": 1,
+          "explanation": "M9b : au passage à niveau, hauteur des fils de contact de la voie ferrée inférieure à 6 mètres ; le panonceau porte un éclair rouge.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M9b",
+            "alt": "Panonceau rectangulaire blanc avec un éclair rouge."
+          }
+        },
+        {
+          "id": "signalisation.7.7",
+          "type": "multi",
+          "prompt": "Le panonceau M6a placé sous un panneau de stationnement :",
+          "choices": [
+            "Peut compléter B6a1, B6b1 ou B6d",
+            "Indique qu’un véhicule en infraction est susceptible de mise en fourrière",
+            "Indique un stationnement payant",
+            "Signale un arrêt ou stationnement gênant ou très gênant"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "M6a (R417-10 / R417-11) peut compléter B6a1, B6b1 ou B6d.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M6a",
+            "alt": "Panonceau rectangulaire blanc avec un pictogramme noir de véhicule enlevé (fourrière)."
+          }
+        },
+        {
+          "id": "signalisation.7.8",
+          "type": "match",
+          "prompt": "Associez chaque panonceau de stationnement à sa signification.",
+          "pairs": [
+            {
+              "left": "M6c",
+              "right": "Durée limite avec contrôle par disque"
+            },
+            {
+              "left": "M6d",
+              "right": "Stationnement payant avec parcmètre"
+            },
+            {
+              "left": "M6h",
+              "right": "Réservé aux titulaires de la carte de stationnement"
+            },
+            {
+              "left": "M6i",
+              "right": "Réservé aux véhicules électriques pendant la recharge"
+            },
+            {
+              "left": "M6k1",
+              "right": "Réservé aux véhicules des usagers pratiquant le covoiturage"
+            }
+          ],
+          "explanation": "Panonceaux M6 complémentaires aux panneaux d’arrêt ou de stationnement.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.7.9",
+          "type": "multi",
+          "prompt": "À propos du panonceau M12, quelles affirmations sont exactes ?",
+          "choices": [
+            "Il a la forme d’un triangle pointe vers le bas",
+            "Il concerne exclusivement les cyclistes",
+            "Il autorise tous les véhicules à franchir la ligne d’effet",
+            "Il est toujours associé à un signal lumineux bicolore ou tricolore"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "M12 : autorisation conditionnelle de franchissement pour cycles ; signalisation distincte (R415-15).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M12",
+            "alt": "Panonceau en triangle pointe vers le bas, fond blanc bordé de rouge, avec un cycle et une flèche jaunes bordés de noir."
+          }
+        },
+        {
+          "id": "signalisation.7.10",
+          "type": "mcq",
+          "prompt": "Quel type de panonceau est placé AU-DESSUS du panneau qu’il complète ?",
+          "choices": [
+            "M10 : identification d’une route ou d’un échangeur",
+            "M1 : distance jusqu’au danger ou à la zone",
+            "M6 : précisions sur l’arrêt ou le stationnement",
+            "M4 : catégorie de véhicules concernée"
+          ],
+          "answerIndex": 0,
+          "explanation": "Seuls les panonceaux de type M10 sont placés au-dessus du panneau. Tous les autres se placent en dessous.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.7.11",
+          "type": "multi",
+          "prompt": "À propos des panonceaux, quelles affirmations sont exactes ?",
+          "choices": [
+            "M12 est un triangle équilatéral pointe vers le bas",
+            "Ils ont un fond bleu",
+            "Ils sont de forme rectangulaire ou carrée, sauf M12",
+            "Ils ont un fond blanc"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Les panonceaux n’ont pas de listel, fond blanc ; M12 est un triangle pointe en bas à fond blanc bordé de rouge.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 2-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.8",
+      "title": "Les feux de circulation",
+      "summary": "Rouge : arrêt absolu à la ligne. Jaune fixe : arrêt sauf impossibilité de sécurité. Vert : passage sous réserve de ne pas bloquer. Et des feux spéciaux à connaître.",
+      "keyPoints": [
+        "Feu rouge, fixe ou clignotant : arrêt absolu, à la ligne d’arrêt, sinon avant le passage pour piétons, sinon à l’aplomb du feu (R412-30).",
+        "Jaune fixe : s’arrêter, sauf si l’on ne peut plus le faire dans des conditions de sécurité suffisantes (R412-31).",
+        "Vert : ne s’engager dans l’intersection que si l’on ne risque pas d’y être immobilisé (R412-33).",
+        "Jaune clignotant : attire l’attention sur un danger ; le passage est autorisé sous réserve des règles de priorité (R412-32).",
+        "R24 (feu rouge clignotant) : arrêt absolu pour tous. R17 (feux blancs) : transports en commun uniquement.",
+        "Les signaux pour cyclistes (R13c, R19, M12) ne s’adressent qu’aux cyclistes."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.8.1",
+          "type": "multi",
+          "prompt": "Le feu est rouge et une ligne d’arrêt précède le passage pour piétons. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous ne dépassez pas la ligne, même si le passage est libre",
+            "Vous vous arrêtez en respectant la limite de la ligne d’arrêt",
+            "Vous vous arrêtez à l’aplomb du feu",
+            "Vous vous arrêtez sur le passage pour piétons"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R412-30 1° : lorsqu’une ligne d’arrêt est matérialisée, l’arrêt se fait en respectant sa limite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-ligne-arret",
+            "alt": "Une voiture bleue approche d’un feu rouge. Une ligne d’arrêt blanche précède un passage pour piétons. La voiture s’immobilise derrière cette ligne."
+          }
+        },
+        {
+          "id": "signalisation.8.2",
+          "type": "mcq",
+          "prompt": "Le feu est rouge, il n’y a pas de ligne d’arrêt mais un passage pour piétons précède le feu. Où vous arrêtez-vous ?",
+          "choices": [
+            "Un peu après le feu, dans l’intersection",
+            "Avant le passage pour piétons",
+            "À l’aplomb du feu",
+            "Sur le passage pour piétons"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sans ligne d’arrêt, on s’arrête en respectant la limite d’une ligne située avant le passage pour piétons s’il précède le feu, sinon à l’aplomb du feu (R412-30 2°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-sans-ligne",
+            "alt": "Une voiture rouge approche d’un feu rouge sans ligne d’arrêt. Un passage pour piétons précède le feu. La voiture s’arrête juste avant le passage."
+          }
+        },
+        {
+          "id": "signalisation.8.3",
+          "type": "mcq",
+          "prompt": "Vous roulez à 50 km/h à 60 m du feu quand il passe au jaune fixe. Vous pouvez vous arrêter en sécurité. Vous :",
+          "choices": [
+            "Accélérez pour passer",
+            "Passez sans changer de vitesse",
+            "Klaxonnez et passez",
+            "Vous arrêtez"
+          ],
+          "answerIndex": 3,
+          "explanation": "Devant un feu jaune fixe, tout conducteur marque l’arrêt, sauf si, lors de l’allumage, il ne peut plus arrêter son véhicule dans des conditions de sécurité suffisantes (R412-31).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842154",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-31",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-jaune-fixe",
+            "alt": "Une voiture verte roule à 50 km/h à 60 m d’un feu. Le feu passe au jaune fixe puis au rouge. La voiture freine et s’arrête derrière la ligne."
+          }
+        },
+        {
+          "id": "signalisation.8.4",
+          "type": "multi",
+          "prompt": "À propos des feux tricolores, quelles affirmations sont exactes ?",
+          "choices": [
+            "Au feu rouge, fixe ou clignotant, l’arrêt est absolu",
+            "Le jaune fixe signifie d’accélérer pour passer",
+            "Au vert, on ne s’engage dans l’intersection que si l’on ne risque pas d’y être immobilisé",
+            "Au jaune fixe, on s’arrête sauf si l’on ne peut plus le faire en sécurité"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R412-30 (rouge), R412-31 (jaune fixe) et R412-33 (vert). Ne pas s’arrêter au feu rouge : 4e classe, retrait de 4 points (R412-30).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.8.5",
+          "type": "mcq",
+          "prompt": "Le feu est vert, mais la file de voitures devant vous est arrêtée au-delà du carrefour. En avançant, vous resterez bloqué dans l’intersection. Vous :",
+          "choices": [
+            "Restez derrière la ligne malgré le feu vert",
+            "Passez en klaxonnant pour dégager la sortie",
+            "Avancez jusqu’au milieu du carrefour pour dégager la ligne",
+            "Accélérez pour passer avant que le feu ne passe au rouge"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le feu vert autorise le passage sous réserve de ne pas s’engager dans une intersection si l’on risque d’y être immobilisé et d’empêcher le passage des autres (R412-33 ; R415-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033842024",
+            "date": "2017-01-08",
+            "ref": "Code de la route R412-33",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-vert-bloque",
+            "alt": "Une voiture bleue est à l’arrêt à un feu vert. Une file immobile de quatre voitures bloque la sortie du carrefour. La voiture reste derrière la ligne."
+          }
+        },
+        {
+          "id": "signalisation.8.6",
+          "type": "mcq",
+          "prompt": "Vous tournez à droite au feu vert. Un piéton est déjà engagé sur le passage. Vous :",
+          "choices": [
+            "Passez derrière lui sans ralentir",
+            "Klaxonnez pour qu’il accélère",
+            "Cédez le passage au piéton",
+            "Passez avant lui car vous avez le vert"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tout conducteur cède le passage, au besoin en s’arrêtant, au piéton s’engageant régulièrement dans la traversée (R415-11), même si son propre feu est vert.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
+            "date": "2018-09-18",
+            "ref": "Code de la route R415-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-vert-pieton",
+            "alt": "Une voiture jaune, clignotant droit allumé, attend au vert. Un piéton traverse la rue de droite. La voiture s’arrête avant le passage et attend qu’il ait fini."
+          }
+        },
+        {
+          "id": "signalisation.8.7",
+          "type": "mcq",
+          "prompt": "Au carrefour, seul le feu jaune central clignote (installation en panne) et aucun panneau de priorité n’est visible. Vous :",
+          "choices": [
+            "Attendez le retour du feu vert avant de vous engager",
+            "Passez en priorité car le feu est au jaune",
+            "Vous arrêtez absolument comme à un feu rouge fixe",
+            "Passez prudemment en appliquant la priorité à droite"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le jaune clignotant autorise le passage sous réserve du respect des règles de priorité du code (R412-32), donc ici la priorité à droite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842155",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-32",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-jaune-clignotant",
+            "alt": "Carrefour sans panneau dont les feux clignotent en jaune au centre. Une voiture bleue laisse passer une voiture rouge venant de la droite, puis s’engage prudemment."
+          }
+        },
+        {
+          "id": "signalisation.8.8",
+          "type": "multi",
+          "prompt": "À propos des feux jaunes clignotants, quelles affirmations sont exactes ?",
+          "choices": [
+            "Ils ont pour objet d’attirer l’attention sur un danger particulier",
+            "Ils imposent l’arrêt absolu",
+            "Ils autorisent le passage sous réserve des règles de priorité",
+            "Ils suppriment toute règle de priorité"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "R412-32 : les feux jaunes clignotants attirent l’attention sur un danger particulier et autorisent le passage, sans supprimer les règles de priorité. L’arrêt absolu est imposé par le feu rouge (R412-30) ou par R24.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842155",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-32",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.8.9",
+          "type": "multi",
+          "prompt": "Deux feux rouges clignotent à un passage à niveau (R24), sans train visible. Quelles affirmations sont exactes ?",
+          "choices": [
+            "L’arrêt est absolu pour tous les véhicules",
+            "L’obligation s’applique même si aucun train n’est visible",
+            "On peut passer en dessous de 30 km/h",
+            "Seuls les poids lourds doivent s’arrêter"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Un feu rouge clignotant R24 impose l’arrêt absolu à tous les véhicules et piétons.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-r24-pn",
+            "alt": "Deux feux rouges clignotent à un passage à niveau, les demi-barrières descendent. Aucun train visible. Une voiture bleue s’arrête avant le passage ; un train passe ensuite."
+          }
+        },
+        {
+          "id": "signalisation.8.10",
+          "type": "mcq",
+          "prompt": "Le feu R11 est rouge pour les voitures, le feu vélo R13c voisin est vert. Un cycliste démarre. Vous, en voiture :",
+          "choices": [
+            "Restez à l’arrêt : vous suivez le feu R11 rouge",
+            "Suivez le feu vélo, car il est vert et plus récent",
+            "Démarrez aussi car un feu vert est allumé près de vous",
+            "Passez derrière le cycliste, une fois qu’il est passé"
+          ],
+          "answerIndex": 0,
+          "explanation": "Un signal modal vélo R13c s’adresse aux cyclistes ; la voiture respecte le signal tricolore circulaire R11.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-r13c",
+            "alt": "Deux signaux côte à côte : un feu R11 rouge et un feu vélo R13c vert. Un cycliste démarre, la voiture bleue reste arrêtée."
+          }
+        },
+        {
+          "id": "signalisation.8.11",
+          "type": "multi",
+          "prompt": "Un feu jaune clignotant avec un vélo et une flèche (R19) surmonte un feu rouge. Quelles affirmations sont exactes ?",
+          "choices": [
+            "C’est une signalisation distincte destinée exclusivement aux cyclistes",
+            "L’automobiliste à l’arrêt peut aussi franchir la ligne",
+            "Il autorise les cyclistes à franchir la ligne d’effet dans la direction de la flèche, en cédant le passage aux piétons et aux véhicules ayant le feu vert",
+            "C’est un feu jaune clignotant muni d’un pictogramme cycle et d’une ou plusieurs flèches"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R19 : autorisation conditionnelle de franchissement pour cycles, signalisation distincte au sens de R415-15. La voiture reste à l’arrêt au rouge.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-feu-r19-velo",
+            "alt": "Un feu rouge est surmonté d’un petit signal jaune clignotant avec vélo et flèche à droite. Le cycliste cède au piéton puis tourne à droite ; la voiture reste arrêtée."
+          }
+        },
+        {
+          "id": "signalisation.8.12",
+          "type": "blank",
+          "prompt": "Les piétons ne doivent s’engager sur la chaussée, lorsque la traversée est réglée par des feux, qu’au feu ___.",
+          "options": [
+            "jaune clignotant",
+            "jaune",
+            "vert",
+            "rouge"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les feux piétons sont verts ou rouges, avec pictogramme ; les piétons ne s’engagent qu’au feu vert (R412-38).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851488",
+            "date": "2015-07-04",
+            "ref": "Code de la route R412-38",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.8.13",
+          "type": "order",
+          "prompt": "Classez dans l’ordre du cycle normal d’un feu tricolore, en partant du vert.",
+          "items": [
+            "Vert",
+            "Jaune fixe",
+            "Rouge"
+          ],
+          "explanation": "Les trois feux s’allument cycliquement, sans clignoter, dans l’ordre vert, jaune, rouge, vert, etc.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.8.14",
+          "type": "mcq",
+          "prompt": "À quels usagers s’adresse un signal à trois feux blancs (barre verticale, disque, barre horizontale) ?",
+          "choices": [
+            "Aux piétons qui traversent la voie réservée",
+            "Aux seuls véhicules de transport en commun régulier",
+            "Aux cyclistes qui circulent sur la piste voisine",
+            "À tous les véhicules circulant sur cette voie"
+          ],
+          "answerIndex": 1,
+          "explanation": "R17 : la barre verticale équivaut au vert, le disque fixe au jaune fixe, le disque clignotant au jaune clignotant, la barre horizontale au rouge, pour les transports en commun seulement.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "R17",
+            "alt": "Boîtier noir à trois feux blancs : barre verticale en bas, disque au milieu, barre horizontale en haut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.9",
+      "title": "Marquages au sol",
+      "summary": "Continue ou discontinue, blanche ou jaune : les lignes disent où l’on peut rouler, dépasser, s’arrêter. Le franchissement d’une ligne continue coûte 3 points.",
+      "keyPoints": [
+        "Ligne discontinue : franchissement ou chevauchement autorisés (R412-18). Ligne continue axiale : interdits (R412-19).",
+        "Franchir une ligne continue : 3 points ; la chevaucher : 1 point ; chevauchement permis pour dépasser un cycle (R412-19, R414-4).",
+        "Continue accolée à discontinue : on franchit si la discontinue est de son côté et si la manœuvre finit avant la fin de la discontinue (R412-20).",
+        "Passage pour piétons : bandes de 0,50 m ; arrêt et stationnement interdits ; céder aux piétons engagés.",
+        "Jaune : interdiction d’arrêt ou de stationnement, zigzag de bus, livraisons, chantiers.",
+        "Damiers rouge et blanc : début d’une voie de détresse, arrêt et stationnement interdits."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.9.1",
+          "type": "mcq",
+          "prompt": "Vous franchissez une ligne continue axiale pour dépasser. Quel retrait de points encourez-vous ?",
+          "choices": [
+            "4 points",
+            "1 point",
+            "6 points",
+            "3 points"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le franchissement d’une ligne continue axiale ou séparative donne lieu au retrait de 3 points ; son chevauchement à 1 point (R412-19).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-ligne-continue",
+            "alt": "Une voiture bleue dépasse un camion en franchissant la ligne axiale continue ; une voiture grise arrive en sens inverse à 200 m."
+          }
+        },
+        {
+          "id": "signalisation.9.2",
+          "type": "multi",
+          "prompt": "À propos des lignes longitudinales, quelles affirmations sont exactes ?",
+          "choices": [
+            "Une ligne discontinue autorise le franchissement ou le chevauchement",
+            "Une ligne continue axiale interdit le franchissement et le chevauchement",
+            "Une ligne continue peut être franchie par une moto",
+            "Une ligne continue est annoncée par une ligne discontinue d’avertissement dont les traits sont environ trois fois plus longs que les intervalles"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R412-18 et R412-19 ; module d’avertissement décrit à l’article 8 de l’arrêté de 1967. La ligne continue s’impose à tous les conducteurs.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.3",
+          "type": "multi",
+          "prompt": "Une ligne continue est accolée à une discontinue, celle-ci étant de votre côté. Quelles affirmations sont exactes pour la franchir ?",
+          "choices": [
+            "La manœuvre doit être terminée avant la fin de la ligne discontinue",
+            "Vous pouvez la franchir ou la chevaucher",
+            "La discontinue doit être la plus proche de votre véhicule au début de la manœuvre",
+            "Il suffit de klaxonner"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R412-20 : franchissement ou chevauchement permis dans ces conditions.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842140",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-20",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-ligne-accolee",
+            "alt": "Une voiture bleue derrière un tracteur lent, la ligne discontinue étant de son côté, dépasse et se rabat avant la fin des traits discontinus."
+          }
+        },
+        {
+          "id": "signalisation.9.4",
+          "type": "multi",
+          "prompt": "Un cycliste roule devant vous, hors agglomération, sur une route à ligne axiale continue ; la route est dégagée. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Vous ne devez pas franchir complètement la ligne continue",
+            "Aucune condition de sécurité n’est exigée",
+            "Vous pouvez chevaucher la ligne continue pour le dépasser",
+            "Vous devez garder au moins 1,5 m d’écart latéral"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "R412-19 autorise le chevauchement de la ligne continue pour dépasser un cycle dans les conditions de R414-4 : écart latéral d’au moins 1,5 m hors agglomération (1 m en agglomération).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-depassement-velo",
+            "alt": "Une voiture bleue dépasse un cycliste en chevauchant la ligne continue, à 1,5 m de lui, sur une route dégagée."
+          }
+        },
+        {
+          "id": "signalisation.9.5",
+          "type": "mcq",
+          "prompt": "Pour dépasser un cycliste hors agglomération, vous ne devez pas vous en approcher latéralement à moins de :",
+          "choices": [
+            "1,5 m",
+            "2 m",
+            "1 m",
+            "0,5 m"
+          ],
+          "answerIndex": 0,
+          "explanation": "R414-4 : au moins 1 m en agglomération et 1,5 m hors agglomération pour un engin à deux ou trois roues, un piéton, un cavalier ou un animal.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.6",
+          "type": "mcq",
+          "prompt": "Au STOP, où marquez-vous le temps d’arrêt ?",
+          "choices": [
+            "Au niveau du panneau, même s’il est en retrait",
+            "Sans vous arrêter, après avoir regardé des deux côtés",
+            "À la ligne continue, limite de la chaussée abordée",
+            "Au milieu du carrefour, pour mieux voir"
+          ],
+          "answerIndex": 2,
+          "explanation": "On marque un temps d’arrêt à la limite de la chaussée abordée ; la ligne transversale continue de 0,50 m matérialise cette limite (R415-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-stop-ligne",
+            "alt": "Une voiture bleue arrive à un STOP, s’arrête à la ligne continue, regarde des deux côtés puis s’engage."
+          }
+        },
+        {
+          "id": "signalisation.9.7",
+          "type": "match",
+          "prompt": "Associez chaque ligne transversale à son rôle.",
+          "pairs": [
+            {
+              "left": "Ligne continue de 0,50 m",
+              "right": "STOP : arrêt à la limite de la chaussée"
+            },
+            {
+              "left": "Ligne discontinue de 0,50 m",
+              "right": "Cédez le passage"
+            },
+            {
+              "left": "Ligne discontinue de 0,15 m aux feux",
+              "right": "Limite d’arrêt au feu rouge"
+            },
+            {
+              "left": "Ligne d’effet d’alternat",
+              "right": "Où s’arrêter pour céder à la circulation en sens inverse (B15)"
+            }
+          ],
+          "explanation": "Arrêté du 24 novembre 1967, article 8 : lignes transversales et lignes d’effet.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.8",
+          "type": "multi",
+          "prompt": "À propos d’un passage pour piétons, quelles affirmations sont exactes ?",
+          "choices": [
+            "Tout arrêt ou stationnement y est interdit",
+            "L’arrêt y est autorisé si le conducteur reste au volant",
+            "Il est constitué de bandes de 0,50 m parallèles à l’axe de la chaussée",
+            "Le stationnement dessus est très gênant"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Article 8 de l’arrêté de 1967 ; R417-11 I 5° : stationnement très gênant sur les passages réservés aux piétons (4e classe, mise en fourrière possible).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.9",
+          "type": "multi",
+          "prompt": "Une ligne jaune en zigzag longe un arrêt d’autobus. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Elle ne vaut que la nuit",
+            "Elle vaut pendant la période où circulent les autobus",
+            "L’arrêt y est interdit aux autres véhicules que les autobus desservant la station",
+            "L’interdiction vaut sur toute la zone marquée"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Arrêté de 1967, article 8 : zigzag jaune des emplacements d’arrêt d’autobus.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-zigzag-bus",
+            "alt": "Une ligne jaune en zigzag borde un arrêt de bus. Une voiture bleue ralentit mais ne s’arrête pas sur la zone."
+          }
+        },
+        {
+          "id": "signalisation.9.10",
+          "type": "multi",
+          "prompt": "Des damiers rouge et blanc marquent le début d’une voie. Quelles affirmations sont exactes ?",
+          "choices": [
+            "Tout arrêt ou stationnement y est interdit",
+            "Elle est réservée aux véhicules privés de freinage",
+            "C’est une zone de livraison",
+            "C’est le début d’une voie de détresse"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Arrêté de 1967, article 8 : marques en damiers rouge et blanc au début d’une voie de détresse.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C26a",
+            "alt": "Panneau carré à fond bleu, voie de détresse à droite, avec une rampe montante blanche et un élément rouge."
+          }
+        },
+        {
+          "id": "signalisation.9.11",
+          "type": "multi",
+          "prompt": "Quels marquages sont de couleur jaune ?",
+          "choices": [
+            "Les bandes d’un passage pour piétons",
+            "Les emplacements de livraison",
+            "Le zigzag d’un emplacement d’arrêt d’autobus",
+            "Les lignes interdisant l’arrêt ou le stationnement"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Toutes les marques sont blanches, sauf les lignes d’interdiction d’arrêt ou de stationnement, le zigzag des arrêts d’autobus, les emplacements de livraison (jaunes), les marques temporaires de chantier (jaunes), la zone bleue (qui peut être bleue) et les damiers rouge et blanc.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.12",
+          "type": "multi",
+          "prompt": "Le feu est vert, mais vous seriez immobilisé entre les deux lignes d’arrêt (sas). Quelles affirmations sont exactes ?",
+          "choices": [
+            "Y contrevenir est puni de la 2e classe d’amende",
+            "La règle vise les véhicules autres que cycles, EDPM et cyclomobiles légers",
+            "La règle s’applique aussi aux cyclistes",
+            "Vous ne devez pas vous engager dans cet espace si vous risquez d’y être immobilisé"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R415-2 al. 2 : interdiction pour les véhicules autres que cycles, EDPM, cyclomobiles légers ; contravention de 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025530",
+            "date": "2022-01-15",
+            "ref": "Code de la route R415-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-sas-velo",
+            "alt": "Un feu avec deux lignes d’arrêt (voitures, cycles). La voiture bleue reste derrière la ligne arrière car la circulation devant est bloquée."
+          }
+        },
+        {
+          "id": "signalisation.9.13",
+          "type": "mcq",
+          "prompt": "À un rétrécissement signalé par B15, une camionnette en sens inverse est déjà engagée. Vous vous arrêtez :",
+          "choices": [
+            "Après le panneau, en la forçant à reculer devant vous",
+            "À la ligne d’alternat, pour la laisser passer",
+            "Seulement si elle klaxonne ou fait un appel de phares",
+            "Au milieu du rétrécissement, pour bloquer son passage"
+          ],
+          "answerIndex": 1,
+          "explanation": "B15 impose de céder le passage à la circulation en sens inverse ; la ligne d’effet d’alternat matérialise l’endroit où s’arrêter le cas échéant (arrêté de 1967, art. 8).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-marq-alternat",
+            "alt": "Voiture bleue à l’entrée d’un pont à voie unique, B15 et ligne d’alternat. Une camionnette engagée en sens inverse passe ; la voiture attend puis s’engage."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.10",
+      "title": "Agents de circulation et véhicules prioritaires",
+      "summary": "Les ordres d’un agent passent avant les feux et les panneaux. Un véhicule d’intérêt général qui annonce son approche doit être laissé passer.",
+      "keyPoints": [
+        "Les indications des agents réglant la circulation prévalent sur toutes signalisations, feux ou règles de circulation (R411-28, 4e classe).",
+        "Ordre de prévalence : agent, puis feux lumineux, puis panneaux de priorité, puis règles générales.",
+        "Police, gendarmerie et douane peuvent utiliser des feux rouges ou jaunes, y compris balancés à bout de bras.",
+        "Céder le passage, en toutes circonstances, aux véhicules d’intérêt général prioritaires annonçant leur approche par leurs avertisseurs spéciaux (R415-12, 4 points).",
+        "Les piétons ne traversent qu’à l’ordre de l’agent lorsque celui-ci règle la traversée (R412-38)."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.10.1",
+          "type": "mcq",
+          "prompt": "Le feu est vert pour vous, mais un agent au centre du carrefour vous ordonne de vous arrêter. Vous :",
+          "choices": [
+            "Vous arrêtez",
+            "Passez si personne ne vient",
+            "Ralentissez seulement",
+            "Passez car le feu est vert"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les indications des agents réglant la circulation prévalent sur toutes signalisations, feux de signalisation ou règles de circulation (R411-28).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842090",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-28",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-agent-vert",
+            "alt": "Une voiture bleue approche d’un feu vert. Un agent de police au centre du carrefour lui ordonne l’arrêt ; la voiture s’arrête."
+          }
+        },
+        {
+          "id": "signalisation.10.2",
+          "type": "truefalse",
+          "prompt": "Les feux de signalisation prévalent sur les indications données par les agents réglant la circulation.",
+          "answer": false,
+          "explanation": "C’est l’inverse : les indications des agents prévalent sur toutes signalisations, feux de signalisation ou règles de circulation (R411-28).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842090",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-28",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.3",
+          "type": "blank",
+          "prompt": "Ne pas respecter les indications d’un agent réglant la circulation est puni d’une contravention de la ___ classe.",
+          "options": [
+            "2e",
+            "5e",
+            "1re",
+            "4e"
+          ],
+          "answerIndex": 3,
+          "explanation": "R411-28 : amende prévue pour les contraventions de la quatrième classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842090",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-28",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.4",
+          "type": "multi",
+          "prompt": "Concernant les signaux rouges ou jaunes des forces de l’ordre, quelles affirmations sont exactes ?",
+          "choices": [
+            "Tout usager peut employer ces signaux sur la voie publique",
+            "La police, la gendarmerie ou la douane peuvent utiliser des feux rouges ou jaunes pour obtenir l’arrêt ou le ralentissement",
+            "Leur signification est celle des feux de circulation : rouge, arrêt",
+            "Ces signaux peuvent être balancés à bout de bras"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Article 7-1 de l’arrêté de 1967 : leur emploi sur la voie publique est interdit aux usagers de la route.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 7-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.5",
+          "type": "mcq",
+          "prompt": "Une ambulance arrive derrière vous avec gyrophare et sirène. Vous :",
+          "choices": [
+            "Continuez sans changer de trajectoire",
+            "Vous arrêtez au milieu de la voie",
+            "Vous rangez et la laissez passer",
+            "Accélérez pour rester devant"
+          ],
+          "answerIndex": 2,
+          "explanation": "En toutes circonstances, tout conducteur cède le passage aux véhicules d’intérêt général prioritaires annonçant leur approche par leurs avertisseurs spéciaux (R415-12).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-vehicule-prioritaire",
+            "alt": "Une ambulance avec gyrophare et sirène arrive derrière une voiture bleue qui se range à droite et ralentit ; l’ambulance la dépasse."
+          }
+        },
+        {
+          "id": "signalisation.10.6",
+          "type": "multi",
+          "prompt": "Vous devez céder le passage à un véhicule d’intérêt général prioritaire :",
+          "choices": [
+            "En toutes circonstances",
+            "Quand il annonce son approche par ses avertisseurs spéciaux",
+            "Seulement hors agglomération",
+            "Seulement si votre feu est vert"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "R415-12 : en toutes circonstances, dès lors qu’il annonce son approche par ses avertisseurs spéciaux.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.7",
+          "type": "multi",
+          "prompt": "Les conducteurs de véhicules d’intérêt général prioritaires peuvent s’affranchir de certaines règles de circulation :",
+          "choices": [
+            "Sans avoir à se soucier de la sécurité des autres usagers",
+            "Dans les cas justifiés par l’urgence de leur mission",
+            "Sous réserve de ne pas mettre en danger les autres usagers",
+            "Lorsqu’ils font usage de leurs avertisseurs spéciaux"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R432-1 : ils ne sont pas tenus par les règles de circulation dans ces conditions, sous réserve de ne pas mettre en danger les autres usagers.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842345",
+            "date": "2001-03-25",
+            "ref": "Code de la route R432-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.8",
+          "type": "mcq",
+          "prompt": "Ne pas céder le passage à un véhicule d’intérêt général prioritaire annonçant son approche entraîne le retrait de :",
+          "choices": [
+            "6 points",
+            "4 points",
+            "2 points",
+            "1 point"
+          ],
+          "answerIndex": 1,
+          "explanation": "R415-12 : contravention de 4e classe, retrait de 4 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.9",
+          "type": "order",
+          "prompt": "Classez ces éléments par ordre de prévalence décroissante lorsqu’ils se contredisent.",
+          "items": [
+            "Indications d’un agent réglant la circulation",
+            "Feux de signalisation lumineux",
+            "Panneaux de priorité",
+            "Règle générale de la priorité à droite"
+          ],
+          "explanation": "R411-28 : l’agent prévaut sur tout ; R411-25 : les feux prévalent sur les signaux de priorité ; R415-5 : la priorité à droite s’applique sauf dispositions différentes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842087",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-25",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.10.10",
+          "type": "truefalse",
+          "prompt": "Lorsque la traversée est réglée par un agent chargé de la circulation, les piétons ne doivent traverser qu’à son signal.",
+          "answer": true,
+          "explanation": "R412-38 : lorsque la traversée est réglée par un agent, les piétons ne traversent qu’à son signal.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851488",
+            "date": "2015-07-04",
+            "ref": "Code de la route R412-38",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signalisation.11",
+      "title": "Révision mixte : panneaux, feux et marquages",
+      "summary": "Révision des pièges classiques : B15 ou C18, vitesses par défaut, stationnement très gênant, STOP, giratoire et ordre de prévalence.",
+      "keyPoints": [
+        "B15 : on cède ; C18 : on est prioritaire sur la circulation en sens inverse.",
+        "Hors agglomération : 130, 110, 80 km/h selon la route ; en agglomération 50 km/h (R413-2, R413-3).",
+        "Très gênants : stationnement sur un passage piéton, sur une voie réservée, 5 m en amont d’un passage, sur une place handicapé (R417-11).",
+        "STOP : arrêt, céder, s’engager sans danger. Giratoire : céder à l’anneau.",
+        "Les feux prévalent sur les panneaux ; l’agent prévaut sur tout."
+      ],
+      "questions": [
+        {
+          "id": "signalisation.11.1",
+          "type": "mcq",
+          "prompt": "Ce panneau carré bleu à deux flèches opposées (dont une rouge), à un rétrécissement, signifie :",
+          "choices": [
+            "Vous devez céder le passage à la circulation en sens inverse",
+            "La route est à sens unique sur ce rétrécissement",
+            "Le dépassement est interdit jusqu’à la fin du rétrécissement",
+            "Vous êtes prioritaire sur la circulation en sens inverse"
+          ],
+          "answerIndex": 3,
+          "explanation": "C18 : priorité par rapport à la circulation venant en sens inverse. Le panneau inverse est B15.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C18",
+            "alt": "Panneau carré à fond bleu avec deux flèches opposées dont une rouge : priorité par rapport à la circulation venant en sens inverse."
+          }
+        },
+        {
+          "id": "signalisation.11.2",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur B15 et C18 sont exactes ?",
+          "choices": [
+            "Sous B15, la ligne d’effet d’alternat matérialise où s’arrêter le cas échéant",
+            "C18 : vous avez la priorité sur la circulation en sens inverse",
+            "B15 : vous devez céder le passage à la circulation en sens inverse",
+            "B15 est un panneau d’indication"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "B15 est un panneau d’interdiction (rond bordé de rouge), C18 un panneau d’indication (carré bleu).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.3",
+          "type": "mcq",
+          "prompt": "Hors agglomération, sur une route à deux chaussées séparées par un terre-plein central, sans panneau ni pluie, la vitesse maximale est :",
+          "choices": [
+            "110 km/h",
+            "130 km/h",
+            "90 km/h",
+            "80 km/h"
+          ],
+          "answerIndex": 0,
+          "explanation": "R413-2 I 2° : 110 km/h sur les routes à deux chaussées séparées par un terre-plein central.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.4",
+          "type": "mcq",
+          "prompt": "Sur une autoroute limitée à 130 km/h, que devient cette vitesse en cas de pluie ?",
+          "choices": [
+            "90 km/h",
+            "100 km/h",
+            "110 km/h",
+            "120 km/h"
+          ],
+          "answerIndex": 2,
+          "explanation": "R413-2 II 1° : 110 km/h sur les sections d’autoroutes où la limite normale est de 130 km/h.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.5",
+          "type": "blank",
+          "prompt": "Hors agglomération, sur une route à double sens sans terre-plein central ni signalisation contraire, la vitesse maximale est de ___ km/h.",
+          "options": [
+            "70",
+            "80",
+            "100",
+            "90"
+          ],
+          "answerIndex": 1,
+          "explanation": "R413-2 I 3° : 80 km/h sur les autres routes (90 km/h seulement sur les sections signalées comportant au moins deux voies affectées à un même sens).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.6",
+          "type": "mcq",
+          "prompt": "Sur une route à double sens ordinaire hors agglomération, sans autre signalisation, la vitesse maximale après un panneau B33 (fin de limitation de vitesse) est :",
+          "choices": [
+            "Illimitée tant que les conditions le permettent",
+            "110 km/h, comme sur route à chaussées séparées",
+            "La vitesse par défaut de cette route : 80 km/h",
+            "130 km/h comme sur une autoroute"
+          ],
+          "answerIndex": 2,
+          "explanation": "La fin d’une limitation locale ramène à la vitesse maximale fixée par défaut par R413-2 hors agglomération, ou R413-3 (50 km/h) en agglomération.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.7",
+          "type": "multi",
+          "prompt": "Quels panneaux vous obligent à céder le passage ?",
+          "choices": [
+            "C18 : priorité par rapport à la circulation en sens inverse",
+            "B15 : cédez le passage à la circulation venant en sens inverse",
+            "STOP (AB4)",
+            "Cédez le passage (AB3a)",
+            "AB6 : route prioritaire"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "C18 et AB6 donnent la priorité ; AB3a, AB4 et B15 imposent de céder.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.8",
+          "type": "mcq",
+          "prompt": "Vous stationnez à 3 m avant un passage pour piétons, dans le sens de la circulation, hors emplacement matérialisé. Ce stationnement est :",
+          "choices": [
+            "Autorisé",
+            "Simplement gênant",
+            "Interdit seulement la nuit",
+            "Très gênant"
+          ],
+          "answerIndex": 3,
+          "explanation": "R417-11 I 8° c : très gênant (pour un véhicule motorisé) sur une distance de cinq mètres en amont des passages piétons, hors emplacements matérialisés (4e classe, fourrière possible).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.9",
+          "type": "multi",
+          "prompt": "Quels arrêts ou stationnements sont considérés comme très gênants ?",
+          "choices": [
+            "Sur un emplacement réservé aux titulaires de la carte de stationnement pour personnes handicapées",
+            "Sur une voie réservée à certaines catégories de véhicules, sauf nécessité absolue",
+            "Devant l’entrée carrossable d’un immeuble riverain",
+            "Sur un passage réservé à la traversée des piétons"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "R417-11 I 5°, 1° et 3°. Devant une entrée carrossable, le stationnement est gênant (R417-10 III 1°), non très gênant.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.11.10",
+          "type": "order",
+          "prompt": "Rangez dans l’ordre les gestes devant un STOP.",
+          "items": [
+            "Marquer un temps d’arrêt à la limite de la chaussée abordée",
+            "Observer la ou les autres routes",
+            "Céder le passage aux véhicules des autres routes",
+            "S’engager seulement si l’on peut le faire sans danger"
+          ],
+          "explanation": "R415-6 : temps d’arrêt à la limite de la chaussée, puis céder le passage, puis s’engager après s’être assuré qu’on le peut sans danger.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-stop-libre",
+            "alt": "Une voiture arrive à un STOP sans circulation visible ; elle s’arrête complètement à la ligne continue, puis repart."
+          }
+        },
+        {
+          "id": "signalisation.11.11",
+          "type": "multi",
+          "prompt": "Vous abordez un giratoire alors qu’une voiture circule sur l’anneau. Quelles affirmations sont exactes ?",
+          "choices": [
+            "La priorité à droite s’applique",
+            "La règle vaut quel que soit le classement de la route que vous quittez",
+            "Ne pas céder est puni d’un retrait de 4 points",
+            "Vous lui cédez le passage"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "R415-10 : céder aux usagers circulant sur la chaussée qui ceinture le giratoire ; contravention de 4e classe, 4 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842250",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "signalisation-giratoire",
+            "alt": "Voiture bleue à l’entrée d’un giratoire à quatre branches. Une voiture rouge sur l’anneau passe devant elle ; l’ego s’engage ensuite."
+          }
+        },
+        {
+          "id": "signalisation.11.12",
+          "type": "truefalse",
+          "prompt": "Lorsqu’un feu tricolore fonctionne, il prévaut sur les panneaux de priorité de l’intersection.",
+          "answer": true,
+          "explanation": "R411-25 : les indications des feux de signalisation lumineux prévalent sur celles données par les signaux routiers réglementant la priorité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842087",
+            "date": "2001-03-25",
+            "ref": "Code de la route R411-25",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}

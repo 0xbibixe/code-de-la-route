@@ -1,0 +1,142 @@
+[
+  {
+    "id": "signalisation-feu-ligne-arret",
+    "kind": "scene",
+    "title": "Feu rouge avec ligne d’arrêt",
+    "brief": "Vue de dessus, carrefour à feux, route à sens unique de bas en haut. Voiture bleue (ego) à 30 m de la ligne d’arrêt, roulant à 40 km/h. Une ligne d’arrêt blanche continue est tracée à 6 m avant le feu ; un passage pour piétons (bandes blanches) est situé au-delà de la ligne, juste avant l’intersection. Feu tricolore côté droit au niveau de la ligne : rouge fixe dès t=0. Séquence 6 s : la voiture ralentit et s’immobilise pare-chocs avant à 1 m derrière la ligne d’arrêt (t=4 s), puis reste arrêtée (t=6 s). Légendes : « Feu rouge », « Ligne d’arrêt », « Passage piétons ». Aucun autre usager.",
+    "correctAnswerSummary": "S’arrêter derrière la ligne d’arrêt matérialisée, avant le passage pour piétons (R412-30 1°)."
+  },
+  {
+    "id": "signalisation-feu-sans-ligne",
+    "kind": "scene",
+    "title": "Feu rouge sans ligne d’arrêt",
+    "brief": "Vue de dessus, route à sens unique de bas en haut. Voiture rouge (ego) à 25 m du passage pour piétons, 30 km/h. Aucune ligne d’arrêt. Un passage pour piétons (bandes blanches) précède le feu de 5 m ; le feu tricolore (côté droit, au-delà du passage) est au rouge fixe dès t=0. Séquence 6 s : la voiture ralentit puis s’immobilise juste avant le passage pour piétons (t=4 s) et y reste. Légendes : « Feu rouge », « Passage piétons ». Aucun piéton.",
+    "correctAnswerSummary": "Sans ligne d’arrêt, s’arrêter avant le passage pour piétons s’il précède le feu (R412-30 2°)."
+  },
+  {
+    "id": "signalisation-feu-jaune-fixe",
+    "kind": "scene",
+    "title": "Le feu passe au jaune fixe",
+    "brief": "Vue de dessus, carrefour à feux, route à sens unique de bas en haut, route à sec, limitée à 50 km/h. Voiture verte (ego) à 50 km/h, à 60 m de la ligne d’arrêt. À t=1 s le feu passe du vert au jaune fixe. Séquence 7 s : la voiture freine normalement et s’immobilise derrière la ligne (t=6 s) ; le feu passe au rouge à t=4 s. Légendes : « Jaune fixe : je peux m’arrêter en sécurité », distance 60 m affichée. Aucun véhicule derrière.",
+    "correctAnswerSummary": "S’arrêter : au jaune fixe on marque l’arrêt sauf si on ne peut plus arrêter son véhicule dans des conditions de sécurité suffisantes (R412-31) ; ici l’arrêt est possible."
+  },
+  {
+    "id": "signalisation-feu-vert-bloque",
+    "kind": "scene",
+    "title": "Feu vert mais file arrêtée au-delà du carrefour",
+    "brief": "Vue de dessus, carrefour à feux, route de bas en haut. Voiture bleue (ego) arrêtée à la ligne, feu vert dès t=0. De l’autre côté du carrefour, une file de 4 voitures est immobilisée dans la rue de sortie, sans espace libre ; l’espace du carrefour est libre mais l’ego serait bloqué dans l’intersection si elle avançait. Des voitures grises attendent sur la voie transversale au feu rouge. Séquence 6 s : l’ego reste derrière la ligne malgré le vert ; à t=5 s le feu passe au jaune, l’ego n’a pas bougé. Légendes : « Feu vert », « Sortie bloquée ».",
+    "correctAnswerSummary": "Ne pas s’engager : au vert, on n’entre dans l’intersection que si l’on ne risque pas d’y être immobilisé en empêchant le passage des autres véhicules (R412-33, R415-2)."
+  },
+  {
+    "id": "signalisation-feu-vert-pieton",
+    "kind": "scene",
+    "title": "Virage à droite au vert, piéton qui traverse",
+    "brief": "Vue de dessus, carrefour à feux. Voiture jaune (ego) arrêtée à la ligne, clignotant droit allumé, feu vert dès t=0. Sur la rue à droite, un piéton (feu piéton vert) est engagé sur le passage et marche à 1,3 m/s ; il est au milieu de la chaussée. Séquence 7 s : l’ego avance lentement au début du virage (t=2 s) puis s’arrête avant le passage (t=3 s) et attend ; le piéton finit de traverser (t=6 s), l’ego repart (t=7 s). Légendes : « Feu vert pour moi », « Piéton engagé ».",
+    "correctAnswerSummary": "Céder le passage au piéton engagé, même avec le feu vert (R415-11)."
+  },
+  {
+    "id": "signalisation-feu-jaune-clignotant",
+    "kind": "scene",
+    "title": "Feux tricolores en panne : jaune clignotant",
+    "brief": "Vue de dessus, carrefour en croix sans panneau de priorité, feux tricolores avec seul l’élément central jaune clignotant (installation en panne). Voiture bleue (ego) venant du bas ; une voiture rouge arrive de la rue à droite à vitesse équivalente, un piéton attend au bord du trottoir gauche. Séquence 7 s : l’ego ralentit à t=2 s, laisse passer la voiture rouge (t=2-5 s) puis s’engage avec prudence (t=6 s). Légendes : « Jaune clignotant au milieu : prudence », « Priorité à droite ».",
+    "correctAnswerSummary": "Passer avec prudence en appliquant les règles de priorité du code, donc priorité à droite : céder à la voiture rouge (R412-32)."
+  },
+  {
+    "id": "signalisation-feu-r24-pn",
+    "kind": "scene",
+    "title": "Passage à niveau : deux feux rouges clignotants",
+    "brief": "Vue de côté puis de dessus, passage à niveau avec deux feux rouges clignotants (R24) de part et d’autre de la chaussée, sonnerie, demi-barrières en train de descendre. Voiture bleue (ego) à 40 m, 50 km/h ; aucun train visible. Séquence 7 s : feux clignotants dès t=0, barrières descendent t=1-3 s ; l’ego freine et s’arrête avant le passage à niveau (t=5 s). Un train traverse de la droite vers la gauche à t=6 s. Légendes : « Feux rouges clignotants = arrêt absolu ».",
+    "correctAnswerSummary": "S’arrêter : le feu rouge clignotant R24 impose l’arrêt absolu à tous les véhicules et piétons."
+  },
+  {
+    "id": "signalisation-feu-r13c",
+    "kind": "scene",
+    "title": "Feu cycliste vert, feu voiture rouge",
+    "brief": "Vue de dessus, carrefour à feux, voie de circulation avec une piste cyclable adjacente. Deux signaux côte à côte : un tricolore circulaire R11 au rouge (voitures) et un tricolore avec pictogramme vélo R13c au vert (cyclistes). Voiture bleue (ego) arrêtée à la ligne, un cycliste à sa droite. Séquence 6 s : le cycliste démarre et traverse (t=2 s) ; l’ego reste immobile. Légendes : « R11 rouge », « Feu vélo vert ».",
+    "correctAnswerSummary": "La voiture reste à l’arrêt : le signal modal vélo ne s’adresse qu’aux cyclistes, la voiture suit le feu R11 rouge (arrêté du 24 novembre 1967, art. 7, 5 c)."
+  },
+  {
+    "id": "signalisation-feu-r19-velo",
+    "kind": "scene",
+    "title": "Cédez-le-passage cycliste au feu rouge (R19)",
+    "brief": "Vue de dessus, carrefour à feux. Feu tricolore R11 au rouge ; sous ce feu un petit signal jaune clignotant avec pictogramme vélo et flèche à droite (R19). Voiture bleue (ego) arrêtée à la ligne ; un cycliste à sa droite. Piéton sur le passage de droite. Séquence 7 s : le cycliste cède au piéton (t=2-4 s) puis tourne à droite (t=5 s) ; l’ego reste immobile tout le temps. Légendes : « Jaune clignotant vélo + flèche », « Voiture : rouge ».",
+    "correctAnswerSummary": "L’automobiliste reste à l’arrêt : R19 est une signalisation distincte destinée exclusivement aux cyclistes (R415-15 ; arrêté de 1967, art. 7, 5 i)."
+  },
+  {
+    "id": "signalisation-marq-ligne-continue",
+    "kind": "scene",
+    "title": "Ligne continue axiale",
+    "brief": "Vue de dessus, route à deux sens, ligne axiale continue blanche. Voiture bleue (ego) roulant à 70 km/h derrière un camion à 50 km/h ; en sens inverse, une voiture grise à 200 m. Séquence 6 s : l’ego se déporte à t=2 s et franchit la ligne continue à t=3 s ; un message « Ligne continue franchie » apparaît à t=3 s. Légendes : « Ligne continue ».",
+    "correctAnswerSummary": "Le franchissement d’une ligne continue axiale est interdit : retrait de 3 points (chevauchement : 1 point) (R412-19)."
+  },
+  {
+    "id": "signalisation-marq-ligne-accolee",
+    "kind": "scene",
+    "title": "Ligne continue accolée à une discontinue",
+    "brief": "Vue de dessus, route à deux sens. L’axe comporte une ligne continue accolée à une ligne discontinue : la discontinue est du côté de la voiture bleue (ego), la continue du côté opposé ; la ligne discontinue se termine 80 m devant. Voiture bleue derrière un tracteur lent. Séquence 8 s : l’ego déboîte à t=1 s, dépasse le tracteur et se rabat à t=6 s, avant la fin de la ligne discontinue (repère à 80 m). Légendes : « Discontinue de mon côté », « Fin des traits ».",
+    "correctAnswerSummary": "On peut franchir ou chevaucher la ligne continue si la discontinue est du côté du véhicule au début de la manœuvre et si la manœuvre est terminée avant la fin de la ligne discontinue (R412-20)."
+  },
+  {
+    "id": "signalisation-marq-depassement-velo",
+    "kind": "scene",
+    "title": "Dépassement d’un cycliste sur ligne continue",
+    "brief": "Vue de dessus, route de campagne hors agglomération, ligne axiale continue, visibilité dégagée, aucune circulation en sens inverse sur 300 m. Cycliste roulant à droite à 20 km/h ; voiture bleue (ego) à 70 km/h derrière lui. Séquence 8 s : l’ego se déporte à t=2 s en chevauchant la ligne continue sans la franchir complètement, garde 1,5 m d’écart latéral (cote affichée), dépasse le cycliste (t=4 s) et se rabat (t=6 s). Légendes : « Chevauchement de la ligne continue », « 1,5 m ».",
+    "correctAnswerSummary": "Le chevauchement de la ligne continue est autorisé pour dépasser un cycle dans les conditions de l’article R414-4, avec 1,5 m minimum d’écart latéral hors agglomération ; le franchissement reste interdit (R412-19)."
+  },
+  {
+    "id": "signalisation-marq-stop-ligne",
+    "kind": "scene",
+    "title": "STOP : où s’arrêter",
+    "brief": "Vue de dessus, intersection en T. Voiture bleue (ego) arrive sur une route secondaire ; panneau STOP à droite, ligne continue blanche large (0,50 m) transversale à 3 m du panneau, au bord de la chaussée abordée ; route prioritaire visible au bout. Aucune circulation visible. Séquence 7 s : l’ego s’arrête pare-chocs à la ligne continue (t=3 s), reste 2 s à l’arrêt, regarde à gauche et à droite (flèches de regard), puis s’engage (t=6 s). Légendes : « STOP », « Ligne continue ».",
+    "correctAnswerSummary": "Marquer un temps d’arrêt à la limite de la chaussée abordée (ligne continue), même sans circulation visible, puis céder et s’engager sans danger (R415-6)."
+  },
+  {
+    "id": "signalisation-marq-zigzag-bus",
+    "kind": "scene",
+    "title": "Zigzag jaune à un arrêt de bus",
+    "brief": "Vue de dessus, rue en agglomération, côté droit : arrêt de bus avec une ligne jaune en zigzag sur 15 m le long de la bordure et le panneau C6 ; voiture bleue (ego) en circulation, à l’approche ; un autobus arrêté à la station, passagers montant. Séquence 6 s : l’ego ralentit (t=2 s), hésite à s’arrêter pour déposer un passager sur la zone en zigzag, puis dépasse la zone sans s’arrêter (t=5 s). Légendes : « Ligne jaune en zigzag ».",
+    "correctAnswerSummary": "L’arrêt est interdit sur toute la zone marquée aux véhicules autres que les autobus desservant la station, pendant la période où circulent les autobus (arrêté de 1967, art. 8)."
+  },
+  {
+    "id": "signalisation-marq-sas-velo",
+    "kind": "scene",
+    "title": "Deux lignes d’arrêt au feu",
+    "brief": "Vue de dessus, carrefour à feux avec deux lignes d’arrêt distinctes : une ligne arrière pour les voitures, une ligne avancée (2 à 3 m plus loin) pour les cycles, EDPM, avec l’espace entre les deux. Voiture bleue (ego) arrêtée derrière la ligne arrière, feu vert ; la circulation devant le carrefour est bloquée : l’ego avancerait dans l’espace entre les lignes et y resterait immobilisé. Des cyclistes attendent devant la ligne avancée. Séquence 6 s : le feu passe au vert (t=1 s), la file devant ne bouge pas, l’ego reste derrière la ligne arrière. Légendes : « Ligne voitures », « Ligne cycles ».",
+    "correctAnswerSummary": "Ne pas s’engager dans l’espace compris entre les deux lignes d’arrêt si le véhicule risque d’y être immobilisé (R415-2 al. 2, R415-15)."
+  },
+  {
+    "id": "signalisation-marq-alternat",
+    "kind": "scene",
+    "title": "Rétrécissement avec B15 et ligne d’alternat",
+    "brief": "Vue de dessus, route rétrécie à une seule voie au passage d’un pont. Panneau B15 (cédez le passage à la circulation en sens inverse) côté de la voiture bleue (ego), ligne d’effet d’alternat discontinue au droit du panneau. Une camionnette blanche est déjà engagée sur le pont en sens inverse. Séquence 7 s : l’ego ralentit (t=1 s) et s’arrête à la ligne d’alternat (t=3 s) ; la camionnette passe (t=3-6 s), puis l’ego s’engage (t=7 s). Légendes : « B15 : je cède », « Ligne d’effet d’alternat ».",
+    "correctAnswerSummary": "S’arrêter à la ligne d’effet d’alternat et céder le passage à la circulation venant en sens inverse déjà engagée (B15)."
+  },
+  {
+    "id": "signalisation-agent-vert",
+    "kind": "scene",
+    "title": "Agent de circulation face à un feu vert",
+    "brief": "Vue de dessus, carrefour à feux, feu vert pour la voiture bleue (ego) qui s’approche à 30 km/h. Un agent de police en uniforme, au centre du carrefour, face à l’ego, lève le bras pour ordonner l’arrêt (silhouette bien visible, brassard). Séquence 6 s : l’ego ralentit à t=1 s et s’immobilise avant le carrefour (t=4 s) ; l’agent donne ensuite le signal de passage (t=6 s). Légendes : « Feu vert », « Agent : arrêt ».",
+    "correctAnswerSummary": "S’arrêter : les indications des agents réglant la circulation prévalent sur les feux et toute signalisation (R411-28)."
+  },
+  {
+    "id": "signalisation-vehicule-prioritaire",
+    "kind": "scene",
+    "title": "Véhicule de secours avec avertisseurs",
+    "brief": "Vue de dessus, route à deux voies de même sens en agglomération. Voiture bleue (ego) sur la voie de droite à 40 km/h ; une ambulance (gyrophare allumé, sirène) arrive par l’arrière sur la voie de gauche puis se rabat derrière l’ego, trop près pour passer. Séquence 7 s : l’ego met son clignotant droit (t=1 s), se range au bord (t=3 s) et ralentit ; l’ambulance dépasse (t=4-6 s). Légendes : « Avertisseurs spéciaux », « Je me range ».",
+    "correctAnswerSummary": "Céder le passage en se rangeant : en toutes circonstances, tout conducteur cède aux véhicules d’intérêt général prioritaires annonçant leur approche par leurs avertisseurs spéciaux (R415-12)."
+  },
+  {
+    "id": "signalisation-stop-libre",
+    "kind": "scene",
+    "title": "STOP sans circulation visible",
+    "brief": "Vue de dessus, croisement rural, ego arrive sur un STOP, aucune circulation visible sur la route prioritaire, visibilité dégagée. Séquence 6 s : l’ego ralentit (t=2 s), s’arrête complètement à la ligne continue (t=3,5 s) puis repart (t=5 s). Légendes : « STOP », « Route libre ».",
+    "correctAnswerSummary": "Marquer l’arrêt à la limite de la chaussée même si la route est libre (R415-6)."
+  },
+  {
+    "id": "signalisation-giratoire",
+    "kind": "scene",
+    "title": "Entrée dans un giratoire",
+    "brief": "Vue de dessus, giratoire à quatre branches, panneau AB25 à l’approche. Voiture bleue (ego) à l’entrée ; une voiture rouge circule sur l’anneau et arrive à gauche de l’ego. Séquence 7 s : l’ego ralentit (t=1 s), s’arrête à la limite de l’anneau (t=3 s) et laisse passer la voiture rouge (t=3-5 s) puis s’engage (t=6 s). Légendes : « Anneau : priorité ».",
+    "correctAnswerSummary": "Céder le passage aux usagers circulant sur la chaussée qui ceinture le carrefour (R415-10)."
+  }
+]

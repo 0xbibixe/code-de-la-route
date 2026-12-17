@@ -1,0 +1,394 @@
+[
+  {
+    "code": "A13b",
+    "name": "Passage pour piétons",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Piéton noir marchant sur un passage (bandes) : passage pour piétons."
+  },
+  {
+    "code": "A14",
+    "name": "Autres dangers. La nature du danger pouvant ou non être précisée par un panonceau",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Point d’exclamation noir (autres dangers)."
+  },
+  {
+    "code": "A17",
+    "name": "Annonce de feux tricolores",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge ; symbole tricolore (rouge, jaune, vert) sur boîtier noir",
+    "pictogramDescription": "Feu tricolore vertical avec trois feux rouge, jaune, vert."
+  },
+  {
+    "code": "A1a",
+    "name": "Virage à droite",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Flèche noire dessinant un virage à droite (route qui plie vers la droite)."
+  },
+  {
+    "code": "A21",
+    "name": "Débouché de cyclistes venant de droite ou de gauche",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Cycliste noir de profil (débouché de cyclistes)."
+  },
+  {
+    "code": "A2b",
+    "name": "Ralentisseur de type dos-d'âne",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Profil noir d’un ralentisseur de type dos-d’âne (bosse sur la chaussée) vu de côté."
+  },
+  {
+    "code": "A8",
+    "name": "Passage à niveau sans barrière ni demi-barrière (variantes : + panonceau M9 feux clignotants ; + panonceau M5 STOP avec AB4)",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Locomotive à vapeur noire vue de côté (passage à niveau sans barrière)."
+  },
+  {
+    "code": "AB1",
+    "name": "Intersection où le conducteur est tenu de céder le passage aux véhicules débouchant de la ou des routes situées à sa droite",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Croix noire (deux routes de même importance qui se croisent à angle droit)."
+  },
+  {
+    "code": "AB25",
+    "name": "Carrefour à sens giratoire",
+    "shape": "triangle équilatéral pointe vers le haut",
+    "colors": "fond blanc, bordure rouge (listel blanc), symbole noir",
+    "pictogramDescription": "Trois flèches noires courbes disposées en cercle (sens giratoire)."
+  },
+  {
+    "code": "AB3a",
+    "name": "Cédez le passage à l'intersection",
+    "shape": "triangle équilatéral pointe vers le BAS",
+    "colors": "fond blanc, large bordure rouge, listel blanc ; aucun pictogramme",
+    "pictogramDescription": "Pas de pictogramme : triangle vide pointe en bas (accompagné normalement du panonceau M9c)."
+  },
+  {
+    "code": "AB3b",
+    "name": "Cédez le passage à l'intersection",
+    "shape": "triangle pointe vers le bas surmontant un panonceau rectangulaire",
+    "colors": "fond blanc, bordure rouge ; panonceau blanc à inscription noire",
+    "pictogramDescription": "AB3a au-dessus d’un panonceau M1 indiquant une distance en mètres."
+  },
+  {
+    "code": "AB4",
+    "name": "Arrêt à l'intersection dans les conditions définies à l'article R 415-6 du code de la route",
+    "shape": "octogone régulier",
+    "colors": "fond rouge, listel blanc, lettres blanches",
+    "pictogramDescription": "Mot STOP en lettres blanches majuscules."
+  },
+  {
+    "code": "AB6",
+    "name": "Indication du caractère prioritaire d'une route",
+    "shape": "carré posé sur la pointe (losange)",
+    "colors": "listel noir, centre carré jaune avec listel noir, espace intermédiaire blanc",
+    "pictogramDescription": "Carré jaune central dans un carré blanc, posé sur la pointe."
+  },
+  {
+    "code": "AB7",
+    "name": "Fin du caractère prioritaire d'une route",
+    "shape": "carré posé sur la pointe (losange)",
+    "colors": "comme AB6, barré d’une bande noire diagonale",
+    "pictogramDescription": "Même losange qu’AB6 avec une bande noire oblique de fin."
+  },
+  {
+    "code": "B0",
+    "name": "Circulation interdite à tout véhicule dans les deux sens",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, listel blanc",
+    "pictogramDescription": "Aucun pictogramme : disque blanc entièrement vide bordé de rouge."
+  },
+  {
+    "code": "B1",
+    "name": "Sens interdit à tout véhicule",
+    "shape": "disque",
+    "colors": "fond rouge, listel blanc, barre blanche",
+    "pictogramDescription": "Barre horizontale blanche au centre (sens interdit)."
+  },
+  {
+    "code": "B12",
+    "name": "Accès interdit aux véhicules dont la hauteur, chargement compris, est supérieure au nombre indiqué",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, inscriptions noires",
+    "pictogramDescription": "Deux flèches verticales opposées encadrant une hauteur en mètres (ex. 3,2 m)."
+  },
+  {
+    "code": "B15",
+    "name": "Cédez le passage à la circulation venant en sens inverse",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, listel blanc ; une flèche rouge, une flèche noire",
+    "pictogramDescription": "Deux flèches verticales de sens opposés, l’une rouge, l’autre noire (voir planche officielle B15 pour l’orientation)."
+  },
+  {
+    "code": "B21c1",
+    "name": "Direction obligatoire à la prochaine intersection : à droite",
+    "shape": "disque",
+    "colors": "fond bleu, listel blanc, flèche blanche",
+    "pictogramDescription": "Flèche blanche tournant vers la droite (direction obligatoire à droite)."
+  },
+  {
+    "code": "B22b",
+    "name": "Chemin obligatoire pour piétons et réservée aux piétons",
+    "shape": "disque",
+    "colors": "fond bleu, listel blanc, pictogramme blanc",
+    "pictogramDescription": "Deux silhouettes de piétons blanches (adulte et enfant)."
+  },
+  {
+    "code": "B25",
+    "name": "Vitesse minimale obligatoire",
+    "shape": "disque",
+    "colors": "fond bleu, listel blanc, chiffres blancs",
+    "pictogramDescription": "Nombre blanc (ex. 50) : vitesse minimale obligatoire."
+  },
+  {
+    "code": "B26",
+    "name": "Chaînes à neige obligatoires sur au moins deux roues motrices",
+    "shape": "disque",
+    "colors": "fond bleu, listel blanc, pictogramme blanc",
+    "pictogramDescription": "Pneu blanc entouré de chaînes (chaînes à neige obligatoires)."
+  },
+  {
+    "code": "B27a",
+    "name": "Voie réservée aux véhicules de transports en commun des lignes régulières dûment autorisées par l'autorité détentrice du pouvoir de police de la circulation",
+    "shape": "disque",
+    "colors": "fond bleu, listel blanc, pictogramme blanc",
+    "pictogramDescription": "Autobus blanc de face ou de profil (voie réservée aux transports en commun)."
+  },
+  {
+    "code": "B2a",
+    "name": "Interdiction de tourner à gauche à la prochaine intersection",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, flèche noire, barre oblique rouge",
+    "pictogramDescription": "Flèche noire de virage à gauche barrée d’une diagonale rouge (interdiction de tourner à gauche)."
+  },
+  {
+    "code": "B2c",
+    "name": "Interdiction de faire demi-tour sur la route suivie jusqu'à la prochaine intersection",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, pictogramme noir, barre oblique rouge",
+    "pictogramDescription": "Flèche noire en U (demi-tour) barrée d’une diagonale rouge."
+  },
+  {
+    "code": "B3",
+    "name": "Interdiction de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge ; pictogramme noir et rouge",
+    "pictogramDescription": "Deux voitures de profil côte à côte, l’une rouge (celle qui dépasse), l’autre noire : interdiction de dépasser."
+  },
+  {
+    "code": "B30",
+    "name": "Entrée d'une zone à vitesse limitée à 30 km / h",
+    "shape": "rectangle, petit côté horizontal",
+    "colors": "fond blanc, listel rouge, écriture noire",
+    "pictogramDescription": "Mention « ZONE 30 » avec reproduction du panneau B14 limité à 30."
+  },
+  {
+    "code": "B31",
+    "name": "Fin de toutes les interdictions précédemment signalées, imposées aux véhicules en mouvement",
+    "shape": "disque",
+    "colors": "fond blanc, listel noir, barre oblique noire",
+    "pictogramDescription": "Barre oblique noire sans pictogramme (fin de toutes les interdictions)."
+  },
+  {
+    "code": "B33",
+    "name": "Fin de limitation de vitesse",
+    "shape": "disque",
+    "colors": "fond blanc, listel noir, chiffres gris, barre oblique noire",
+    "pictogramDescription": "Nombre grisé (ex. 50) barré d’une diagonale noire : fin de limitation de vitesse."
+  },
+  {
+    "code": "B3a",
+    "name": "Interdiction aux véhicules automobiles, véhicules articulés, trains doubles ou ensembles de véhicules, affectés au transport de marchandises dont le poids to…",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge ; pictogramme noir et rouge",
+    "pictogramDescription": "Camion à côté d’une voiture, interdiction de dépasser pour poids lourds (voir planche officielle B3a)."
+  },
+  {
+    "code": "B52",
+    "name": "Entrée d'une zone de rencontre",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, pictogrammes blancs, insert B14 20 km/h",
+    "pictogramDescription": "Silhouettes blanches (piéton, enfant, voiture, vélo) et rond de limitation à 20."
+  },
+  {
+    "code": "B54",
+    "name": "Entrée d'aire piétonne",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, pictogrammes blancs",
+    "pictogramDescription": "Silhouettes blanches de piétons (adulte et enfant), zone réservée aux piétons."
+  },
+  {
+    "code": "B56",
+    "name": "Entrée de zone de circulation restreinte",
+    "shape": "rectangle, petit côté horizontal",
+    "colors": "fond blanc, listel rouge, écriture noire",
+    "pictogramDescription": "Reproduction du panneau B0 (disque blanc bordé de rouge) accompagnée d’inscriptions."
+  },
+  {
+    "code": "B6d",
+    "name": "Arrêt et stationnement interdits",
+    "shape": "disque",
+    "colors": "fond bleu, bordure rouge, listel blanc, croix rouge",
+    "pictogramDescription": "Deux barres rouges en croix sur fond bleu (arrêt et stationnement interdits)."
+  },
+  {
+    "code": "B8",
+    "name": "Accès interdit aux véhicules affectés au transport de marchandises",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, pictogramme noir",
+    "pictogramDescription": "Camion noir de profil (transport de marchandises)."
+  },
+  {
+    "code": "B9b",
+    "name": "Accès interdit aux cycles ",
+    "shape": "disque",
+    "colors": "fond blanc, bordure rouge, pictogramme noir",
+    "pictogramDescription": "Cycle noir de profil (accès interdit aux cycles)."
+  },
+  {
+    "code": "C111",
+    "name": "Entrée d'un tunnel. Ce panneau indique l'entrée d'un tunnel où il est interdit de faire demi-tour, de s'arrêter et de stationner en dehors des emplacements d…",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, pictogramme blanc",
+    "pictogramDescription": "Entrée blanche d’un tunnel (arche) vue de face."
+  },
+  {
+    "code": "C113",
+    "name": "Piste ou bande cyclable conseillée et réservée aux cycles à deux ou trois roues",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, pictogramme blanc",
+    "pictogramDescription": "Cycle blanc sur une bande (piste ou bande cyclable conseillée)."
+  },
+  {
+    "code": "C12",
+    "name": "Circulation à sens unique",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, flèche blanche",
+    "pictogramDescription": "Flèche blanche verticale (sens unique)."
+  },
+  {
+    "code": "C13a",
+    "name": "Impasse",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc ; pictogramme blanc avec élément rouge",
+    "pictogramDescription": "Forme de T : tige blanche et barre transversale rouge (impasse)."
+  },
+  {
+    "code": "C18",
+    "name": "Priorité par rapport à la circulation venant en sens inverse",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc ; flèches dont une rouge",
+    "pictogramDescription": "Deux flèches verticales opposées, l’une blanche (priorité), l’autre rouge (voir planche officielle C18)."
+  },
+  {
+    "code": "C20a",
+    "name": "Passage pour piétons",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc ; triangle blanc, pictogramme noir",
+    "pictogramDescription": "Triangle blanc contenant un piéton noir sur un passage."
+  },
+  {
+    "code": "C26a",
+    "name": "Voie de détresse à droite",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc ; pictogramme blanc avec élément rouge",
+    "pictogramDescription": "Voie de détresse à droite : voie montante blanche et élément rouge (voir planche officielle C26a)."
+  },
+  {
+    "code": "C4a",
+    "name": "Vitesse conseillée. Ce panneau indique la vitesse à laquelle il est conseillé de circuler si les circonstances le permettent et si l'usager n'est pas tenu de…",
+    "shape": "carré",
+    "colors": "fond bleu, listel blanc, inscription blanche",
+    "pictogramDescription": "Nombre blanc (ex. 70) avec la mention km/h : vitesse conseillée."
+  },
+  {
+    "code": "D21a",
+    "name": "Indication d'une direction comportant une indication de distance",
+    "shape": "rectangle terminé en pointe de flèche",
+    "colors": "fond bleu, vert ou blanc selon la voirie ; inscriptions contrastées",
+    "pictogramDescription": "Nom d’une destination avec indication de distance (ex. « Ville 12 »)."
+  },
+  {
+    "code": "EB10",
+    "name": "Entrée d'agglomération : il est de forme rectangulaire, à fond blanc avec une bordure rouge et un listel blanc ; les inscriptions sont de couleur noire",
+    "shape": "rectangle",
+    "colors": "fond blanc, bordure rouge, listel blanc, lettres noires",
+    "pictogramDescription": "Nom de l’agglomération en lettres noires."
+  },
+  {
+    "code": "J10",
+    "name": "Présignalisation d'un passage à niveau",
+    "shape": "balise rectangulaire verticale",
+    "colors": "fond blanc, 1 à 3 bandes rouges obliques",
+    "pictogramDescription": "Trois bandes rouges obliques (balise d’approche d’un passage à niveau)."
+  },
+  {
+    "code": "J7",
+    "name": "Manche à air indiquant l'endroit où souffle fréquemment un vent latéral violent ainsi que l'intensité et la direction de celui-ci",
+    "shape": "manche à air tronconique sur mât",
+    "colors": "bandes alternativement blanches et rouges",
+    "pictogramDescription": "Manche à air striée de bandes blanches et rouges."
+  },
+  {
+    "code": "M1",
+    "name": "Panonceau de distance",
+    "shape": "rectangle",
+    "colors": "fond blanc, sans listel, inscription noire",
+    "pictogramDescription": "Nombre de mètres (ex. 150 m)."
+  },
+  {
+    "code": "M12",
+    "name": "Autorisation conditionnelle de franchissement pour cycles",
+    "shape": "triangle équilatéral pointe vers le bas",
+    "colors": "fond blanc, bande rouge ; pictogramme jaune bordé de noir",
+    "pictogramDescription": "Feu tricolore ou bicolore et cycle jaune avec flèche, bordés de noir."
+  },
+  {
+    "code": "M6a",
+    "name": "Arrêt/stationnement gênant ou très gênant",
+    "shape": "rectangle",
+    "colors": "fond blanc, sans listel, pictogramme noir",
+    "pictogramDescription": "Pictogramme de mise en fourrière (voir planche officielle M6a)."
+  },
+  {
+    "code": "M7",
+    "name": "Panonceau schéma",
+    "shape": "rectangle (carré)",
+    "colors": "fond blanc, sans listel, schéma noir",
+    "pictogramDescription": "Schéma d’intersection avec les branches prioritaires tracées en trait large."
+  },
+  {
+    "code": "M9b",
+    "name": "Fils de contact < 6 m",
+    "shape": "rectangle",
+    "colors": "fond blanc, sans listel, éclair rouge",
+    "pictogramDescription": "Éclair rouge (fils de contact à moins de 6 m)."
+  },
+  {
+    "code": "M9c",
+    "name": "Cédez le passage",
+    "shape": "rectangle",
+    "colors": "fond blanc, sans listel, inscription noire",
+    "pictogramDescription": "Inscription « Cédez le passage »."
+  },
+  {
+    "code": "M9d",
+    "name": "Passage piéton surélevé",
+    "shape": "rectangle",
+    "colors": "fond blanc, sans listel, pictogramme noir",
+    "pictogramDescription": "Trapèze noir figurant un passage piétons surélevé (plateau)."
+  },
+  {
+    "code": "R17",
+    "name": "Signal pour véhicules de transport en commun",
+    "shape": "boîtier de feux à fond noir",
+    "colors": "trois feux blancs",
+    "pictogramDescription": "Trois feux blancs superposés : barre verticale (vert), disque (jaune), barre horizontale (rouge)."
+  }
+]
