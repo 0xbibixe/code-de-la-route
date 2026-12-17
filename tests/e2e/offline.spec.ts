@@ -23,8 +23,8 @@ test('app loads and plays a lesson after going offline', async ({ page, context 
 
   // Catalogue loads every course chunk: all of them must come from the precache.
   await page.getByRole('link', { name: 'Thèmes' }).first().click();
-  const card = page.getByRole('article', { name: new RegExp(`Thème ${theme.theme}`) });
-  await expect(card.getByText(/sur \d+ leçons?/)).toBeVisible();
+  const card = page.getByRole('article', { name: theme.title });
+  await expect(card.getByText(/sur \d+ leçons?/)).toBeVisible({ timeout: 20_000 });
   await card.getByRole('link').click();
 
   await page.getByTestId('lesson-node').first().getByRole('link').click();

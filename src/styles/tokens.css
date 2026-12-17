@@ -24,16 +24,16 @@
   --color-primary: #58cc02;
   --color-primary-contrast: #173300;
   --color-accent: #1cb0f6;
-  --color-success: #3b8500;
+  --color-success: #337300;
   --color-success-bg: #d7ffb8;
-  --color-danger: #d42b2b;
+  --color-danger: #b91c1c;
   --color-danger-bg: #ffdfe0;
   --color-on-danger: #ffffff;
   --color-on-success: #ffffff;
   --color-warning: #8f5300;
 
   /* Extensions (not part of the shared contract, safe to use in this app). */
-  --color-primary-ink: #3b8500;
+  --color-primary-ink: #337300;
   --color-primary-edge: #58a700;
   --color-primary-soft: #e5f8d0;
   --color-accent-edge: #1899d6;
