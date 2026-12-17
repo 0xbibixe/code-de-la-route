@@ -1,7 +1,14 @@
-/* App shell: sticky HUD on top, bottom tab bar on mobile, side rail from 1024px. */
+/* App shell: sticky HUD on top, bottom tab bar on phones, side rail from 768px (compact) and 1024px (wide). */
 
 .app {
+  --tabbar-h: 68px;
   min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app a,
+.app button {
+  touch-action: manipulation;
 }
 
 .app__column {
@@ -12,8 +19,10 @@
   width: 100%;
   max-width: var(--content-max);
   margin: 0 auto;
-  padding: var(--space-3) var(--space-3) calc(88px + env(safe-area-inset-bottom) + var(--space-4));
+  padding: var(--space-3) max(var(--space-3), env(safe-area-inset-right)) calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--space-4))
+    max(var(--space-3), env(safe-area-inset-left));
   outline: none;
+  overflow-wrap: anywhere;
 }
 
 /* Brand */
@@ -45,7 +54,8 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-2);
-  padding: calc(var(--space-1) + env(safe-area-inset-top)) var(--space-3) var(--space-1);
+  padding: calc(var(--space-1) + env(safe-area-inset-top)) max(var(--space-3), env(safe-area-inset-right)) var(--space-1)
+    max(var(--space-3), env(safe-area-inset-left));
   background: color-mix(in srgb, var(--color-bg) 88%, transparent);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border);
@@ -57,18 +67,30 @@
 
 .hud {
   display: flex;
+  flex-shrink: 0;
   gap: var(--space-1);
 }
 
 .hud__item {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
   min-height: var(--tap-min);
   padding: 0 var(--space-2);
   border-radius: var(--radius-pill);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Reserve room for 4-digit values so the HUD never shifts when a number grows. */
+.hud__item--xp {
+  min-width: 5.25rem;
+}
+
+.hud__item--hearts {
+  min-width: 3.75rem;
 }
 
 .hud__item--streak svg {
@@ -86,6 +108,15 @@
 @media (max-width: 479px) {
   .hud__item {
     padding: 0 6px;
+    gap: 4px;
+  }
+
+  .hud__item--xp {
+    min-width: 4.5rem;
+  }
+
+  .hud__item--hearts {
+    min-width: 3.25rem;
   }
 
   .brand__name {
@@ -93,20 +124,21 @@
   }
 }
 
-@media (max-width: 359px) {
+@media (max-width: 379px) {
   .brand__name {
     display: none;
   }
 }
 
-/* Tab bar (mobile) */
+/* Tab bar (phones): fixed, safe-area aware, never taller than --tabbar-h + inset. */
 .tabbar {
   position: fixed;
   inset: auto 0 0;
   z-index: 30;
   background: var(--color-surface);
   border-top: 1px solid var(--color-border);
-  padding-bottom: env(safe-area-inset-bottom);
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  -webkit-tap-highlight-color: transparent;
 }
 
 .tabbar__brand {
@@ -115,46 +147,81 @@
 
 .tabbar__list {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   max-width: var(--content-max);
   margin: 0 auto;
 }
 
 .tabbar__link {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 2px;
-  min-height: 64px;
-  padding: var(--space-1) 0;
+  min-width: 0;
+  min-height: calc(var(--tabbar-h) - 1px);
+  padding: var(--space-1) 2px;
   color: var(--color-text-muted);
   text-decoration: none;
-  font-size: 0.8125rem;
+  font-size: clamp(0.6875rem, 0.55rem + 0.6vw, 0.8125rem);
   font-weight: 700;
+  line-height: 1.15;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tabbar__label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .tabbar__icon {
   display: grid;
   place-items: center;
-  width: 52px;
+  width: min(52px, 100% - 8px);
   height: 36px;
   border: 2px solid transparent;
   border-radius: var(--radius-md);
   transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
 }
 
-.tabbar__link[aria-current='page'] {
-  color: var(--color-text);
+.tabbar__icon svg {
+  width: 26px;
+  height: 26px;
 }
 
+.tabbar__link:active .tabbar__icon {
+  background: var(--color-surface-2);
+}
+
+.tabbar__link[aria-current='page'] {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.tabbar__link[aria-current='page'] .tabicon {
+  animation: tab-pop 0.45s var(--ease-out);
+}
+
+/* Active tab: filled pill + a bar on the top edge, readable even without colour. */
 .tabbar__link[aria-current='page'] .tabbar__icon {
   background: var(--color-accent-soft);
   border-color: var(--color-accent);
 }
 
-.tabbar__link[aria-current='page'] .tabicon {
-  animation: tab-pop 0.45s var(--ease-out);
+.tabbar__link[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 28px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: var(--color-accent);
+  transform: translateX(-50%);
 }
 
 /* Two-tone tab icons: each tab keeps its own hue in both themes. */
@@ -184,16 +251,18 @@
   outline-offset: -3px;
 }
 
-/* Side rail (desktop) */
-@media (min-width: 1024px) {
+/* Side rail: compact (icon over label) from 768px, wide (icon beside label) from 1024px. */
+@media (min-width: 768px) {
   .app {
+    --tabbar-h: 0px;
+    --rail-w: 104px;
     display: grid;
-    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+    grid-template-columns: var(--rail-w) minmax(0, 1fr);
     /* Paint the rail column full height even when the page is taller than the sticky rail. */
     background: linear-gradient(
       to right,
-      var(--color-surface) calc(var(--rail-width) - 1px),
-      var(--color-border) 0 var(--rail-width),
+      var(--color-surface) calc(var(--rail-w) - 1px),
+      var(--color-border) 0 var(--rail-w),
       transparent 0
     );
   }
@@ -203,32 +272,36 @@
     top: 0;
     inset: auto;
     height: 100dvh;
-    padding: var(--space-4) var(--space-3);
+    padding: var(--space-3) var(--space-2) var(--space-3);
+    padding-left: max(var(--space-2), env(safe-area-inset-left));
+    overflow-y: auto;
     border-top: 0;
     border-right: 1px solid var(--color-border);
     background: var(--color-surface);
   }
 
   .tabbar__brand {
-    display: block;
-    margin-bottom: var(--space-5);
-    padding-left: var(--space-2);
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-4);
+  }
+
+  .tabbar__brand .brand__name {
+    display: none;
   }
 
   .tabbar__list {
     display: flex;
     flex-direction: column;
     gap: var(--space-1);
+    max-width: none;
   }
 
   .tabbar__link {
-    flex-direction: row;
-    justify-content: flex-start;
-    gap: var(--space-3);
-    min-height: 52px;
-    padding: 0 var(--space-3) 0 var(--space-1);
+    min-height: 68px;
+    padding: var(--space-1);
     border-radius: var(--radius-md);
-    font-size: 1rem;
+    font-size: 0.8125rem;
   }
 
   .tabbar__link:hover {
@@ -239,19 +312,66 @@
     background: var(--color-accent-soft);
   }
 
+  .tabbar__link[aria-current='page']::before {
+    display: none;
+  }
+
   .tabbar__icon {
-    width: 40px;
+    width: 44px;
     background: transparent !important;
     border-color: transparent !important;
   }
 
   .topbar {
     justify-content: flex-end;
-    padding: var(--space-2) var(--space-5);
+    padding: var(--space-2) var(--space-4);
   }
 
   .topbar__brand {
     display: none;
+  }
+
+  .app__main {
+    max-width: 720px;
+    padding: var(--space-4) var(--space-4) var(--space-7);
+  }
+}
+
+@media (min-width: 1024px) {
+  .app {
+    --rail-w: var(--rail-width);
+  }
+
+  .tabbar {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .tabbar__brand {
+    display: block;
+    justify-content: flex-start;
+    margin-bottom: var(--space-5);
+    padding-left: var(--space-2);
+  }
+
+  .tabbar__brand .brand__name {
+    display: inline;
+  }
+
+  .tabbar__link {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: var(--space-3);
+    min-height: 52px;
+    padding: 0 var(--space-3) 0 var(--space-1);
+    font-size: 1rem;
+  }
+
+  .tabbar__label {
+    overflow: visible;
+  }
+
+  .topbar {
+    padding: var(--space-2) var(--space-5);
   }
 
   .app__main {

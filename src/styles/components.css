@@ -227,6 +227,8 @@
 }
 
 .gauge__value {
+  flex: none;
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
@@ -640,7 +642,7 @@
 /* Service-worker toast: above the mobile tab bar, bottom-right on desktop. */
 .toast-region {
   position: fixed;
-  inset: auto var(--space-3) calc(env(safe-area-inset-bottom) + 84px);
+  inset: auto max(var(--space-3), env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 84px) max(var(--space-3), env(safe-area-inset-left));
   z-index: 40;
   display: flex;
   justify-content: center;
@@ -696,7 +698,7 @@
   outline-offset: 2px;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   .toast-region {
     inset: auto var(--space-5) var(--space-5) auto;
   }

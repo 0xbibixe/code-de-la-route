@@ -82,7 +82,7 @@ a {
 .display {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.5rem);
+  font-size: clamp(1.5rem, 1.2rem + 2vw, 2.5rem);
   line-height: 1.08;
   letter-spacing: -0.015em;
   text-wrap: balance;
