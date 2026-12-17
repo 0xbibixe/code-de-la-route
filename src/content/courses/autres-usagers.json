@@ -520,7 +520,7 @@
           ],
           "explanation": "R315-3 : deux dispositifs de freinage efficaces. R313-33 : appareil avertisseur à timbre ou grelot audible à 50 m au moins ; tout autre signal sonore est interdit. Le casque n’est obligatoire que pour les moins de 12 ans (R431-1-3).",
           "source": {
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841674",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039277997",
             "date": "2019-10-25",
             "ref": "Code de la route R315-3, R313-33",
             "verified": "2026-12-17"
@@ -542,7 +542,7 @@
           ],
           "explanation": "R313-4 X : feu de position avant jaune ou blanc, non éblouissant. R313-5 V : feu de position arrière, qui ne doit pas être clignotant, nettement visible de l’arrière.",
           "source": {
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050678242",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682590",
             "date": "2025-06-03",
             "ref": "Code de la route R313-4, R313-5",
             "verified": "2026-12-17"
@@ -584,7 +584,7 @@
           "explanation": "R431-1-1 : la nuit (ou de jour si visibilité insuffisante), le conducteur et le passager d’un cycle portent hors agglomération un gilet de haute visibilité. Le casque est obligatoire avant 12 ans (R431-1-3).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033132246",
-            "date": "2016-12-22",
+            "date": "2016-09-20",
             "ref": "Code de la route R431-1-1, R431-1-3",
             "verified": "2026-12-17"
           },
@@ -757,7 +757,7 @@
           "explanation": "R415-3 III : en quittant une route sur sa droite, le conducteur cède le passage aux EDPM, cycles et cyclomoteurs qui circulent dans les deux sens sur les pistes cyclables traversant la chaussée sur laquelle il va s’engager (même règle à gauche, R415-4).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278135",
-            "date": "2022-01-15",
+            "date": "2019-10-25",
             "ref": "Code de la route R415-3, R415-4",
             "verified": "2026-12-17"
           },
@@ -942,7 +942,7 @@
           "explanation": "R412-43-2 interdit de pousser ou tracter une charge ou un véhicule et de se faire remorquer (2e classe). R412-43-1 I 1° : jamais de front. R313-4 X : le conducteur peut porter sur lui un feu supplémentaire.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039276191",
-            "date": "2024-11-29",
+            "date": "2019-10-25",
             "ref": "Code de la route R412-43-2, R412-43-1, R313-4",
             "verified": "2026-12-17"
           }
@@ -963,9 +963,9 @@
         {
           "id": "autres-usagers.4.7",
           "type": "multi",
-          "prompt": "Quels équipements sont obligatoires pour le conducteur d’une motocyclette ?",
+          "prompt": "Quels équipements le conducteur d’une motocyclette doit-il porter en circulant ?",
           "choices": [
-            "Un gilet de haute visibilité",
+            "Une dorsale de protection",
             "Un casque de type homologué attaché",
             "Des gants conformes à la réglementation",
             "Des bottes montantes"
@@ -974,10 +974,10 @@
             1,
             2
           ],
-          "explanation": "R431-1 : casque homologué attaché (conducteur et passager) ; R431-1-2 : gants conformes aux EPI (conducteur et passager).",
+          "explanation": "R431-1 : casque homologué attaché (conducteur et passager) ; R431-1-2 : gants conformes aux EPI (conducteur et passager). Le Code n’impose ni dorsale ni bottes. Le gilet de haute visibilité doit seulement être disponible sur soi ou dans un rangement du véhicule (R416-19), il ne se porte pas en roulant.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
-            "date": "2016-09-20",
+            "date": "2006-01-15",
             "ref": "Code de la route R431-1, R431-1-2",
             "verified": "2026-12-17"
           }
@@ -1015,7 +1015,7 @@
             0,
             1
           ],
-          "explanation": "R412-11-3 : seulement sur autoroutes et routes à chaussées séparées d’au moins deux voies, avec circulation en files ininterrompues ; 50 km/h au plus (30 km/h si une file est à l’arrêt) ; interdit de dépasser un autre véhicule en inter-files.",
+          "explanation": "R412-11-3 : seulement sur autoroutes et routes à deux chaussées séparées d’au moins deux voies chacune, où la vitesse maximale autorisée est d’au moins 70 km/h, avec circulation en files ininterrompues ; 50 km/h au plus (30 km/h si une file est à l’arrêt) ; interdit de dépasser un autre véhicule en inter-files.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050963583",
             "date": "2025-01-10",
@@ -1158,7 +1158,7 @@
           "explanation": "Les véhicules de plus de 3,5 t doivent porter cette signalisation, visible en particulier des cyclistes, piétons et utilisateurs d’EDPM, pour signaler les zones où le conducteur peut ne pas les voir (L313-1, R313-32-1).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039679316",
-            "date": "2020-11-19",
+            "date": "2019-12-26",
             "ref": "Code de la route L313-1, R313-32-1",
             "verified": "2026-12-17"
           },
@@ -1367,7 +1367,7 @@
         {
           "id": "autres-usagers.6.6",
           "type": "blank",
-          "prompt": "Tout enfant de moins de ___ ans doit être retenu par un système homologué de retenue adapté à sa morphologie et à son poids.",
+          "prompt": "En principe, tout enfant de moins de ___ ans doit être retenu par un système homologué de retenue adapté à sa morphologie et à son poids.",
           "options": [
             "3",
             "6",
@@ -1409,7 +1409,7 @@
         {
           "id": "autres-usagers.6.8",
           "type": "truefalse",
-          "prompt": "Dans un véhicule dont un siège n’est pas équipé de ceinture, il est interdit d’y transporter un enfant de moins de trois ans.",
+          "prompt": "Dans un véhicule de neuf places assises au plus, il est interdit de transporter un enfant de moins de trois ans sur un siège non équipé de ceinture.",
           "answer": true,
           "explanation": "R412-2 I : dans les véhicules d’au plus neuf places assises, il est interdit de transporter un enfant de moins de trois ans sur un siège dépourvu de ceinture.",
           "source": {
@@ -1498,7 +1498,7 @@
           "explanation": "R431-1 : conducteur et passager de moto, tricycle, quadricycle à moteur, cyclomoteur. R431-1-3 : cycle, moins de 12 ans. Adulte à vélo : non obligatoire. EDPM : seulement en cas de dérogation locale (R412-43-1 IV).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842331",
-            "date": "2023-09-01",
+            "date": "2006-01-15",
             "ref": "Code de la route R431-1, R431-1-3, R412-43-1",
             "verified": "2026-12-17"
           }
@@ -1634,7 +1634,7 @@
           "explanation": "R415-11 : céder au piéton qui s’engage régulièrement ou manifeste l’intention de traverser. R415-3 III : céder aux EDPM, cycles et cyclomoteurs sur les pistes cyclables qui traversent la chaussée où l’on s’engage.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411323",
-            "date": "2019-10-25",
+            "date": "2018-09-18",
             "ref": "Code de la route R415-11, R415-3",
             "verified": "2026-12-17"
           },
@@ -1684,7 +1684,7 @@
           "explanation": "R412-36 : bord gauche hors agglomération (sauf exceptions). R414-4 IV : 1,50 m hors agglomération.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842159",
-            "date": "2003-06-22",
+            "date": "2001-03-25",
             "ref": "Code de la route R412-36, R414-4",
             "verified": "2026-12-17"
           }
