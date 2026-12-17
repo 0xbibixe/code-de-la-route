@@ -1,0 +1,121 @@
+[
+  {
+    "id": "conducteur-controle-ethylotest",
+    "kind": "scene",
+    "title": "Contrôle d'alcoolémie : 0,40 mg/L",
+    "brief": "Vue de dessus, route départementale droite à deux voies, de jour. Un véhicule de gendarmerie est arrêté sur l'accotement droit, gyrophare actif. Une voiture bleue (conductrice expérimentée) est arrêtée sur la voie de droite devant lui. t=0 s : le gendarme (piéton) s'approche de la portière gauche de la voiture. t=2 s : il tend un éthylotest ; la conductrice souffle. t=4-6 s : un écran flottant au-dessus du gendarme affiche « 0,40 mg/L » en rouge. Légendes : « Conducteur ordinaire », « 0,40 mg/L d'air expiré = 0,80 g/L de sang ».",
+    "correctAnswerSummary": "Le résultat atteint le seuil du délit (0,40 mg/L d'air expiré = 0,80 g/L de sang) : c'est un délit."
+  },
+  {
+    "id": "conducteur-soiree-cles",
+    "kind": "scene",
+    "title": "Fin de soirée : qui conduit ?",
+    "brief": "Vue de dessus, rue résidentielle de nuit, lampadaires allumés. Une maison avec porte éclairée en haut de l'image. Une voiture grise garée le long du trottoir. t=0 s : quatre personnes sortent de la maison ; la conductrice (pastille « C », titulaire du permis depuis 6 ans) a au-dessus d'elle une bulle « 2 verres de vin, il y a 1 h ». t=2 s : un passager (pastille « P », bulle « n'a pas bu ») s'approche d'elle. t=4 s : elle lui tend les clés (flèche entre eux). t=5-7 s : P s'installe au poste de conduite, C monte côté passager. Légendes : « Café, douche, air frais : aucun effet », « Élimination : 0,10 à 0,15 g/L par heure ».",
+    "correctAnswerSummary": "Il faut laisser conduire un passager qui n'a pas bu : rien (café, air frais, vitesse réduite) ne fait baisser l'alcoolémie plus vite."
+  },
+  {
+    "id": "conducteur-fatigue-aire",
+    "kind": "scene",
+    "title": "Premiers signes de fatigue sur autoroute",
+    "brief": "Vue de dessus, autoroute à 2x2 voies de jour, aire de repos à droite en milieu d'image. Une voiture bleue roule sur la voie de droite à vitesse stable ; deux autres voitures circulent sur la voie de gauche. t=0 s : bulle « bâillements, paupières lourdes » au-dessus de la voiture bleue. t=2 s : elle met son clignotant droit. t=3-5 s : elle ralentit et prend la bretelle de l'aire. t=6-7 s : elle se gare sur une place, un « Zzz » apparaît. Légende : « Dormir au moins une vingtaine de minutes ».",
+    "correctAnswerSummary": "S'arrêter dès que possible sur l'aire et dormir au moins une vingtaine de minutes ; café, air frais ou musique ne suffisent pas."
+  },
+  {
+    "id": "conducteur-telephone-main",
+    "kind": "scene",
+    "title": "Téléphone tenu en main",
+    "brief": "Vue de dessus, avenue urbaine droite à une voie par sens, de jour. Une voiture rouge roule à 50 km/h vers le haut de l'image ; une voiture de police banalisée la suit à distance. t=0 s : sur la voiture rouge, un zoom/bulle montre le conducteur, un téléphone plaqué contre l'oreille (icône téléphone rouge barrée). t=3 s : la voiture rouge dérive légèrement vers l'axe, la voiture de police met son gyrophare. t=5-7 s : légende « Téléphone tenu en main : amende de 4e classe, -3 points ».",
+    "correctAnswerSummary": "Le téléphone tenu en main est interdit : contravention de 4e classe et retrait de 3 points."
+  },
+  {
+    "id": "conducteur-ecran-tablette",
+    "kind": "scene",
+    "title": "Écran dans le champ de vision",
+    "brief": "Vue de dessus zoomée sur l'habitacle d'une voiture en marche. Deux appareils : une tablette posée sur le tableau de bord face au conducteur diffusant une vidéo (marquée d'une croix rouge) ; un GPS fixé en bas du pare-brise affichant un itinéraire (marqué d'un trait vert). t=0-2 s : les deux appareils sont montrés avec leurs légendes. t=3-6 s : un halo rouge clignote sur la tablette, légende « Appareil à écran non lié à la conduite : interdit, 3 points, saisie ». GPS : « Aide à la navigation : autorisé, à programmer à l'arrêt ».",
+    "correctAnswerSummary": "La tablette est interdite (5e classe, 3 points, saisie) ; le GPS, aide à la navigation, est autorisé mais se programme avant le départ."
+  },
+  {
+    "id": "conducteur-aide-stationnement",
+    "kind": "scene",
+    "title": "Aide au stationnement à distance",
+    "brief": "Vue de dessus, rue avec trottoir et créneau libre entre deux voitures garées. Une voiture bleue est arrêtée devant le créneau. Le conducteur est un piéton debout sur le trottoir à 4 m de la voiture, téléphone en main (cercle pointillé de 6 m de rayon centré sur la voiture, il est à l'intérieur). t=0-1 s : légendes. t=2-6 s : la voiture se range seule en marche arrière dans le créneau, le conducteur garde le téléphone en main et regarde la manœuvre. t=7 s : le véhicule est arrêté ; légende « Hors véhicule, ≤ 6 m, seulement pour contrôler la manœuvre ».",
+    "correctAnswerSummary": "Autorisé : téléphone en main uniquement hors du véhicule, à 6 m au plus, pour contrôler la manœuvre."
+  },
+  {
+    "id": "conducteur-camions-50m",
+    "kind": "scene",
+    "title": "Distance de sécurité entre deux poids lourds",
+    "brief": "Vue de dessus, route nationale droite à deux voies de même sens, hors agglomération, de jour. Deux camions de 12 t (jaune et blanc) roulent sur la voie de droite à 80 km/h, le blanc suivant le jaune. Une règle graduée entre les deux camions s'anime de 0 à 50 m. t=0-2 s : les camions avancent à vitesse constante. t=3 s : la règle apparaît et affiche « 50 m ». t=5-7 s : légende « Poids lourd (> 3,5 t) hors agglomération : au moins 50 m ».",
+    "correctAnswerSummary": "La distance de sécurité minimale entre deux véhicules de plus de 3,5 t (ou plus de 7 m) qui se suivent hors agglomération est de 50 m."
+  },
+  {
+    "id": "conducteur-feux-croisement-route",
+    "kind": "scene",
+    "title": "Feux de route et croisement",
+    "brief": "Vue de dessus, route de campagne non éclairée de nuit. Une voiture bleue roule vers le haut de l'image, feux de route allumés (cône de lumière long, 100 m). Une voiture rouge arrive en sens inverse en haut. t=0-2 s : deux voitures s'approchent. t=3 s : la voiture bleue passe aux feux de croisement (cône court, 30 m). t=4-6 s : les deux voitures se croisent. t=7 s : la voiture bleue repasse aux feux de route. Légendes : « Feux de route : 100 m », « Feux de croisement : 30 m, sans éblouir ».",
+    "correctAnswerSummary": "On passe aux feux de croisement avant de croiser un véhicule pour ne pas l'éblouir, puis on peut remettre les feux de route."
+  },
+  {
+    "id": "conducteur-brouillard-pluie",
+    "kind": "scene",
+    "title": "Feux arrière de brouillard sous la pluie",
+    "brief": "Vue de dessus, route départementale sous une pluie battante (traits de pluie), de jour sombre. Une voiture bleue roule, feux de croisement allumés, une seconde voiture (grise) la suit à 2 s. t=0 s : le feu arrière de brouillard de la voiture bleue s'allume (halo rouge très vif). t=2 s : le conducteur de la voiture grise est ébloui (bulle « ébloui »). t=4-6 s : le feu de brouillard s'éteint, légende « Feux arrière de brouillard : brouillard ou neige uniquement ». ",
+    "correctAnswerSummary": "Les feux arrière de brouillard sont réservés au brouillard et à la neige ; par pluie, ils sont interdits."
+  },
+  {
+    "id": "conducteur-arret-50",
+    "kind": "clip",
+    "title": "Distance d'arrêt à 50 km/h",
+    "brief": "Vue conducteur (caméra à la place du conducteur), rue de ville de jour, la voiture roule à 50 km/h sur une voie. Un piéton est caché derrière un véhicule en stationnement à droite, à environ 28 m devant. t=0 s : vitesse 50 km/h affichée au compteur. t=1 s : le piéton s'engage sur la chaussée (icône « danger »). t=1-2 s : zone verte « Réaction : 14 m » au sol. t=2-5 s : zone orange « Freinage : 14 m » ; la voiture s'arrête juste avant le piéton. Légendes : « 14 m + 14 m = 28 m », « chaussée sèche, réaction 1 s ».",
+    "correctAnswerSummary": "La distance d'arrêt à 50 km/h est d'environ 28 m (14 m de réaction + 14 m de freinage)."
+  },
+  {
+    "id": "conducteur-arret-130",
+    "kind": "clip",
+    "title": "Distance d'arrêt à 130 km/h",
+    "brief": "Vue conducteur sur autoroute à 3 voies, de jour, 130 km/h, voie du milieu. Un véhicule devant freine brusquement (feux stop). t=0 s : vitesse 130 km/h. t=1 s : feux stop du véhicule devant. t=1-2 s : zone verte au sol « Réaction : 36 m ». t=2-7 s : zone orange « Freinage : 93 m », la voiture s'arrête derrière le véhicule. Légende : « 36 m + 93 m = 129 m (chaussée sèche, réaction 1 s) ».",
+    "correctAnswerSummary": "La distance d'arrêt à 130 km/h est d'environ 129 m (36 m + 93 m)."
+  },
+  {
+    "id": "conducteur-enfant-sans-retenue",
+    "kind": "scene",
+    "title": "Enfant de 8 ans sans système de retenue",
+    "brief": "Vue de dessus avec le toit de la voiture rendu transparent (arrêt sur un parking, de jour). Une voiture familiale : un adulte au poste de conduite, un enfant de 8 ans assis sur la banquette arrière, sans réhausseur, ceinture non bouclée (sangle pendante). t=0-2 s : plan de situation. t=3 s : un signal d'alerte rouge clignote au-dessus de l'enfant. t=5-7 s : l'enfant est installé sur un rehausseur et la ceinture est bouclée (vert). Légende : « Le conducteur est responsable des passagers de moins de 18 ans ».",
+    "correctAnswerSummary": "Le conducteur est responsable : tout enfant de moins de 10 ans doit être retenu par un système homologué adapté."
+  },
+  {
+    "id": "conducteur-avertisseur-agglo",
+    "kind": "scene",
+    "title": "Usage de l'avertisseur en agglomération",
+    "brief": "Vue de dessus, rue d'une ville à 50 km/h, deux voies à sens unique. Une voiture noire sort d'une place de stationnement en marche arrière vers la chaussée, un piéton traverse derrière elle sans la voir. Une voiture rouge est arrêtée derrière le piéton. t=0-2 s : la voiture noire recule, le piéton avance. t=3 s : danger immédiat (icône rouge). t=4 s : la voiture rouge klaxonne (ondes sonores), la voiture noire s'arrête. Légende : « En agglomération : avertisseur uniquement en cas de danger immédiat ».",
+    "correctAnswerSummary": "Ici le danger est immédiat : l'avertisseur est autorisé ; il serait interdit pour presser ou saluer."
+  },
+  {
+    "id": "conducteur-cycliste-depassement",
+    "kind": "scene",
+    "title": "Dépasser un cycliste hors agglomération",
+    "brief": "Vue de dessus, route départementale droite hors agglomération, de jour, ligne axiale discontinue. Un cycliste roule sur la droite de la chaussée à 20 km/h ; une voiture bleue arrive derrière à 70 km/h. t=0-2 s : la voiture se rapproche. t=2 s : clignotant gauche. t=3-5 s : la voiture se déporte à gauche et dépasse en gardant un écart latéral matérialisé par une cote « 1,5 m » ; aucune voiture en sens inverse. t=6-7 s : elle se rabat à droite. Légende : « Hors agglomération : 1,5 m ; en agglomération : 1 m ».",
+    "correctAnswerSummary": "Hors agglomération, il faut garder au moins 1,5 m d'écart latéral avec le cycliste (1 m en agglomération)."
+  },
+  {
+    "id": "conducteur-pluie-nuit-distance",
+    "kind": "clip",
+    "title": "Distance de sécurité de nuit sous la pluie",
+    "brief": "Vue conducteur, nuit, route départementale mouillée, voiture à 90 km/h feux de croisement allumés, essuie-glaces en marche. Une voiture rouge roule devant, à environ 50 m. Un panneau/poteau fixe est visible en bord de route. t=0 s : la voiture rouge passe le poteau ; un chronomètre 2,0 s démarre. t=2 s : la voiture du conducteur passe le poteau (distance ≥ 2 s respectée, repère vert). Légendes : « Distance de sécurité : au moins 2 s », « Pluie + nuit : adapter sa vitesse, feux de croisement, pas de feu arrière de brouillard ».",
+    "correctAnswerSummary": "Respecter au moins 2 secondes, adapter la vitesse, feux de croisement ; feux arrière de brouillard interdits sous la pluie."
+  },
+  {
+    "id": "conducteur-cycliste-hors-agglo",
+    "kind": "scene",
+    "title": "Dépassement d'un cycliste hors agglomération",
+    "brief": "Vue de dessus, route départementale droite hors agglomération, de jour, ligne axiale discontinue, visibilité totale vers l'avant. Un cycliste roule à 20 km/h sur la droite de la chaussée ; une voiture rouge arrive derrière à 70 km/h. t=0-2 s : approche, clignotant gauche. t=3-5 s : la voiture se déporte et dépasse, une cote « 1,5 m » apparaît entre la voiture et le cycliste. t=6-7 s : retour sur la voie de droite. Légende : « Hors agglomération : au moins 1,5 m ».",
+    "correctAnswerSummary": "Hors agglomération, l'écart latéral minimal avec le cycliste est de 1,5 m."
+  },
+  {
+    "id": "conducteur-controle-salivaire",
+    "kind": "scene",
+    "title": "Test salivaire positif au cannabis",
+    "brief": "Vue de dessus, route de campagne de jour. Un véhicule de gendarmerie est arrêté sur l'accotement ; une voiture grise arrêtée devant lui. t=0-2 s : un gendarme s'approche de la portière du conducteur. t=3 s : le gendarme tend un test salivaire, une bulle indique « cannabis consommé la veille ». t=5-7 s : le test affiche « positif » ; légende « Aucun seuil de tolérance : délit ».",
+    "correctAnswerSummary": "Le test positif suffit : conduire après usage de stupéfiants est un délit, quelle que soit la quantité ou l'heure de la prise."
+  }
+]

@@ -1,0 +1,1833 @@
+{
+  "slug": "conducteur",
+  "title": "Le conducteur",
+  "theme": 2,
+  "track": "conducteur",
+  "level": "intermediaire",
+  "description": "Alcool, drogues, médicaments, fatigue, vue, téléphone, distances, éclairage, ceinture : l'état et le comportement du conducteur.",
+  "lessons": [
+    {
+      "id": "conducteur.0",
+      "title": "Alcool : les seuils à connaître",
+      "summary": "Les taux d'alcool autorisés selon le conducteur, en g/L de sang et en mg/L d'air expiré, et la différence entre contravention et délit.",
+      "keyPoints": [
+        "Conducteur ordinaire : infraction dès 0,50 g/L de sang (0,25 mg/L d'air expiré).",
+        "Permis probatoire, apprentissage, transport en commun : infraction dès 0,20 g/L (0,10 mg/L).",
+        "Délit dès 0,80 g/L de sang (0,40 mg/L d'air expiré).",
+        "Un verre standard (10 cl de vin, 25 cl de bière à 5°, 3 cl de whisky) contient environ 10 g d'alcool."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.0.1",
+          "type": "truefalse",
+          "prompt": "Un taux d'alcool de 0,50 g/L de sang correspond à 0,25 mg/L d'air expiré.",
+          "answer": true,
+          "explanation": "Le Code de la route exprime chaque seuil de deux façons : dans le sang (g/L) et dans l'air expiré (mg/L). Pour un conducteur ordinaire, l'infraction est constituée dès 0,50 g/L de sang ou 0,25 mg/L d'air expiré (R234-1 I 2°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.2",
+          "type": "multi",
+          "prompt": "Un conducteur titulaire du permis depuis dix ans est contrôlé. Pour quelles alcoolémies dans le sang commet-il au moins une contravention ?",
+          "choices": [
+            "0,20 g/L",
+            "0,40 g/L",
+            "0,50 g/L",
+            "0,70 g/L"
+          ],
+          "answerIndexes": [
+            2,
+            3
+          ],
+          "explanation": "Pour un conducteur ordinaire, la contravention commence à 0,50 g/L (R234-1 I 2°) : 0,50 et 0,70 g/L sont des infractions. À 0,20 et 0,40 g/L, le seuil légal n'est pas atteint, même si l'alcool diminue déjà la vigilance.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.3",
+          "type": "multi",
+          "prompt": "Un conducteur est en permis probatoire. Pour quelles alcoolémies dans le sang commet-il une infraction ?",
+          "choices": [
+            "0,10 g/L",
+            "0,20 g/L",
+            "0,30 g/L",
+            "0,45 g/L"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Pour le permis probatoire, l'infraction est constituée dès 0,20 g/L de sang (0,10 mg/L d'air expiré), tant que le taux reste inférieur au seuil du délit (R234-1 I 1°). 0,10 g/L est en dessous du seuil.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.4",
+          "type": "multi",
+          "prompt": "Pour lesquels de ces conducteurs l'infraction est-elle constituée dès 0,20 g/L de sang ?",
+          "choices": [
+            "Un conducteur titulaire du permis depuis 10 ans",
+            "Un conducteur en permis probatoire",
+            "Un élève conducteur en apprentissage (conduite accompagnée)",
+            "Un conducteur de véhicule de transport en commun"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le seuil abaissé à 0,20 g/L de sang (0,10 mg/L d'air) vise le permis probatoire, l'apprentissage et le transport en commun, ainsi que les conducteurs astreints à l'éthylotest antidémarrage (R234-1 I 1°). Les autres conducteurs sont soumis à 0,50 g/L.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.5",
+          "type": "blank",
+          "prompt": "Conduire avec une alcoolémie égale ou supérieure à ___ g/L de sang constitue un délit.",
+          "options": [
+            "0,50",
+            "0,80",
+            "1,00",
+            "1,20"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le délit est constitué dès 0,80 g/L de sang (0,40 mg/L d'air expiré), même en l'absence de tout signe d'ivresse (L234-1 I). Entre 0,50 et moins de 0,80 g/L, il s'agit d'une contravention.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.6",
+          "type": "mcq",
+          "prompt": "Lors d'un contrôle, un conducteur titulaire du permis depuis dix ans souffle 0,40 mg/L d'air expiré. De quoi s'agit-il ?",
+          "choices": [
+            "D'aucune infraction",
+            "D'une contravention de 4e classe",
+            "D'un délit",
+            "D'une simple faute sans sanction"
+          ],
+          "answerIndex": 2,
+          "explanation": "0,40 mg/L d'air expiré équivaut à 0,80 g/L de sang : c'est le seuil du délit d'alcool au volant (L234-1 I). La contravention de 4e classe concerne les taux compris entre 0,25 et moins de 0,40 mg/L d'air.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-controle-ethylotest",
+            "alt": "Vue de dessus : un véhicule de gendarmerie sur le bas-côté, un gendarme tend un éthylotest à la conductrice d'une voiture arrêtée, l'écran affiche 0,40 mg/L."
+          }
+        },
+        {
+          "id": "conducteur.0.7",
+          "type": "multi",
+          "prompt": "Quels verres contiennent à peu près la même quantité d'alcool pur qu'un verre de vin de 10 cl à 12° ?",
+          "choices": [
+            "25 cl de bière à 5°",
+            "3 cl de whisky à 40° (servi avec du soda)",
+            "2,5 cl d'anisé à 45°",
+            "25 cl de bière à 8°"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Les « verres standard » (10 cl de vin à 12°, 25 cl de bière à 5°, 3 cl de whisky à 40°, 2,5 cl d'anisé à 45°) contiennent la même quantité d'alcool pur, environ 10 g. Une bière à 8° en contient davantage.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
+            "date": "2023-09-01",
+            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.8",
+          "type": "match",
+          "prompt": "Associe chaque taux d'alcool à sa signification pour un conducteur.",
+          "pairs": [
+            {
+              "left": "0,20 g/L de sang",
+              "right": "Seuil du permis probatoire"
+            },
+            {
+              "left": "0,50 g/L de sang",
+              "right": "Seuil de la contravention (conducteur ordinaire)"
+            },
+            {
+              "left": "0,80 g/L de sang",
+              "right": "Seuil du délit"
+            },
+            {
+              "left": "0,25 mg/L d'air expiré",
+              "right": "Équivalent de 0,50 g/L de sang"
+            }
+          ],
+          "explanation": "Seuils du Code de la route : 0,20 g/L (probatoire, apprentissage, transport en commun) ; 0,50 g/L (autres conducteurs, soit 0,25 mg/L d'air) ; 0,80 g/L (délit, soit 0,40 mg/L d'air).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.0.9",
+          "type": "order",
+          "prompt": "Classe ces taux d'alcool dans l'air expiré du plus faible au plus élevé.",
+          "items": [
+            "0,10 mg/L (seuil du permis probatoire)",
+            "0,25 mg/L (seuil du conducteur ordinaire)",
+            "0,40 mg/L (seuil du délit)"
+          ],
+          "explanation": "Dans l'air expiré : 0,10 mg/L pour le permis probatoire, 0,25 mg/L pour les autres conducteurs, 0,40 mg/L pour le délit (R234-1 et L234-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.1",
+      "title": "Alcool : effets, mythes et sanctions",
+      "summary": "Ce que l'alcool fait à la conduite, ce qui n'y change rien (café, douche) et les sanctions encourues.",
+      "keyPoints": [
+        "L'alcool est éliminé à raison de 0,10 à 0,15 g/L par heure ; café, douche et sport n'y changent rien.",
+        "Dès 0,5 g/L : champ visuel rétréci, distances faussées, éblouissement accru, risques sous-estimés.",
+        "De 0,50 à moins de 0,80 g/L : contravention de 4e classe et retrait de 6 points.",
+        "Dès 0,80 g/L : délit, 3 ans d'emprisonnement et 9 000 € d'amende au maximum.",
+        "Refuser les vérifications d'alcoolémie est un délit."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.1.1",
+          "type": "truefalse",
+          "prompt": "Boire un café ou prendre une douche froide permet de faire baisser plus vite son taux d'alcool.",
+          "answer": false,
+          "explanation": "Aucune astuce n'accélère l'élimination de l'alcool : ni le café, ni la douche, ni le sport. Seul le temps permet de l'éliminer.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
+            "date": "2023-09-01",
+            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.2",
+          "type": "mcq",
+          "prompt": "En moyenne, de combien l'alcoolémie diminue-t-elle par heure ?",
+          "choices": [
+            "De 0,05 g/L",
+            "De 0,10 à 0,15 g/L",
+            "De 0,30 g/L",
+            "De 0,50 g/L"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'organisme élimine en moyenne 0,10 à 0,15 g/L d'alcool par heure. Un verre standard apporte environ 0,25 g/L : il faut donc près de deux heures pour l'éliminer.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
+            "date": "2023-09-01",
+            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.3",
+          "type": "multi",
+          "prompt": "Dès 0,5 g/L d'alcool dans le sang, quels effets constate-t-on sur le conducteur ?",
+          "choices": [
+            "Le champ visuel se rétrécit",
+            "L'appréciation des distances et du relief est perturbée",
+            "La sensibilité à l'éblouissement augmente",
+            "La résistance à la fatigue s'améliore",
+            "Les risques sont mieux évalués"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "L'alcool rétrécit le champ visuel, fausse les distances et le relief, accroît la sensibilité à l'éblouissement et réduit la vigilance et la résistance à la fatigue. Le conducteur sous-estime les risques et surestime ses capacités.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
+            "date": "2023-09-01",
+            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.4",
+          "type": "blank",
+          "prompt": "Un conducteur ordinaire dont l'alcoolémie est de 0,60 g/L de sang commet ___.",
+          "options": [
+            "une contravention de 4e classe",
+            "un délit",
+            "aucune infraction",
+            "une contravention de 1re classe"
+          ],
+          "answerIndex": 0,
+          "explanation": "Entre 0,50 g/L et moins de 0,80 g/L, la conduite sous l'empire d'un état alcoolique est une contravention de 4e classe (R234-1 I 2°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.5",
+          "type": "multi",
+          "prompt": "Un conducteur ordinaire est contrôlé à 0,60 g/L. Que peut-il encourir ?",
+          "choices": [
+            "Une peine d'emprisonnement",
+            "Le retrait de 6 points",
+            "La suspension du permis jusqu'à 3 ans",
+            "L'immobilisation du véhicule"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Cette contravention donne lieu de plein droit au retrait de 6 points ; le juge peut suspendre le permis jusqu'à 3 ans et l'immobilisation du véhicule peut être prescrite (R234-1). L'emprisonnement ne concerne que le délit (0,80 g/L et plus).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.6",
+          "type": "truefalse",
+          "prompt": "Refuser de se soumettre aux vérifications d'alcoolémie est un délit.",
+          "answer": true,
+          "explanation": "Le refus de se soumettre aux vérifications est lui-même un délit, puni de 3 ans d'emprisonnement et 9 000 € d'amende, avec retrait de la moitié du nombre maximal de points (L234-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724456",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.7",
+          "type": "mcq",
+          "prompt": "Quelle peine maximale (emprisonnement et amende) encourt un conducteur contrôlé à 0,90 g/L d'alcool dans le sang ?",
+          "choices": [
+            "6 mois et 1 500 €",
+            "1 an et 3 750 €",
+            "2 ans et 4 500 €",
+            "3 ans et 9 000 €"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le délit de conduite avec une alcoolémie égale ou supérieure à 0,80 g/L est puni de 3 ans d'emprisonnement et de 9 000 € d'amende (L234-1 I, version en vigueur depuis le 19 août 2026). L'ancien chiffre de 2 ans et 4 500 € n'est plus d'actualité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724895",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.8",
+          "type": "multi",
+          "prompt": "Quelles peines complémentaires un conducteur condamné pour alcoolémie égale ou supérieure à 0,80 g/L peut-il encourir ?",
+          "choices": [
+            "La suspension du permis jusqu'à 5 ans, sans limitation à l'activité professionnelle",
+            "L'annulation du permis avec interdiction d'en solliciter un nouveau jusqu'à 5 ans",
+            "Un stage de sensibilisation à la sécurité routière à ses frais",
+            "Le retrait définitif et à vie du droit de passer le permis"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le juge peut prononcer la suspension (5 ans au plus, non limitable à l'activité professionnelle), l'annulation avec interdiction de solliciter un nouveau permis jusqu'à 5 ans, un stage à ses frais, la confiscation du véhicule, etc. (L234-2). L'interdiction à vie n'est pas prévue.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724874",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.1.9",
+          "type": "mcq",
+          "prompt": "Vous êtes titulaire du permis depuis 6 ans et vous avez bu deux verres de vin il y a une heure. Quel est le comportement le plus sûr pour rentrer ?",
+          "choices": [
+            "Boire un café pour faire baisser le taux",
+            "Rouler lentement en ouvrant la fenêtre",
+            "Laisser conduire un passager qui n'a pas bu",
+            "Rouler uniquement sur des petites routes"
+          ],
+          "answerIndex": 2,
+          "explanation": "Deux verres peuvent déjà atteindre 0,50 g/L, et l'élimination n'est que de 0,10 à 0,15 g/L par heure. Café, air frais ou vitesse réduite n'y changent rien : il faut laisser conduire quelqu'un qui n'a pas bu ou attendre.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
+            "date": "2023-09-01",
+            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-soiree-cles",
+            "alt": "Vue de dessus : devant une maison éclairée, quatre amis près d'une voiture ; la conductrice tend ses clés à un ami qui n'a pas bu pendant que deux verres de vin sont affichés au-dessus d'elle."
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.2",
+      "title": "Drogues et médicaments",
+      "summary": "Stupéfiants, dépistage, risques cumulés avec l'alcool et pictogrammes des médicaments.",
+      "keyPoints": [
+        "Aucun seuil de tolérance pour les stupéfiants : l'infraction est un délit, quelle que soit la quantité.",
+        "Le dépistage salivaire est possible après un accident, une infraction, ou même sans infraction.",
+        "Cannabis associé à l'alcool : le risque d'accident mortel est multiplié par 29.",
+        "Pictogrammes des médicaments : jaune « Soyez prudent », orange « Soyez très prudent », rouge « Danger ! Ne pas conduire »."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.2.1",
+          "type": "truefalse",
+          "prompt": "Pour les stupéfiants, la loi fixe un taux en dessous duquel la conduite est tolérée.",
+          "answer": false,
+          "explanation": "Il n'existe aucun seuil de tolérance : l'infraction est constituée dès lors qu'une analyse sanguine ou salivaire montre un usage de stupéfiants, quelle que soit la quantité (L235-1 I).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2886",
+            "date": "2026-08-27",
+            "ref": "Code de la route L235-1, L235-2 (fiche service-public.gouv.fr F2886)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.2",
+          "type": "mcq",
+          "prompt": "Lors d'un contrôle routier, quel test permet en premier de dépister la consommation de stupéfiants ?",
+          "choices": [
+            "Un test salivaire",
+            "Une prise de sang",
+            "Un éthylotest",
+            "Un test de la vue"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le dépistage commence par un test salivaire. S'il est positif, une analyse (sanguine ou salivaire) en laboratoire confirme l'usage (L235-2).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2886",
+            "date": "2026-08-27",
+            "ref": "Code de la route L235-1, L235-2 (fiche service-public.gouv.fr F2886)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.3",
+          "type": "multi",
+          "prompt": "Dans quels cas les forces de l'ordre peuvent-elles soumettre un conducteur à un dépistage de stupéfiants ?",
+          "choices": [
+            "Après un accident mortel ou corporel",
+            "Quand il est l'auteur présumé d'une infraction au Code de la route",
+            "Même sans accident ni infraction, lors d'un contrôle",
+            "Uniquement après une condamnation"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le dépistage est obligatoire après un accident mortel ou corporel, possible après une infraction ou un accident matériel, et même sans infraction ni accident, à l'initiative des forces de l'ordre ou sur réquisition du procureur (L235-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038311991",
+            "date": "2019-03-24",
+            "ref": "Code de la route L235-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.4",
+          "type": "blank",
+          "prompt": "Associé à l'alcool, le cannabis multiplie le risque d'accident mortel par ___.",
+          "options": [
+            "2",
+            "14",
+            "29",
+            "100"
+          ],
+          "answerIndex": 2,
+          "explanation": "D'après la Sécurité routière, le cannabis seul double le risque d'accident mortel (x2) ; associé à l'alcool, il le multiplie par 29. L'ancien chiffre de 14, qui figurait dans l'édition 2024 du guide, n'est plus d'actualité.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.5",
+          "type": "match",
+          "prompt": "Associe chaque pictogramme de médicament à sa signification.",
+          "pairs": [
+            {
+              "left": "Pictogramme jaune (niveau 1)",
+              "right": "Soyez prudent"
+            },
+            {
+              "left": "Pictogramme orange (niveau 2)",
+              "right": "Soyez très prudent"
+            },
+            {
+              "left": "Pictogramme rouge (niveau 3)",
+              "right": "Danger ! Ne pas conduire"
+            }
+          ],
+          "explanation": "Les médicaments portent un pictogramme à trois niveaux : jaune « Soyez prudent », orange « Soyez très prudent », rouge « Danger ! Ne pas conduire » pendant la durée du traitement.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.6",
+          "type": "multi",
+          "prompt": "Quels réflexes faut-il avoir avant de conduire après avoir pris un médicament ?",
+          "choices": [
+            "Attendre de ressentir un effet avant de décider",
+            "Lire la notice",
+            "Vérifier le pictogramme sur la boîte",
+            "Demander conseil à un pharmacien ou à un médecin"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Avant de conduire, il faut lire la notice, regarder le pictogramme et demander conseil à un pharmacien ou à un médecin. Attendre de ressentir un effet revient à prendre le risque de somnolence au volant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.7",
+          "type": "multi",
+          "prompt": "Quelles peines complémentaires un conducteur condamné pour conduite après usage de stupéfiants peut-il encourir ?",
+          "choices": [
+            "La suspension du permis jusqu'à 5 ans, sans limitation à l'activité professionnelle",
+            "Une interdiction définitive de conduire à vie",
+            "L'annulation du permis avec interdiction d'en solliciter un nouveau jusqu'à 5 ans",
+            "Un stage de sensibilisation à ses frais"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Le juge peut prononcer la suspension (5 ans au plus, non limitable à l'activité professionnelle), l'annulation avec interdiction de solliciter un nouveau permis jusqu'à 5 ans, des stages à ses frais ou la confiscation du véhicule (L235-1 II). Aucune interdiction à vie n'est prévue.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.8",
+          "type": "truefalse",
+          "prompt": "Un conducteur positif aux stupéfiants et en état alcoolique caractérisé perd de plein droit les trois quarts du nombre maximal de points de son permis.",
+          "answer": true,
+          "explanation": "Conduire après usage de stupéfiants entraîne le retrait de la moitié du nombre maximal de points ; si l'état alcoolique est aussi caractérisé, le retrait est des trois quarts (L235-1 IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.9",
+          "type": "mcq",
+          "prompt": "Un conducteur a consommé du cannabis la veille et ne ressent plus d'effet. Son test salivaire est positif. Quelle est sa situation ?",
+          "choices": [
+            "Il est en règle, car la consommation date de la veille",
+            "Il commet un délit, quelle que soit la quantité détectée",
+            "Il commet seulement une contravention",
+            "Il ne risque rien sous un certain seuil"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il n'y a pas de seuil : dès qu'une analyse montre un usage de stupéfiants, le conducteur commet un délit (L235-1 I), même sans effet ressenti.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.2.10",
+          "type": "mcq",
+          "prompt": "Quelle peine maximale encourt un conducteur positif aux stupéfiants et dont l'alcoolémie dépasse aussi le seuil légal ?",
+          "choices": [
+            "3 ans et 9 000 €",
+            "5 ans et 15 000 €",
+            "2 ans et 4 500 €",
+            "7 ans et 100 000 €"
+          ],
+          "answerIndex": 1,
+          "explanation": "Conduire après usage de stupéfiants est puni de 3 ans et 9 000 € ; avec un état alcoolique caractérisé en plus, les peines sont portées à 5 ans d'emprisonnement et 15 000 € d'amende (L235-1 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.3",
+      "title": "Fatigue, vigilance et vue",
+      "summary": "Reconnaître la fatigue, faire des pauses, connaître les exigences de vue et rester en état de conduire.",
+      "keyPoints": [
+        "Pause de 10 à 20 minutes toutes les 2 heures, même reposé.",
+        "Au premier signe de fatigue : s'arrêter et dormir au moins une vingtaine de minutes.",
+        "Acuité visuelle d'au moins 5/10e binoculaire et champ visuel horizontal d'au moins 120°.",
+        "Le conducteur doit rester en état et en position d'exécuter toutes les manœuvres."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.3.1",
+          "type": "mcq",
+          "prompt": "Au cours d'un long trajet, à quelle fréquence la Sécurité routière recommande-t-elle une pause, même lorsqu'on est reposé ?",
+          "choices": [
+            "5 minutes toutes les 4 heures",
+            "10 à 20 minutes toutes les 2 heures",
+            "1 heure toutes les 3 heures",
+            "Seulement en cas de fatigue"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il est recommandé de faire une pause de 10 à 20 minutes toutes les 2 heures, même si l'on est reposé.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.2",
+          "type": "multi",
+          "prompt": "Quels sont des signes de fatigue au volant ?",
+          "choices": [
+            "Des bâillements répétés",
+            "Une meilleure concentration au fil des heures",
+            "Les paupières lourdes",
+            "Un raidissement de la nuque"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Bâillements, paupières lourdes, picotements des yeux, raidissement de la nuque, douleurs dans le dos et regard fixe sont des signaux d'alerte. La concentration, elle, baisse avec la fatigue.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.3",
+          "type": "mcq",
+          "prompt": "Sur autoroute, vous bâillez et vos paupières deviennent lourdes. Que faire ?",
+          "choices": [
+            "Ouvrir la fenêtre et continuer",
+            "Monter le son de la radio",
+            "S'arrêter dès que possible et dormir au moins une vingtaine de minutes",
+            "Boire un café et repartir aussitôt"
+          ],
+          "answerIndex": 2,
+          "explanation": "Au premier signe de fatigue, il faut s'arrêter et dormir au moins une vingtaine de minutes. Air frais, musique ou café ne remplacent pas le sommeil.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-fatigue-aire",
+            "alt": "Vue de dessus : sur une autoroute, une voiture bleue quitte la voie de droite pour entrer sur une aire de repos ; une bulle « bâillements » apparaît au-dessus d'elle."
+          }
+        },
+        {
+          "id": "conducteur.3.4",
+          "type": "truefalse",
+          "prompt": "Une pause régulière n'est utile que si l'on se sent déjà fatigué.",
+          "answer": false,
+          "explanation": "La pause de 10 à 20 minutes toutes les 2 heures est recommandée même quand on est reposé : elle prévient la fatigue au lieu d'attendre ses signes.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.5",
+          "type": "blank",
+          "prompt": "Pour conduire un véhicule léger, l'acuité visuelle binoculaire (avec correction si besoin) doit être d'au moins ___.",
+          "options": [
+            "3/10e",
+            "5/10e",
+            "8/10e",
+            "10/10e"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'acuité visuelle minimale est de 5/10e binoculaire, avec lunettes ou lentilles si besoin.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
+            "date": "2026-02-01",
+            "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.6",
+          "type": "multi",
+          "prompt": "Quelles sont des exigences visuelles pour conduire un véhicule léger ?",
+          "choices": [
+            "Une acuité visuelle de 10/10e sans correction",
+            "Un champ visuel horizontal binoculaire d'au moins 120°",
+            "Un champ visuel de 20° vers le haut et vers le bas",
+            "Une acuité visuelle binoculaire d'au moins 5/10e (avec correction si besoin)"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le champ visuel horizontal binoculaire doit être d'au moins 120°, et de 20° vers le haut et vers le bas ; l'acuité binoculaire doit être d'au moins 5/10e, avec lunettes ou lentilles si besoin. Une vision parfaite n'est pas exigée.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
+            "date": "2026-02-01",
+            "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.7",
+          "type": "multi",
+          "prompt": "Quels signes doivent conduire à consulter un ophtalmologue ?",
+          "choices": [
+            "Une vision floue",
+            "Une vision double",
+            "Une meilleure vision de nuit",
+            "Des taches ou des ombres dans le champ de vision"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Vision floue, éblouissement inhabituel, dédoublement, déformation, ombres ou taches sont des signaux d'alerte. Une meilleure vision de nuit n'en est pas un.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
+            "date": "2026-02-01",
+            "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.8",
+          "type": "truefalse",
+          "prompt": "Si la mention « port de lunettes ou de lentilles » figure sur le permis, le conducteur doit les porter pour conduire.",
+          "answer": true,
+          "explanation": "La mention portée sur le permis est obligatoire : il faut conduire avec ses lunettes ou ses lentilles, et il est conseillé de garder une paire de secours.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
+            "date": "2026-02-01",
+            "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.9",
+          "type": "mcq",
+          "prompt": "Envers quels usagers le conducteur doit-il faire preuve d'une prudence accrue ?",
+          "choices": [
+            "Les poids lourds",
+            "Les usagers les plus vulnérables",
+            "Les véhicules prioritaires seulement",
+            "Les conducteurs novices"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le conducteur doit adopter à tout moment un comportement prudent et respectueux, avec une prudence accrue envers les usagers les plus vulnérables (piétons, cyclistes, deux-roues motorisés) (R412-6 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.10",
+          "type": "multi",
+          "prompt": "Quelles situations réduisent la capacité du conducteur à exécuter commodément toutes les manœuvres, ce qui est interdit ?",
+          "choices": [
+            "Des passagers placés de façon à gêner ses mouvements",
+            "Des objets non transparents collés sur les vitres",
+            "Un passager endormi sur la banquette arrière, sans gêner le conducteur",
+            "Des objets transportés qui réduisent son champ de vision"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Le conducteur doit rester en état et en position d'exécuter commodément et sans délai toutes les manœuvres ; ses mouvements et son champ de vision ne doivent être réduits ni par les passagers, ni par les objets transportés, ni par des objets non transparents sur les vitres (R412-6 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.4",
+      "title": "Distractions : téléphone, écrans, GPS",
+      "summary": "Ce qui est interdit ou toléré au volant : téléphone, oreillette, écran, GPS, aide au stationnement.",
+      "keyPoints": [
+        "Téléphone tenu en main : interdit, 4e classe et retrait de 3 points.",
+        "Oreillette, écouteurs et casque audio sont interdits ; le kit intégré à la voiture ne l'est pas.",
+        "Un écran qui n'est pas une aide à la conduite ou à la navigation est interdit dans le champ de vision (5e classe, 3 points).",
+        "Le GPS se programme avant le départ."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.4.1",
+          "type": "multi",
+          "prompt": "Un conducteur téléphone avec son portable tenu en main. Que prévoit le Code de la route ?",
+          "choices": [
+            "Une amende de 4e classe",
+            "Le retrait de 6 points",
+            "Le retrait de 3 points",
+            "La suspension du permis jusqu'à 3 ans, à titre de peine complémentaire"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "L'usage d'un téléphone tenu en main est interdit ; il est puni d'une amende de 4e classe et donne lieu au retrait de 3 points. Une suspension du permis jusqu'à 3 ans peut aussi être prononcée (R412-6-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-telephone-main",
+            "alt": "Vue de dessus : sur une route en ville, une voiture rouge roule, son conducteur tient un téléphone contre l'oreille ; une voiture de police banalisée la suit."
+          }
+        },
+        {
+          "id": "conducteur.4.2",
+          "type": "multi",
+          "prompt": "Quels usages sont interdits au conducteur d'une voiture en circulation ?",
+          "choices": [
+            "Un kit mains libres intégré au véhicule",
+            "Un téléphone tenu en main",
+            "Une oreillette Bluetooth",
+            "Un casque audio sur les oreilles"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Sont interdits : le téléphone tenu en main et le port à l'oreille de tout dispositif susceptible d'émettre du son (oreillette, écouteurs, casque). Le kit mains libres intégré au véhicule n'est pas interdit, mais il reste déconseillé (R412-6-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.4.3",
+          "type": "truefalse",
+          "prompt": "Un conducteur porteur d'un appareil électronique correcteur de surdité n'est pas concerné par l'interdiction de porter un dispositif à l'oreille.",
+          "answer": true,
+          "explanation": "L'interdiction du port à l'oreille de tout dispositif émettant du son comporte une exception : les appareils électroniques correcteurs de surdité (R412-6-1 al. 2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041910422",
+            "date": "2020-05-21",
+            "ref": "Code de la route R412-6-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.4.4",
+          "type": "mcq",
+          "prompt": "À quel moment faut-il programmer son GPS ?",
+          "choices": [
+            "Pendant que l'on roule, à vitesse réduite",
+            "À un feu rouge",
+            "Avant de partir, véhicule à l'arrêt",
+            "Sur autoroute uniquement"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le GPS se programme avant le départ, et en aucun cas en conduisant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
+            "date": "2024-09-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur (2024)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.4.5",
+          "type": "mcq",
+          "prompt": "Un conducteur regarde une vidéo sur une tablette posée sur son tableau de bord pendant qu'il roule. Quelle est la sanction prévue ?",
+          "choices": [
+            "Une amende de 2e classe seulement",
+            "Une amende de 5e classe, 3 points en moins et la saisie de l'appareil",
+            "Une simple mise en garde",
+            "Une amende de 3e classe et 1 point en moins"
+          ],
+          "answerIndex": 1,
+          "explanation": "Placer dans le champ de vision du conducteur un appareil à écran en fonctionnement qui n'est pas une aide à la conduite ou à la navigation est interdit : amende de 5e classe, retrait de 3 points, saisie et confiscation de l'appareil (R412-6-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111520",
+            "date": "2012-01-04",
+            "ref": "Code de la route R412-6-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-ecran-tablette",
+            "alt": "Vue de dessus avec zoom sur l'habitacle : une tablette posée sur le tableau de bord diffuse une vidéo devant le conducteur ; un GPS fixé au pare-brise est entouré d'un trait vert."
+          }
+        },
+        {
+          "id": "conducteur.4.6",
+          "type": "mcq",
+          "prompt": "Selon la Sécurité routière, lire ou écrire un message en conduisant multiplie le risque d'accident par :",
+          "choices": [
+            "3",
+            "10",
+            "23",
+            "50"
+          ],
+          "answerIndex": 2,
+          "explanation": "Téléphoner au volant multiplie le risque d'accident par 3 ; lire ou écrire un message le multiplie par 23.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.4.7",
+          "type": "multi",
+          "prompt": "Dans quelles conditions un conducteur peut-il tenir son téléphone en main pour utiliser la fonction d'aide au stationnement de son véhicule ?",
+          "choices": [
+            "Uniquement lorsqu'il se trouve à l'extérieur du véhicule",
+            "À moins de 6 mètres du véhicule",
+            "Pour contrôler la manœuvre de stationnement",
+            "Lorsque le véhicule roule lentement en ville"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Par dérogation à l'interdiction, la personne qui active l'aide au stationnement ne peut tenir le téléphone que hors du véhicule, à 6 mètres au plus, à seule fin de contrôler la manœuvre (R412-6-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049690750",
+            "date": "2024-06-11",
+            "ref": "Code de la route R412-6-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-aide-stationnement",
+            "alt": "Vue de dessus : un conducteur est debout sur le trottoir, à 4 mètres de sa voiture, son téléphone en main ; la voiture se gare seule dans un créneau. Un cercle de 6 m de rayon est tracé autour de la voiture."
+          }
+        },
+        {
+          "id": "conducteur.4.8",
+          "type": "truefalse",
+          "prompt": "Après un accident corporel, le permis peut être retenu si l'on soupçonne que le conducteur utilisait un téléphone tenu en main.",
+          "answer": true,
+          "explanation": "En cas d'accident mortel ou corporel, les forces de l'ordre retiennent le permis lorsqu'il existe des raisons plausibles de soupçonner une infraction d'usage du téléphone tenu en main (L224-1 I 6°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724338",
+            "date": "2026-08-19",
+            "ref": "Code de la route L224-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.4.9",
+          "type": "multi",
+          "prompt": "Quelles pratiques réduisent la distraction au volant ?",
+          "choices": [
+            "Activer le mode « conduite » ou « ne pas déranger » du téléphone",
+            "Laisser un passager répondre au téléphone",
+            "Taper un message en roulant au pas, téléphone en main",
+            "Programmer le GPS avant de démarrer"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Mode conduite, passager qui répond et GPS programmé avant le départ réduisent la distraction. Taper un message téléphone en main est interdit et très dangereux, même à faible vitesse (R412-6-1).",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.5",
+      "title": "Distances, vitesse et conduite de nuit",
+      "summary": "Distance de sécurité, distance d'arrêt, éclairage et vitesse adaptée à la visibilité.",
+      "keyPoints": [
+        "Distance de sécurité : au moins 2 secondes ; au moins 50 m entre véhicules de plus de 3,5 t ou de plus de 7 m hors agglomération.",
+        "Distances d'arrêt (sec, réaction 1 s) : 28 m à 50 km/h, 57 m à 80, 97 m à 110, 129 m à 130.",
+        "Feux de croisement : 30 m ; feux de route : 100 m.",
+        "Feux arrière de brouillard : uniquement brouillard ou neige."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.5.1",
+          "type": "blank",
+          "prompt": "La distance de sécurité correspond à la distance parcourue par le véhicule en au moins ___ secondes.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answerIndex": 1,
+          "explanation": "La distance de sécurité est la distance parcourue pendant un délai d'au moins deux secondes ; elle est d'autant plus grande que la vitesse est élevée (R412-12 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.5.2",
+          "type": "mcq",
+          "prompt": "Hors agglomération, deux camions de 12 tonnes roulent à la même vitesse, l'un derrière l'autre. Quelle est la distance de sécurité minimale entre eux ?",
+          "choices": [
+            "30 mètres",
+            "50 mètres",
+            "100 mètres",
+            "150 mètres"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hors agglomération, pour des véhicules dont le poids total autorisé en charge dépasse 3,5 tonnes ou dont la longueur dépasse 7 mètres, qui se suivent à la même vitesse, la distance de sécurité est d'au moins 50 mètres (R412-12 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-camions-50m",
+            "alt": "Vue de dessus : sur une route à deux voies, deux camions de 12 tonnes roulent l'un derrière l'autre ; une règle graduée indique la distance entre eux, avec la mention 50 m."
+          }
+        },
+        {
+          "id": "conducteur.5.3",
+          "type": "truefalse",
+          "prompt": "Sur chaussée sèche, à 50 km/h, la distance d'arrêt est d'environ 28 mètres (14 m de réaction et 14 m de freinage).",
+          "answer": true,
+          "explanation": "Avec un temps de réaction de 1 seconde et sur chaussée sèche, la distance d'arrêt à 50 km/h est d'environ 28 m : 14 m de réaction + 14 m de freinage.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "conducteur-arret-50",
+            "alt": "Vue du conducteur sur une rue en ville à 50 km/h : un piéton s'engage devant la voiture ; des repères au sol marquent 14 m de réaction puis 14 m de freinage jusqu'à l'arrêt à 28 m."
+          }
+        },
+        {
+          "id": "conducteur.5.4",
+          "type": "mcq",
+          "prompt": "Sur chaussée sèche, quelle est la distance d'arrêt d'une voiture roulant à 130 km/h (temps de réaction de 1 seconde) ?",
+          "choices": [
+            "70 mètres",
+            "97 mètres",
+            "129 mètres",
+            "200 mètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "À 130 km/h, la distance de réaction est d'environ 36 m et la distance de freinage d'environ 93 m : l'arrêt demande environ 129 m.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "conducteur-arret-130",
+            "alt": "Vue du conducteur sur autoroute à 130 km/h : un véhicule freine brusquement devant ; des repères au sol marquent 36 m de réaction puis 93 m de freinage jusqu'à l'arrêt à 129 m."
+          }
+        },
+        {
+          "id": "conducteur.5.5",
+          "type": "match",
+          "prompt": "Associe chaque vitesse à sa distance d'arrêt (chaussée sèche, réaction 1 seconde).",
+          "pairs": [
+            {
+              "left": "50 km/h",
+              "right": "28 m"
+            },
+            {
+              "left": "80 km/h",
+              "right": "57 m"
+            },
+            {
+              "left": "110 km/h",
+              "right": "97 m"
+            },
+            {
+              "left": "130 km/h",
+              "right": "129 m"
+            }
+          ],
+          "explanation": "Distances d'arrêt : 50 km/h = 14 + 14 = 28 m ; 80 km/h = 22 + 35 = 57 m ; 110 km/h = 30 + 67 = 97 m ; 130 km/h = 36 + 93 = 129 m.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.5.6",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la distance d'arrêt sont exactes ?",
+          "choices": [
+            "Elle comprend la distance parcourue avant que le conducteur n'appuie sur la pédale de frein",
+            "Quand la vitesse double, la distance de freinage reste identique",
+            "À 130 km/h, la distance de réaction est d'environ 36 m",
+            "À 80 km/h, la distance d'arrêt est d'environ 57 m"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "La distance d'arrêt = distance de réaction (parcourue avant le freinage) + distance de freinage. À 130 km/h : environ 36 m de réaction ; à 80 km/h : environ 57 m d'arrêt. La distance de freinage croît avec le carré de la vitesse : elle ne reste pas identique quand la vitesse double.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.5.7",
+          "type": "multi",
+          "prompt": "Quelles sont les portées minimales d'éclairage exigées par le Code de la route ?",
+          "choices": [
+            "Feux de croisement : au moins 30 mètres",
+            "Feux de croisement : au moins 100 mètres",
+            "Feux de route : au moins 100 mètres",
+            "Feux de route : au moins 30 mètres"
+          ],
+          "answerIndexes": [
+            0,
+            2
+          ],
+          "explanation": "Les feux de croisement doivent éclairer efficacement la route sur au moins 30 m sans éblouir (R313-3) ; les feux de route sur au moins 100 m (R313-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3 et R313-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.5.8",
+          "type": "multi",
+          "prompt": "Dans quels cas doit-on utiliser les feux de croisement plutôt que les feux de route ?",
+          "choices": [
+            "À l'approche d'un véhicule venant en sens inverse",
+            "Sur une route non éclairée, sans autre véhicule en vue",
+            "Lorsqu'on suit un autre véhicule à faible distance (hors dépassement)",
+            "En agglomération, sur une route suffisamment éclairée"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Les feux de croisement remplacent les feux de route quand on risque d'éblouir : au moment de croiser un véhicule, en suivant un véhicule de près, en agglomération sur route suffisamment éclairée. Sur une route non éclairée sans autre véhicule, on peut utiliser les feux de route (R416-5, R416-6).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6 et R416-5",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-feux-croisement-route",
+            "alt": "Vue de dessus, de nuit : sur une route de campagne non éclairée, une voiture bleue roule feux de route allumés (cône long) ; une voiture arrive en sens inverse ; la voiture bleue passe aux feux de croisement (cône court) avant de croiser."
+          }
+        },
+        {
+          "id": "conducteur.5.9",
+          "type": "multi",
+          "prompt": "Dans quelles conditions peut-on utiliser les feux arrière de brouillard ?",
+          "choices": [
+            "En cas de brouillard",
+            "En cas de chute de neige",
+            "Par forte pluie",
+            "La nuit, sur route non éclairée"
+          ],
+          "answerIndexes": [
+            0,
+            1
+          ],
+          "explanation": "Les feux arrière de brouillard ne peuvent être utilisés qu'en cas de brouillard ou de chute de neige (R416-7 II). Par pluie, ils éblouissent les conducteurs qui suivent.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-brouillard-pluie",
+            "alt": "Vue de dessus : sur une route sous la pluie, une voiture bleue a ses feux de croisement allumés ; derrière elle, une voiture suit ; un panneau « pluie » et un feu arrière de brouillard barré apparaissent au-dessus de la voiture bleue."
+          }
+        },
+        {
+          "id": "conducteur.5.10",
+          "type": "mcq",
+          "prompt": "De nuit, à partir de quelle vitesse un obstacle qui surgit dans la zone éclairée par les feux de croisement ne peut-il plus être évité ?",
+          "choices": [
+            "50 km/h",
+            "70 km/h",
+            "90 km/h",
+            "110 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "D'après la Sécurité routière, dès 70 km/h, la distance d'arrêt dépasse la portée des feux de croisement : une collision avec un obstacle surgissant dans la zone éclairée ne peut plus être évitée. Il faut donc adapter sa vitesse de nuit.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.5.11",
+          "type": "multi",
+          "prompt": "Dans quels cas le conducteur doit-il réduire sa vitesse ?",
+          "choices": [
+            "Dans les virages",
+            "Quand la visibilité est insuffisante (pluie, brouillard)",
+            "À l'approche d'une intersection où la visibilité n'est pas assurée",
+            "Sur une route droite et dégagée, par temps clair"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le conducteur doit réduire sa vitesse notamment dans les virages, quand la visibilité est insuffisante, à l'approche des sommets de côte et des intersections sans visibilité, et chaque fois que la route ne lui apparaît pas entièrement dégagée ou risque d'être glissante (R413-17 III).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.6",
+      "title": "Ceinture, enfants, position et courtoisie",
+      "summary": "Ceinture, retenue des enfants, avertisseur, écart latéral lors des dépassements et angles morts.",
+      "keyPoints": [
+        "Ceinture obligatoire à l'avant comme à l'arrière ; 4e classe, et 3 points pour le conducteur.",
+        "Le conducteur doit s'assurer que les passagers de moins de 18 ans sont retenus ; enfant de moins de 10 ans : système adapté.",
+        "Avertisseur : en agglomération, seulement en cas de danger immédiat.",
+        "Écart latéral au dépassement d'un cycliste : 1 m en agglomération, 1,5 m hors agglomération."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.6.1",
+          "type": "truefalse",
+          "prompt": "Les passagers arrière d'une voiture dont les sièges sont équipés de ceinture doivent aussi l'attacher.",
+          "answer": true,
+          "explanation": "En circulation, tout conducteur ou passager d'un véhicule à moteur doit porter une ceinture de sécurité homologuée dès lors que son siège en est équipé, à l'avant comme à l'arrière (R412-1 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.2",
+          "type": "multi",
+          "prompt": "Dans quels cas le port de la ceinture de sécurité n'est-il pas obligatoire ?",
+          "choices": [
+            "Pour un conducteur de taxi en service",
+            "Pour une personne munie d'un certificat médical d'exemption",
+            "Pour un conducteur qui ne fait qu'un court trajet",
+            "Pour une personne dont la morphologie est manifestement inadaptée à la ceinture"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Le Code prévoit des exemptions limitées : morphologie manifestement inadaptée, certificat médical d'exemption, taxi en service, livraison de porte à porte ou services publics en agglomération, véhicules d'intérêt général en intervention. La distance du trajet n'en fait pas partie (R412-1 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.3",
+          "type": "multi",
+          "prompt": "Un conducteur est contrôlé sans ceinture. Quelles sanctions encourt-il ?",
+          "choices": [
+            "Une peine d'emprisonnement",
+            "Une amende de 4e classe",
+            "Le retrait de 3 points",
+            "Le retrait de 6 points"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "Le défaut de ceinture est puni d'une amende de 4e classe ; lorsqu'il est commis par le conducteur, il donne lieu au retrait de 3 points (R412-1 III et IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.4",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la ceinture sont exactes ?",
+          "choices": [
+            "Un passager majeur qui ne l'attache pas est passible d'une amende de 4e classe",
+            "Le retrait de 3 points ne concerne que le conducteur",
+            "Le conducteur est responsable de la retenue des passagers de moins de 18 ans",
+            "Un passager majeur sans ceinture ne risque aucune amende"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Tout conducteur ou passager sans ceinture commet une contravention de 4e classe, mais seul le conducteur perd des points (R412-1). Le conducteur doit s'assurer que tout passager de moins de 18 ans est retenu (R412-2 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.5",
+          "type": "mcq",
+          "prompt": "Un enfant de 8 ans est assis à l'arrière sans système de retenue adapté. Qui est responsable ?",
+          "choices": [
+            "L'enfant",
+            "Le conducteur",
+            "Le passager voisin",
+            "Personne, si le trajet est court"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le conducteur doit s'assurer que tout passager de moins de 18 ans est retenu par un système homologué ou une ceinture, et que tout enfant de moins de 10 ans l'est par un système de retenue adapté à sa morphologie et à son poids (R412-2). L'amende de 4e classe vise le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-enfant-sans-retenue",
+            "alt": "Vue de dessus avec le toit de la voiture transparent : un adulte au volant, un enfant de 8 ans assis à l'arrière, la ceinture non bouclée et sans réhausseur, un signal d'alerte rouge au-dessus de lui."
+          }
+        },
+        {
+          "id": "conducteur.6.6",
+          "type": "blank",
+          "prompt": "Tout enfant de moins de ___ ans doit être retenu par un système de retenue homologué adapté à sa morphologie et à son poids.",
+          "options": [
+            "7",
+            "10",
+            "12",
+            "14"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le conducteur doit s'assurer que tout enfant de moins de dix ans est retenu par un système homologué adapté à sa morphologie et à son poids (R412-2 II), sauf exceptions (morphologie adaptée à la ceinture, certificat médical, taxi, transport en commun).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.7",
+          "type": "multi",
+          "prompt": "Dans quels cas peut-on transporter un enfant de moins de 10 ans sur le siège avant ?",
+          "choices": [
+            "Face à l'arrière dans un système adapté, airbag frontal désactivé",
+            "Lorsque la voiture n'a pas de siège arrière",
+            "Lorsque les sièges arrière sont occupés par d'autres enfants de moins de 10 ans, chacun correctement retenu",
+            "Pour un trajet de quelques minutes en ville"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le transport d'un enfant de moins de 10 ans à l'avant est interdit, sauf dans trois cas : système dos à la route avec airbag frontal désactivé, véhicule sans siège arrière (ou sans ceinture à l'arrière), sièges arrière momentanément inutilisables ou occupés par d'autres enfants de moins de 10 ans (R412-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.8",
+          "type": "truefalse",
+          "prompt": "Il est interdit de transporter un enfant de moins de 3 ans sur un siège non équipé de ceinture de sécurité.",
+          "answer": true,
+          "explanation": "Dans les véhicules d'au plus neuf places, lorsqu'un siège n'est pas équipé de ceinture, il est interdit d'y transporter un enfant de moins de trois ans (R412-2 I).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.9",
+          "type": "mcq",
+          "prompt": "En agglomération, dans quel cas le conducteur peut-il utiliser l'avertisseur sonore ?",
+          "choices": [
+            "Pour saluer un ami",
+            "Pour inciter le véhicule devant à démarrer plus vite",
+            "En cas de danger immédiat uniquement",
+            "Chaque fois qu'un piéton hésite à traverser"
+          ],
+          "answerIndex": 2,
+          "explanation": "En agglomération, l'avertisseur sonore n'est autorisé qu'en cas de danger immédiat ; hors agglomération, il sert uniquement à donner les avertissements nécessaires aux autres usagers (R416-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-avertisseur-agglo",
+            "alt": "Vue de dessus : dans une rue en agglomération, une voiture noire recule d'une place de parking vers un piéton qui ne l'a pas vue ; le conducteur d'une voiture rouge arrêtée derrière klaxonne."
+          }
+        },
+        {
+          "id": "conducteur.6.10",
+          "type": "multi",
+          "prompt": "À quelle distance latérale minimale doit-on passer d'un usager lors d'un dépassement ?",
+          "choices": [
+            "Un cycliste en agglomération : 1 mètre",
+            "Un cycliste hors agglomération : 1,5 mètre",
+            "Un piéton hors agglomération : 1,5 mètre",
+            "Un cycliste en agglomération : 2 mètres"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Le conducteur ne doit pas s'approcher latéralement à moins d'un mètre en agglomération et d'un mètre et demi hors agglomération d'un engin à deux ou trois roues, d'un piéton, d'un cavalier ou d'un animal (R414-4 IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-cycliste-depassement",
+            "alt": "Vue de dessus : sur une route hors agglomération, une voiture bleue dépasse un cycliste en se déportant à gauche ; un trait indique l'écart latéral de 1,5 m."
+          }
+        },
+        {
+          "id": "conducteur.6.11",
+          "type": "truefalse",
+          "prompt": "De nuit, on avertit un autre conducteur par des appels de phares, le klaxon n'étant utilisé qu'en cas d'absolue nécessité.",
+          "answer": true,
+          "explanation": "De nuit, les avertissements se donnent par allumage intermittent des feux de croisement ou de route ; les signaux sonores ne sont utilisés qu'en cas d'absolue nécessité (R416-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842258",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.6.12",
+          "type": "truefalse",
+          "prompt": "Les rétroviseurs suppriment les angles morts : il n'est pas nécessaire de se retourner avant de changer de direction.",
+          "answer": false,
+          "explanation": "Les rétroviseurs ne suppriment pas les angles morts, où piétons, cyclistes et engins de déplacement personnel peuvent se cacher : il faut contrôler visuellement par-dessus l'épaule avant un changement de direction.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
+            "date": "2026-02-01",
+            "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conducteur.7",
+      "title": "Révision : le conducteur",
+      "summary": "Révision mixte des seuils d'alcool, des sanctions, des distances, de l'éclairage et de la sécurité des passagers.",
+      "keyPoints": [
+        "Seuils d'alcool : 0,20 g/L (probatoire), 0,50 g/L (ordinaire), 0,80 g/L (délit).",
+        "Ivresse manifeste et refus de vérification : délits.",
+        "Distance de sécurité : 2 secondes ; feux de croisement 30 m, feux de route 100 m.",
+        "Dépassement d'un cycliste : 1 m en agglomération, 1,5 m hors agglomération."
+      ],
+      "questions": [
+        {
+          "id": "conducteur.7.1",
+          "type": "multi",
+          "prompt": "Quels taux d'alcool dans l'air expiré constituent une infraction pour un titulaire d'un permis probatoire ?",
+          "choices": [
+            "0,05 mg/L",
+            "0,10 mg/L",
+            "0,15 mg/L",
+            "0,08 mg/L"
+          ],
+          "answerIndexes": [
+            1,
+            2
+          ],
+          "explanation": "Pour le permis probatoire, l'infraction est constituée dès 0,10 mg/L d'air expiré (0,20 g/L de sang) (R234-1 I 1°). 0,25 mg/L concerne les autres conducteurs, 0,40 mg/L est le seuil du délit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.2",
+          "type": "mcq",
+          "prompt": "Un conducteur à 0,60 g/L de sang titube et tient des propos incohérents : il est manifestement ivre. Comment la loi le qualifie-t-elle ?",
+          "choices": [
+            "Une contravention de 4e classe, comme pour tout taux inférieur à 0,80 g/L",
+            "Un délit, car l'ivresse manifeste est punie même sous le seuil de 0,80 g/L",
+            "Une contravention de 5e classe",
+            "Aucune infraction tant que le taux reste inférieur à 0,80 g/L"
+          ],
+          "answerIndex": 1,
+          "explanation": "Conduire en état d'ivresse manifeste est un délit, quel que soit le taux mesuré : 3 ans d'emprisonnement et 9 000 € d'amende (L237-1 I 1°).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724812",
+            "date": "2026-08-19",
+            "ref": "Code de la route L237-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.3",
+          "type": "multi",
+          "prompt": "Un conducteur titulaire du permis depuis dix ans est contrôlé. Lesquels de ses comportements sont des infractions ?",
+          "choices": [
+            "Rouler avec 0,60 g/L d'alcool dans le sang",
+            "Utiliser le kit mains libres intégré à son véhicule",
+            "Téléphoner avec le téléphone tenu en main",
+            "Utiliser les feux arrière de brouillard sous une pluie battante"
+          ],
+          "answerIndexes": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "0,60 g/L dépasse 0,50 g/L (R234-1) ; le téléphone tenu en main est interdit (R412-6-1) ; les feux arrière de brouillard ne s'utilisent que par brouillard ou neige (R416-7). Le kit mains libres intégré n'est pas interdit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
+            "date": "2019-08-23",
+            "ref": "Code de la route R234-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.4",
+          "type": "multi",
+          "prompt": "Vous roulez de nuit sous la pluie, à 90 km/h, derrière une voiture. Que devez-vous faire ?",
+          "choices": [
+            "Garder au moins 2 secondes de distance de sécurité",
+            "Adapter votre vitesse à la visibilité",
+            "Utiliser les feux de croisement",
+            "Allumer les feux arrière de brouillard"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Il faut au moins 2 secondes de distance de sécurité (R412-12), réduire la vitesse quand la visibilité est insuffisante (R413-17) et allumer les feux de croisement (R416-6). Les feux arrière de brouillard sont réservés au brouillard et à la neige (R416-7).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "conducteur-pluie-nuit-distance",
+            "alt": "Vue du conducteur, de nuit sous la pluie, sur route à 90 km/h : une voiture rouge roule devant ; un repère fixe sur le bord de route sert à compter 2 secondes entre le passage de la voiture rouge et celui du conducteur."
+          }
+        },
+        {
+          "id": "conducteur.7.5",
+          "type": "order",
+          "prompt": "Remets dans l'ordre les étapes d'un arrêt d'urgence face à un obstacle.",
+          "items": [
+            "Le conducteur perçoit le danger",
+            "Il parcourt la distance de réaction",
+            "Il freine : il parcourt la distance de freinage",
+            "Le véhicule est à l'arrêt"
+          ],
+          "explanation": "La distance d'arrêt est la somme de la distance de réaction (avant que le pied n'appuie sur la pédale) et de la distance de freinage.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.6",
+          "type": "mcq",
+          "prompt": "Quelle durée maximale de suspension le préfet peut-il prononcer à la suite de la rétention du permis pour conduite sous l'empire d'un état alcoolique ?",
+          "choices": [
+            "3 mois",
+            "6 mois",
+            "1 an",
+            "3 ans"
+          ],
+          "answerIndex": 2,
+          "explanation": "La suspension préfectorale ne peut excéder 6 mois, mais cette durée est portée à 1 an en cas de conduite sous l'empire d'un état alcoolique, de conduite après usage de stupéfiants, de refus de vérification ou d'accident mortel ou corporel (L224-2 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724528",
+            "date": "2026-08-19",
+            "ref": "Code de la route L224-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.7",
+          "type": "multi",
+          "prompt": "Un conducteur refuse de se soumettre aux vérifications d'alcoolémie. Que peut-il encourir ?",
+          "choices": [
+            "Un simple avertissement",
+            "Un délit puni de 3 ans d'emprisonnement et de 9 000 € d'amende",
+            "Le retrait de la moitié du nombre maximal de points",
+            "La suspension du permis jusqu'à 3 ans"
+          ],
+          "answerIndexes": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le refus est un délit (3 ans et 9 000 €) qui donne lieu de plein droit au retrait de la moitié du nombre maximal de points ; peines complémentaires possibles : suspension ou annulation du permis jusqu'à 3 ans (L234-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724456",
+            "date": "2026-08-19",
+            "ref": "Code de la route L234-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.8",
+          "type": "match",
+          "prompt": "Associe chaque situation à la distance ou à la durée à respecter.",
+          "pairs": [
+            {
+              "left": "Distance de sécurité minimale entre deux véhicules",
+              "right": "Au moins 2 secondes"
+            },
+            {
+              "left": "Distance entre deux poids lourds hors agglomération",
+              "right": "Au moins 50 mètres"
+            },
+            {
+              "left": "Portée des feux de croisement",
+              "right": "Au moins 30 mètres"
+            },
+            {
+              "left": "Portée des feux de route",
+              "right": "Au moins 100 mètres"
+            }
+          ],
+          "explanation": "Distance de sécurité : 2 secondes, et 50 m pour les véhicules de plus de 3,5 t ou de plus de 7 m hors agglomération (R412-12) ; feux de croisement : 30 m (R313-3) ; feux de route : 100 m (R313-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12, R313-3 et R313-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.9",
+          "type": "mcq",
+          "prompt": "Hors agglomération, vous dépassez un cycliste. Quelle distance latérale minimale devez-vous respecter ?",
+          "choices": [
+            "0,5 mètre",
+            "1 mètre",
+            "1,5 mètre",
+            "2 mètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hors agglomération, un conducteur ne doit pas s'approcher latéralement d'un cycliste à moins d'un mètre et demi (un mètre en agglomération) (R414-4 IV).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-cycliste-hors-agglo",
+            "alt": "Vue de dessus : sur une route départementale hors agglomération, un cycliste roule à droite, une voiture se déporte à gauche pour le dépasser, aucun véhicule en sens inverse, un trait d'écart latéral est visible."
+          }
+        },
+        {
+          "id": "conducteur.7.10",
+          "type": "mcq",
+          "prompt": "Un conducteur a consommé du cannabis la veille. Lors d'un contrôle, son test salivaire est positif. Que peut-il encourir ?",
+          "choices": [
+            "Rien, car la consommation date de la veille",
+            "Un délit, sans qu'un seuil de tolérance ne s'applique",
+            "Seulement une contravention de 4e classe",
+            "Un simple rappel à la loi sans retrait de points"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dès qu'une analyse sanguine ou salivaire montre un usage de stupéfiants, le conducteur commet un délit (3 ans et 9 000 €), quelle que soit la quantité ; il n'existe aucun seuil (L235-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724851",
+            "date": "2026-08-19",
+            "ref": "Code de la route L235-1",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "conducteur-controle-salivaire",
+            "alt": "Vue de dessus : un gendarme fait un test salivaire à un conducteur de voiture arrêtée sur le bas-côté ; le test affiche « positif »."
+          }
+        },
+        {
+          "id": "conducteur.7.11",
+          "type": "multi",
+          "prompt": "Quelles affirmations sur la ceinture et les passagers sont exactes ?",
+          "choices": [
+            "Le conducteur doit s'assurer que tous ses passagers de moins de 18 ans sont retenus",
+            "Un passager majeur sans ceinture est passible d'une amende de 4e classe, sans retrait de points",
+            "Un passager majeur sans ceinture ne risque rien",
+            "Le retrait de 3 points concerne le conducteur sans ceinture"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Le conducteur est responsable de la retenue des passagers de moins de 18 ans (R412-2 I). Le défaut de ceinture est une contravention de 4e classe pour tout conducteur ou passager, mais seul le conducteur perd 3 points (R412-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.7.12",
+          "type": "truefalse",
+          "prompt": "Une pause de 10 à 20 minutes toutes les 2 heures est recommandée pour les longs trajets, même quand on est reposé.",
+          "answer": true,
+          "explanation": "La Sécurité routière recommande une pause de 10 à 20 minutes toutes les 2 heures, même si l'on est reposé ; au premier signe de fatigue, il faut s'arrêter et dormir au moins une vingtaine de minutes.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
+            "verified": "2026-12-17"
+          }
+        }
+      ]
+    }
+  ]
+}
