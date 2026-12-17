@@ -22,8 +22,8 @@ afterEach(() => {
 });
 
 describe('mecanique-equipements scenes', () => {
-  it('ships the 12 scenes of the spec', () => {
-    expect(scenes).toHaveLength(12);
+  it('ships the 11 scenes of the spec', () => {
+    expect(scenes).toHaveLength(11);
   });
 
   it.each(scenes)('%s renders a titled, described 360x240 svg', (_name, Scene) => {
