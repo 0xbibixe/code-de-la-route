@@ -1,0 +1,100 @@
+[
+  {
+    "id": "accidents-secours-feu-degagement",
+    "kind": "scene",
+    "title": "Conducteur inconscient dans un véhicule en feu",
+    "brief": "Vue de dessus, route secondaire, jour. Une berline grise est arrêtée à droite, à cheval sur l'accotement, orientée dans le sens de la marche. Un conducteur est immobile au volant (tête penchée). À t=0 s des flammes apparaissent sous le capot, la fumée grossit jusqu'à t=3 s. Un témoin à pied arrive du bord de route et s'arrête à 3 m de la portière conducteur à t=2 s. De t=3 à 6 s le témoin avance, ouvre la portière conducteur et saisit la victime sous les aisselles pour l'éloigner du véhicule sur l'accotement (dégagement d'urgence). Légendes : « Danger immédiat : le feu progresse », « Victime inconsciente », « Dégagement d'urgence, exceptionnel ».",
+    "correctAnswerSummary": "Danger réel, immédiat et non contrôlable : le témoin peut tenter un dégagement d'urgence (exceptionnel) si la victime est facile à atteindre, puis alerter. Source PSC, fiche Protection."
+  },
+  {
+    "id": "accidents-secours-nuit-campagne",
+    "kind": "scene",
+    "title": "Accident de nuit sur route de campagne",
+    "brief": "Vue de dessus, nuit (halo des phares). Route de campagne à deux voies, sans éclairage. Une voiture blanche est arrêtée en travers de la voie de droite, phares allumés, une autre voiture bleue est dans le fossé côté gauche, feux de détresse allumés. Un blessé est assis sur l'accotement droit, 5 m derrière la voiture blanche. À t=0 s un véhicule témoin (vue du dessus, vert) arrive de la droite de l'image à vitesse modérée et se range sur l'accotement 50 m avant la scène. À t=2 s une silhouette (le témoin) sort et marche vers la scène. À t=4 s elle s'arrête au bord de la chaussée, légende « Évaluer les risques », puis un cône lumineux entoure la zone (« Délimiter la zone de danger »). Légendes finales : « Protéger », « Alerter », « Secourir ».",
+    "correctAnswerSummary": "Relèvent de « protéger » : délimiter la zone de danger de façon visible et écarter le danger si cela est possible sans risque. L'alerte et la PLS relèvent d'autres étapes. Source PSC, fiche Protection."
+  },
+  {
+    "id": "accidents-secours-panne-gilet",
+    "kind": "scene",
+    "title": "Panne au bord de la route : le gilet avant de sortir",
+    "brief": "Vue de dessus, jour. Route à deux voies. Une voiture grise est arrêtée sur l'accotement droit, feux de détresse clignotants (halo orange). Le conducteur est au volant ; un gilet jaune est posé sur le siège passager (icône). Une voiture et un camion passent sur la voie voisine de t=0 à t=6 s. À t=2 s le conducteur enfile le gilet (icône de gilet jaune sur sa silhouette) ; à t=4 s la portière s'ouvre côté accotement et le conducteur sort. Légendes : « Feux de détresse », « Gilet enfilé AVANT de sortir ».",
+    "correctAnswerSummary": "Le gilet de haute visibilité se revêt avant de quitter le véhicule immobilisé (Code de la route R416-19 II)."
+  },
+  {
+    "id": "accidents-secours-virage-panne",
+    "kind": "scene",
+    "title": "Voiture en panne juste après un virage",
+    "brief": "Vue de dessus, jour. Route à deux voies qui décrit un virage à droite en haut de l'image. Une voiture rouge est immobilisée sur sa voie, juste après la sortie du virage, feux de détresse allumés ; le conducteur est encore à l'intérieur. Un véhicule bleu arrive en sens inverse (voie opposée) et un second véhicule blanc arrive derrière la courbe, caché par un talus (zone grisée « visibilité insuffisante »). Le blanc apparaît à t=3 s et freine à t=5 s. Une règle à gauche de l'image figure la distance entre un triangle placé et la voiture : « 30 m ou plus » (le triangle apparaît à t=4 s en amont de la voiture).",
+    "correctAnswerSummary": "Feux de détresse, gilet avant de sortir, triangle à 30 m ou plus du véhicule, en amont dans le virage pour être vu (R416-19 I et II ; service-public F19459). Le triangle ne se pose pas juste derrière le véhicule."
+  },
+  {
+    "id": "accidents-secours-delit-fuite",
+    "kind": "scene",
+    "title": "Accrochage d'un véhicule stationné puis fuite",
+    "brief": "Vue de dessus, rue urbaine, jour. Une voiture bleue est garée à droite le long du trottoir. Une voiture noire roule de gauche à droite dans la rue, se rabat vers la droite à t=2 s et heurte l'arrière de la voiture bleue (flash et éclats de plastique, légende « Choc »). La voiture noire ralentit une fraction de seconde (t=3 s) puis accélère et quitte l'image par la droite à t=6 s. Aucun piéton. Légende finale : « Le conducteur sait qu'il a causé un accident et repart ».",
+    "correctAnswerSummary": "Délit de fuite : 3 ans d'emprisonnement et 75 000 € d'amende (L231-1), même sans blessé ; peines complémentaires dont suspension du permis jusqu'à 5 ans et retrait de la moitié du nombre maximal de points."
+  },
+  {
+    "id": "accidents-secours-carambolage-constat",
+    "kind": "scene",
+    "title": "Collision en chaîne de trois voitures",
+    "brief": "Vue de dessus, route droite, jour. Trois voitures se suivent de droite à gauche : rouge en tête, verte (le joueur, repérée par un cadre « Vous ») au milieu, bleue derrière. De t=0 à 3 s elles roulent ; à t=3 s la rouge freine, la verte la heurte (flash), puis la bleue heurte la verte à t=4 s. Les trois s'immobilisent, feux de détresse, de t=5 à 6 s ; trois silhouettes sortent. Légendes : « Avant : rouge », « Vous : verte », « Arrière : bleue ».",
+    "correctAnswerSummary": "Avec plus de deux véhicules, on établit un constat avec le conducteur qui précède (rouge) et un autre avec celui qui suit (bleue). Source service-public F2683."
+  },
+  {
+    "id": "accidents-secours-pieton-inconscient",
+    "kind": "scene",
+    "title": "Piéton renversé, inconscient mais qui respire",
+    "brief": "Vue de dessus, passage piéton en ville, jour. Une voiture grise est arrêtée à 2 m du passage. Un piéton est allongé sur le dos sur le passage piéton, immobile. Un premier témoin arrive à t=1 s, s'agenouille près de la tête à t=2 s (mains sur le front et le menton : bascule douce de la tête) ; un second témoin, à t=3 s, sort un téléphone et appelle (icône « 15/18/112 »). Légende sur la poitrine de la victime : soulèvement rythmique (respiration visible) jusqu'à t=8 s. Pas de mouvement de retournement.",
+    "correctAnswerSummary": "Après un traumatisme, on laisse la victime sur le dos, on fait alerter les secours et on surveille en permanence sa respiration (PSC, fiche Perte de connaissance). Pas de PLS sans demande des secours."
+  },
+  {
+    "id": "accidents-secours-seul-haut-parleur",
+    "kind": "scene",
+    "title": "Seul auprès d'une victime en arrêt cardiaque",
+    "brief": "Vue de dessus, bord de route, jour. Une victime est allongée sur le dos sur l'accotement, immobile. Un témoin unique arrive en courant à t=0 s, s'agenouille à t=2 s, pose son téléphone à plat à côté de la tête (icône haut-parleur, ondes) à t=3 s et place les mains superposées au centre de la poitrine. De t=3 à 8 s ses bras montent et descendent à un rythme régulier (compteur « 1, 2, 3... 30 »). Aucune autre personne n'apparaît. Légendes : « Haut-parleur », « Appel en cours », « Compressions ».",
+    "correctAnswerSummary": "Seul, avec un téléphone en haut-parleur : alerter et débuter immédiatement la RCP en même temps (PSC, fiche Arrêt cardiaque)."
+  },
+  {
+    "id": "accidents-secours-hemorragie-jambe",
+    "kind": "scene",
+    "title": "Hémorragie de la jambe après un accident",
+    "brief": "Vue de dessus, accotement d'une route, jour. Une victime consciente est allongée sur le dos près d'un scooter couché ; sa jambe gauche saigne (tache rouge qui s'étend de t=0 à 3 s). Un témoin s'agenouille à t=2 s et appuie fortement avec un tissu plié sur la plaie (flèche de compression) à t=3 s et maintient jusqu'à t=8 s. Un second témoin, debout à 2 m, téléphone (icône d'appel) de t=4 à 8 s. Légendes : « Compression directe », « Alerte ».",
+    "correctAnswerSummary": "Compression directe de l'endroit qui saigne, victime allongée, secours alertés. Le garrot n'est posé que si la compression est inefficace ou impossible (PSC, fiches Hémorragies, Compression, Garrot)."
+  },
+  {
+    "id": "accidents-secours-etouffement-passager",
+    "kind": "scene",
+    "title": "Passager qui s'étouffe dans une voiture à l'arrêt",
+    "brief": "Vue de dessus, parking, jour. Une voiture est à l'arrêt, portière passager ouverte. Le passager est sorti, debout, penché en avant, une main à la gorge (icône « ne peut ni parler ni tousser »). Le conducteur arrive à t=1 s, se place sur le côté et légèrement en arrière du passager à t=2 s, soutient son thorax d'une main (t=3 s) et lève l'autre main pour frapper entre les omoplates (t=4 s à 6 s, trois mouvements). À t=7 s un petit objet (jeton) est expulsé vers l'avant. Légendes : « Obstruction totale », « 1 à 5 claques entre les omoplates ».",
+    "correctAnswerSummary": "Obstruction totale chez un adulte conscient : le pencher en avant et donner de 1 à 5 claques vigoureuses entre les omoplates ; puis compressions abdominales si inefficace (PSC, fiches Obstruction des voies aériennes et Désobstruction par des claques)."
+  },
+  {
+    "id": "accidents-secours-brulure-main",
+    "kind": "scene",
+    "title": "Brûlure simple de la main : refroidir à l'eau",
+    "brief": "Vue de dessus, bord de route, jour. Une voiture accidentée fume légèrement, garée sur l'accotement. Le conducteur, debout à côté, tient sa main droite rougie (petite cloque) tendue. Un témoin lui verse l'eau d'une grande bouteille sur la main pendant toute la séquence (filet d'eau, de t=2 à 8 s). Un compteur à l'écran défile « 1 min ... 10 min ... 20 min » en accéléré pour indiquer la durée. Légendes : « Eau tempérée, faible pression », « Au moins 10 minutes, idéalement 20 ».",
+    "correctAnswerSummary": "Refroidir à l'eau courante tempérée, à faible pression, au moins 10 minutes, idéalement 20 (PSC, fiche Brûlures)."
+  },
+  {
+    "id": "accidents-secours-pieton-nuque",
+    "kind": "scene",
+    "title": "Piéton heurté, douleur à la nuque",
+    "brief": "Vue de dessus, abords d'un passage piéton, jour. Un piéton est allongé sur le dos près du passage, conscient, une main posée sur la nuque (icône douleur). Une voiture arrêtée à 4 m. Un témoin s'agenouille près de lui à t=2 s et pose une main sur son épaule, parle (bulle « Ne bougez pas la tête ») ; à t=4 s le piéton tente de se redresser, le témoin l'en dissuade doucement (flèche barrée) ; à t=6 s un second témoin téléphone. Légendes : « Douleur à la nuque », « Ne pas mobiliser ».",
+    "correctAnswerSummary": "Ne pas mobiliser la victime ; conseiller de ne pas bouger la tête, faire alerter les secours et surveiller (PSC, fiche Traumatismes)."
+  },
+  {
+    "id": "accidents-secours-temoins-dae",
+    "kind": "scene",
+    "title": "Plusieurs témoins : alerte, DAE et massage",
+    "brief": "Vue de dessus, trottoir devant un commerce, jour. Une victime est allongée sur le dos, immobile, sans mouvement thoracique. Un secouriste (A) est à genoux et comprime la poitrine dès t=1 s. Un témoin B (debout à 2 m) téléphone de t=2 à 8 s. Un témoin C court à t=3 s vers une armoire murale avec logo de défibrillateur (10 m), la saisit à t=5 s et revient à t=8 s avec le boîtier. Légendes : « A : compressions », « B : alerte », « C : DAE ».",
+    "correctAnswerSummary": "Demander à un tiers d'alerter les secours et de ramener et installer un DAE, tandis que l'on débute immédiatement la RCP (PSC, fiche Arrêt cardiaque)."
+  },
+  {
+    "id": "accidents-secours-plaie-thorax",
+    "kind": "scene",
+    "title": "Plaie grave au thorax avec objet planté",
+    "brief": "Vue de dessus, accotement, jour. Une victime consciente est adossée à l'aile d'une voiture accidentée, assise, une tige métallique visible plantée dans le haut du thorax (marque rouge autour). Un témoin s'agenouille à t=1 s, ne touche pas la tige, parle à la victime (bulle « Restez assis, les secours arrivent ») ; à t=3 s un second témoin téléphone. Une croix barrée apparaît sur une main qui voudrait retirer la tige (t=5 s). Légendes : « Ne pas retirer l'objet », « Position assise ».",
+    "correctAnswerSummary": "Ne jamais retirer le corps étranger ; installer la victime assise, plaie à l'air libre ; faire alerter les secours (PSC, fiche Plaies)."
+  }
+]
