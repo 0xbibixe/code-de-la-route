@@ -158,7 +158,8 @@
           "source": {
             "url": "https://www.sante.fr/node/1029165",
             "date": "2026-08-03",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "sante.fr, « Parents : en été, redoublez de vigilance ! » (propos de la Prévention Routière)"
           }
         },
         {
@@ -176,12 +177,45 @@
           "source": {
             "url": "https://www.sante.fr/node/1029165",
             "date": "2026-08-03",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "sante.fr, « Parents : en été, redoublez de vigilance ! » (propos de la Prévention Routière)"
           },
           "media": {
             "kind": "scene",
             "ref": "precautions-quittant-vehicule-enfant-soleil",
             "alt": "Vue de dessus : un parent quitte sa voiture garée en plein soleil sur un parking et entre dans une boulangerie ; un bébé reste attaché dans le siège arrière, un thermomètre monte."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.9",
+          "type": "truefalse",
+          "prompt": "Avant de sortir de votre véhicule garé, il est recommandé de vérifier que le frein à main est bien serré.",
+          "answer": true,
+          "explanation": "La MAIF recommande de vérifier que le frein à main est bien serré avant de sortir du véhicule. Il s’agit d’un conseil de prévention, pas d’une obligation du Code de la route (R417-8 impose seulement les précautions utiles).",
+          "source": {
+            "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/frein-a-main-qui-lache",
+            "date": "2025-08-12",
+            "ref": "MAIF, « Frein à main qui lâche » (recommandation de prévention, hors Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.10",
+          "type": "mcq",
+          "prompt": "Selon la MAIF, quand faut-il serrer le frein à main en garant sa voiture ?",
+          "choices": [
+            "Seulement la nuit",
+            "Systématiquement, à chaque stationnement",
+            "Seulement si le stationnement dure plus d’une heure",
+            "Seulement si on se gare en pente"
+          ],
+          "answerIndex": 1,
+          "explanation": "La MAIF conseille d’activer systématiquement le frein à main à chaque stationnement ; le risque est d’autant plus grand en pente si le frein lâche. Conseil de prévention, pas une règle du Code.",
+          "source": {
+            "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/frein-a-main-qui-lache",
+            "date": "2025-08-12",
+            "ref": "MAIF, « Frein à main qui lâche » (recommandation de prévention, hors Code de la route)",
+            "verified": "2026-12-17"
           }
         }
       ]
@@ -740,7 +774,7 @@
         {
           "id": "precautions-quittant-vehicule.3.5",
           "type": "mcq",
-          "prompt": "Sauf nécessité absolue, que dit le Code de la route sur l’arrêt et le stationnement sur les chaussées et les accotements, bande d’arrêt d’urgence comprise ?",
+          "prompt": "Sur autoroute, sauf nécessité absolue, que dit le Code de la route sur l’arrêt et le stationnement sur les chaussées et les accotements, bande d’arrêt d’urgence comprise ?",
           "choices": [
             "Ils sont autorisés 15 minutes sur la bande d’arrêt d’urgence",
             "Ils sont autorisés pour téléphoner",
@@ -748,7 +782,7 @@
             "Ils sont interdits"
           ],
           "answerIndex": 3,
-          "explanation": "R421-7 : sauf nécessité absolue, les conducteurs ne doivent pas arrêter ou stationner sur les chaussées et les accotements, y compris les bandes d’arrêt d’urgence. Amende de 2e classe.",
+          "explanation": "R421-7 (article applicable sur autoroute) : sauf nécessité absolue, les conducteurs ne doivent pas arrêter ou stationner sur les chaussées et les accotements, y compris les bandes d’arrêt d’urgence. Amende de 2e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
             "date": "2023-07-07",
@@ -945,9 +979,9 @@
           "type": "order",
           "prompt": "Classez ces infractions de la classe de contravention la plus basse à la plus élevée.",
           "items": [
-            "Ouvrir une portière en créant un danger (1re classe)",
-            "Stationner en double file (2e classe)",
-            "Stationner une voiture sur un trottoir (4e classe)"
+            "Ouvrir une portière en créant un danger",
+            "Stationner en double file",
+            "Stationner une voiture sur un trottoir"
           ],
           "explanation": "R417-7 : 1re classe ; R417-10 (double file) : 2e classe ; R417-11 (trottoir, voiture) : 4e classe.",
           "source": {
@@ -998,7 +1032,8 @@
           "source": {
             "url": "https://www.sante.fr/node/1029165",
             "date": "2026-08-03",
-            "verified": "2026-12-17"
+            "verified": "2026-12-17",
+            "ref": "sante.fr, « Parents : en été, redoublez de vigilance ! » (propos de la Prévention Routière)"
           }
         },
         {
