@@ -21,13 +21,6 @@
     "correctAnswerSummary": "Environ 97 m : 30 m de réaction (1 s) plus 67 m de freinage à 110 km/h."
   },
   {
-    "id": "mecanique-equipements-voyant-rouge-voie-rapide",
-    "kind": "scene",
-    "title": "Voyant rouge en roulant sur voie rapide",
-    "brief": "Vue de dessus, voie rapide à deux voies dans le même sens, aire d'arrêt à droite 300 m plus loin. Voiture verte sur la voie de droite à 90 km/h, un camion blanc la précède de 80 m. En incrustation, tableau de bord : T=0 s aucun voyant. T=2 s : un voyant rouge s'allume (pictogramme générique d'alerte) et clignote, légende 'Voyant rouge : à vérifier immédiatement'. T=3-6 s : la voiture verte met son clignotant droit, ralentit progressivement à 50 km/h. T=6-8 s : elle rejoint l'aire d'arrêt et s'immobilise, feux de détresse allumés.",
-    "correctAnswerSummary": "Un voyant rouge signale un problème majeur à vérifier immédiatement : ralentir et s'arrêter en sécurité plutôt que de continuer normalement ou d'attendre son extinction."
-  },
-  {
     "id": "mecanique-equipements-croisement-situations",
     "kind": "scene",
     "title": "Feux de route ou feux de croisement ?",
@@ -73,8 +66,8 @@
     "id": "mecanique-equipements-regulateur-pluie",
     "kind": "scene",
     "title": "Régulateur de vitesse sur chaussée mouillée",
-    "brief": "Vue de dessus, route nationale à 2x2 voies sous une pluie battante, chaussée brillante. Berline blanche, régulateur actif (pictogramme et '110 km/h' fixés), sur la voie de droite. 80 m devant, un camion ralentit et allume ses feux stop. Une flaque d'eau (zone bleue) occupe la voie entre les deux. T=0 s : la berline roule à 110 km/h régulateur actif. T=2-3 s : elle aborde la flaque, les roues perdent un instant l'adhérence (pictogramme dérapage). T=3-6 s : le conducteur désactive le régulateur (pictogramme barré) et ralentit en levant le pied puis en freinant progressivement. Légende finale : 'Régulateur : à éviter sur chaussée mouillée ou glacée'.",
-    "correctAnswerSummary": "Faux : le régulateur de vitesse ne doit pas être activé sur chaussée mouillée ou glacée."
+    "brief": "Vue de dessus, route nationale à 2x2 voies sous une pluie battante, chaussée brillante. Berline blanche, régulateur actif (pictogramme et '110 km/h' fixés), sur la voie de droite. 80 m devant, un camion ralentit et allume ses feux stop. Une flaque d'eau (zone bleue) occupe la voie entre les deux. T=0 s : la berline roule à 110 km/h régulateur actif. T=2-3 s : elle aborde la flaque, les roues perdent un instant l'adhérence (pictogramme dérapage). T=3-6 s : le conducteur désactive le régulateur (pictogramme barré) et ralentit en levant le pied puis en freinant progressivement. Légende finale : 'Régulateur : à éviter sous la pluie'.",
+    "correctAnswerSummary": "Faux : l'usage d'un régulateur de vitesse sous la pluie peut être inapproprié."
   },
   {
     "id": "mecanique-equipements-acc-immobile",

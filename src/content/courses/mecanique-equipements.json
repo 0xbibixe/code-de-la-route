@@ -249,8 +249,8 @@
           "type": "multi",
           "prompt": "Que peut-on dire de l'ABS ?",
           "choices": [
-            "Il empêche les roues de se bloquer lors d'un freinage d'urgence",
-            "Il optimise le freinage sans réduire pour autant les distances d'arrêt",
+            "Il empêche les roues de se bloquer lors d'un freinage fort",
+            "Il aide le conducteur à garder le contrôle de la trajectoire en freinant",
             "Il raccourcit toujours la distance d'arrêt",
             "Il corrige la trajectoire dans un virage"
           ],
@@ -258,11 +258,11 @@
             0,
             1
           ],
-          "explanation": "L'ABS (antiblocage) empêche les roues de se bloquer et le dérapage ; il optimise le freinage, sans toutefois réduire les distances d'arrêt. La correction de trajectoire est le rôle de l'ESP.",
+          "explanation": "L'ABS permet aux roues de ne pas se bloquer en cas de fort freinage et aide le conducteur à garder le contrôle de la trajectoire. Il ne garantit pas une distance d'arrêt plus courte, et la correction de trajectoire est le rôle de l'ESP.",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
             "verified": "2026-12-17"
           }
         },
@@ -277,11 +277,11 @@
             "Il empêche uniquement les roues de patiner au démarrage"
           ],
           "answerIndex": 0,
-          "explanation": "L'ESP corrige l'écart entre la trajectoire réelle du véhicule et la direction voulue par le conducteur. Il ne supprime pas les limites d'adhérence.",
+          "explanation": "L'ESP règle automatiquement le couple de freinage des roues pour corriger le comportement du véhicule au regard de la commande du conducteur, c'est-à-dire l'écart entre la trajectoire réelle et celle voulue. Il ne supprime pas les limites d'adhérence.",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
             "verified": "2026-12-17"
           }
         },
@@ -290,7 +290,7 @@
           "type": "multi",
           "prompt": "Lesquelles de ces aides sont correctement décrites ?",
           "choices": [
-            "L'AFU amplifie la pression exercée sur la pédale de frein",
+            "L'AFU aide le conducteur à obtenir le taux de freinage le plus élevé possible en freinage d'urgence",
             "L'ABS empêche les roues de se bloquer en freinage d'urgence",
             "L'ESP corrige l'écart entre la trajectoire du véhicule et celle voulue par le conducteur",
             "Le régulateur de vitesse raccourcit la distance de freinage"
@@ -300,11 +300,11 @@
             1,
             2
           ],
-          "explanation": "AFU (aide au freinage d'urgence), ABS et ESP sont décrits ainsi par le ministère. Le régulateur de vitesse stabilise la vitesse : il n'agit pas sur le freinage.",
+          "explanation": "AFU (aide au freinage d'urgence), ABS et ESP sont décrits ainsi dans le rapport du CNSR. Le régulateur de vitesse stabilise la vitesse : il n'agit pas sur le freinage.",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
             "verified": "2026-12-17"
           }
         },
@@ -450,82 +450,6 @@
         {
           "id": "mecanique-equipements.2.1",
           "type": "multi",
-          "prompt": "Quelles affirmations sur la couleur des voyants sont exactes ?",
-          "choices": [
-            "Rouge : problème ou dysfonctionnement majeur à vérifier immédiatement",
-            "Jaune ou orange : à contrôler dès que possible",
-            "Vert, blanc ou bleu : généralement une fonction activée ou une recommandation",
-            "Orange : sans importance, à ignorer"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "Selon le constructeur : les voyants rouges doivent être vérifiés immédiatement, les jaunes ou orange dès que possible, et les symboles verts, blancs ou bleus indiquent généralement des fonctions activées ou des recommandations.",
-          "source": {
-            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
-            "date": "2026-12-17",
-            "ref": "Volkswagen France, voyants et témoins lumineux",
-            "verified": "2026-12-17"
-          }
-        },
-        {
-          "id": "mecanique-equipements.2.2",
-          "type": "match",
-          "prompt": "Associez chaque couleur de voyant à sa signification.",
-          "pairs": [
-            {
-              "left": "Rouge",
-              "right": "Problème majeur : vérification immédiate"
-            },
-            {
-              "left": "Jaune ou orange",
-              "right": "À contrôler dès que possible"
-            },
-            {
-              "left": "Vert, blanc ou bleu",
-              "right": "Fonction activée ou recommandation"
-            }
-          ],
-          "explanation": "Les couleurs suivent un code commun aux constructeurs ; en cas de doute, la notice du véhicule fait foi.",
-          "source": {
-            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
-            "date": "2026-12-17",
-            "ref": "Volkswagen France, voyants et témoins lumineux",
-            "verified": "2026-12-17"
-          }
-        },
-        {
-          "id": "mecanique-equipements.2.3",
-          "type": "multi",
-          "prompt": "Sur voie rapide, un voyant rouge s'allume au tableau de bord. Quelles réactions sont adaptées ?",
-          "choices": [
-            "Prendre l'alerte au sérieux et faire vérifier le véhicule immédiatement",
-            "Ralentir et chercher un endroit sûr où s'arrêter",
-            "Continuer à vitesse normale jusqu'à destination",
-            "Attendre simplement que le voyant s'éteigne"
-          ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "Un voyant rouge signale un problème majeur à vérifier immédiatement : on quitte la voie de circulation en sécurité plutôt que de continuer comme si de rien n'était.",
-          "source": {
-            "url": "https://www.volkswagen.fr/fr/entretenir-ma-volkswagen/informations-client/voyants-et-temoins-lumineux.html",
-            "date": "2026-12-17",
-            "ref": "Volkswagen France, voyants et témoins lumineux",
-            "verified": "2026-12-17"
-          },
-          "media": {
-            "kind": "scene",
-            "ref": "mecanique-equipements-voyant-rouge-voie-rapide",
-            "alt": "Vue de dessus : voiture verte sur voie rapide à deux voies ; un voyant rouge s'allume, elle met son clignotant et rejoint l'aire d'arrêt à droite"
-          }
-        },
-        {
-          "id": "mecanique-equipements.2.4",
-          "type": "multi",
           "prompt": "Quelles affirmations sur la périodicité du contrôle technique d'une voiture sont exactes ?",
           "choices": [
             "Le premier contrôle a lieu dans les 6 mois précédant le 4e anniversaire de la mise en circulation",
@@ -547,7 +471,7 @@
           }
         },
         {
-          "id": "mecanique-equipements.2.5",
+          "id": "mecanique-equipements.2.2",
           "type": "blank",
           "prompt": "Après le premier contrôle, le contrôle technique d'une voiture particulière est renouvelé tous les ___ ans.",
           "options": [
@@ -566,7 +490,7 @@
           }
         },
         {
-          "id": "mecanique-equipements.2.6",
+          "id": "mecanique-equipements.2.3",
           "type": "multi",
           "prompt": "Une voiture reçoit une défaillance critique au contrôle technique. Quelles affirmations sont exactes ?",
           "choices": [
@@ -588,7 +512,7 @@
           }
         },
         {
-          "id": "mecanique-equipements.2.7",
+          "id": "mecanique-equipements.2.4",
           "type": "truefalse",
           "prompt": "Après une défaillance majeure, la validité du contrôle technique est de 2 mois.",
           "answer": true,
@@ -601,7 +525,7 @@
           }
         },
         {
-          "id": "mecanique-equipements.2.8",
+          "id": "mecanique-equipements.2.5",
           "type": "mcq",
           "prompt": "Après un résultat défavorable, dans quel délai doit-on faire la contre-visite ?",
           "choices": [
@@ -620,7 +544,7 @@
           }
         },
         {
-          "id": "mecanique-equipements.2.9",
+          "id": "mecanique-equipements.2.6",
           "type": "mcq",
           "prompt": "Mettre ou maintenir en circulation un véhicule sans contrôle technique valide est puni de l'amende de...",
           "choices": [
@@ -1575,11 +1499,11 @@
             "Interdiction aux véhicules de plus de 3,5 t"
           ],
           "answerIndex": 2,
-          "explanation": "Le panneau B26 rend les chaînes à neige obligatoires ; si la mention « pneus neige admis » n'est pas précisée, il faut des chaînes. Fin d'obligation : panneau B44.",
+          "explanation": "Le panneau B26 rend obligatoire le port de chaînes à neige (et non la simple détention) sur le tronçon concerné.",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Pneus_hiver_et_equipements_speciaux.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Pneus hiver et équipements spéciaux",
+            "url": "https://questions.assemblee-nationale.fr/q16/16-3489QE.htm",
+            "date": "2023-03-21",
+            "ref": "Assemblée nationale, QE n° 3489, réponse du ministère (JO du 21 mars 2023)",
             "verified": "2026-12-17"
           },
           "media": {
@@ -1591,36 +1515,36 @@
         {
           "id": "mecanique-equipements.7.6",
           "type": "multi",
-          "prompt": "Quelles affirmations sur les chaînes à neige sont exactes ?",
+          "prompt": "Quelles affirmations sur le panneau B26 sont exactes ?",
           "choices": [
-            "Leur taille doit correspondre à la dimension du pneu",
-            "Il est conseillé de ne pas dépasser 50 km/h",
-            "On les fixe sur au moins 2 roues motrices",
-            "Des pneus neige dispensent toujours de chaînes devant un panneau B26"
+            "Devant un panneau B26, le port des chaînes est obligatoire, pas la simple détention",
+            "Devant un panneau B26, les avoir dans le coffre suffit",
+            "Un pneu 3PMSF est réputé satisfaire le B26, sauf panonceau exigeant expressément les chaînes",
+            "Ne pas respecter le B26 est puni de l'amende de 2e classe (150 € maximum)"
           ],
           "answerIndexes": [
             0,
-            1,
-            2
+            2,
+            3
           ],
-          "explanation": "Chaînes adaptées au pneu, 50 km/h maximum conseillé, montage sur au moins 2 roues motrices. Les pneus neige ne dispensent pas de chaînes si « pneus neige admis » n'est pas indiqué sous le B26.",
+          "explanation": "Réponse ministérielle : le port (et non la simple détention) de chaînes est obligatoire ; les pneus 3PMSF sont réputés répondre à l'obligation sauf panonceau exigeant expressément des chaînes ; l'infraction est de 2e classe (150 € maximum).",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Pneus_hiver_et_equipements_speciaux.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Pneus hiver et équipements spéciaux",
+            "url": "https://questions.assemblee-nationale.fr/q16/16-3489QE.htm",
+            "date": "2023-03-21",
+            "ref": "Assemblée nationale, QE n° 3489, réponse du ministère (JO du 21 mars 2023)",
             "verified": "2026-12-17"
           }
         },
         {
           "id": "mecanique-equipements.7.7",
           "type": "truefalse",
-          "prompt": "Il est recommandé d'activer le régulateur de vitesse sur chaussée mouillée ou glacée pour rouler plus régulièrement.",
+          "prompt": "Il est recommandé d'activer le régulateur de vitesse sur chaussée mouillée pour rouler plus régulièrement.",
           "answer": false,
-          "explanation": "Faux : le régulateur de vitesse ne doit pas être activé sur chaussée mouillée ou glacée.",
+          "explanation": "Faux : l'usage d'un régulateur de vitesse sous la pluie ou en trafic dense peut être inapproprié ; mieux vaut le désactiver et garder la maîtrise de la vitesse.",
           "source": {
-            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Preparer_son_vehicule.pdf",
-            "date": "2024-06-05",
-            "ref": "Ministère de la Transition écologique, Préparer son véhicule aux situations hivernales",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-06/les_aides_a_la_conduite_(adas).pdf",
+            "date": "2023-12-15",
+            "ref": "CNSR, Comité des experts, Aides à la conduite",
             "verified": "2026-12-17"
           },
           "media": {
