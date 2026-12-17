@@ -158,9 +158,9 @@
           ],
           "explanation": "Les « verres standard » (10 cl de vin à 12°, 25 cl de bière à 5°, 3 cl de whisky à 40°, 2,5 cl d'anisé à 45°) contiennent la même quantité d'alcool pur, environ 10 g. Une bière à 8° en contient davantage.",
           "source": {
-            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
-            "date": "2023-09-01",
-            "ref": "Sécurité routière, L'alcool et la conduite (2023)",
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-06-30",
+            "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
         },
@@ -233,7 +233,7 @@
           "explanation": "Aucune astuce n'accélère l'élimination de l'alcool : ni le café, ni la douche, ni le sport. Seul le temps permet de l'éliminer.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
-            "date": "2023-09-01",
+            "date": "2023-08-07",
             "ref": "Sécurité routière, L'alcool et la conduite (2023)",
             "verified": "2026-12-17"
           }
@@ -252,7 +252,7 @@
           "explanation": "L'organisme élimine en moyenne 0,10 à 0,15 g/L d'alcool par heure. Un verre standard apporte environ 0,25 g/L : il faut donc près de deux heures pour l'éliminer.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
-            "date": "2023-09-01",
+            "date": "2023-08-07",
             "ref": "Sécurité routière, L'alcool et la conduite (2023)",
             "verified": "2026-12-17"
           }
@@ -276,7 +276,7 @@
           "explanation": "L'alcool rétrécit le champ visuel, fausse les distances et le relief, accroît la sensibilité à l'éblouissement et réduit la vigilance et la résistance à la fatigue. Le conducteur sous-estime les risques et surestime ses capacités.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
-            "date": "2023-09-01",
+            "date": "2023-08-07",
             "ref": "Sécurité routière, L'alcool et la conduite (2023)",
             "verified": "2026-12-17"
           }
@@ -392,7 +392,7 @@
           "explanation": "Deux verres peuvent déjà atteindre 0,50 g/L, et l'élimination n'est que de 0,10 à 0,15 g/L par heure. Café, air frais ou vitesse réduite n'y changent rien : il faut laisser conduire quelqu'un qui n'a pas bu ou attendre.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant_alcool-conduite-070823.pdf",
-            "date": "2023-09-01",
+            "date": "2023-08-07",
             "ref": "Sécurité routière, L'alcool et la conduite (2023)",
             "verified": "2026-12-17"
           },
@@ -481,10 +481,10 @@
             "100"
           ],
           "answerIndex": 2,
-          "explanation": "D'après la Sécurité routière, le cannabis seul double le risque d'accident mortel (x2) ; associé à l'alcool, il le multiplie par 29. L'ancien chiffre de 14, qui figurait dans l'édition 2024 du guide, n'est plus d'actualité.",
+          "explanation": "D'après la Sécurité routière, l'association cannabis + alcool multiplie par 29 le risque d'accident mortel. L'ancien chiffre de 14, qui figurait dans l'édition 2024 du guide, n'est plus d'actualité.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -510,7 +510,7 @@
           "explanation": "Les médicaments portent un pictogramme à trois niveaux : jaune « Soyez prudent », orange « Soyez très prudent », rouge « Danger ! Ne pas conduire » pendant la durée du traitement.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -533,7 +533,7 @@
           "explanation": "Avant de conduire, il faut lire la notice, regarder le pictogramme et demander conseil à un pharmacien ou à un médecin. Attendre de ressentir un effet revient à prendre le risque de somnolence au volant.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -577,7 +577,7 @@
         {
           "id": "conducteur.2.9",
           "type": "mcq",
-          "prompt": "Un conducteur a consommé du cannabis la veille et ne ressent plus d'effet. Son test salivaire est positif. Quelle est sa situation ?",
+          "prompt": "Un conducteur a consommé du cannabis la veille et ne ressent plus d'effet. Son test salivaire est positif et l'analyse de confirmation en laboratoire aussi. Quelle est sa situation ?",
           "choices": [
             "Il est en règle, car la consommation date de la veille",
             "Il commet un délit, quelle que soit la quantité détectée",
@@ -639,7 +639,7 @@
           "explanation": "Il est recommandé de faire une pause de 10 à 20 minutes toutes les 2 heures, même si l'on est reposé.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -662,7 +662,7 @@
           "explanation": "Bâillements, paupières lourdes, picotements des yeux, raidissement de la nuque, douleurs dans le dos et regard fixe sont des signaux d'alerte. La concentration, elle, baisse avec la fatigue.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -681,7 +681,7 @@
           "explanation": "Au premier signe de fatigue, il faut s'arrêter et dormir au moins une vingtaine de minutes. Air frais, musique ou café ne remplacent pas le sommeil.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           },
@@ -699,7 +699,7 @@
           "explanation": "La pause de 10 à 20 minutes toutes les 2 heures est recommandée même quand on est reposé : elle prévient la fatigue au lieu d'attendre ses signes.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -718,7 +718,7 @@
           "explanation": "L'acuité visuelle minimale est de 5/10e binoculaire, avec lunettes ou lentilles si besoin.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
-            "date": "2026-02-01",
+            "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
             "verified": "2026-12-17"
           }
@@ -741,7 +741,7 @@
           "explanation": "Le champ visuel horizontal binoculaire doit être d'au moins 120°, et de 20° vers le haut et vers le bas ; l'acuité binoculaire doit être d'au moins 5/10e, avec lunettes ou lentilles si besoin. Une vision parfaite n'est pas exigée.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
-            "date": "2026-02-01",
+            "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
             "verified": "2026-12-17"
           }
@@ -764,7 +764,7 @@
           "explanation": "Vision floue, éblouissement inhabituel, dédoublement, déformation, ombres ou taches sont des signaux d'alerte. Une meilleure vision de nuit n'en est pas un.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
-            "date": "2026-02-01",
+            "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
             "verified": "2026-12-17"
           }
@@ -777,7 +777,7 @@
           "explanation": "La mention portée sur le permis est obligatoire : il faut conduire avec ses lunettes ou ses lentilles, et il est conseillé de garder une paire de secours.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
-            "date": "2026-02-01",
+            "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
             "verified": "2026-12-17"
           }
@@ -915,7 +915,7 @@
           "explanation": "Le GPS se programme avant le départ, et en aucun cas en conduisant.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-09/dsr_guide_bon_conducteur.pdf",
-            "date": "2024-09-01",
+            "date": "2024-09-10",
             "ref": "Sécurité routière, Le guide du bon conducteur (2024)",
             "verified": "2026-12-17"
           }
@@ -947,7 +947,7 @@
         {
           "id": "conducteur.4.6",
           "type": "mcq",
-          "prompt": "Selon la Sécurité routière, lire ou écrire un message en conduisant multiplie le risque d'accident par :",
+          "prompt": "Selon la Sécurité routière, laisser un message (écrire un SMS) en conduisant multiplie le risque d'accident par :",
           "choices": [
             "3",
             "10",
@@ -955,10 +955,10 @@
             "50"
           ],
           "answerIndex": 2,
-          "explanation": "Téléphoner au volant multiplie le risque d'accident par 3 ; lire ou écrire un message le multiplie par 23.",
+          "explanation": "Téléphoner au volant multiplie le risque d'accident par 3 ; laisser un message le multiplie par 23.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1022,7 +1022,7 @@
           "explanation": "Mode conduite, passager qui répond et GPS programmé avant le départ réduisent la distraction. Taper un message téléphone en main est interdit et très dangereux, même à faible vitesse (R412-6-1).",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1091,7 +1091,7 @@
           "explanation": "Avec un temps de réaction de 1 seconde et sur chaussée sèche, la distance d'arrêt à 50 km/h est d'environ 28 m : 14 m de réaction + 14 m de freinage.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           },
@@ -1115,7 +1115,7 @@
           "explanation": "À 130 km/h, la distance de réaction est d'environ 36 m et la distance de freinage d'environ 93 m : l'arrêt demande environ 129 m.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           },
@@ -1150,7 +1150,7 @@
           "explanation": "Distances d'arrêt : 50 km/h = 14 + 14 = 28 m ; 80 km/h = 22 + 35 = 57 m ; 110 km/h = 30 + 67 = 97 m ; 130 km/h = 36 + 93 = 129 m.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1173,7 +1173,7 @@
           "explanation": "La distance d'arrêt = distance de réaction (parcourue avant le freinage) + distance de freinage. À 130 km/h : environ 36 m de réaction ; à 80 km/h : environ 57 m d'arrêt. La distance de freinage croît avec le carré de la vitesse : elle ne reste pas identique quand la vitesse double.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1269,7 +1269,7 @@
           "explanation": "D'après la Sécurité routière, dès 70 km/h, la distance d'arrêt dépasse la portée des feux de croisement : une collision avec un obstacle surgissant dans la zone éclairée ne peut plus être évitée. Il faut donc adapter sa vitesse de nuit.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1543,7 +1543,7 @@
           "explanation": "Les rétroviseurs ne suppriment pas les angles morts, où piétons, cyclistes et engins de déplacement personnel peuvent se cacher : il faut contrôler visuellement par-dessus l'épaule avant un changement de direction.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
-            "date": "2026-02-01",
+            "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
             "verified": "2026-12-17"
           }
@@ -1666,7 +1666,7 @@
           "explanation": "La distance d'arrêt est la somme de la distance de réaction (avant que le pied n'appuie sur la pédale) et de la distance de freinage.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
@@ -1770,7 +1770,7 @@
         {
           "id": "conducteur.7.10",
           "type": "mcq",
-          "prompt": "Un conducteur a consommé du cannabis la veille. Lors d'un contrôle, son test salivaire est positif. Que peut-il encourir ?",
+          "prompt": "Un conducteur a consommé du cannabis la veille. Lors d'un contrôle, son test salivaire est positif, puis confirmé par l'analyse en laboratoire. Que peut-il encourir ?",
           "choices": [
             "Rien, car la consommation date de la veille",
             "Un délit, sans qu'un seuil de tolérance ne s'applique",
@@ -1822,7 +1822,7 @@
           "explanation": "La Sécurité routière recommande une pause de 10 à 20 minutes toutes les 2 heures, même si l'on est reposé ; au premier signe de fatigue, il faut s'arrêter et dormir au moins une vingtaine de minutes.",
           "source": {
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
-            "date": "2026-07-01",
+            "date": "2026-06-30",
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (2026)",
             "verified": "2026-12-17"
           }
