@@ -1,0 +1,72 @@
+[
+  {
+    "id": "environnement-vehicules-critair",
+    "kind": "scene",
+    "title": "Quels véhicules ont une vignette Crit'Air ?",
+    "brief": "Vue de dessus d'une rue urbaine à deux voies. Immobiles en file au bord de la chaussée, de gauche à droite : une voiture particulière bleue (A), un scooter rouge (B), un camion blanc de 12 t (C), un vélo gris avec cycliste à l'arrêt (D). Durée 5 s : un cadre pulsé met en évidence successivement A, B, C puis D ; D est grisé.",
+    "correctAnswerSummary": "A, B et C sont des véhicules à moteur (catégories M, N, L) et peuvent recevoir la vignette ; D (vélo sans moteur) non."
+  },
+  {
+    "id": "environnement-zfe-entree",
+    "kind": "scene",
+    "title": "Entrée dans une ZFE sans vignette",
+    "brief": "Vue de dessus d'une avenue à deux voies. Une voiture grise sans vignette sur le pare-brise roule du bas vers le haut ; à 3 s elle franchit une ligne marquée « ZFE » où un panneau d'entrée de zone est posé à droite de la chaussée. Un agent de police à droite lève le bras et la voiture se range sur le bas-côté (6-8 s). Légende : « Entrée en ZFE : véhicule sans vignette ».",
+    "correctAnswerSummary": "Le conducteur s'expose à une amende (en général 68 € forfaitaire, jusqu'à 450 €) et à une immobilisation ou mise en fourrière."
+  },
+  {
+    "id": "environnement-pic-vitesse",
+    "kind": "scene",
+    "title": "Pic de pollution : vitesse abaissée",
+    "brief": "Vue de dessus d'une route à deux chaussées séparées. Panneau à message variable en bord de route : « Pic de pollution – vitesse 90 ». Trois voitures (une blanche, une rouge, une noire) roulent à 90 km/h environ en file ; un camion les suit. À 4 s, une voiture bleue venue du fond, rapide, dépasse la limite : un radar à droite clignote. Légende : « 110 − 20 = 90 ».",
+    "correctAnswerSummary": "La limite normalement de 110 km/h est abaissée de 20 km/h : 90 km/h."
+  },
+  {
+    "id": "environnement-pic-panneau",
+    "kind": "scene",
+    "title": "Panneau lumineux pic de pollution",
+    "brief": "Vue de dessus d'une autoroute à 2x2 voies. Un portique au-dessus de la chaussée affiche « 90 » avec la mention « Pollution ». Une voiture jaune (le véhicule du candidat, voie de droite) et un camion devant elle ralentissent à 90 km/h à l'approche du portique (0-4 s). Une voiture rouge passe à vive allure à gauche et est photographiée par un radar (5-7 s).",
+    "correctAnswerSummary": "La limite affichée est obligatoire : il faut la respecter sous peine de sanction."
+  },
+  {
+    "id": "environnement-klaxon-feu",
+    "kind": "scene",
+    "title": "Feu vert, véhicule immobile",
+    "brief": "Vue de dessus d'un carrefour à feux en agglomération. La voiture verte du candidat est 2e dans la file ; la voiture jaune devant elle reste à l'arrêt alors que le feu est passé au vert (1-5 s). Aucun piéton ni obstacle visible : pas de danger. Légende : « Feu vert depuis 3 s ».",
+    "correctAnswerSummary": "Il n'y a pas de danger immédiat : il ne faut pas klaxonner, on patiente."
+  },
+  {
+    "id": "environnement-fap-garage",
+    "kind": "scene",
+    "title": "Suppression d'un dispositif antipollution",
+    "brief": "Vue de dessus d'un atelier : une voiture sur un pont, un mécanicien à gauche et un client (le candidat) à droite. Le mécanicien propose de « vider » le filtre à particules : une flèche rouge barre le dispositif sous la voiture (0-5 s). Légende : « Transformation supprimant un dispositif antipollution ».",
+    "correctAnswerSummary": "C'est un délit puni de 7 500 € d'amende (L318-3) : à refuser."
+  },
+  {
+    "id": "environnement-frein-moteur",
+    "kind": "scene",
+    "title": "Approche d'un feu rouge",
+    "brief": "Vue de dessus d'une avenue en agglomération. La voiture verte du candidat roule à 50 km/h vers un feu rouge situé 150 m devant. 0-2 s : pied levé, légende « Je lève le pied ». 2-7 s : la voiture ralentit progressivement, les feux de stop restent éteints, légende « Frein moteur, rapport engagé ». Elle s'arrête en douceur au feu.",
+    "correctAnswerSummary": "Lever le pied tôt et ralentir au frein moteur, rapport engagé, en anticipant."
+  },
+  {
+    "id": "environnement-coffre-toit",
+    "kind": "scene",
+    "title": "Coffre de toit vide",
+    "brief": "Vue de dessus d'une voiture bleue sur une route de campagne avec un coffre de toit visible, légendé « Coffre vide ». La voiture roule à 80 km/h de gauche à droite ; une jauge de consommation en haut de l'image augmente (0-4 s). À 5 s, le coffre disparaît et la jauge redescend.",
+    "correctAnswerSummary": "Même vide, le coffre de toit augmente la consommation : on le retire dès qu'il est inutile."
+  },
+  {
+    "id": "environnement-depart-vacances",
+    "kind": "scene",
+    "title": "Départ en vacances",
+    "brief": "Vue de dessus d'une allée devant une maison. Une voiture break rouge garée ; à gauche une famille (père, mère, deux enfants) charge des valises dans le coffre ; un coffre de toit vide est posé dessus. 0-3 s : le père mesure la pression d'un pneu au manomètre ; 3-6 s : il retire le coffre de toit inutile et le pose au sol ; 6-8 s : la voiture s'éloigne.",
+    "correctAnswerSummary": "Contrôler la pression à froid, retirer le coffre de toit inutile et conduire en souplesse."
+  },
+  {
+    "id": "environnement-vidange",
+    "kind": "scene",
+    "title": "Vidange à la maison",
+    "brief": "Vue de dessus d'un garage de maison. Une voiture grise sur cales ; à gauche un bidon de récupération rempli d'huile noire (légende « Huile usagée »). 0-3 s : le propriétaire referme le bidon. 3-7 s : il le met dans son coffre et la voiture quitte le garage vers un panneau « Déchèterie » à droite. Trois icônes barrées apparaissent : égout, poubelle, jardin.",
+    "correctAnswerSummary": "On confie l'huile usagée à un point de collecte, jamais à l'égout, à la poubelle ni au sol."
+  }
+]
