@@ -47,8 +47,8 @@ describe('courseStore', () => {
   it('marks slugs without a content file as missing without loading', () => {
     const { source, load } = deferredSource([]);
     const store = createCourseStore(source);
-    store.ensure(['claude-101']);
-    expect(store.getSnapshot()['claude-101']?.status).toBe('missing');
+    store.ensure(['conducteur']);
+    expect(store.getSnapshot()['conducteur']?.status).toBe('missing');
     expect(load).not.toHaveBeenCalled();
   });
 
@@ -101,13 +101,13 @@ describe('courseStore', () => {
     const store = createCourseStore(...preloadedSource([fixtureCourse]));
     expect(store.getSnapshot()[FIXTURE_SLUG]).toEqual({ status: 'ready', course: fixtureCourse });
     expect(store.has(FIXTURE_SLUG)).toBe(true);
-    expect(store.has('claude-101')).toBe(false);
+    expect(store.has('conducteur')).toBe(false);
   });
 });
 
 describe('slugOfId', () => {
   it('extracts the course slug from lesson and question ids', () => {
-    expect(slugOfId('claude-code-101.2')).toBe('claude-code-101');
+    expect(slugOfId('dispositions-legales.2')).toBe('dispositions-legales');
     expect(slugOfId('demo.0.1')).toBe('demo');
   });
 });

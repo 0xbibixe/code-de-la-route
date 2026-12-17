@@ -1,6 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { hashUrl, learnerState, seedStore, skipWelcome } from './helpers';
+import { firstAvailableCourse, hashUrl, learnerState, seedStore, skipWelcome } from './helpers';
+
+const course = firstAvailableCourse();
 
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const VIEWPORTS = [
@@ -11,9 +13,9 @@ const SCHEMES = ['light', 'dark'] as const;
 
 const ROUTES: readonly { name: string; path: string }[] = [
   { name: 'home', path: '/' },
-  { name: 'catalogue', path: '/catalogue' },
-  { name: 'course path', path: '/cours/claude-101' },
-  { name: 'lesson question', path: '/lecon/claude-101/claude-101.0' },
+  { name: 'themes', path: '/catalogue' },
+  { name: 'course path', path: `/cours/${course?.slug ?? 'conducteur'}` },
+  ...(course ? [{ name: 'lesson question', path: `/lecon/${course.slug}/${course.slug}.0` }] : []),
   { name: 'review', path: '/revision' },
   { name: 'profile', path: '/profil' },
   { name: 'achievements', path: '/succes' },

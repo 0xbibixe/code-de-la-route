@@ -10,7 +10,7 @@ afterEach(cleanup);
 describe('achievement labels (single source)', () => {
   it('achievementTitle reads the shared ACHIEVEMENTS map, with the id as last resort', () => {
     expect(achievementTitle('first-lesson')).toBe(ACHIEVEMENTS['first-lesson']!.title);
-    expect(achievementTitle('track-api')).toBe('Parcours API & développeurs');
+    expect(achievementTitle('track-route')).toBe('Parcours Route & signalisation');
     expect(achievementTitle('mystery')).toBe('mystery');
   });
 
@@ -24,7 +24,7 @@ describe('achievement labels (single source)', () => {
           total={8}
           hearts={5}
           streak={1}
-          newAchievements={['first-lesson', 'track-agents-mcp']}
+          newAchievements={['first-lesson', 'track-usagers']}
           backTo="/"
           onRetry={() => {}}
           reducedMotion
@@ -32,7 +32,7 @@ describe('achievement labels (single source)', () => {
       </MemoryRouter>,
     );
     expect(screen.getByText(ACHIEVEMENTS['first-lesson']!.title)).toBeInTheDocument();
-    expect(screen.getByText('Parcours Agents & MCP')).toBeInTheDocument();
+    expect(screen.getByText('Parcours Les autres usagers')).toBeInTheDocument();
     expect(screen.queryByText(/agents-mcp/)).not.toBeInTheDocument();
   });
 });

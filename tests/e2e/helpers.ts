@@ -1,10 +1,17 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { expect, type Locator, type Page } from '@playwright/test';
 import type { Course, Question } from '../../src/content/schema';
 
-export const STORE_KEY = 'pocket-academy';
-export const ONBOARDED_KEY = 'pocket-academy-onboarded';
+export const STORE_KEY = 'permis-pocket';
+export const ONBOARDED_KEY = 'permis-pocket-onboarded';
+
+/** First theme that has a content file, or null while the content is still being written. */
+export function firstAvailableCourse(): Course | null {
+  const dir = resolve(process.cwd(), 'src/content/courses');
+  const file = existsSync(dir) ? readdirSync(dir).find((f) => f.endsWith('.json')) : undefined;
+  return file ? readCourse(file.slice(0, -5)) : null;
+}
 
 export function readCourse(slug: string): Course {
   return JSON.parse(readFileSync(resolve(process.cwd(), `src/content/courses/${slug}.json`), 'utf8')) as Course;
@@ -17,6 +24,7 @@ const option = (frame: Locator, text: string) =>
 /** ExerciseFrame sections are labelled with the exercise kind. */
 const KIND_TYPE: Record<string, Question['type']> = {
   'Choisissez la bonne réponse': 'mcq',
+  'Cochez les bonnes réponses': 'multi',
   'Vrai ou faux ?': 'truefalse',
   'Complétez la phrase': 'blank',
   'Remettez dans l’ordre': 'order',
@@ -30,6 +38,8 @@ const textsOf = (q: Question): string[] => {
   const prompt = q.prompt.split('___').map((s) => s.trim()).filter(Boolean);
   switch (q.type) {
     case 'mcq':
+      return [...prompt, ...q.choices];
+    case 'multi':
       return [...prompt, ...q.choices];
     case 'blank':
       return [...prompt, ...q.options];
@@ -56,6 +66,11 @@ export async function answer(frame: Locator, q: Question, right: boolean): Promi
   switch (q.type) {
     case 'mcq':
       return option(frame, q.choices[right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length]!).click();
+    case 'multi': {
+      const wanted = right ? q.answerIndexes : [q.answerIndexes.length === q.choices.length ? 0 : q.choices.findIndex((_, i) => !q.answerIndexes.includes(i))];
+      for (const i of wanted) await option(frame, q.choices[i]!).click();
+      return;
+    }
     case 'blank':
       return option(frame, q.options[right ? q.answerIndex : (q.answerIndex + 1) % q.options.length]!).click();
     case 'truefalse':
@@ -110,7 +125,7 @@ export async function playSession(page: Page, pool: readonly Question[], opts: P
     const right = opts.decide?.(q, step) ?? true;
     await answer(frame, q, right);
     played.push({ question: q, right });
-    await feedback.getByRole('button', { name: 'Vérifier', exact: true }).click();
+    await feedback.getByRole('button', { name: 'Valider', exact: true }).click();
     await opts.inspect?.(q, 'feedback');
     if (await heartsSheet.isVisible()) {
       await (opts.onHeartsSheet ?? ((p) => p.getByRole('button', { name: 'Continuer quand même' }).click()))(page);

@@ -1,11 +1,12 @@
 import { expect, test } from '@playwright/test';
-import { playSession, readCourse } from './helpers';
+import { firstAvailableCourse, playSession } from './helpers';
 
-const COURSE_SLUG = 'claude-101';
-const course = readCourse(COURSE_SLUG);
-const lesson = course.lessons[0]!;
+const course = firstAvailableCourse();
 
 test('app loads and plays a lesson after going offline', async ({ page, context }) => {
+  test.skip(course === null, 'aucun thème de contenu pour le moment');
+  const theme = course!;
+  const lesson = theme.lessons[0]!;
   await page.goto('./');
   await page.getByRole('button', { name: 'Commencer' }).click();
   await expect(page.getByRole('progressbar', { name: /objectif du jour/i })).toBeVisible();
@@ -21,8 +22,8 @@ test('app loads and plays a lesson after going offline', async ({ page, context 
   await expect(page.getByRole('progressbar', { name: /objectif du jour/i })).toBeVisible();
 
   // Catalogue loads every course chunk: all of them must come from the precache.
-  await page.getByRole('link', { name: 'Catalogue' }).first().click();
-  const card = page.getByRole('article', { name: course.title });
+  await page.getByRole('link', { name: 'Thèmes' }).first().click();
+  const card = page.getByRole('article', { name: new RegExp(`Thème ${theme.theme}`) });
   await expect(card.getByText(/sur \d+ leçons?/)).toBeVisible();
   await card.getByRole('link').click();
 
@@ -53,14 +54,14 @@ test('manifest is valid, icons exist and the service worker is registered', asyn
     icons: Array<{ src: string; sizes: string; type: string; purpose?: string }>;
   };
   expect(manifest).toMatchObject({
-    name: 'Pocket Academy',
+    name: 'Permis Pocket',
     lang: 'fr',
     display: 'standalone',
     orientation: 'portrait',
     start_url: './',
     scope: './',
-    theme_color: '#c4623f',
-    background_color: '#faf9f5',
+    theme_color: '#58cc02',
+    background_color: '#ffffff',
   });
   expect(manifest.short_name.length).toBeLessThanOrEqual(12);
   const sizes = manifest.icons.map((i) => `${i.sizes}${i.purpose === 'maskable' ? ':maskable' : ''}`);

@@ -80,17 +80,17 @@ describe('daily goal baseline', () => {
 });
 
 describe('track achievements', () => {
-  it('only quiz courses are required for a track', () => {
+  it('every theme of a track is required for the track achievement', () => {
     for (const [track, slugs] of Object.entries(TRACK_COURSES)) {
-      for (const slug of slugs) expect(COURSE_CATALOG.find((c) => c.slug === slug)?.hasQuiz).toBe(true);
+      for (const slug of slugs) expect(COURSE_CATALOG.find((c) => c.slug === slug)).toBeDefined();
       expect(slugs.length).toBeGreaterThan(0);
       expect(TRACKS).toContain(track);
     }
   });
 
-  it.each(TRACKS.map((t) => [t]))('track-%s is attainable by passing every quiz course of the track', (track) => {
+  it.each(TRACKS.map((t) => [t]))('track-%s is attainable by finishing every theme of the track', (track) => {
     useLearner.setState(createInitialState());
-    COURSE_CATALOG.filter((c) => c.track === track && c.hasQuiz).forEach((c) => markPassed(c.slug));
+    COURSE_CATALOG.filter((c) => c.track === track).forEach((c) => markPassed(c.slug));
     expect(useLearner.getState().achievements).toContain(`track-${track}`);
   });
 });

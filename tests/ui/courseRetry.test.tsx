@@ -58,11 +58,11 @@ describe('course chunk load retry', () => {
     expect(load).toHaveBeenCalledTimes(2);
   });
 
-  it('course path shows an error with "Réessayer" instead of "bientôt disponible"', async () => {
+  it('course path shows an error with "Réessayer" instead of "en cours de préparation"', async () => {
     const { source } = flakySource();
     renderAt(coursePath(FIXTURE_SLUG), source);
     const retry = await screen.findByRole('button', { name: 'Réessayer' });
-    expect(screen.queryByText(/bientôt disponible/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/en cours de préparation/)).not.toBeInTheDocument();
     fireEvent.click(retry);
     expect(await screen.findAllByTestId('lesson-node')).toHaveLength(fixtureCourse.lessons.length);
   });

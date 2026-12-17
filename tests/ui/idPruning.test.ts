@@ -8,7 +8,7 @@ import { fixtureCourse, FIXTURE_SLUG } from '../fixtures/course';
 
 const kept = `${FIXTURE_SLUG}.0.1`;
 const stale = `${FIXTURE_SLUG}.9.1`; // lesson 9 no longer exists in the loaded course
-const otherPending = 'claude-101.0.1'; // course known but not loaded yet: cannot judge, keep
+const otherPending = 'conducteur.0.1'; // course known but not loaded yet: cannot judge, keep
 const unknown = 'retired-course.0.1'; // no content file at all
 
 describe('pruneIds (engine)', () => {
@@ -32,7 +32,7 @@ describe('startIdPruning', () => {
       lastSeen: { [kept]: 1, [stale]: 1, [otherPending]: 1, [unknown]: 1 },
     });
   const pendingForever: CourseSource = {
-    slugs: [FIXTURE_SLUG, 'claude-101'],
+    slugs: [FIXTURE_SLUG, 'conducteur'],
     load: (slug) => (slug === FIXTURE_SLUG ? Promise.resolve(fixtureCourse) : new Promise(() => {})),
   };
 

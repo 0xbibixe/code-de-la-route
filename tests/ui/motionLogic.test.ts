@@ -26,13 +26,10 @@ describe('isStreakAtRisk', () => {
 const view = (patch: Partial<CourseView>): CourseView => ({
   slug: 'x',
   title: 'X',
-  url: 'https://example.test',
-  track: 'claude-code',
+  theme: 1,
+  track: 'regles',
   level: 'debutant',
-  durationMin: 30,
-  hasQuiz: true,
-  hasBadge: false,
-  lessonCountOfficial: 3,
+  description: 'x',
   course: null,
   status: 'ready',
   ...patch,
@@ -51,17 +48,17 @@ describe('trackEmblemState', () => {
     expect(trackEmblemState(track, [withContent], done, {}, [])).toBe('unlocked');
   });
 
-  it('is gold when every quiz course of the track is passed', () => {
-    const other = view({ slug: 'y', track, hasQuiz: false });
-    expect(trackEmblemState(track, [withContent, other], {}, { [FIXTURE_SLUG]: 100 }, [])).toBe('gold');
+  it('is gold when every theme of the track is finished', () => {
+    const other = view({ slug: 'y', track });
+    expect(trackEmblemState(track, [withContent, other], {}, { [FIXTURE_SLUG]: 100 }, [])).toBe('unlocked');
+    expect(trackEmblemState(track, [withContent, other], {}, { [FIXTURE_SLUG]: 100, y: 100 }, [])).toBe('gold');
   });
 
-  it('is gold when the track achievement is earned, even if a quiz is not passed', () => {
+  it('is gold when the track achievement is earned, even if a theme is not finished', () => {
     expect(trackEmblemState(track, [withContent], {}, {}, [`track-${track}`])).toBe('gold');
   });
 
-  it('is not gold for a track without any quiz course', () => {
-    const noQuiz = view({ slug: 'z', track: 'cloud', hasQuiz: false });
-    expect(trackEmblemState('cloud', [noQuiz], {}, {}, [])).toBe('locked');
+  it('is not gold for a track without any theme', () => {
+    expect(trackEmblemState('secours', [], {}, {}, [])).toBe('locked');
   });
 });

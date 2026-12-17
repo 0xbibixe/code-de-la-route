@@ -9,7 +9,7 @@ import {
   nextLessonIndex,
 } from '../../src/ui/lib/progress';
 import { mergeCourses, safeLoad } from '../../src/ui/hooks/useCourses';
-import { formatDuration, ACHIEVEMENTS, achievementIds } from '../../src/ui/lib/labels';
+import { ACHIEVEMENTS, achievementIds } from '../../src/ui/lib/labels';
 
 const L = fixtureCourse.lessons;
 const id = (i: number) => `${FIXTURE_SLUG}.${i}`;
@@ -57,13 +57,13 @@ describe('chunkUnits', () => {
 describe('mergeCourses / safeLoad', () => {
   it('keeps catalogue order and attaches loaded content', () => {
     const views = mergeCourses(COURSE_CATALOG, [fixtureCourse]);
-    expect(views).toHaveLength(30);
+    expect(views).toHaveLength(12);
     expect(views.find((v) => v.slug === FIXTURE_SLUG)?.course).toBe(fixtureCourse);
-    expect(views.find((v) => v.slug === 'claude-101')?.course).toBeNull();
+    expect(views.find((v) => v.slug === 'conducteur')?.course).toBeNull();
   });
   it('appends loaded courses missing from the catalogue', () => {
     const extra = { ...fixtureCourse, slug: 'hors-catalogue' };
-    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(31);
+    expect(mergeCourses(COURSE_CATALOG, [extra])).toHaveLength(13);
   });
   it('degrades to an empty list when the loader throws', () => {
     const r = safeLoad(() => {
@@ -86,14 +86,8 @@ describe('currentCourseView', () => {
 });
 
 describe('labels', () => {
-  it('formats durations in French', () => {
-    expect(formatDuration(150)).toBe('2 h 30');
-    expect(formatDuration(45)).toBe('45 min');
-    expect(formatDuration(120)).toBe('2 h');
-    expect(formatDuration(null)).toBe('Durée libre');
-  });
   it('has a French title for each achievement id', () => {
-    expect(achievementIds()).toHaveLength(14);
+    expect(achievementIds()).toHaveLength(13);
     achievementIds().forEach((a) => expect(ACHIEVEMENTS[a]?.title).toBeTruthy());
   });
 });

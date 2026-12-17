@@ -24,7 +24,7 @@ function fakePromptEvent(outcome: 'accepted' | 'dismissed') {
 beforeEach(() => {
   localStorage.clear();
   setDeferredPrompt(null);
-  useLearner.setState({ ...createInitialState(), lessonDone: { 'claude-101.0': { score: 1, at: 1 } } });
+  useLearner.setState({ ...createInitialState(), lessonDone: { 'conducteur.0': { score: 1, at: 1 } } });
 });
 afterEach(cleanup);
 
