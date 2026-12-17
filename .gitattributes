@@ -1,0 +1,2 @@
+# The CSP in index.html allows its inline script by sha256: the bytes must not change per checkout.
+index.html text eol=lf

@@ -1,0 +1,1178 @@
+{
+  "slug": "claude-platform-101",
+  "title": "Claude Platform 101",
+  "url": "https://academy.claude.com/fr/courses/claude-platform-101",
+  "track": "api",
+  "level": "debutant",
+  "durationMin": 90,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 13,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "claude-platform-101.0",
+      "title": "Qu'est-ce que la Claude Platform ?",
+      "summary": "La Claude Platform est l'infrastructure d'Anthropic pour construire avec Claude par programme : API REST, SDK, CLI et console, organisée en primitives, infrastructure et contrôles.",
+      "keyPoints": [
+        "Votre code envoie des requêtes structurées et reçoit des réponses structurées",
+        "Trois couches : primitives, infrastructure, contrôles",
+        "Appel messages.create : model, max_tokens, system, messages",
+        "La Console gère clés, usage, agents gérés et tests",
+        "Intégrer Claude dans un produit plutôt que construire un chatbot isolé"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.0.1",
+          "type": "match",
+          "prompt": "Associez chaque couche de la plateforme à son contenu.",
+          "pairs": [
+            {
+              "left": "Primitives",
+              "right": "Messages API, outils, fichiers, recherche web, exécution de code, MCP, Skills"
+            },
+            {
+              "left": "Infrastructure",
+              "right": "Agents gérés, relances, files d'attente, observabilité"
+            },
+            {
+              "left": "Contrôles",
+              "right": "Tableaux de bord, évaluations, espaces de travail, limites de dépense, journaux"
+            }
+          ],
+          "explanation": "Construire avec les primitives, passer à l'échelle avec l'infrastructure, exploiter avec les contrôles."
+        },
+        {
+          "id": "claude-platform-101.0.2",
+          "type": "mcq",
+          "prompt": "Quel paramètre de messages.create plafonne la longueur de la réponse de Claude ?",
+          "choices": [
+            "system, qui limite le nombre de consignes transmises",
+            "model, qui fixe la taille maximale de la réponse",
+            "max_tokens, qui limite le nombre de tokens de sortie",
+            "messages, qui borne le nombre de tours de la conversation"
+          ],
+          "answerIndex": 2,
+          "explanation": "max_tokens plafonne la réponse ; system définit le rôle et les consignes, model choisit le modèle, messages contient la conversation."
+        },
+        {
+          "id": "claude-platform-101.0.3",
+          "type": "mcq",
+          "prompt": "Dans l'exemple du service d'assistance, où définit-on le rôle de Claude et le ton de l'équipe ?",
+          "choices": [
+            "Dans le prompt système, séparé du contenu du ticket",
+            "Dans la clé d'API, qui porte le profil de l'équipe",
+            "Dans le nom du modèle choisi pour l'appel",
+            "Dans le message utilisateur, avec le texte du ticket"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le prompt système fixe le rôle, le ton et les consignes ; le ticket est envoyé comme message utilisateur."
+        },
+        {
+          "id": "claude-platform-101.0.4",
+          "type": "truefalse",
+          "prompt": "La Claude Platform se limite à une interface de chat dans le navigateur.",
+          "answer": false,
+          "explanation": "C'est une infrastructure programmatique : API REST, SDK, CLI et console."
+        },
+        {
+          "id": "claude-platform-101.0.5",
+          "type": "blank",
+          "prompt": "Pour rédiger un brouillon de réponse simple à moindre coût, l'exemple utilise un modèle léger de type ___.",
+          "options": [
+            "Opus",
+            "Haiku",
+            "Fable",
+            "Sonnet"
+          ],
+          "answerIndex": 1,
+          "explanation": "Rédiger un brouillon est une tâche simple : l'exemple choisit Haiku, le modèle le plus rapide et le moins cher de la gamme."
+        },
+        {
+          "id": "claude-platform-101.0.6",
+          "type": "mcq",
+          "prompt": "Où consulter la consommation de l'API et les sessions d'agents gérés ?",
+          "choices": [
+            "Dans les en-têtes de chaque réponse de l'API",
+            "Dans le fichier .env.local du projet",
+            "Dans la documentation, onglet Tarification",
+            "Dans la Claude Console, pages Usage et Sessions"
+          ],
+          "answerIndex": 3,
+          "explanation": "La Console permet de gérer les clés, de suivre l'usage (page Usage), de lister les sessions d'agents gérés (page Sessions) et de tester des requêtes."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.1",
+      "title": "Votre premier appel API",
+      "summary": "Un premier appel s'écrit avec client.messages.create ; la clé reste dans un fichier d'environnement, un prompt système oriente le comportement, et la réponse est un tableau de blocs de contenu.",
+      "keyPoints": [
+        "Clé d'API depuis la Console ; vérifier le crédit de facturation",
+        "Clé dans .env.local, listé dans .gitignore ; jamais en dur",
+        "messages.create : model, max_tokens, messages",
+        "La réponse content est un tableau de blocs : tester le type de chaque bloc",
+        "Le même appel peut alimenter une fonctionnalité de produit"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.1.1",
+          "type": "mcq",
+          "prompt": "Où stocker la clé d'API d'un projet ?",
+          "choices": [
+            "Dans le code source, en constante, pour la retrouver facilement",
+            "Dans .env.local, listé dans .gitignore pour rester hors du dépôt",
+            "Dans le README du dépôt, à côté des instructions de lancement",
+            "Dans le prompt système, pour que Claude s'authentifie"
+          ],
+          "answerIndex": 1,
+          "explanation": "Écrire une clé en dur dans le code est la façon dont les clés fuient (par exemple vers GitHub) ; le fichier d'environnement exclu du dépôt évite cela."
+        },
+        {
+          "id": "claude-platform-101.1.2",
+          "type": "mcq",
+          "prompt": "Que contient la propriété content de la réponse de messages.create ?",
+          "choices": [
+            "Toujours une chaîne de caractères contenant tout le texte de la réponse",
+            "Un unique bloc texte, quel que soit le contexte",
+            "Un objet JSON avec une seule clé text",
+            "Un tableau de blocs (texte, appels d'outils, réflexion…)"
+          ],
+          "answerIndex": 3,
+          "explanation": "Une réponse peut contenir plusieurs types de blocs : il faut parcourir le tableau et tester le type de chaque bloc avant de lire le texte."
+        },
+        {
+          "id": "claude-platform-101.1.3",
+          "type": "truefalse",
+          "prompt": "Le prompt système permet de façonner la personnalité de Claude, par exemple un relecteur de code concis.",
+          "answer": true,
+          "explanation": "Dans l'exemple, un système demande un relecteur senior laconique répondant en un paragraphe."
+        },
+        {
+          "id": "claude-platform-101.1.4",
+          "type": "blank",
+          "prompt": "Avec le SDK TypeScript, on installe le paquet npm install @anthropic-ai/___.",
+          "options": [
+            "cli",
+            "server",
+            "sdk",
+            "tools"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le paquet s'appelle @anthropic-ai/sdk."
+        },
+        {
+          "id": "claude-platform-101.1.5",
+          "type": "mcq",
+          "prompt": "Quel code lit correctement la réponse ?",
+          "choices": [
+            "for (const b of msg.content) if (b.type === \"text\") ...",
+            "msg.content traité comme une chaîne : console.log(msg.content)",
+            "msg.text, propriété directe de la réponse",
+            "msg.content[0].length pour mesurer la réponse"
+          ],
+          "answerIndex": 0,
+          "explanation": "Il faut boucler sur les blocs et vérifier leur type avant de lire le texte."
+        },
+        {
+          "id": "claude-platform-101.1.6",
+          "type": "mcq",
+          "prompt": "Avant le premier appel, que faut-il vérifier dans la Console ?",
+          "choices": [
+            "Que l'intégration Slack est connectée",
+            "Que le thème de l'interface est le bon",
+            "Que le crédit de facturation est suffisant",
+            "Que l'application est déployée en production"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sans crédit, la requête échoue : la leçon recommande de consulter la page Facturation avant le premier appel."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.2",
+      "title": "Choisir le bon modèle",
+      "summary": "Le choix du modèle équilibre qualité, vitesse et coût : on évalue sur 20 à 30 exemples réels en partant du plus léger, et on peut router différentes tâches vers différents modèles.",
+      "keyPoints": [
+        "Familles : Fable (au-dessus d'Opus), Opus, Sonnet, Haiku",
+        "Commencer par Haiku, monter seulement si la qualité est insuffisante",
+        "Évaluer sur 20 à 30 exemples représentatifs de votre charge",
+        "response.usage donne input_tokens et output_tokens, base de facturation",
+        "Router : classifier avec Haiku, rédiger avec Sonnet, cas exigeants avec Opus"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.2.1",
+          "type": "order",
+          "prompt": "Ordonnez la démarche de sélection de modèle recommandée.",
+          "items": [
+            "Tester d'abord avec le plus léger (Haiku)",
+            "Passer à Sonnet si la qualité est insuffisante",
+            "Réserver Opus aux tâches qui l'exigent vraiment"
+          ],
+          "explanation": "On part du moins cher et on monte uniquement si nécessaire."
+        },
+        {
+          "id": "claude-platform-101.2.2",
+          "type": "mcq",
+          "prompt": "Quel modèle convient à une classification à haut volume ?",
+          "choices": [
+            "Opus, pour obtenir la précision maximale sur chaque ticket",
+            "Haiku, le plus rapide et le moins cher",
+            "Fable, pour les cas difficiles et les analyses longues",
+            "Sonnet, quel que soit le volume"
+          ],
+          "answerIndex": 1,
+          "explanation": "Haiku convient aux tâches à fort volume et faible complexité : classification, extraction, routage."
+        },
+        {
+          "id": "claude-platform-101.2.3",
+          "type": "truefalse",
+          "prompt": "Selon la leçon, on commence par le modèle le plus puissant, puis on descend si le budget l'impose.",
+          "answer": false,
+          "explanation": "C'est l'inverse : on teste d'abord avec Haiku et on monte seulement si la qualité est insuffisante. Le bon modèle est le moins cher dont vous accepteriez de livrer la sortie."
+        },
+        {
+          "id": "claude-platform-101.2.4",
+          "type": "blank",
+          "prompt": "Pour connaître les tokens facturés, on lit ___.input_tokens et .output_tokens.",
+          "options": [
+            "response.id",
+            "response.usage",
+            "response.model",
+            "response.type"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'objet usage indique les tokens consommés, base de la facturation."
+        },
+        {
+          "id": "claude-platform-101.2.5",
+          "type": "mcq",
+          "prompt": "Un tableau de bord traite des fichiers : classement, mises à jour client, appels d'offres. Quel routage la leçon illustre-t-elle ?",
+          "choices": [
+            "Opus pour classer, Haiku pour rédiger, Sonnet pour les appels d'offres",
+            "Un seul modèle, le plus gros, pour toutes les tâches",
+            "Haiku pour les appels d'offres, Opus pour classer",
+            "Haiku pour classer, Sonnet pour rédiger, Opus pour les appels d'offres"
+          ],
+          "answerIndex": 3,
+          "explanation": "Une seule file d'attente, trois modèles choisis selon la tâche."
+        },
+        {
+          "id": "claude-platform-101.2.6",
+          "type": "mcq",
+          "prompt": "Pourquoi fixer un max_tokens suffisamment élevé avec les modèles récents ?",
+          "choices": [
+            "Les tokens de réflexion comptent dans la limite max_tokens",
+            "C'est exigé par les conditions d'utilisation de l'API",
+            "Une valeur élevée accélère la génération de la réponse",
+            "Une valeur élevée change de modèle si nécessaire"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les modèles récents raisonnent par défaut et leurs tokens de réflexion consomment la limite : il faut laisser de la place à la réflexion et à la réponse."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.3",
+      "title": "La boucle d'agent expliquée",
+      "summary": "Un agent, c'est Claude dans une boucle : on envoie les messages avec les outils, on exécute les outils demandés, on renvoie les résultats et on s'arrête quand stop_reason n'est plus tool_use.",
+      "keyPoints": [
+        "Un appel API = une réponse ; un agent enchaîne action et observation",
+        "Le développeur possède la boucle et les outils, Claude le raisonnement",
+        "stop_reason : tool_use continue ; end_turn termine",
+        "Gérer aussi les autres raisons d'arrêt (max_tokens, refusal) pour éviter une boucle infinie",
+        "Les agents gérés exécutent la boucle chez Anthropic"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.3.1",
+          "type": "order",
+          "prompt": "Ordonnez une itération de la boucle d'agent.",
+          "items": [
+            "Envoyer le message et les outils à Claude",
+            "Recevoir une demande d'utilisation d'outil",
+            "Exécuter l'outil dans votre code",
+            "Renvoyer le tool_result à Claude"
+          ],
+          "explanation": "On répète tant que stop_reason vaut tool_use."
+        },
+        {
+          "id": "claude-platform-101.3.2",
+          "type": "mcq",
+          "prompt": "Dans la boucle suivante, que se passe-t-il quand stop_reason vaut « end_turn » ?\n\nwhile True:\n  r = client.messages.create(...)\n  if r.stop_reason == 'end_turn': break",
+          "choices": [
+            "Claude demande un outil : le code l'exécute, ajoute le résultat puis relance la requête",
+            "La requête a échoué : le code doit réessayer",
+            "Claude a terminé : on affiche le texte final et on sort de la boucle",
+            "La réponse est tronquée : on relance avec plus de tokens"
+          ],
+          "answerIndex": 2,
+          "explanation": "end_turn signifie que Claude a fini sa réponse ; tool_use signifie qu'il demande un outil et que la boucle continue."
+        },
+        {
+          "id": "claude-platform-101.3.3",
+          "type": "truefalse",
+          "prompt": "Si on ignore la branche « autre raison d'arrêt » comme max_tokens, la boucle peut renvoyer indéfiniment la même requête facturée.",
+          "answer": true,
+          "explanation": "Sans traitement, rien n'est ajouté aux messages et la requête est répétée."
+        },
+        {
+          "id": "claude-platform-101.3.4",
+          "type": "blank",
+          "prompt": "Dans l'exemple, Claude demande l'outil get_weather car il ne connaît pas la ___ d'Austin aujourd'hui.",
+          "options": [
+            "population",
+            "devise",
+            "météo",
+            "superficie"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude ne dispose pas de la donnée en temps réel et doit appeler l'outil."
+        },
+        {
+          "id": "claude-platform-101.3.5",
+          "type": "mcq",
+          "prompt": "Qui exécute réellement l'outil dans la boucle manuelle ?",
+          "choices": [
+            "Votre code, qui renvoie ensuite un tool_result",
+            "Claude, dans l'infrastructure d'Anthropic",
+            "Le navigateur de l'utilisateur, via la Console",
+            "Le SDK, sans aucun code de votre part"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude demande l'appel, votre code l'exécute et renvoie le résultat : vous possédez la boucle et les outils, Claude possède le raisonnement."
+        },
+        {
+          "id": "claude-platform-101.3.6",
+          "type": "mcq",
+          "prompt": "Comment ne plus gérer soi-même la boucle d'agent ?",
+          "choices": [
+            "En doublant max_tokens pour que Claude finisse seul",
+            "Avec les agents gérés, qui l'exécutent chez Anthropic",
+            "En désactivant les outils de la requête pour éviter toute boucle",
+            "En passant à un modèle plus puissant qui boucle seul"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les agents gérés exécutent la même boucle sur l'infrastructure d'Anthropic."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.4",
+      "title": "Qu'est-ce que l'utilisation d'outils ?",
+      "summary": "Un outil est une fonction que vous définissez (nom, description, schéma d'entrée) ; Claude décide de l'appeler, votre code l'exécute, et le tool runner du SDK peut gérer la boucle.",
+      "keyPoints": [
+        "Un outil = nom + description + input_schema, passés dans le tableau tools",
+        "La description est le critère de choix de Claude : la soigner",
+        "stop_reason « tool_use » : exécuter puis renvoyer un tool_result lié à l'identifiant",
+        "Plusieurs outils : répartir selon le nom",
+        "Le tool runner (bêta) automatise la boucle ; Zod valide les entrées en TypeScript"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.4.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui guide Claude pour choisir un outil ?",
+          "choices": [
+            "L'ordre dans lequel les outils sont déclarés",
+            "Le nom du fichier contenant le code de l'outil",
+            "La longueur du schéma d'entrée de l'outil",
+            "La description, que Claude lit pour décider d'appeler l'outil"
+          ],
+          "answerIndex": 3,
+          "explanation": "Des descriptions vagues sont la cause principale des mauvais choix d'outils."
+        },
+        {
+          "id": "claude-platform-101.4.2",
+          "type": "match",
+          "prompt": "Associez chaque composant d'un outil à son rôle.",
+          "pairs": [
+            {
+              "left": "name",
+              "right": "Identifie l'outil"
+            },
+            {
+              "left": "description",
+              "right": "Dit à Claude quand l'utiliser"
+            },
+            {
+              "left": "input_schema",
+              "right": "Décrit les paramètres attendus"
+            }
+          ],
+          "explanation": "Un outil est un schéma JSON en trois parties."
+        },
+        {
+          "id": "claude-platform-101.4.3",
+          "type": "truefalse",
+          "prompt": "Claude exécute lui-même la fonction de l'outil que vous définissez.",
+          "answer": false,
+          "explanation": "Claude demande l'appel ; c'est votre code qui l'exécute."
+        },
+        {
+          "id": "claude-platform-101.4.4",
+          "type": "mcq",
+          "prompt": "Quel bloc renvoie-t-on pour donner le résultat d'un outil ?",
+          "choices": [
+            "Un bloc system ajouté au prompt système",
+            "Un bloc tool_use dans un message assistant",
+            "Un bloc tool_result dans un message utilisateur",
+            "Un fichier joint dans un message utilisateur de la conversation"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le tool_result est lié à l'identifiant (tool_use_id) du tool_use d'origine."
+        },
+        {
+          "id": "claude-platform-101.4.5",
+          "type": "blank",
+          "prompt": "Pour ajouter un nouvel outil dans une boucle manuelle, on l'ajoute au tableau et on ajoute un ___ dans le switch de runTool.",
+          "options": [
+            "commentaire",
+            "test",
+            "import",
+            "case"
+          ],
+          "answerIndex": 3,
+          "explanation": "La fonction de dispatch s'appuie sur le nom de l'outil."
+        },
+        {
+          "id": "claude-platform-101.4.6",
+          "type": "mcq",
+          "prompt": "Quel avantage offre le tool runner ?",
+          "choices": [
+            "Il est sorti de bêta et stabilisé dans tous les SDK officiels du marché",
+            "Il supprime la boucle while, le switch et les schémas JSON manuels",
+            "Il dispense d'écrire une description pour chaque outil",
+            "Il exécute les outils chez Anthropic à la place de votre code"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le runner (bêta) gère la boucle outil/résultat ; avec Zod en TypeScript, il valide aussi l'entrée envoyée par Claude."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.5",
+      "title": "Qu'est-ce que la réflexion ?",
+      "summary": "La réflexion étendue donne à Claude des jetons de raisonnement avant la réponse ; sur les modèles récents elle est adaptative et se règle avec le paramètre effort, utile pour les problèmes complexes.",
+      "keyPoints": [
+        "Chaîne de raisonnement interne avant la réponse finale",
+        "Réflexion adaptative : pas de budget de tokens à fixer",
+        "effort se place dans output_config, pas dans le bloc thinking",
+        "Niveaux : low, medium, high, xhigh, max ; le niveau par défaut dépend du modèle",
+        "Inutile pour une classification ou une extraction simples"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.5.1",
+          "type": "mcq",
+          "prompt": "Où place-t-on le paramètre effort dans une requête ?",
+          "choices": [
+            "Dans output_config, et non à côté du bloc thinking",
+            "À côté du bloc thinking, dans le même objet",
+            "Dans le prompt système, sous forme de consigne",
+            "Dans un en-tête HTTP de la requête"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon signale comme piège de ne pas le mettre dans output_config ; la documentation indique output_config.effort."
+        },
+        {
+          "id": "claude-platform-101.5.2",
+          "type": "truefalse",
+          "prompt": "Activer la réflexion étendue améliore la qualité d'une simple extraction de dates.",
+          "answer": false,
+          "explanation": "Pour la classification, l'extraction ou les tâches répétitives, la réflexion n'ajoute que de la latence et du coût."
+        },
+        {
+          "id": "claude-platform-101.5.3",
+          "type": "order",
+          "prompt": "Ordonnez les cinq niveaux du paramètre effort du plus bas au plus haut.",
+          "items": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "explanation": "Du plus économe au plus approfondi : low, medium, high, xhigh, max. Le niveau par défaut et les niveaux pris en charge dépendent du modèle : high est le défaut de la plupart, medium celui d'Opus 5.5 et Haiku 5.5, et xhigh n'existe pas sur tous les modèles qui acceptent max."
+        },
+        {
+          "id": "claude-platform-101.5.4",
+          "type": "mcq",
+          "prompt": "Quel cas justifie le plus la réflexion ?",
+          "choices": [
+            "Extraire une date d'un texte court et bien structuré en un seul passage",
+            "Router un ticket vers la bonne file selon un mot-clé",
+            "Une analyse réglementaire arbitrant entre plusieurs options",
+            "Mettre en majuscules chaque mot d'un titre donné"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les problèmes multi-étapes, les arbitrages et la comparaison d'options bénéficient du raisonnement."
+        },
+        {
+          "id": "claude-platform-101.5.5",
+          "type": "blank",
+          "prompt": "Dans une boucle avec réflexion, la réponse complète de l'assistant, y compris les blocs de ___, est ajoutée telle quelle à l'historique.",
+          "options": [
+            "logo",
+            "style",
+            "réflexion",
+            "cache"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon demande de renvoyer la réponse de Claude inchangée, blocs de réflexion inclus."
+        },
+        {
+          "id": "claude-platform-101.5.6",
+          "type": "mcq",
+          "prompt": "Comment obtenir un résumé du raisonnement avec le texte final ?",
+          "choices": [
+            "Augmenter max_tokens, qui affiche alors la réflexion",
+            "Retirer les outils de la requête",
+            "Réduire effort à low pour une réflexion plus courte",
+            "Définir display sur summarized dans le paramètre thinking"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le texte de réflexion est masqué par défaut ; l'option display: \"summarized\" renvoie un résumé avec la réponse."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.6",
+      "title": "Outils intégrés",
+      "summary": "Anthropic fournit des outils prêts à l'emploi : outils serveur exécutés chez Anthropic (recherche web, exécution de code, récupération web) et outils client (mémoire, bash) exécutés dans votre code.",
+      "keyPoints": [
+        "Outils serveur : vous les déclarez, Anthropic les exécute, sans boucle d'outils à écrire (gérer pause_turn)",
+        "Recherche web avec citations, exécution Python en bac à sable, récupération d'URL",
+        "Nouveaux types de blocs : server_tool_use, résultat d'exécution, texte",
+        "Outils client : mémoire et bash, schéma intégré, exécution chez vous",
+        "Valider sur le web ne garantit pas l'exactitude : vérifier"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.6.1",
+          "type": "match",
+          "prompt": "Associez chaque outil à sa catégorie.",
+          "pairs": [
+            {
+              "left": "Recherche web",
+              "right": "Outil serveur avec citations intégrées"
+            },
+            {
+              "left": "Exécution de code",
+              "right": "Outil serveur : Python en bac à sable"
+            },
+            {
+              "left": "Mémoire",
+              "right": "Outil client : lecture et écriture entre sessions"
+            },
+            {
+              "left": "Bash",
+              "right": "Outil client : shell persistant exécuté par votre application"
+            }
+          ],
+          "explanation": "Les outils serveur tournent chez Anthropic ; les outils client dans votre application."
+        },
+        {
+          "id": "claude-platform-101.6.2",
+          "type": "mcq",
+          "prompt": "Pourquoi n'y a-t-il pas de boucle d'agent à écrire avec les outils serveur ?",
+          "choices": [
+            "Ces outils ne produisent aucun résultat qui revienne à Claude",
+            "Anthropic exécute l'outil et le résultat arrive dans la même réponse",
+            "Le SDK rappelle automatiquement l'API à chaque appel d'outil",
+            "Ces outils s'exécutent dans votre navigateur, hors de la boucle"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les outils serveur (recherche web, exécution de code, récupération web) tournent chez Anthropic : le résultat arrive dans la même réponse et votre code n'a aucun tool_result à renvoyer."
+        },
+        {
+          "id": "claude-platform-101.6.3",
+          "type": "truefalse",
+          "prompt": "Avec l'outil bash côté client, c'est votre application qui exécute les commandes.",
+          "answer": true,
+          "explanation": "Le schéma est publié par Anthropic et intégré à Claude, mais le shell s'exécute chez vous."
+        },
+        {
+          "id": "claude-platform-101.6.4",
+          "type": "blank",
+          "prompt": "Les réponses de recherche web incluent des ___ intégrées pour sourcer les affirmations.",
+          "options": [
+            "images",
+            "citations",
+            "macros",
+            "scripts"
+          ],
+          "answerIndex": 1,
+          "explanation": "La recherche web renvoie ses résultats avec des citations."
+        },
+        {
+          "id": "claude-platform-101.6.5",
+          "type": "mcq",
+          "prompt": "Claude doit calculer la moyenne et l'écart type des nombres de 1 à 10 avec du vrai code. Quel outil utiliser ?",
+          "choices": [
+            "L'outil d'exécution de code, en bac à sable chez Anthropic",
+            "La recherche web, pour retrouver la formule de l'écart type",
+            "L'outil mémoire, pour stocker les résultats",
+            "La récupération web d'une page de statistiques"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude écrit et exécute du Python dans un bac à sable géré par Anthropic ; la réponse montre le code, sa sortie et le texte final."
+        },
+        {
+          "id": "claude-platform-101.6.6",
+          "type": "mcq",
+          "prompt": "Quel avertissement la leçon donne-t-elle à propos de la recherche web ?",
+          "choices": [
+            "Elle doit être désactivée dès qu'un outil bash est actif dans la même requête",
+            "Elle renvoie des résultats sans citations exploitables",
+            "Un résultat trouvé sur le web n'est pas forcément exact : il faut vérifier",
+            "Elle exige que votre application exécute chaque recherche"
+          ],
+          "answerIndex": 2,
+          "explanation": "Être sur Internet ne rend pas une affirmation vraie : la vérification du travail de Claude reste nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.7",
+      "title": "Skills",
+      "summary": "Un Skill est un dossier d'instructions, scripts et ressources (SKILL.md) qu'on téléverse une fois puis qu'on attache aux requêtes ; les outils définissent le quoi, les Skills le comment.",
+      "keyPoints": [
+        "SKILL.md avec un en-tête name et description, puis des instructions",
+        "Chargement progressif : seuls nom et description au départ",
+        "Téléverser avec client.skills.create, réutiliser l'identifiant",
+        "Attacher via container.skills ; plusieurs Skills empilables",
+        "Activer l'outil d'exécution de code pour exécuter les scripts"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.7.1",
+          "type": "mcq",
+          "prompt": "Quelle différence y a-t-il entre un outil et un Skill ?",
+          "choices": [
+            "Un outil est un document, un Skill est un appel réseau",
+            "Un Skill connecte à vos données, un outil enseigne une procédure",
+            "Il n'y en a pas : les deux se déclarent exactement de la même façon dans tools",
+            "Un outil ouvre l'accès aux données, un Skill enseigne la procédure"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les outils définissent ce que Claude peut faire ; les Skills, comment le travail doit être fait."
+        },
+        {
+          "id": "claude-platform-101.7.2",
+          "type": "truefalse",
+          "prompt": "Seuls le nom et la description d'un Skill sont chargés au démarrage ; le contenu complet est chargé quand l'agent le juge pertinent.",
+          "answer": true,
+          "explanation": "C'est le chargement progressif, qui garde le contexte léger."
+        },
+        {
+          "id": "claude-platform-101.7.3",
+          "type": "mcq",
+          "prompt": "Où attache-t-on un Skill téléversé dans un appel messages.create ?",
+          "choices": [
+            "Dans le prompt système, sous forme de lien",
+            "Dans container.skills, avec skill_id et version",
+            "Dans l'en-tête d'authentification de la requête",
+            "Dans le champ model, après le nom du modèle"
+          ],
+          "answerIndex": 1,
+          "explanation": "La liste container.skills accepte plusieurs entrées (type, skill_id, version) : on peut empiler plusieurs Skills."
+        },
+        {
+          "id": "claude-platform-101.7.4",
+          "type": "blank",
+          "prompt": "On téléverse le dossier du Skill avec client.skills.___.",
+          "options": [
+            "run",
+            "create",
+            "stream",
+            "delete"
+          ],
+          "answerIndex": 1,
+          "explanation": "client.skills.create renvoie un identifiant à réutiliser ensuite dans les requêtes."
+        },
+        {
+          "id": "claude-platform-101.7.5",
+          "type": "mcq",
+          "prompt": "Votre Skill contient des scripts à exécuter. Que faut-il activer ?",
+          "choices": [
+            "Un serveur MCP exposant les scripts du Skill aux requêtes de Claude",
+            "La recherche web pour télécharger les scripts",
+            "L'outil d'exécution de code, dont le conteneur exécute le Skill",
+            "L'outil mémoire pour conserver les scripts"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sur l'API, les Skills s'exécutent dans le conteneur de l'outil d'exécution de code."
+        },
+        {
+          "id": "claude-platform-101.7.6",
+          "type": "mcq",
+          "prompt": "Une application veut un rapport de statut au même format pour tous les chefs de projet. Quelle approche ?",
+          "choices": [
+            "Un Skill décrivant sections et ton, attaché à chaque requête",
+            "Coller un modèle de rapport dans chaque prompt envoyé à la main",
+            "Réentraîner Claude sur les rapports passés de l'équipe",
+            "Utiliser un modèle plus léger pour stabiliser le format"
+          ],
+          "answerIndex": 0,
+          "explanation": "Un Skill standardise structure, ton et ordre des sections sans copier-coller."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.8",
+      "title": "MCP",
+      "summary": "MCP permet de connecter Claude aux services tiers dont le fournisseur maintient l'intégration ; on déclare le serveur dans mcp_servers et on contrôle les outils avec mcp_toolset, default_config et configs.",
+      "keyPoints": [
+        "Les fournisseurs publient des serveurs MCP : pas de maintenance de votre côté",
+        "Outils : vos systèmes internes ; Skills : vos procédures ; MCP : services tiers",
+        "Déclarer la connexion dans mcp_servers et l'accès via mcp_toolset",
+        "Restreindre : default_config désactivé puis configs pour activer certains outils",
+        "configs est indexé par nom d'outil du serveur ; un nom inexistant n'est pas une erreur (simple avertissement côté serveur)"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.8.1",
+          "type": "match",
+          "prompt": "Associez chaque besoin à la bonne approche.",
+          "pairs": [
+            {
+              "left": "Base de données interne",
+              "right": "Outils"
+            },
+            {
+              "left": "Modèle de rapport ou checklist",
+              "right": "Skills"
+            },
+            {
+              "left": "Service tiers comme Linear ou Slack",
+              "right": "MCP"
+            }
+          ],
+          "explanation": "C'est la règle de choix énoncée dans la leçon."
+        },
+        {
+          "id": "claude-platform-101.8.2",
+          "type": "mcq",
+          "prompt": "Comment donner à Claude un accès en lecture seule à certains outils d'un serveur MCP ?",
+          "choices": [
+            "Activer tous les outils et lui demander de ne pas écrire dans l'espace",
+            "Supprimer mcp_toolset et lister les outils dans le prompt",
+            "Désactiver tout par défaut, puis activer des outils précis comme list_issues",
+            "Donner une clé en écriture et surveiller les journaux"
+          ],
+          "answerIndex": 2,
+          "explanation": "default_config désactivé, puis configs pour activer seulement list_issues et get_issue : Claude lit les tickets sans pouvoir les modifier."
+        },
+        {
+          "id": "claude-platform-101.8.3",
+          "type": "truefalse",
+          "prompt": "Si vous écrivez le nom d'outil avec le préfixe du serveur dans configs, l'API renvoie une erreur claire.",
+          "answer": false,
+          "explanation": "Les noms inconnus sont ignorés silencieusement : l'outil reste désactivé sans erreur."
+        },
+        {
+          "id": "claude-platform-101.8.4",
+          "type": "blank",
+          "prompt": "Pour l'exemple Linear, on crée une clé personnelle en ___ seule pour que Claude ne puisse pas modifier l'espace de travail.",
+          "options": [
+            "écriture",
+            "lecture",
+            "suppression",
+            "administration"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une clé en lecture seule évite toute modification, même si un outil d'écriture était activé."
+        },
+        {
+          "id": "claude-platform-101.8.5",
+          "type": "mcq",
+          "prompt": "Quel avantage principal MCP apporte-t-il ?",
+          "choices": [
+            "Il dispense d'authentification auprès du service tiers",
+            "Il fonctionne sans réseau, avec des données locales",
+            "Il remplace les Skills pour enseigner vos procédures",
+            "Le fournisseur met à jour son serveur quand son API change"
+          ],
+          "answerIndex": 3,
+          "explanation": "La maintenance de l'intégration revient au fournisseur : vous ne changez rien quand son API évolue."
+        },
+        {
+          "id": "claude-platform-101.8.6",
+          "type": "mcq",
+          "prompt": "Que fait Claude en se connectant à un serveur MCP ?",
+          "choices": [
+            "Il découvre les outils et leurs schémas sans que vous en écriviez",
+            "Il télécharge le code du serveur pour l'exécuter sur votre propre machine",
+            "Il attend que vous écriviez la définition de chaque outil",
+            "Il copie les outils du serveur dans vos Skills"
+          ],
+          "answerIndex": 0,
+          "explanation": "Vous n'écrivez ni définition d'outil ni code client : Claude inspecte le serveur et choisit l'outil adapté."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.9",
+      "title": "Gestion du contexte",
+      "summary": "Le contexte (système, historique, outils, résultats, fichiers, Skills, réflexion) n'est ni gratuit ni infini : on le gère par chargement juste-à-temps, compaction côté serveur, mise en cache des prompts et outil de mémoire.",
+      "keyPoints": [
+        "Une fenêtre pleine fait échouer la requête ; chaque appel paie le contexte en entrée",
+        "Juste-à-temps : charger ce qui sert maintenant, le reste via outils",
+        "Compaction côté serveur : résumé automatique des anciens tours",
+        "Mise en cache : réutiliser les parties stables à coût réduit",
+        "Outil de mémoire : persistance entre sessions via un stockage que vous gérez"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.9.1",
+          "type": "match",
+          "prompt": "Associez chaque motif au problème qu'il traite.",
+          "pairs": [
+            {
+              "left": "Mise en cache du prompt",
+              "right": "Coût"
+            },
+            {
+              "left": "Compaction et juste-à-temps",
+              "right": "Taille de la fenêtre"
+            },
+            {
+              "left": "Outil de mémoire",
+              "right": "Absence d'état entre sessions"
+            }
+          ],
+          "explanation": "Chaque pattern répond à un mode d'échec différent."
+        },
+        {
+          "id": "claude-platform-101.9.2",
+          "type": "mcq",
+          "prompt": "Un agent de conformité doit consulter un code du bâtiment très long. Que faire ?",
+          "choices": [
+            "Mettre tout le code du bâtiment dans le prompt système de l'agent",
+            "Fournir un outil lookup_building_code qui charge les sections à la demande",
+            "Découper le code en conversations parallèles indépendantes, sans lien entre elles",
+            "Demander à Claude de le mémoriser dès la première session"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le chargement juste-à-temps évite de saturer le contexte : l'agent n'obtient que la section dont il a besoin."
+        },
+        {
+          "id": "claude-platform-101.9.3",
+          "type": "truefalse",
+          "prompt": "Avec l'outil de mémoire, c'est Anthropic qui héberge le stockage de la mémoire.",
+          "answer": false,
+          "explanation": "Vous implémentez le backend de stockage (fichiers, base, stockage chiffré) ; Claude lit et écrit via des appels d'outil."
+        },
+        {
+          "id": "claude-platform-101.9.4",
+          "type": "blank",
+          "prompt": "Un prompt système de 4 000 tokens appelé cent fois par heure justifie la mise en ___.",
+          "options": [
+            "archive",
+            "pause",
+            "cache",
+            "veille"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le prompt caching réutilise les parties stables à une fraction du coût."
+        },
+        {
+          "id": "claude-platform-101.9.5",
+          "type": "mcq",
+          "prompt": "Quelle fonctionnalité résume automatiquement les anciens tours d'une conversation très longue ?",
+          "choices": [
+            "Les Skills, chargés à la demande",
+            "Le tool runner, qui gère la boucle d'outils et renvoie les résultats",
+            "La compaction côté serveur, déclenchée au-delà d'un seuil",
+            "La mise en cache, qui réutilise les parties stables"
+          ],
+          "answerIndex": 2,
+          "explanation": "La compaction résume les anciens tours en un seul bloc, automatiquement, quand l'entrée dépasse un seuil."
+        },
+        {
+          "id": "claude-platform-101.9.6",
+          "type": "mcq",
+          "prompt": "Quelle affirmation est vraie ?",
+          "choices": [
+            "Les agents gérés activent par défaut la mise en cache et la compaction",
+            "Le contexte est illimité tant que l'on reste sous max_tokens",
+            "Les résultats d'outils n'entrent pas dans la fenêtre de contexte facturée",
+            "Les agents gérés exigent de configurer le cache à la main"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une fenêtre pleine fait échouer la requête ; sur les agents gérés, caching et compaction sont activés par défaut."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.10",
+      "title": "Que sont les Agents gérés ?",
+      "summary": "Claude Managed Agents est une suite d'API qui exécute la boucle d'agent sur l'infrastructure d'Anthropic, dans des conteneurs isolés, avec sessions, environnements, mémoire, MCP, évaluations et coordination multi-agents.",
+      "keyPoints": [
+        "Boucle d'agent hébergée : vous ne l'écrivez plus",
+        "Briques : agents, sessions, environnements, outils, MCP, mémoire, résultats, multi-agents",
+        "Flux d'événements pour suivre les appels d'outils en temps réel",
+        "Un évaluateur indépendant note la sortie selon une grille",
+        "Politique d'autorisation : validation humaine avant actions sensibles"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.10.1",
+          "type": "match",
+          "prompt": "Associez chaque brique à son rôle.",
+          "pairs": [
+            {
+              "left": "Agent",
+              "right": "Définition : outils, persona, capacités"
+            },
+            {
+              "left": "Session",
+              "right": "Exécution individuelle lancée par votre application"
+            },
+            {
+              "left": "Environnement",
+              "right": "Bac à sable avec paquets et contrôles réseau"
+            },
+            {
+              "left": "Mémoire",
+              "right": "Stockage lu avant et écrit après chaque exécution"
+            }
+          ],
+          "explanation": "Ce sont des briques de Managed Agents décrites dans la leçon."
+        },
+        {
+          "id": "claude-platform-101.10.2",
+          "type": "mcq",
+          "prompt": "Quel avantage la mémoire apporte-t-elle à l'agent de veille tarifaire ?",
+          "choices": [
+            "Le rapport devient plus court à chaque exécution",
+            "L'agent n'a plus besoin de chercher sur le web",
+            "L'agent n'a plus besoin d'environnement d'exécution ni de sandbox",
+            "Les rapports montrent des tendances, pas des données figées"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'agent lit les résultats de la semaine précédente et écrit ce qui a changé : le rapport peut dire que les coûts ont baissé de 15 % depuis la semaine dernière."
+        },
+        {
+          "id": "claude-platform-101.10.3",
+          "type": "truefalse",
+          "prompt": "Dans l'exemple d'incident, un agent coordinateur délègue à des spécialistes qui ont chacun leur fenêtre de contexte mais partagent le même système de fichiers.",
+          "answer": true,
+          "explanation": "Le coordinateur combine ensuite leurs conclusions en un résumé unique."
+        },
+        {
+          "id": "claude-platform-101.10.4",
+          "type": "mcq",
+          "prompt": "Avant l'envoi du résumé d'incident dans Slack, que prévoit la politique d'autorisation ?",
+          "choices": [
+            "Un envoi immédiat, le résumé étant déjà généré",
+            "Une validation humaine avant l'envoi du résumé",
+            "Une suppression du résumé après lecture",
+            "Un blocage définitif de tout envoi vers Slack"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les actions sensibles attendent l'approbation d'une personne."
+        },
+        {
+          "id": "claude-platform-101.10.5",
+          "type": "blank",
+          "prompt": "Un ___ distinct, dans sa propre fenêtre de contexte, note la sortie selon la grille définie.",
+          "options": [
+            "routeur",
+            "évaluateur",
+            "planificateur",
+            "gestionnaire"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cet évaluateur indépendant renvoie des retours que Claude utilise pour corriger (score Lighthouse porté à 96 dans la démo)."
+        },
+        {
+          "id": "claude-platform-101.10.6",
+          "type": "mcq",
+          "prompt": "Quel mécanisme diffuse en temps réel les appels d'outils vers l'interface ?",
+          "choices": [
+            "Le flux d'événements de la session",
+            "La mémoire de l'agent, relue avant chaque exécution",
+            "Un export CSV des sessions, généré chaque nuit",
+            "Une notification par e-mail"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chaque appel d'outil est diffusé vers l'interface par le flux d'événements."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.11",
+      "title": "Créer votre premier agent géré",
+      "summary": "Un agent géré se crée en cinq temps : agent, environnement, session, ouverture du flux d'événements puis envoi du message, lecture des événements ; l'historique est stocké côté serveur.",
+      "keyPoints": [
+        "Quatre primitives : agent, environnement, session, événements",
+        "Ouvrir le flux avant d'envoyer le message de lancement",
+        "Événements clés : agent.message, agent.tool_use, session.status_idle",
+        "Vérifier stop_reason.type : end_turn ou requires_action",
+        "Mise en réseau limited avec allowed_hosts, unrestricted seulement si nécessaire"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.11.1",
+          "type": "order",
+          "prompt": "Ordonnez la création d'un agent géré minimal.",
+          "items": [
+            "Créer l'agent",
+            "Créer l'environnement",
+            "Créer la session",
+            "Ouvrir le flux puis envoyer le message utilisateur",
+            "Lire les événements du flux"
+          ],
+          "explanation": "Le flux doit être ouvert avant l'envoi car il ne livre que les événements ultérieurs."
+        },
+        {
+          "id": "claude-platform-101.11.2",
+          "type": "mcq",
+          "prompt": "Pourquoi ouvrir le flux d'événements avant d'envoyer le message de lancement ?",
+          "choices": [
+            "Il ne délivre que les événements survenant après son ouverture",
+            "Le message serait refusé si aucun flux n'est ouvert",
+            "Cela économise des tokens d'entrée sur la session",
+            "Le flux crée l'environnement au moment de son ouverture"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ouvert après l'envoi, le flux manquerait les premiers événements."
+        },
+        {
+          "id": "claude-platform-101.11.3",
+          "type": "mcq",
+          "prompt": "Que signifie stop_reason.type égal à requires_action ?",
+          "choices": [
+            "L'agent a terminé son tour",
+            "La session a expiré et doit être recréée avec un nouvel identifiant",
+            "Un appel d'outil attend une réponse de votre application",
+            "La clé d'API doit être renouvelée"
+          ],
+          "answerIndex": 2,
+          "explanation": "end_turn indique que l'agent a fini son tour (ou a été interrompu) ; requires_action demande l'intervention de votre application."
+        },
+        {
+          "id": "claude-platform-101.11.4",
+          "type": "truefalse",
+          "prompt": "Si la connexion est coupée, l'historique des événements stocké côté serveur permet de reprendre en listant les événements manquants.",
+          "answer": true,
+          "explanation": "On ouvre un nouveau flux et on liste les événements passés pour combler les trous."
+        },
+        {
+          "id": "claude-platform-101.11.5",
+          "type": "blank",
+          "prompt": "Avec un réseau ___, la sandbox n'atteint que les hôtes listés dans allowed_hosts.",
+          "options": [
+            "ouvert",
+            "limited",
+            "public",
+            "fantôme"
+          ],
+          "answerIndex": 1,
+          "explanation": "unrestricted ne doit servir que si l'agent doit joindre des sites impossibles à lister à l'avance."
+        },
+        {
+          "id": "claude-platform-101.11.6",
+          "type": "mcq",
+          "prompt": "Quand préférer une boucle écrite à la main à un agent géré ?",
+          "choices": [
+            "Pour une tâche de plusieurs heures avec reprise sur panne",
+            "Pour garder un contrôle total sur chaque étape",
+            "Pour persister l'état entre les sessions",
+            "Pour manipuler de nombreux fichiers dans un bac à sable"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les agents gérés conviennent aux tâches longues, à l'état persistant et aux fichiers ; la boucle manuelle offre un contrôle fin."
+        }
+      ]
+    },
+    {
+      "id": "claude-platform-101.12",
+      "title": "Développer avec Claude Code",
+      "summary": "Claude Code peut finir une intégration d'API à partir d'un fichier partiellement écrit ; le skill Claude API se charge automatiquement à l'import du SDK Anthropic (Python ou TypeScript), ou via /claude-api.",
+      "keyPoints": [
+        "Esquisser la structure, déléguer l'implémentation, relire le diff",
+        "Un bon prompt nomme le fichier, le modèle et l'état final attendu",
+        "Claude Code exécute le script, lit les erreurs et corrige",
+        "Skill Claude API : /claude-api ou chargement automatique",
+        "Schéma récurrent : définir un outil, le donner à un runner, renvoyer le résultat"
+      ],
+      "questions": [
+        {
+          "id": "claude-platform-101.12.1",
+          "type": "mcq",
+          "prompt": "Que doit nommer un prompt efficace pour Claude Code dans ce scénario ?",
+          "choices": [
+            "Le titre du projet, une image et un lien",
+            "La clé d'API, le modèle et la région de déploiement du service",
+            "Le fichier à modifier, le modèle et l'état final attendu",
+            "Le nombre de tokens, la température et la durée maximale"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ces trois éléments suffisent à Claude Code pour écrire, exécuter et déboguer."
+        },
+        {
+          "id": "claude-platform-101.12.2",
+          "type": "truefalse",
+          "prompt": "Le skill Claude API peut être invoqué avec la commande /claude-api.",
+          "answer": true,
+          "explanation": "Il se charge aussi automatiquement quand Claude Code détecte l'usage du SDK TypeScript."
+        },
+        {
+          "id": "claude-platform-101.12.3",
+          "type": "order",
+          "prompt": "Ordonnez le workflow recommandé.",
+          "items": [
+            "Esquisser le fichier avec des stubs",
+            "Déléguer l'implémentation à Claude Code",
+            "Laisser Claude Code exécuter et corriger",
+            "Relire le diff"
+          ],
+          "explanation": "Esquisse, délégation, exécution, revue."
+        },
+        {
+          "id": "claude-platform-101.12.4",
+          "type": "blank",
+          "prompt": "Le schéma répandu du code API : définir un outil, le donner à un ___, puis renvoyer le résultat.",
+          "options": [
+            "dossier",
+            "écran",
+            "routeur",
+            "runner"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le tool runner gère la boucle d'appels d'outils."
+        },
+        {
+          "id": "claude-platform-101.12.5",
+          "type": "mcq",
+          "prompt": "Claude Code génère betaZodTool pour une fonction getWeather. Qu'implémente-t-il ?",
+          "choices": [
+            "Une extension de navigateur qui appelle l'API météo",
+            "Une page web affichant la météo de la ville",
+            "Une base SQL de villes et de températures",
+            "Un outil décrit par un schéma Zod et une fonction run"
+          ],
+          "answerIndex": 3,
+          "explanation": "Dans l'exemple TypeScript, l'outil est défini avec Zod et confié au runner."
+        },
+        {
+          "id": "claude-platform-101.12.6",
+          "type": "mcq",
+          "prompt": "Le script échoue avec une erreur. Que fait Claude Code ?",
+          "choices": [
+            "Il s'arrête et attend que vous corrigiez le code",
+            "Il lit le message d'erreur et corrige le code",
+            "Il supprime le fichier pour repartir de zéro",
+            "Il demande une nouvelle clé d'API avant de continuer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il exécute le script, lit les erreurs et répare lui-même."
+        }
+      ]
+    }
+  ]
+}

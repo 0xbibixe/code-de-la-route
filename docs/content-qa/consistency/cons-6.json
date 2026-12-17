@@ -1,0 +1,61 @@
+[
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.42",
+    "field": "keyPoints",
+    "before": "Budget de réflexion : minimum 1024 tokens",
+    "after": "Budget manuel : minimum 1024 tokens (avant les modèles 4.7)",
+    "reason": "Q42.6/42.7: type enabled+budget renvoie une erreur 400 à partir des modèles 4.7; minimum 1024 sinon",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.44",
+    "field": "summary",
+    "before": "(avec un title)",
+    "after": "(title facultatif)",
+    "reason": "Le champ title du bloc document est optionnel",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/citations"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.44",
+    "field": "keyPoints",
+    "before": "title et citations: enabled sur le bloc document",
+    "after": "citations: enabled sur le bloc document (title facultatif)",
+    "reason": "idem",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/citations"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.45",
+    "field": "summary",
+    "before": "Le cache dure 5 minutes et exige une correspondance exacte",
+    "after": "Cache de 5 minutes par défaut, renouvelé à chaque usage ; correspondance exacte exigée.",
+    "reason": "Q45.1/45.4: durée par défaut, rafraîchie gratuitement à chaque utilisation",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.45",
+    "field": "keyPoints",
+    "before": "Durée de vie de 5 minutes",
+    "after": "Durée de 5 minutes par défaut, renouvelée à chaque usage",
+    "reason": "idem",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.49",
+    "field": "keyPoints",
+    "before": "Transports : stdio, HTTP, WebSockets",
+    "after": "Transports : stdio (local) ou HTTP (distant)",
+    "reason": "Q50.3 / spec MCP: deux mécanismes de transport (stdio, Streamable HTTP); WebSockets non standard",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+  },
+  {
+    "lessonId": "claude-with-google-cloud-s-vertex-ai.63",
+    "field": "summary",
+    "before": "Les meilleurs outils sont abstraits et généraux",
+    "after": "Le cours privilégie des outils abstraits et généraux",
+    "reason": "Affirmation de style attribuée au cours plutôt que présentée comme fait général (Q63.1: documenter et tester soigneusement les outils)",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+    "unchanged": 28
+  }
+]

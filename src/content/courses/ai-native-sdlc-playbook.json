@@ -1,0 +1,1296 @@
+{
+  "slug": "ai-native-sdlc-playbook",
+  "title": "Le manuel du SDLC fondé sur l'IA",
+  "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook",
+  "track": "entreprise",
+  "level": "intermediaire",
+  "durationMin": 90,
+  "hasQuiz": false,
+  "hasBadge": false,
+  "lessonCountOfficial": 14,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "ai-native-sdlc-playbook.0",
+      "title": "Ce qui change et par où commencer",
+      "summary": "Le SDLC fondé sur l'IA couvre six étapes non linéaires (Plan, Design, Build, Test, Deploy, Maintain) et douze « plays » organisés en graphe de dépendances ; CLAUDE.md est le point de départ conseillé.",
+      "keyPoints": [
+        "Six étapes : Plan, Design, Build, Test, Deploy, Maintain",
+        "intent.md : fichier court et versionné (quoi, pourquoi, contraintes) lisible par humains et machines",
+        "Douze plays en cinq rangées ; la rangée 1 n'a aucun prérequis",
+        "En cas d'hésitation, commencer par CLAUDE.md",
+        "Les humains restent responsables des décisions de jugement"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.0.1",
+          "type": "mcq",
+          "prompt": "Que contient intent.md dans le modèle IA-natif ?",
+          "choices": [
+            "Le code source de la fonctionnalité et ses tests unitaires",
+            "Les journaux de production des trente derniers jours",
+            "Les identifiants et jetons nécessaires au déploiement",
+            "Ce que l'on veut, pourquoi, et sous quelles contraintes"
+          ],
+          "answerIndex": 3,
+          "explanation": "C'est un fichier court, versionné, lisible par humains et machines."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.0.2",
+          "type": "mcq",
+          "prompt": "Votre équipe hésite sur le premier play à adopter. Que recommande la leçon ?",
+          "choices": [
+            "Commencer par CLAUDE.md, base de Subagents et d'Evals",
+            "Commencer par la boucle sur les métriques, en fin de cycle",
+            "Commencer par le CI/CD, qui automatise tout le reste",
+            "Attendre d'avoir réuni tous les prérequis des douze plays"
+          ],
+          "answerIndex": 0,
+          "explanation": "CLAUDE.md n'a pas de prérequis et sert de base à plusieurs autres plays.",
+          "context": "Vous découvrez le manuel et ne savez pas par où entrer."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.0.3",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les six étapes du SDLC présentées.",
+          "items": [
+            "Plan",
+            "Design",
+            "Build",
+            "Test",
+            "Deploy",
+            "Maintain"
+          ],
+          "explanation": "C'est l'ordre du cycle, bien que non strictement linéaire."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.0.4",
+          "type": "truefalse",
+          "prompt": "Dans la rangée 1 du graphe de dépendances, chaque play exige d'avoir d'abord terminé un autre play.",
+          "answer": false,
+          "explanation": "La rangée 1 regroupe les six plays sans prérequis : on peut en choisir un directement."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.0.5",
+          "type": "blank",
+          "prompt": "Dans la version IA-native de l'étape Maintain, une brèche de la ___ de contrôle est diagnostiquée puis renvoyée sous forme de nouvel intent.md.",
+          "options": [
+            "bande",
+            "file",
+            "clé",
+            "branche"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une bande de contrôle est l'intervalle autour du niveau normal d'une métrique."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.0.6",
+          "type": "match",
+          "prompt": "Associez chaque étape à son changement IA-natif.",
+          "pairs": [
+            {
+              "left": "Test",
+              "right": "Évaluations continues pendant l'implémentation"
+            },
+            {
+              "left": "Deploy",
+              "right": "Plusieurs couches de revue agentique et hooks comme points de validation"
+            },
+            {
+              "left": "Plan",
+              "right": "Claude synthétise et consigne dans intent.md"
+            }
+          ],
+          "explanation": "Chaque étape remplace un point de contrôle manuel par un mécanisme continu."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.1",
+      "title": "Capturer en tant qu'intent.md",
+      "summary": "Une idée, un ticket ou un incident devient un intent.md rédigé avec Claude, relu par le product owner puis commité dans un emplacement versionné partagé.",
+      "keyPoints": [
+        "Claude interroge l'initiateur comme un analyste (portée, utilisateurs, contraintes, critères de réussite)",
+        "Le fichier est rédigé à partir d'un modèle d'organisation, éventuellement des Skills",
+        "Un dossier intent/ dans le dépôt produit suffit pour un produit unique",
+        "L'historique Git est la preuve : auteur, horodatage, révisions",
+        "Indicateur avancé : temps entre la première conversation et un intent.md commité"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.1.1",
+          "type": "mcq",
+          "prompt": "Où stocker les intents pour un produit unique ?",
+          "choices": [
+            "Dans un dépôt dédié créé pour chaque nouvelle idée",
+            "Dans le wiki de l'entreprise, hors du contrôle de version",
+            "Dans un dossier intent/ du dépôt du produit",
+            "Dans les messages directs de l'équipe produit"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un dépôt dédié n'est utile que si l'intent couvre de nombreux dépôts."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.1.2",
+          "type": "mcq",
+          "prompt": "Un responsable des opérations non technique veut proposer une amélioration. Quel parcours suit la leçon ?",
+          "choices": [
+            "Il rédige seul la spécification technique, puis la transmet à l'équipe",
+            "Il ouvre un ticket sans fichier et attend qu'un analyste le reformule",
+            "Il demande à un développeur de coder un prototype avant toute écriture",
+            "Il décrit son idée à Claude, qui rédige intent.md avant sa relecture"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'initiateur reste maître de la formulation, Claude pose les questions d'analyste.",
+          "context": "Il n'a pas d'accès Git direct."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.1.3",
+          "type": "truefalse",
+          "prompt": "Pour les utilisateurs sans Git, la leçon prévoit qu'un connecteur capable d'écrire dans le contrôle de version permette à Claude de commiter à leur place.",
+          "answer": true,
+          "explanation": "Il faut notamment ajouter le serveur MCP GitHub comme connecteur personnalisé, l'intégration native étant en lecture seule."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.1.4",
+          "type": "blank",
+          "prompt": "Le taux de ___ mesure la part des intents que le product owner accepte à l'étape suivante plutôt que de les fermer.",
+          "options": [
+            "rebond",
+            "survie",
+            "clic",
+            "conversion SEO"
+          ],
+          "answerIndex": 1,
+          "explanation": "C'est l'un des indicateurs retardés."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.1.5",
+          "type": "match",
+          "prompt": "Associez chaque élément à son rôle dans le flux.",
+          "pairs": [
+            {
+              "left": "Product owner",
+              "right": "Relit, corrige et décide de poursuivre"
+            },
+            {
+              "left": "Claude",
+              "right": "Mène le brainstorming et rédige le brouillon"
+            },
+            {
+              "left": "Historique Git",
+              "right": "Preuve de l'auteur, de l'horodatage et des révisions"
+            }
+          ],
+          "explanation": "Les rôles sont distincts : l'humain décide, Claude rédige, Git trace."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.1.6",
+          "type": "mcq",
+          "prompt": "Que mesure l'indicateur avancé proposé ?",
+          "choices": [
+            "Le nombre de lignes de l'intent.md une fois le fichier terminé",
+            "Le délai entre le premier échange et l'intent.md commité",
+            "Le nombre de tickets fermés dans le backlog chaque mois",
+            "Le coût en tokens de la première session de brainstorming"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le but est de passer de plusieurs semaines à quelques heures."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.2",
+      "title": "Exigences et conception",
+      "summary": "Une fois l'intent approuvé, Claude rédige spec.md (exigences et conception) en s'appuyant sur les Skills de l'organisation ; le product owner relit sans écrire, et les préoccupations signalées sont résolues par les responsables.",
+      "keyPoints": [
+        "spec.md combine exigences et conception en une seule session guidée par des Skills",
+        "Le product owner relit ; un humain décide toujours de poursuivre",
+        "Les préoccupations sont signalées et attribuées aux propriétaires des politiques",
+        "Spec, prompt et versions de Skills sont consignés en contrôle de version",
+        "Indicateur retardé : commits sur spec.md après le premier plan.md"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.2.1",
+          "type": "mcq",
+          "prompt": "Que produit Claude à partir d'un intent.md approuvé ?",
+          "choices": [
+            "Un spec.md combinant exigences et conception",
+            "Directement le code de production de la fonctionnalité",
+            "Un rapport de coûts estimés pour le trimestre",
+            "Un plan de déploiement détaillé par environnement"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une session unique remplace la chaîne analyste puis concepteur."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.2.2",
+          "type": "mcq",
+          "prompt": "Dans l'exemple d'assureur, pourquoi les experts de sécurité doivent-ils trancher sur les experts-sinistres tiers ?",
+          "choices": [
+            "Ils détiennent le budget du portail et valident chaque dépense du projet",
+            "Ils sont propriétaires de claims-core et en fixent les limites de débit",
+            "Cet accès casserait la contrainte « authentification existante uniquement »",
+            "Ils rédigent normalement les exigences à la place du product owner"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude signale la préoccupation ; le propriétaire de la politique décide.",
+          "context": "Le spec exclut les experts tiers du portail."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.2.3",
+          "type": "truefalse",
+          "prompt": "Le product owner relit et valide le spec.md généré par Claude plutôt que de l'écrire lui-même.",
+          "answer": true,
+          "explanation": "Claude rédige le spec à partir de l'intent et des Skills ; le product owner le relit et résout les préoccupations signalées."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.2.4",
+          "type": "blank",
+          "prompt": "Le rework se mesure par les commits de spec.md réalisés après le premier commit de ___.md pour le même changement.",
+          "options": [
+            "intent",
+            "plan",
+            "claude",
+            "review"
+          ],
+          "answerIndex": 1,
+          "explanation": "Un spec qui bouge après le plan signale de la reprise."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.2.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les étapes d'exécution de cette étape.",
+          "items": [
+            "Ouvrir une session avec les Skills et attacher intent.md",
+            "Demander à Claude de rédiger le spec et de signaler les préoccupations",
+            "Vérifier le spec par rapport à l'idée d'origine",
+            "Résoudre les préoccupations avec les propriétaires de politiques",
+            "Commiter spec.md à côté d'intent.md"
+          ],
+          "explanation": "La vérification humaine précède le commit et la décision de poursuivre."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.2.6",
+          "type": "mcq",
+          "prompt": "Que consigne-t-on en contrôle de version à côté du spec pour la gouvernance ?",
+          "choices": [
+            "Les mots de passe des environnements de test de l'équipe",
+            "Les captures d'écran des échanges Slack avec le client",
+            "Le prompt utilisé et les versions de Skills en vigueur",
+            "Les notes de la réunion de lancement de l'équipe projet"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cela rend la production du spec traçable."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.3",
+      "title": "Le mode plan de Claude Code comme point de départ par défaut",
+      "summary": "Les ingénieurs démarrent en mode plan : Claude lit le code sans le modifier, le plan est itéré puis commité comme plan.md avant toute implémentation.",
+      "keyPoints": [
+        "En mode plan, Claude peut lire le code mais pas modifier de fichiers",
+        "Le plan approuvé est commité en plan.md, vérifié ensuite en revue de PR",
+        "On sonde le plan : risques, étape la plus risquée, alternatives rejetées",
+        "Si l'implémentation dérive, mettre à jour plan.md dans le même commit",
+        "Une source de vérité par artefact : dépôt, système existant ou liens"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.3.1",
+          "type": "mcq",
+          "prompt": "Pourquoi le mode plan réduit-il le coût des corrections ?",
+          "choices": [
+            "La revue a lieu avant tout code, quand changer coûte peu",
+            "Le code est écrit plus vite que dans une session normale",
+            "Les tests sont désactivés pendant la phase de planification",
+            "La revue de code finale disparaît une fois le plan accepté"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude ne peut pas modifier de fichiers tant que le plan n'est pas accepté."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.3.2",
+          "type": "mcq",
+          "prompt": "Le plan est « prêt » quand...",
+          "choices": [
+            "il tient en une seule phrase que toute l'équipe peut retenir",
+            "Claude affirme qu'il est complet et qu'aucune question ne reste",
+            "il ne contient plus aucune étape liée aux tests ou aux risques",
+            "un ingénieur absent de la conversation pourrait l'implémenter"
+          ],
+          "answerIndex": 3,
+          "explanation": "C'est le critère d'itération donné par la leçon.",
+          "context": "Vous itérez sur un plan avec Claude."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.3.3",
+          "type": "truefalse",
+          "prompt": "Si l'implémentation s'écarte du plan, on peut laisser plan.md tel quel.",
+          "answer": false,
+          "explanation": "Il faut mettre à jour plan.md dans le même commit ; un hook peut imposer cette synchronisation."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.3.4",
+          "type": "blank",
+          "prompt": "Le plan approuvé est commité sous le nom ___.",
+          "options": [
+            "todo.md",
+            "plan.md",
+            "design.md",
+            "release.md"
+          ],
+          "answerIndex": 1,
+          "explanation": "La revue de PR vérifie ensuite le diff final par rapport à lui."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.3.5",
+          "type": "match",
+          "prompt": "Associez chaque option de source de vérité à sa description.",
+          "pairs": [
+            {
+              "left": "Dépôt comme source",
+              "right": "Les fichiers markdown font foi ; les systèmes existants les référencent par commit"
+            },
+            {
+              "left": "Système existant comme source",
+              "right": "Jira ou équivalent fait foi ; Claude lit et réécrit via un connecteur MCP"
+            },
+            {
+              "left": "Liaison minimale",
+              "right": "Chaque artefact cite l'ID de l'enregistrement et inversement le SHA du commit"
+            }
+          ],
+          "explanation": "Chaque option correspond à un degré d'abandon des outils historiques."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.3.6",
+          "type": "mcq",
+          "prompt": "Dans quel cas le mode auto devient-il raisonnable ?",
+          "choices": [
+            "Dès le premier jour, pour gagner du temps sur toutes les tâches",
+            "Les garde-fous sont mûrs : CLAUDE.md, Skills, hooks et tests",
+            "Pour des changements à grand rayon d'impact sans suite de tests",
+            "Quand aucun plan n'a été rédigé pour la tâche concernée"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il convient aux travaux routiniers, précis, à petit rayon d'impact et bien testés."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.4",
+      "title": "Le CLAUDE.md",
+      "summary": "CLAUDE.md transmet à Claude ce qu'un nouvel ingénieur devrait savoir : commandes, conventions et erreurs récurrentes. Court, versionné, il s'enrichit après chaque erreur répétée.",
+      "keyPoints": [
+        "/init génère un CLAUDE.md de départ à réduire à l'essentiel du premier jour",
+        "Contenu : commandes build/test/lint, conventions importantes, erreurs fréquentes",
+        "Règle : si Claude fait deux fois la même erreur, ajouter la correction",
+        "Rester sous une page : le fichier est lu en entier à chaque session",
+        "Modifications relues en PR par les code owners"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.4.1",
+          "type": "mcq",
+          "prompt": "Quelle commande génère un CLAUDE.md de départ ?",
+          "choices": [
+            "/memory",
+            "/init",
+            "/compact",
+            "/review"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elle crée un fichier initial à partir de ce que Claude trouve dans le dépôt."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.4.2",
+          "type": "mcq",
+          "prompt": "Claude commet pour la deuxième fois la même erreur de journalisation de données personnelles. Que faire ?",
+          "choices": [
+            "Ignorer l'erreur, car elle reste mineure",
+            "Passer à un modèle plus puissant pour la tâche",
+            "Supprimer le fichier de tests pour repartir de zéro",
+            "Ajouter la correction à CLAUDE.md et la commiter"
+          ],
+          "answerIndex": 3,
+          "explanation": "La règle de base : deux fois la même erreur appelle une ligne dans CLAUDE.md.",
+          "context": "Le fichier ne mentionne pas encore cette règle."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.4.3",
+          "type": "truefalse",
+          "prompt": "CLAUDE.md doit rester court, car Claude le relit en entier à chaque session.",
+          "answer": true,
+          "explanation": "Un fichier long et obsolète consomme du contexte sans bénéfice ; la leçon recommande de rester sous une page."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.4.4",
+          "type": "blank",
+          "prompt": "Les changements de CLAUDE.md sont examinés en revue de PR par les ___.",
+          "options": [
+            "stagiaires",
+            "code owners",
+            "clients",
+            "bots anonymes"
+          ],
+          "answerIndex": 1,
+          "explanation": "La gouvernance repose sur l'historique Git et l'approbation."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.4.5",
+          "type": "match",
+          "prompt": "Associez chaque section de l'exemple à son contenu.",
+          "pairs": [
+            {
+              "left": "Commandes",
+              "right": "make build, make test, make lint"
+            },
+            {
+              "left": "Conventions",
+              "right": "Python/FastAPI, TypeScript/React, dates ISO 8601"
+            },
+            {
+              "left": "Erreurs connues",
+              "right": "Ne pas journaliser les corps de requêtes ; ne pas modifier les versions de dépendances"
+            }
+          ],
+          "explanation": "Chaque section répond à un besoin du nouvel arrivant."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.4.6",
+          "type": "mcq",
+          "prompt": "Quel indicateur retardé mesure l'effet de CLAUDE.md ?",
+          "choices": [
+            "Le délai entre l'arrivée d'un membre et sa première PR fusionnée",
+            "Le nombre de commits poussés chaque jour par l'ensemble de l'équipe",
+            "La taille du dépôt avant et après l'ajout du fichier",
+            "Le prix du modèle utilisé par les ingénieurs de l'équipe"
+          ],
+          "answerIndex": 0,
+          "explanation": "Il reflète l'accélération de l'intégration."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.5",
+      "title": "Les Skills comme savoir institutionnel",
+      "summary": "Un Skill rend opérationnel un savoir appliqué de façon incohérente (norme de sécurité, convention d'API, règle de marque). C'est un contrôle consultatif ; un hook ou une revue de PR le rend déterministe.",
+      "keyPoints": [
+        "Écrire un Skill pour un savoir à appliquer de façon cohérente avec un propriétaire désigné",
+        "Emplacement .claude/skills/<name>/ ou distribution par plug-in",
+        "Un Skill oriente fortement Claude mais n'oblige pas",
+        "Hook PostToolUse (Edit|Write) pour le filet déterministe, plus un contrôle de PR obligatoire",
+        "Un hook sur Edit|Write ne voit pas une réécriture faite par commande shell"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.5.1",
+          "type": "mcq",
+          "prompt": "Pourquoi un Skill ne suffit-il pas pour une politique qui ne doit jamais être violée ?",
+          "choices": [
+            "Il ne se charge que dans les sessions interactives du terminal",
+            "Il est trop lent pour s'exécuter à chaque modification de fichier",
+            "Il est consultatif : aucune session n'est contrainte de s'y conformer",
+            "Il ne fonctionne que sur les dépôts hébergés sous Linux"
+          ],
+          "answerIndex": 2,
+          "explanation": "Il faut un mécanisme déterministe comme un hook ou une revue de PR."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.5.2",
+          "type": "mcq",
+          "prompt": "Dans l'exemple de l'assureur, pourquoi ajoute-t-on une vérification obligatoire sur chaque PR en plus du hook ?",
+          "choices": [
+            "Les hooks sont désactivés par défaut dans les pipelines CI",
+            "Les PR sont plus rapides à fusionner avec une vérification de plus",
+            "Le hook ne sait pas lire les fichiers Python du dossier routes",
+            "Edit|Write ne voit pas un fichier réécrit par une commande shell"
+          ],
+          "answerIndex": 3,
+          "explanation": "La CI couvre les écarts que le hook ne voit pas, plus tard dans le flux.",
+          "context": "Le hook api-policy.sh contrôle les routes après chaque édition."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.5.3",
+          "type": "truefalse",
+          "prompt": "Un hook de la phase Build doit lancer la suite de tests complète à chaque modification.",
+          "answer": false,
+          "explanation": "Il doit rester rapide et limité au fichier modifié ; les vérifications lourdes relèvent du commit ou de la PR."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.5.4",
+          "type": "blank",
+          "prompt": "Dans l'exemple, le hook s'exécute après chaque modification avec le matcher ___.",
+          "options": [
+            "Read|Grep",
+            "Edit|Write",
+            "Bash|Task",
+            "Notebook|Glob"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il est enregistré en PostToolUse dans .claude/settings.json."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.5.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le cycle de vie d'un Skill d'organisation.",
+          "items": [
+            "Choisir un savoir appliqué de façon incohérente",
+            "Rédiger SKILL.md à partir de la source de vérité du propriétaire",
+            "Placer le Skill dans .claude/skills/<name>/ ou un plug-in",
+            "Tester le déclenchement avec plusieurs formulations",
+            "Mettre à jour et faire approuver quand la politique change"
+          ],
+          "explanation": "Le propriétaire de la politique approuve les évolutions."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.5.6",
+          "type": "mcq",
+          "prompt": "Quel indicateur retardé suit l'efficacité d'un Skill ?",
+          "choices": [
+            "Le nombre de Skills publiés dans la marketplace interne de l'organisation",
+            "Le nombre de remarques de revue citant la politique, qui doit baisser",
+            "La longueur du fichier SKILL.md après chaque mise à jour",
+            "Le nombre de sessions Claude Code lancées chaque jour"
+          ],
+          "answerIndex": 1,
+          "explanation": "Si le nombre ne baisse pas, le Skill ne se déclenche pas ou diverge de la politique."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.6",
+      "title": "Sessions parallèles et sous-agents",
+      "summary": "Un ingénieur peut lancer plusieurs sessions Claude Code, chacune dans son worktree Git, et convertir les tâches répétitives en subagents (simplificateur, vérificateur, chercheur).",
+      "keyPoints": [
+        "Session parallèle : instance Claude Code dans son propre worktree et contexte",
+        "Subagent : assistant limité dans une session, avec outils restreints",
+        "Commencer à deux ou trois sessions ; le plafond est la capacité de revue",
+        "claude --worktree <nom> isole chaque branche de travail",
+        "Les contrôles doivent vivre dans la configuration du dépôt (hooks, permissions)"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.6.1",
+          "type": "mcq",
+          "prompt": "Pourquoi chaque session parallèle reçoit-elle son propre worktree ?",
+          "choices": [
+            "Pour isoler les checkouts : pas de collision de fichiers entre sessions",
+            "Pour réduire la taille totale du dépôt cloné sur le disque de l'ingénieur",
+            "Pour utiliser un modèle différent dans chaque session lancée",
+            "Pour accélérer les échanges réseau entre les sessions ouvertes"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les tâches touchent des fichiers différents dans des copies isolées."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.6.2",
+          "type": "mcq",
+          "prompt": "Combien de sessions parallèles lancer au départ, et quel est le plafond pratique ?",
+          "choices": [
+            "Dix d'emblée ; la mémoire vive disponible sur la machine de l'ingénieur",
+            "Une seule ; le nombre de licences Claude Code de l'équipe",
+            "Deux ou trois ; ce qu'une personne peut relire correctement",
+            "Cinquante ; la bande passante du réseau de l'entreprise"
+          ],
+          "answerIndex": 2,
+          "explanation": "On ajoute des sessions tant que les revues suivent.",
+          "context": "Une ingénieure veut paralléliser son travail."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.6.3",
+          "type": "truefalse",
+          "prompt": "Un message envoyé d'une session à une autre ne transporte que le texte écrit par Claude, pas l'historique de conversation.",
+          "answer": true,
+          "explanation": "Le message ne porte que le texte rédigé par Claude, sans l'historique ni les fichiers de l'expéditeur."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.6.4",
+          "type": "blank",
+          "prompt": "Le subagent « verifier » de l'exemple ne corrige rien : il doit ___ uniquement.",
+          "options": [
+            "supprimer",
+            "rapporter",
+            "déployer",
+            "redémarrer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il lance l'application, exerce le comportement et signale les écarts avec plan.md."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.6.5",
+          "type": "match",
+          "prompt": "Associez chaque subagent à son rôle.",
+          "pairs": [
+            {
+              "left": "Simplificateur de code",
+              "right": "Retire la complexité inutile après l'agent principal"
+            },
+            {
+              "left": "Vérificateur",
+              "right": "Lance l'app et contrôle son comportement"
+            },
+            {
+              "left": "Chercheur",
+              "right": "Explore le code et rapporte sans remplir le contexte principal"
+            }
+          ],
+          "explanation": "Chaque subagent encapsule une tâche répétitive."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.6.6",
+          "type": "mcq",
+          "prompt": "Quels prérequis la leçon cite-t-elle pour travailler en parallèle ?",
+          "choices": [
+            "Un serveur dédié par session, avec sa propre base de données de test",
+            "Un abonnement Slack et un outil de gestion de tickets Jira",
+            "CLAUDE.md, un dépôt Git et des permissions bien réglées",
+            "Une licence par session et une machine virtuelle distincte"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ces éléments permettent des sessions plus autonomes."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.7",
+      "title": "Donnez à Claude une boucle de feedback",
+      "summary": "Donnez toujours à Claude un moyen de vérifier son travail (tests, build, comparaison de captures). Pour un bug, écrire d'abord un test qui échoue, le commiter, puis le faire passer sans le modifier.",
+      "keyPoints": [
+        "Regrouper la vérification en une commande avec code de sortie non nul en cas d'échec",
+        "Lister les commandes dans CLAUDE.md avec un exemple de sortie saine",
+        "Bug : test qui échoue, commit, puis correction sans modifier le test",
+        "Interface : cycle implémenter, capturer, comparer, ajuster",
+        "Hook pour bloquer les modifications des fichiers de test pendant une correction"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.7.1",
+          "type": "mcq",
+          "prompt": "Comment prouver qu'un bug est corrigé d'après la leçon ?",
+          "choices": [
+            "Un test existant, que l'agent ne pouvait pas réécrire, passe",
+            "Claude affirme que le correctif est terminé et fonctionne",
+            "Le build compile sans erreur après la modification",
+            "Le diff du correctif est court et lisible en revue"
+          ],
+          "answerIndex": 0,
+          "explanation": "Reproduire le bug en test, le commiter, puis faire réussir sans le toucher."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.7.2",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le traitement d'un bug avec boucle de feedback.",
+          "items": [
+            "Demander à Claude de reproduire le bug en test qui échoue",
+            "Vérifier qu'il échoue pour la bonne raison",
+            "Commiter ce test",
+            "Demander de le faire réussir sans le modifier"
+          ],
+          "explanation": "Le test commité sert de garde-fou."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.7.3",
+          "type": "truefalse",
+          "prompt": "Le sous-agent vérificateur est équivalent à la boucle de feedback de la session principale.",
+          "answer": false,
+          "explanation": "Il tourne dans un contexte neuf à la fin pour éviter le biais ; la boucle couvre toute la tâche et se répète."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.7.4",
+          "type": "blank",
+          "prompt": "Pour protéger la boucle, un ___ peut bloquer les modifications des fichiers de test pendant une tâche de correction.",
+          "options": [
+            "Skill",
+            "plug-in",
+            "hook",
+            "prompt"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'alternative est de rejeter en revue tout diff touchant aux tests."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.7.5",
+          "type": "mcq",
+          "prompt": "Claude corrige un échec de test en modifiant l'assertion pour qu'elle passe. Quelle protection avait été prévue ?",
+          "choices": [
+            "Un second modèle de langage qui relit chaque assertion modifiée par l'agent",
+            "Un redémarrage automatique de la session après chaque échec",
+            "Aucune protection : le principe repose sur la confiance",
+            "Une consigne dans CLAUDE.md et un hook qui bloque les fichiers de test"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sans cela, la boucle perd sa valeur de vérification.",
+          "context": "Tâche de correction de bug avec suite de tests."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.7.6",
+          "type": "mcq",
+          "prompt": "Quel indicateur avancé suit l'efficacité de la boucle de feedback ?",
+          "choices": [
+            "Le nombre de lignes de code générées par l'agent chaque semaine",
+            "Le taux de réussite en CI dès la première tentative de l'agent",
+            "Le coût par token mesuré sur la facture de l'organisation",
+            "Le nombre de PR ouvertes par l'agent sur le dépôt principal"
+          ],
+          "answerIndex": 1,
+          "explanation": "Un changement qui arrive à l'ingénieur a déjà passé la vérification."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.8",
+      "title": "Évaluations continues en CI",
+      "summary": "Les évals sont le QA par jalons version IA-native : une suite de 20 à 50 tâches réelles tourne en CI quand CLAUDE.md, les Skills ou les hooks changent, et conditionne les fusions.",
+      "keyPoints": [
+        "Chaque tâche devient un eval : un prompt plus des contrôles (tests, lint, politique)",
+        "La suite tourne sur planning et lorsque CLAUDE.md, Skills ou hooks changent",
+        "Chaque incident de production devient un eval de régression",
+        "Ne pas utiliser --bare : il ignore CLAUDE.md, Skills et hooks, qui sont l'objet du test",
+        "La configuration testée est appliquée sur l'ancien code (from)"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.8.1",
+          "type": "mcq",
+          "prompt": "Quels changements doivent déclencher la suite d'évals, en plus de l'exécution planifiée ?",
+          "choices": [
+            "Uniquement les changements de style CSS du portail",
+            "Ceux qui touchent CLAUDE.md, les Skills ou les hooks",
+            "Uniquement les mises à jour de dépendances du dépôt",
+            "Aucun : seule l'exécution de nuit est prévue"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ces fichiers façonnent l'agent et méritent des tests de régression comme du code."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.8.2",
+          "type": "mcq",
+          "prompt": "Pourquoi ne pas utiliser --bare pour lancer claude -p dans ces évals ?",
+          "choices": [
+            "Il est trop lent pour tourner à chaque pull request",
+            "Il coûte plus cher que le mode interactif habituel",
+            "Il désactive l'accès réseau dont les tests ont besoin",
+            "Il ignore CLAUDE.md, les Skills et les hooks que l'on teste"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sans ces éléments, l'eval ne mesure plus la configuration réelle.",
+          "context": "Votre workflow lance Claude Code en mode non interactif."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.8.3",
+          "type": "truefalse",
+          "prompt": "Chaque incident de production devrait produire un eval conservé dans la suite comme test de régression.",
+          "answer": true,
+          "explanation": "C'est ainsi que la suite grandit à partir de la réalité."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.8.4",
+          "type": "blank",
+          "prompt": "Le champ ___ de l'eval fixe le commit de départ, avant la PR d'origine.",
+          "options": [
+            "base",
+            "from",
+            "tag",
+            "seed"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chaque exécution repart du code ancien sous la nouvelle configuration."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.8.5",
+          "type": "match",
+          "prompt": "Associez chaque contrôle de l'exemple à ce qu'il vérifie.",
+          "pairs": [
+            {
+              "left": "status.py a changé",
+              "right": "Une exécution qui ne fait rien échoue"
+            },
+            {
+              "left": "log_bodies.py",
+              "right": "Aucun log ne contient le corps complet de la réponse"
+            },
+            {
+              "left": "scripts/check-endpoints.sh",
+              "right": "Aucun champ marqué PII ne fuit dans les logs"
+            }
+          ],
+          "explanation": "Chaque contrôle couvre un angle de la politique."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.8.6",
+          "type": "mcq",
+          "prompt": "Dans le scénario d'échec, pourquoi log_bodies.py bloque-t-il la fusion alors que le contrôle PII passe ?",
+          "choices": [
+            "next_step est du texte libre contenant un nom et un téléphone",
+            "Le linter a échoué sur la ligne de journalisation ajoutée par Claude",
+            "Le build de la PR échoue après le retrait de la règle",
+            "Les tests unitaires ont été supprimés de la pull request"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le test comportemental attrape ce que le contrôle par tags ne voit pas.",
+          "context": "Une PR a allégé CLAUDE.md en retirant la règle de non-journalisation."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.9",
+      "title": "L'IA dans la boucle de revue des PR",
+      "summary": "Chaque PR reçoit les mêmes passes de revue par Claude, classées par sévérité ; l'attention humaine se déplace vers l'intention et le risque. L'approbation d'un humain (code owner) reste requise.",
+      "keyPoints": [
+        "Deux options : service géré Code Review ou claude-code-action dans votre CI",
+        "REVIEW.md définit les passes (bugs, sécurité, conformité à spec.md et plan.md) et ce qui est Important ou nit",
+        "Les constats n'approuvent ni ne bloquent seuls une PR",
+        "@claude sur un commentaire déclenche une correction",
+        "Les erreurs répétées remontent dans CLAUDE.md"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.9.1",
+          "type": "mcq",
+          "prompt": "Que définit REVIEW.md à la racine du dépôt ?",
+          "choices": [
+            "Les secrets et variables d'environnement nécessaires au pipeline",
+            "Le planning de déploiement des correctifs de la semaine",
+            "La politique de revue : passes, niveaux de sévérité et exclusions",
+            "La liste des développeurs autorisés à approuver une PR"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le tech lead y décrit ce qui est Important, ce qui est nit et ce qu'il faut ignorer."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.9.2",
+          "type": "mcq",
+          "prompt": "Dans l'exemple, pourquoi la passe de conformité détecte-t-elle un cache manquant que lirait mal un relecteur de diff seul ?",
+          "choices": [
+            "Elle exécute le panneau en production et mesure sa charge réelle de requêtes",
+            "Elle compare la PR à l'historique des incidents du portail",
+            "Elle ignore le code du diff et n'analyse que les messages de commit",
+            "Elle lit plan.md, qui impose un cache face à la limite de claims-core"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le plan approuvé sert de référence de revue.",
+          "context": "La PR ajoute un panneau de statut qui interroge à chaque rendu."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.9.3",
+          "type": "truefalse",
+          "prompt": "Dans la revue assistée par IA, les constats de Claude ne suffisent pas à eux seuls pour approuver une PR.",
+          "answer": true,
+          "explanation": "Les constats n'approuvent ni ne bloquent une PR seuls : la protection de branche exige l'approbation d'un code owner humain."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.9.4",
+          "type": "blank",
+          "prompt": "Pour que la séparation des tâches tienne, la protection de branche doit exiger l'approbation des ___ et leur attribuer des humains.",
+          "options": [
+            "bots",
+            "code owners",
+            "clients",
+            "stagiaires"
+          ],
+          "answerIndex": 1,
+          "explanation": "Un simple nombre d'approbations pourrait compter la revue d'un bot."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.9.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre la mise en place de la revue assistée.",
+          "items": [
+            "Choisir le service géré ou claude-code-action",
+            "Écrire REVIEW.md avec ses passes",
+            "Fixer le seuil humain via la protection de branche",
+            "Mettre en place la boucle de correction avec @claude",
+            "Réaliser un réglage mensuel des constats"
+          ],
+          "explanation": "On installe, on cadre, on protège, puis on affine."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.9.6",
+          "type": "mcq",
+          "prompt": "Que fait-on quand une revue signale deux fois la même erreur ?",
+          "choices": [
+            "On l'ignore, car la revue suivante la signalera à nouveau",
+            "On ajoute la correction à CLAUDE.md pendant cette revue",
+            "On désactive la passe concernée pour limiter les commentaires",
+            "On supprime REVIEW.md pour repartir d'une base propre"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ainsi la PR suivante la détecte plus tôt."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.10",
+      "title": "Les hooks comme portes d'approbation",
+      "summary": "Un hook peut autoriser, demander confirmation ou refuser une action, et vérifier l'existence d'une approbation externe. Les hooks non négociables vont dans les paramètres gérés.",
+      "keyPoints": [
+        "Un hook PreToolUse peut allow, ask ou deny avant l'action",
+        "Hooks d'équipe dans .claude/settings.json ; non négociables dans les paramètres gérés",
+        "Un blocage doit expliquer la raison et la voie d'approbation",
+        "Dans les exécutions non interactives, un ask est refusé",
+        "allowManagedHooksOnly : seuls les hooks gérés s'exécutent"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.10.1",
+          "type": "mcq",
+          "prompt": "Où placer un hook qu'aucun ingénieur ne doit pouvoir désactiver ?",
+          "choices": [
+            "Dans les paramètres gérés, contrôlés par la plateforme ou l'IT",
+            "Dans le .claude/settings.json versionné avec le projet de l'équipe",
+            "Dans le CLAUDE.md à la racine du dépôt de l'équipe",
+            "Dans le fichier de réglages local de chaque ingénieur"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les hooks du projet peuvent être désactivés par exemple avec disableAllHooks en local."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.10.2",
+          "type": "mcq",
+          "prompt": "Dans l'exemple de gate de release, que fait le script en production ?",
+          "choices": [
+            "Il autorise la release dès que Claude fournit un numéro de version",
+            "Il demande un mot de passe à Claude avant chaque déploiement",
+            "Il exige un ticket CHG- approuvé pour la version exacte",
+            "Il déploie sans vérification si l'ingénieur a le rôle Owner"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sans ticket approuvé, il refuse et indique comment en ouvrir un.",
+          "context": "Un ingénieur demande une release en production via l'outil release."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.10.3",
+          "type": "truefalse",
+          "prompt": "Dans une exécution non interactive, un hook qui répond « ask » conduit Claude Code à refuser l'appel.",
+          "answer": true,
+          "explanation": "Personne ne peut répondre à la question : Claude Code refuse l'appel. D'où l'autorisation de staging depuis la pipeline sur main."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.10.4",
+          "type": "blank",
+          "prompt": "Si le script de gate ne démarre pas, l'option onFailure réglée sur ___ bloque la release.",
+          "options": [
+            "skip",
+            "block",
+            "warn",
+            "retry"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cela évite qu'une panne du hook ouvre la porte."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.10.5",
+          "type": "match",
+          "prompt": "Associez chaque environnement à son comportement dans l'exemple.",
+          "pairs": [
+            {
+              "left": "Dev",
+              "right": "Autorisé"
+            },
+            {
+              "left": "Staging",
+              "right": "Autorisé depuis main, sinon confirmation"
+            },
+            {
+              "left": "Production",
+              "right": "Ticket de changement approuvé exigé"
+            }
+          ],
+          "explanation": "Plus l'environnement est sensible, plus la porte est stricte."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.10.6",
+          "type": "mcq",
+          "prompt": "Pourquoi l'exemple recommande-t-il que le script géré réside dans un chemin inscriptible uniquement par les admins ?",
+          "choices": [
+            "Pour réduire l'espace disque occupé par les hooks sur chaque poste",
+            "Pour que Claude Code charge le script plus vite au démarrage",
+            "Parce qu'un script du projet pourrait être modifié par l'ingénieur",
+            "Parce que Windows exige un dossier système pour tout hook"
+          ],
+          "answerIndex": 2,
+          "explanation": "La garantie du gate repose sur l'intégrité du script.",
+          "context": "Le hook de release est distribué par MDM."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.11",
+      "title": "Intégration et déploiement CI/CD",
+      "summary": "Claude peut tourner en mode non interactif en CI (claude -p) pour des tâches de jugement, dans un bac à sable, avec des outils de déploiement exposés via MCP et une autonomie par paliers jusqu'à une porte de production.",
+      "keyPoints": [
+        "Commencer par des étapes de jugement en lecture seule (triage d'échecs, changelogs)",
+        "Les écritures passent par PR derrière les protections de branche",
+        "Un serveur MCP par environnement ; l'allowlist nomme serveur et outil, pas les arguments",
+        "Production : release absent de l'allowlist, seul le hook peut l'autoriser (fail closed)",
+        "Rollback répété régulièrement en staging"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.11.1",
+          "type": "mcq",
+          "prompt": "Pourquoi un serveur MCP distinct par environnement de déploiement ?",
+          "choices": [
+            "Parce qu'une règle d'allowlist vise un serveur et un outil, pas des arguments",
+            "Pour réduire le coût des appels MCP vers chaque environnement",
+            "Parce que le protocole MCP interdit de partager un serveur entre environnements",
+            "Pour utiliser un modèle différent selon l'environnement ciblé"
+          ],
+          "answerIndex": 0,
+          "explanation": "Séparer les serveurs permet des permissions différentes par environnement."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.11.2",
+          "type": "mcq",
+          "prompt": "En production, que fait-on de l'outil release dans l'allowlist de l'agent ?",
+          "choices": [
+            "On l'autorise sans condition, puisque le hook contrôle ensuite",
+            "On l'appelle depuis un script exécuté avec les droits root",
+            "On le remplace par rollback pour la release initiale",
+            "On l'omet : seul le hook qui autorise peut ouvrir ce chemin"
+          ],
+          "answerIndex": 3,
+          "explanation": "Si le hook ne tourne pas, la release est refusée (fail closed).",
+          "context": "Un agent prépare la release que le release manager autorise."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.11.3",
+          "type": "truefalse",
+          "prompt": "Le rollback doit être une procédure manuelle rédigée sous pression au moment de l'incident.",
+          "answer": false,
+          "explanation": "Il doit être une commande unique, répétée régulièrement en staging."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.11.4",
+          "type": "blank",
+          "prompt": "L'option --permission-mode ___ refuse tout appel qui demanderait normalement une invite, pour que le job ne se bloque jamais.",
+          "options": [
+            "bypass",
+            "dontAsk",
+            "plan",
+            "acceptEdits"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les outils non listés sont refusés."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.11.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le chemin d'adoption recommandé.",
+          "items": [
+            "Étapes de jugement en lecture seule",
+            "Écritures derrière les portes existantes",
+            "Exécution en bac à sable",
+            "Déploiement via MCP",
+            "Autonomie par paliers et rollback répété"
+          ],
+          "explanation": "On monte progressivement en autonomie."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.11.6",
+          "type": "mcq",
+          "prompt": "Quel principe de gouvernance résume la leçon ?",
+          "choices": [
+            "L'agent déploie sans limite dans tous les environnements, production comprise",
+            "L'agent peut agir jusqu'à la porte de production, sans la franchir",
+            "L'agent n'agit que sur des environnements de test en lecture seule",
+            "L'agent réutilise les identifiants de l'ingénieur qui l'a lancé"
+          ],
+          "answerIndex": 1,
+          "explanation": "Un compte distinct pour l'agent distingue ses actions dans les journaux."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.12",
+      "title": "Refermer la boucle sur les métriques",
+      "summary": "En Maintain, un déclencheur (dépassement de bande de contrôle, ticket…) invoque Claude, qui diagnostique via des voies contrôlées et consigne un intent.md. Les seuils statistiques sont calculés par un script déterministe.",
+      "keyPoints": [
+        "Bande de contrôle autour de la moyenne glissante sur 30 jours",
+        "1σ : consigner ; 2σ : diagnostic en lecture seule ; 3σ : proposer une PR ou un runbook pré-approuvé",
+        "Règles Western Electric pour détecter les dérives lentes",
+        "Le script de détection est déterministe, sans modèle",
+        "Après un correctif, ajouter un eval contre la récurrence"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.12.1",
+          "type": "mcq",
+          "prompt": "Qui calcule le dépassement de bande de contrôle ?",
+          "choices": [
+            "Claude lui-même, à chaque minute de la journée",
+            "Un script versionné et déterministe, sans modèle",
+            "Un ingénieur d'astreinte qui lit les graphiques",
+            "Le fournisseur cloud, qui envoie une alerte native"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le déclenchement doit être fiable et testé unitairement."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.12.2",
+          "type": "match",
+          "prompt": "Associez chaque niveau à la réponse prévue.",
+          "pairs": [
+            {
+              "left": "1σ",
+              "right": "Consigner uniquement"
+            },
+            {
+              "left": "2σ",
+              "right": "Diagnostic en lecture seule"
+            },
+            {
+              "left": "3σ",
+              "right": "Proposer une PR ou lancer un runbook pré-approuvé"
+            }
+          ],
+          "explanation": "Plus l'écart est grand, plus l'action autorisée est forte, mais bornée."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.12.3",
+          "type": "truefalse",
+          "prompt": "Au niveau le plus élevé, Claude peut modifier directement la production.",
+          "answer": false,
+          "explanation": "Il ne peut qu'ouvrir une PR ou lancer un runbook déjà approuvé."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.12.4",
+          "type": "mcq",
+          "prompt": "Pourquoi limiter les actions aux hauts niveaux de seuil ?",
+          "choices": [
+            "Parce que le niveau 1σ n'existe pas dans la configuration",
+            "Parce que les métriques de production ne varient pas",
+            "Parce que Claude refuse d'agir sous un certain seuil",
+            "Parce qu'une métrique stable dépasse 1σ environ une fois sur six"
+          ],
+          "answerIndex": 3,
+          "explanation": "Une métrique stable dépasse 1σ environ une fois sur six : agir à chaque fois noierait l'équipe de faux positifs, d'où des seuils bornés.",
+          "context": "Vous définissez les niveaux de réponse dans bands.yaml."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.12.5",
+          "type": "blank",
+          "prompt": "Après un correctif lié à un incident, on ajoute une ___ qui protège contre la récurrence.",
+          "options": [
+            "notification",
+            "évaluation",
+            "licence",
+            "session"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elle s'ajoute à la suite d'évals comme test de régression."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.12.6",
+          "type": "mcq",
+          "prompt": "Dans l'exemple, le taux 5xx atteint 1,9 % contre 0,2 % de moyenne (σ = 0,02). Que déclenche-t-il ?",
+          "choices": [
+            "Le niveau 3σ, avec le runbook rollback-deploy pré-approuvé",
+            "Un simple log, car la version vient de passer en production",
+            "Un diagnostic en lecture seule, sans modification du code",
+            "Rien, car la dérive reste sous le seuil de déclenchement"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'écart est très supérieur à 3σ ; le runbook pré-approuvé est lancé.",
+          "context": "Un déploiement a mis CACHE_SECONDS à 0."
+        }
+      ]
+    },
+    {
+      "id": "ai-native-sdlc-playbook.13",
+      "title": "Réflexions finales et ressources",
+      "summary": "La conclusion rappelle que modèles et harnais permettent de changer tout le cycle de développement, avec un jugement humain central et des ressources pour les équipes plateforme (paramètres, permissions, hooks, MCP, monitoring).",
+      "keyPoints": [
+        "Les modèles plus capables permettent de transformer tout le SDLC, pas seulement l'écriture du code",
+        "Le jugement humain reste central",
+        "Le guide compile des pratiques de l'équipe Applied AI d'Anthropic avec ses clients",
+        "Les ressources suivent à peu près l'ordre de déploiement pour une équipe plateforme"
+      ],
+      "questions": [
+        {
+          "id": "ai-native-sdlc-playbook.13.1",
+          "type": "mcq",
+          "prompt": "Que souligne la conclusion sur le rôle des humains ?",
+          "choices": [
+            "Les humains deviennent inutiles dès que les agents maîtrisent le code",
+            "Seuls les managers décident de chaque étape du cycle de vie",
+            "Le jugement humain reste central dans tout le cycle",
+            "Les humains écrivent tout le code, les agents ne font que relire"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le manuel cible aussi les grandes entreprises réglementées."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.13.2",
+          "type": "match",
+          "prompt": "Associez chaque ressource à son rôle pour une équipe plateforme.",
+          "pairs": [
+            {
+              "left": "Permissions et sandboxing",
+              "right": "Contrôler ce que l'agent peut faire et isoler fichiers et réseau"
+            },
+            {
+              "left": "Managed MCP",
+              "right": "Contrôle centralisé de la surface d'outils de l'agent"
+            },
+            {
+              "left": "Monitoring OpenTelemetry",
+              "right": "Suivre l'usage et les performances"
+            }
+          ],
+          "explanation": "Chaque ressource couvre une couche de gouvernance."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.13.3",
+          "type": "mcq",
+          "prompt": "Quelle ressource la leçon cite-t-elle en premier pour les administrateurs ?",
+          "explanation": "La première ressource de la liste est la page de configuration de Claude Code pour l'organisation, décrite comme la carte de décision des administrateurs.",
+          "choices": [
+            "La référence des hooks, avec chaque événement possible",
+            "La documentation sur les Skills et leur déclenchement",
+            "La page de surveillance de l'usage par OpenTelemetry",
+            "La page de configuration de Claude Code pour l'organisation"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-native-sdlc-playbook.13.4",
+          "type": "truefalse",
+          "prompt": "Le guide est une compilation de pratiques utilisées par l'équipe Applied AI d'Anthropic avec ses clients.",
+          "answer": true,
+          "explanation": "C'est ce que précise la leçon de conclusion."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.13.5",
+          "type": "blank",
+          "prompt": "L'API de conformité (Compliance API) sert au flux d'activité Enterprise et à la récupération ou la ___ de conversations.",
+          "options": [
+            "traduction",
+            "création",
+            "suppression",
+            "facturation"
+          ],
+          "answerIndex": 2,
+          "explanation": "Elle fait partie des ressources de monitoring citées."
+        },
+        {
+          "id": "ai-native-sdlc-playbook.13.6",
+          "type": "mcq",
+          "prompt": "Dans quel ordre approximatif les ressources sont-elles présentées pour une équipe plateforme ?",
+          "choices": [
+            "Par ordre alphabétique des titres de documentation",
+            "À peu près dans l'ordre de déploiement des contrôles",
+            "Par ordre croissant du coût de chaque service",
+            "Selon la fréquence de consultation par les équipes"
+          ],
+          "answerIndex": 1,
+          "explanation": "On part de la configuration admin vers le monitoring."
+        }
+      ]
+    }
+  ]
+}

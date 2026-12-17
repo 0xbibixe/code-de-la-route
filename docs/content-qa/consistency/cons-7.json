@@ -1,0 +1,20 @@
+[
+  {
+    "lessonId": "ai-fluency-for-scientists.8",
+    "field": "keyPoints",
+    "before": "Un nombre « au hasard » entre 1 et 10 donne souvent 7 ; environ 28 % des personnes choisissent 7 (Kubovy et Psotka, 1976)",
+    "after": "Un nombre « au hasard » entre 1 et 10 donne souvent 7 chez Claude",
+    "reason": "Le chiffre de 28 % (Kubovy et Psotka, 1976) n a pas pu etre verifie a la source ; la question correspondante a ete remplacee lors de la verification."
+  },
+  {
+    "lessonId": "ai-fluency-for-scientists.13",
+    "field": "keyPoints",
+    "before": "Revue en moins de trois heures au lieu de plus de 25",
+    "after": "Revue en un peu moins de trois heures au lieu de près de 26",
+    "reason": "La source indique près de 26 heures pour quatre relecteurs (presque 26 h), pas \"plus de 25\".",
+    "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists"
+  },
+  {
+    "unchanged": 38
+  }
+]

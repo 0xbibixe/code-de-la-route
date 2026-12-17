@@ -1,0 +1,848 @@
+{
+  "slug": "ai-fluency-for-nonprofits",
+  "title": "AI Fluency, pour les organisations à but non lucratif",
+  "url": "https://academy.claude.com/fr/courses/ai-fluency-for-nonprofits",
+  "track": "ai-fluency",
+  "level": "debutant",
+  "durationMin": null,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 9,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "ai-fluency-for-nonprofits.0",
+      "title": "Bienvenue dans AI Fluency pour les organisations à but non lucratif",
+      "summary": "Définition de la maîtrise de l'IA, présentation du cadre des 4D et de la logique de mission : chaque gain d'efficacité doit se traduire en impact pour les communautés servies. Premier document de contexte.",
+      "keyPoints": [
+        "Maîtrise de l'IA : travailler avec l'IA de façon efficace, efficiente, éthique et sûre.",
+        "Les 4D : Délégation, Description, Discernement, Diligence ; deux boucles.",
+        "La pensée centrée sur la mission doit guider tout usage de l'IA dans une association.",
+        "Un document de contexte réutilisable décrit mission, rôle, valeurs, contraintes et objectifs d'IA."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.0.1",
+          "type": "mcq",
+          "prompt": "Quel écart la vidéo d'introduction évoque-t-elle dans le secteur associatif ?",
+          "explanation": "La vidéo reconnaît le fossé entre l'engouement pour l'IA et une mise en œuvre réellement significative.",
+          "choices": [
+            "Entre le nombre de bénévoles engagés et celui des salariés",
+            "Entre les budgets numériques des petites et des grandes associations",
+            "Entre l'enthousiasme pour l'IA et sa mise en œuvre utile",
+            "Entre les attentes des donateurs et celles des bénéficiaires finaux"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.0.2",
+          "type": "truefalse",
+          "prompt": "Les gains d'efficacité permis par l'IA sont une fin en soi, indépendamment de la mission.",
+          "answer": false,
+          "explanation": "Le cours insiste : chaque gain d'efficacité doit se traduire par plus d'impact pour les communautés servies."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.0.3",
+          "type": "blank",
+          "prompt": "La maîtrise de l'IA consiste à travailler avec l'IA de façon efficace, efficiente, ___ et sûre.",
+          "options": [
+            "rapide",
+            "éthique",
+            "économique",
+            "discrète"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le cours définit la maîtrise de l'IA par ces quatre qualités : efficace, efficiente, éthique et sûre."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.0.4",
+          "type": "mcq",
+          "prompt": "Une directrice d'association prépare son document de contexte. Que doit-elle y inclure en priorité ?",
+          "explanation": "Le document établit une compréhension partagée ; les données sensibles et identifiantes n'ont pas leur place dans la conversation.",
+          "choices": [
+            "La liste nominative des bénéficiaires et le détail de leurs dossiers suivis",
+            "Les identifiants de connexion aux comptes bancaires et outils de l'organisation",
+            "Les coordonnées complètes des donateurs et l'historique de leurs dons",
+            "Sa mission, ses valeurs, son rôle, ses contraintes et ses objectifs d'IA"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.0.5",
+          "type": "match",
+          "prompt": "Associez chaque partie de l'exercice à son rôle.",
+          "pairs": [
+            {
+              "left": "Auto-réflexion seul(e)",
+              "right": "Clarifier mission, rôle, valeurs et contraintes"
+            },
+            {
+              "left": "Dialogue avec l'IA",
+              "right": "Faire émerger les informations utiles et poser des questions"
+            },
+            {
+              "left": "Synthèse structurée",
+              "right": "Document relu, corrigé et réutilisable"
+            }
+          ],
+          "explanation": "L'exercice enchaîne réflexion personnelle, échange avec l'IA, puis synthèse réutilisable."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.0.6",
+          "type": "mcq",
+          "prompt": "Laquelle de ces propositions décrit correctement la boucle Délégation-Diligence ?",
+          "explanation": "La boucle Délégation-Diligence encadre les décisions d'usage ; Description-Discernement concerne l'itération au quotidien.",
+          "choices": [
+            "Elle améliore chaque réponse de l'IA par itérations successives dans la journée",
+            "Elle désigne le choix du fournisseur d'IA et la négociation du contrat",
+            "Elle guide les choix responsables sur quand et comment utiliser l'IA",
+            "Elle permet de remplacer la mission par des objectifs mesurables"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.1",
+      "title": "Le cadre des 4D",
+      "summary": "Les quatre compétences et leurs trois sous-composantes, organisées en deux boucles, illustrées par des exemples du monde associatif.",
+      "keyPoints": [
+        "Délégation : conscience du problème, de la plateforme, délégation des tâches.",
+        "Diligence : diligence de création, de transparence, de déploiement.",
+        "Description : produit, processus, performance. Discernement : mêmes trois niveaux.",
+        "Boucle Délégation-Diligence (décisions de haut niveau), boucle Description-Discernement (interactions quotidiennes)."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.1.1",
+          "type": "match",
+          "prompt": "Associez chaque sous-composante de la Délégation à sa définition.",
+          "pairs": [
+            {
+              "left": "Conscience du problème",
+              "right": "Comprendre ses objectifs"
+            },
+            {
+              "left": "Conscience de la plateforme",
+              "right": "Connaître capacités et limites des outils"
+            },
+            {
+              "left": "Délégation des tâches",
+              "right": "Répartir le travail avec discernement"
+            }
+          ],
+          "explanation": "Ces trois sous-composantes structurent la Délégation."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.1.2",
+          "type": "match",
+          "prompt": "Associez chaque type de diligence à sa définition.",
+          "pairs": [
+            {
+              "left": "Diligence de création",
+              "right": "Choisir ses outils de façon intentionnelle"
+            },
+            {
+              "left": "Diligence de transparence",
+              "right": "Être honnête sur le rôle de l'IA"
+            },
+            {
+              "left": "Diligence de déploiement",
+              "right": "Vérifier et assumer les résultats"
+            }
+          ],
+          "explanation": "Les trois formes de Diligence couvrent le choix, l'honnêteté et la responsabilité du résultat."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.1.3",
+          "type": "mcq",
+          "prompt": "Quelle boucle guide les décisions de haut niveau sur l'opportunité d'utiliser l'IA ?",
+          "explanation": "Délégation-Diligence porte sur quand et si utiliser l'IA ; Description-Discernement sur les interactions du quotidien.",
+          "choices": [
+            "Délégation-Diligence, qui porte sur le quand et le pourquoi",
+            "Description-Discernement, qui porte sur le dialogue quotidien avec l'IA",
+            "Aucune boucle : ces décisions relèvent uniquement de la direction"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.1.4",
+          "type": "truefalse",
+          "prompt": "Dans la Description, la « description du produit » consiste à définir les résultats souhaités.",
+          "answer": true,
+          "explanation": "La Description comprend produit (résultats), processus (approche) et performance (comportement de l'IA)."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.1.5",
+          "type": "blank",
+          "prompt": "Le Discernement du ___ consiste à évaluer la qualité de ce que l'IA a produit.",
+          "options": [
+            "produit",
+            "processus",
+            "performance",
+            "contexte"
+          ],
+          "answerIndex": 0,
+          "explanation": "Discernement du produit : qualité ; du processus : comment l'IA est arrivée au résultat ; de la performance : son comportement."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.1.6",
+          "type": "mcq",
+          "prompt": "En listant vos inquiétudes sur l'IA, vous constatez que la plupart relèvent de la même compétence. Que suggère le cours ?",
+          "explanation": "L'exercice invite à se demander si la compétence dominante est un axe de progrès ou un évitement, puis à choisir un changement précis.",
+          "choices": [
+            "Retirer de la liste les inquiétudes qui reviennent le plus souvent",
+            "Arrêter d'utiliser l'IA tant que ces craintes n'ont pas disparu",
+            "Se demander s'il s'agit d'un axe de progrès ou d'une compétence évitée",
+            "Demander à l'IA de dissiper ces inquiétudes à votre place sans réfléchir"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.2",
+      "title": "Recherche avec l'IA",
+      "summary": "La boucle Description-Discernement appliquée à la recherche : fournir un contexte riche, vérifier les affirmations clés, itérer, tout en restant responsable de chaque livrable.",
+      "keyPoints": [
+        "Description : donner qui vous êtes, qui vous servez et ce que vous devez savoir.",
+        "Discernement indispensable : signaler les affirmations à vérifier, repérer les lacunes, contrôler l'actualité.",
+        "Un premier prompt obtient rarement tout ; chaque réponse sert à affiner la question suivante.",
+        "L'IA accélère la recherche mais ne remplace pas l'expertise ; vous restez responsable."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.2.1",
+          "type": "mcq",
+          "prompt": "Maria veut implanter son association de logement de Portland à Seattle. Quelle formulation de prompt est la plus alignée sur la leçon ?",
+          "explanation": "Une description riche (contexte, besoins, cadre géographique et temporel) mène à des réponses plus utiles que des questions générales.",
+          "choices": [
+            "Une question générale sur la situation du logement aux États-Unis cette année",
+            "Un prompt précisant qui vous êtes, la politique visée, la zone et la période",
+            "Une consigne de quelques mots demandant un résumé rapide des lois locales en vigueur",
+            "Un prompt reprenant seulement le nom de la ville visée et le mot « logement »"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.2.2",
+          "type": "truefalse",
+          "prompt": "Le Discernement est facultatif quand l'IA fournit des sources apparentes.",
+          "answer": false,
+          "explanation": "Il est indispensable, surtout quand l'exactitude compte : on vérifie les affirmations clés."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.2.3",
+          "type": "blank",
+          "prompt": "Pour contrôler la fidélité d'un résumé, on peut demander à l'IA de retrouver la ___ originale d'une affirmation clé.",
+          "options": [
+            "photo",
+            "version",
+            "traduction",
+            "source"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'exercice bonus demande de localiser la source originale, puis de comparer le résumé à celle-ci."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.2.4",
+          "type": "order",
+          "prompt": "Ordonnez l'exercice de suivi de législation.",
+          "items": [
+            "Rédiger un prompt de recherche riche en contexte",
+            "Lancer le prompt avec l'IA",
+            "Repérer des affirmations à vérifier, perspectives manquantes et informations périmées",
+            "Décider quoi modifier et quelles vérifications faire"
+          ],
+          "explanation": "L'exercice va de l'auto-réflexion à la collaboration, puis à la réflexion finale."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.2.5",
+          "type": "mcq",
+          "prompt": "La réponse de l'IA sur une nouvelle réglementation contient plusieurs chiffres vagues. Que faire ?",
+          "explanation": "Le Discernement consiste à signaler les points à vérifier et à les contrôler avant usage.",
+          "choices": [
+            "Les citer tels quels dans votre rapport, puisque l'IA les a fournis",
+            "Demander à l'IA de les rendre plus précis, sans autre vérification",
+            "Les noter comme à vérifier et les contrôler auprès de sources officielles",
+            "Supprimer toute mention de chiffres dans le rapport pour éviter l'erreur"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.2.6",
+          "type": "match",
+          "prompt": "Associez chaque point de vigilance à ce qu'il recouvre.",
+          "pairs": [
+            {
+              "left": "Affirmation à vérifier",
+              "right": "Chiffre, loi ou date à confirmer à la source"
+            },
+            {
+              "left": "Perspective manquante",
+              "right": "Voix des communautés que vous servez"
+            },
+            {
+              "left": "Information périmée ou trop générale",
+              "right": "Contenu non adapté à votre contexte actuel"
+            }
+          ],
+          "explanation": "Ces points de vigilance structurent la partie Discernement de l'exercice."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.3",
+      "title": "Écrire avec l'IA",
+      "summary": "Collaborer avec l'IA pour rédiger (exemple d'une demande de subvention en 48 h) : contexte riche, documents antérieurs, demandes de révision précises, et responsabilité de chaque mot.",
+      "keyPoints": [
+        "L'écriture est une collaboration : l'IA accélère le brouillon, l'humain garde fond et voix authentique.",
+        "Téléverser des travaux réussis aide l'IA à apprendre la voix de l'organisation.",
+        "Ajouter ce que l'IA ne peut pas savoir : histoire, partenariats, expertise de l'équipe, liens communautaires.",
+        "Vous devez pouvoir assumer chaque mot d'un document soumis."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.3.1",
+          "type": "mcq",
+          "prompt": "James doit rédiger en 48 heures une demande de subvention d'urgence. Quelle démarche illustre la leçon ?",
+          "explanation": "La méthode : contexte riche (dont des documents passés réussis), instructions précises, révisions guidées par le Discernement.",
+          "choices": [
+            "Fournir des travaux réussis et du contexte, puis réviser jusqu'à assumer le texte",
+            "Demander un texte générique, sans contexte, pour gagner du temps avant l'échéance",
+            "Reprendre un modèle trouvé en ligne en changeant seulement le nom de l'organisation",
+            "Soumettre le premier brouillon de l'IA pour respecter le délai très serré"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.3.2",
+          "type": "truefalse",
+          "prompt": "Pour demander « plus convaincant », il vaut mieux rester vague.",
+          "answer": false,
+          "explanation": "Les demandes de révision doivent être spécifiques, par exemple en ajoutant des détails concrets sur les liens avec la communauté."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.3.3",
+          "type": "blank",
+          "prompt": "Pour fournir du contexte durable à l'IA, la leçon cite dans Claude les projets, les styles et les ___.",
+          "explanation": "La vidéo cite, pour Claude, les projets, les connecteurs et les styles ; d'autres outils ont leurs propres équivalents.",
+          "options": [
+            "pièces jointes",
+            "favoris",
+            "raccourcis",
+            "connecteurs"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.3.4",
+          "type": "match",
+          "prompt": "Associez chaque élément à ce que vous contrôlez dans le brouillon de subvention.",
+          "pairs": [
+            {
+              "left": "Exactitude des données",
+              "right": "Chiffres et résultats annoncés"
+            },
+            {
+              "left": "Langage générique",
+              "right": "Texte qui ne ressemble pas à votre organisation"
+            },
+            {
+              "left": "Cadrage déficitaire",
+              "right": "Langage problématique sur les bénéficiaires"
+            },
+            {
+              "left": "Priorités du financeur",
+              "right": "Réponse réelle plutôt que simple description du programme"
+            }
+          ],
+          "explanation": "Ces points de vérification proviennent de la partie Collaboration de l'exercice."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.3.5",
+          "type": "mcq",
+          "prompt": "Que signifie « assumer la responsabilité du résultat final » dans cette leçon ?",
+          "explanation": "La leçon indique qu'on doit pouvoir se porter garant de chaque mot, ce qui impose d'avoir exercé son Discernement.",
+          "choices": [
+            "Faire relire le document uniquement par l'IA qui l'a produit",
+            "Pouvoir défendre chaque mot du document que l'on soumet",
+            "Retirer la mention de l'IA quand elle a été utilisée pour rédiger",
+            "S'en tenir au premier jet pour garder l'authenticité du texte"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.3.6",
+          "type": "mcq",
+          "prompt": "Pourquoi téléverser des candidatures réussies passées dans la conversation ?",
+          "explanation": "L'exemple passé aide l'IA à cerner le ton et le style propres à l'organisation, ce qui fait gagner du temps et de l'authenticité.",
+          "choices": [
+            "Pour qu'elle recopie les anciens textes sans les adapter",
+            "Parce que l'outil l'exige avant de commencer à rédiger",
+            "Pour éviter toute étape de révision une fois le brouillon produit",
+            "Pour que l'IA s'imprègne de la voix de l'organisation"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.4",
+      "title": "Comprendre la confidentialité et les données",
+      "summary": "Les risques liés aux données partagées avec l'IA : usage pour l'entraînement, différences entre outils, anonymisation, plan de récupération. Hygiène des données pour travailler en sécurité.",
+      "keyPoints": [
+        "Certains services peuvent utiliser vos entrées pour entraîner de futurs modèles.",
+        "Il faut adapter l'outil à la sensibilité des données : plus l'outil protège, plus on peut partager.",
+        "Retirer les informations identifiantes (noms, coordonnées) quand elles ne sont pas nécessaires.",
+        "Si un incident survient : supprimer la conversation, demander la suppression des données, suivre les protocoles internes."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.4.1",
+          "type": "mcq",
+          "prompt": "Quelle règle de base la leçon propose-t-elle pour choisir un outil ?",
+          "explanation": "Un outil gratuit pour brainstormer n'équivaut pas à un compte payant aux règles de conservation strictes.",
+          "choices": [
+            "Choisir l'outil le plus populaire du moment, quel que soit le contenu",
+            "Adapter l'outil à la tâche : plus il protège, plus on peut partager",
+            "Préférer la version gratuite de chaque outil pour limiter les coûts",
+            "Passer outre les conditions d'utilisation, jugées trop longues à lire"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.4.2",
+          "type": "truefalse",
+          "prompt": "Pour une analyse de tendances, on peut souvent retirer les données identifiantes sans perdre de valeur analytique.",
+          "explanation": "Le cours précise qu'on n'a généralement pas besoin des noms ni des coordonnées pour repérer des tendances.",
+          "answer": true
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.4.3",
+          "type": "blank",
+          "prompt": "Pour une analyse de tendances, on n'a généralement pas besoin des noms ni des ___ des personnes.",
+          "options": [
+            "coordonnées",
+            "tendances",
+            "totaux",
+            "années"
+          ],
+          "answerIndex": 0,
+          "explanation": "On retire les informations personnelles identifiables dont l'analyse n'a pas besoin."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.4.4",
+          "type": "order",
+          "prompt": "Ordonnez le plan en cas d'erreur de partage de données.",
+          "items": [
+            "Supprimer la conversation",
+            "Demander la suppression des données via le processus de confidentialité",
+            "Suivre les protocoles de l'organisation"
+          ],
+          "explanation": "La leçon énumère suppression de la conversation, demande de suppression, puis protocoles internes."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.4.5",
+          "type": "mcq",
+          "prompt": "Vous voulez analyser un tableur de dons avec noms, montants et coordonnées. Que faire d'abord ?",
+          "explanation": "L'exercice demande de repérer les données personnelles, l'essentiel et le pire scénario en cas d'exposition avant de décider.",
+          "choices": [
+            "Téléverser le fichier tel quel pour gagner du temps dans l'analyse",
+            "Le partager d'abord avec un partenaire extérieur pour recueillir son avis",
+            "Repérer les données identifiantes, retirer le superflu, choisir l'outil",
+            "Laisser l'IA choisir elle-même quelles colonnes elle va conserver"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.4.6",
+          "type": "mcq",
+          "prompt": "Que peut faire un utilisateur de Claude, d'après la leçon, au sujet de l'entraînement ?",
+          "explanation": "On peut régler la confidentialité dans l'application, y compris refuser l'usage de ses conversations pour l'entraînement.",
+          "choices": [
+            "Rien : ces options sont réservées aux administrateurs de l'organisation",
+            "Régler ses paramètres de confidentialité, dont le refus de l'entraînement",
+            "Souscrire une offre spéciale qui interdit à l'IA de lire vos messages",
+            "Demander à l'IA elle-même de ne plus rien retenir de vos échanges"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.5",
+      "title": "Analyse de données avec l'IA",
+      "summary": "Vérifier les capacités analytiques de l'IA en la testant sur des données dont on connaît déjà les résultats, documenter ce qui fonctionne et rester responsable tout en étant transparent sur son rôle.",
+      "keyPoints": [
+        "Avant de confier une analyse, tester que l'IA retrouve des résultats connus.",
+        "Le Discernement repère les lacunes : contexte manquant, précisions à ajouter.",
+        "Documenter ce qui fonctionne pour le reproduire.",
+        "Valider ne supprime pas la responsabilité : vous restez garant de la cohérence et transparent sur le rôle de l'IA."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.5.1",
+          "type": "mcq",
+          "prompt": "Rio, chez Valley Veterans Services, se demande s'il peut se fier à l'IA pour analyser des données. Que fait-il ?",
+          "explanation": "Valider sur des cas connus permet d'identifier les lacunes et de bâtir une méthode réutilisable.",
+          "choices": [
+            "Il accepte les résultats de l'IA dès qu'ils paraissent cohérents",
+            "Il renonce à l'analyse, jugeant l'IA trop imprévisible pour ce travail",
+            "Il demande à l'IA d'évaluer elle-même la fiabilité de ses résultats",
+            "Il la teste sur d'anciennes données dont il connaît déjà les réponses"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.5.2",
+          "type": "truefalse",
+          "prompt": "Si l'IA retrouve des résultats connus, vous pouvez lui faire davantage confiance pour des tâches similaires.",
+          "answer": true,
+          "explanation": "La leçon indique que cela renforce la confiance pour des tâches comparables, avec les bonnes indications."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.5.3",
+          "type": "blank",
+          "prompt": "Même sans aisance en données, l'IA peut proposer des solutions et rédiger des ___ Excel, à condition de demander des explications.",
+          "options": [
+            "couleurs",
+            "fichiers",
+            "formules",
+            "logos"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'IA aide à rédiger des formules et à reformater des données, mais il faut comprendre le processus."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.5.4",
+          "type": "match",
+          "prompt": "Associez chaque étape de l'exercice « Analyse des messages » à son contenu.",
+          "pairs": [
+            {
+              "left": "Collecte",
+              "right": "Rassembler 10 à 20 communications de l'organisation"
+            },
+            {
+              "left": "Analyse IA",
+              "right": "Identifier thèmes, ton et formats performants"
+            },
+            {
+              "left": "Discernement",
+              "right": "Comparer à votre intuition et repérer le contexte manquant"
+            }
+          ],
+          "explanation": "L'exercice utilise des contenus publics à faible enjeu pour pratiquer la boucle Description-Discernement."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.5.5",
+          "type": "mcq",
+          "prompt": "La validation des résultats de l'IA vous dispense-t-elle de responsabilité ?",
+          "explanation": "Valider renforce la confiance mais ne supprime pas la responsabilité.",
+          "choices": [
+            "Non : vous restez garant de la cohérence et transparent sur l'IA",
+            "Oui : un test réussi suffit à décharger la personne de toute responsabilité",
+            "Oui, à condition que l'IA ait cité ses sources numériques précises",
+            "Oui, tant que les données analysées restent de petite taille"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.5.6",
+          "type": "mcq",
+          "prompt": "L'IA oublie le public cible dans son analyse de vos messages. Que noter ?",
+          "explanation": "Le Discernement note où l'IA omet un contexte important et ce qu'il faudra préciser dans la Description.",
+          "choices": [
+            "Les précisions de contexte à lui fournir la prochaine fois",
+            "Que l'IA est inadaptée et qu'il faut renoncer à toute analyse",
+            "Que le public cible doit être retiré des messages analysés",
+            "Que l'écart vient de la longueur excessive des messages analysés"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.6",
+      "title": "Augmentation du workflow",
+      "summary": "Appliquer ensemble les quatre D pour bâtir un flux de travail assisté par IA : trier les tâches, décrire précisément le comportement du système, tester sur de vrais exemples, et pratiquer trois formes de Diligence.",
+      "keyPoints": [
+        "Analyser sa charge de travail avant de choisir un outil : demandes récurrentes, schémas répétés.",
+        "Se demander si l'IA doit faire la tâche, pas seulement si elle le peut.",
+        "Tester avec de vrais courriels : les lacunes des descriptions apparaissent.",
+        "Trois diligences : de création, de déploiement et de transparence."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.6.1",
+          "type": "match",
+          "prompt": "Associez chaque catégorie de tâches à un exemple.",
+          "pairs": [
+            {
+              "left": "L'IA peut s'en charger",
+              "right": "Réponses standardisées sur des informations documentées"
+            },
+            {
+              "left": "L'IA assiste, l'humain décide",
+              "right": "Brouillon préparé que vous vérifiez avant d'agir"
+            },
+            {
+              "left": "L'humain s'en charge",
+              "right": "Décisions à enjeux, situations émotionnelles, jugement complexe"
+            }
+          ],
+          "explanation": "La leçon trie les tâches en trois catégories selon le niveau de contrôle humain."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.6.2",
+          "type": "mcq",
+          "prompt": "Emily prépare le gala annuel. Quel message doit rester traité par un humain ?",
+          "explanation": "Les plaintes et demandes à enjeux restent humaines ; les questions documentées se prêtent à l'automatisation.",
+          "choices": [
+            "Une question sur l'horaire documenté de la soirée de gala",
+            "Une demande d'adresse précise du lieu de la réception",
+            "Une plainte ou une demande à enjeu élevé d'un invité",
+            "Une question sur le programme déjà publié en ligne"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.6.3",
+          "type": "truefalse",
+          "prompt": "Il suffit de se demander si l'IA peut faire une tâche pour décider de la lui confier.",
+          "answer": false,
+          "explanation": "La leçon demande aussi si elle devrait la faire."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.6.4",
+          "type": "blank",
+          "prompt": "La diligence de ___ consiste à relire les productions avant l'envoi, surtout au début.",
+          "options": [
+            "création",
+            "déploiement",
+            "planification",
+            "analyse"
+          ],
+          "answerIndex": 1,
+          "explanation": "Diligence de déploiement : réviser les sorties avant envoi ; création : être intentionnel ; transparence : honnêteté sur le rôle de l'IA."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.6.5",
+          "type": "order",
+          "prompt": "Ordonnez les trois temps de la vidéo d'Emily.",
+          "items": [
+            "Trier les tâches entre IA et humain",
+            "Décrire avec précision le comportement du système",
+            "Maintenir la Diligence par tests et transparence"
+          ],
+          "explanation": "La vidéo suit ces trois étapes."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.6.6",
+          "type": "mcq",
+          "prompt": "Pourquoi tester le système avec de vrais courriels reçus ?",
+          "explanation": "Les tests réels révèlent des lacunes dans les descriptions ; c'est normal et nécessaire.",
+          "choices": [
+            "Pour démontrer que le système ne se trompe jamais en pratique",
+            "Pour se dispenser de relire les réponses avant leur envoi",
+            "Pour augmenter le nombre de courriels traités chaque jour",
+            "Pour repérer les lacunes de ses descriptions et les ajuster"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.7",
+      "title": "Intégration",
+      "summary": "Intégrer l'IA pour renforcer la capacité humaine et la mission : éviter la dépendance, préserver le lien humain, fixer des normes culturelles et rédiger une politique d'IA organisationnelle.",
+      "keyPoints": [
+        "Être « l'humain dans la boucle » dépasse la supervision : vous décidez des problèmes à résoudre et protégez la mission.",
+        "On évite la dépendance par la compréhension : l'équipe peut-elle expliquer ce que fait l'IA ?",
+        "L'IA doit dégager du temps pour le travail humain (notes manuscrites, contact personnel).",
+        "Une politique documente plateformes, délégation, supervision, transparence et valeurs."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.7.1",
+          "type": "mcq",
+          "prompt": "Que signifie « l'humain dans la boucle » dans le monde associatif ?",
+          "explanation": "C'est plus que de la supervision : l'IA doit servir la mission, et vous gardez les relations et l'impact réel.",
+          "choices": [
+            "Relire les textes de l'IA pour en corriger seulement l'orthographe",
+            "Laisser l'IA entretenir seule les relations avec les donateurs réguliers",
+            "Choisir les problèmes confiés à l'IA et protéger relations et impact",
+            "Désigner un référent unique chargé de contrôler chaque production"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.7.2",
+          "type": "truefalse",
+          "prompt": "Si votre équipe peut expliquer ce que fait l'IA, l'usage relève d'une augmentation saine.",
+          "answer": true,
+          "explanation": "Sinon, il faut retravailler le processus jusqu'à pouvoir l'expliquer."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.7.3",
+          "type": "blank",
+          "prompt": "Une politique d'IA sert à passer à l'échelle la compréhension et à documenter plateformes, délégation, supervision, ___ et alignement sur les valeurs.",
+          "options": [
+            "transparence",
+            "financement",
+            "recrutement",
+            "archivage"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon cite plateformes, délégation, supervision de la qualité, transparence et alignement sur les valeurs."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.7.4",
+          "type": "match",
+          "prompt": "Associez chaque partie de la politique à sa question centrale.",
+          "pairs": [
+            {
+              "left": "Conscience de la plateforme",
+              "right": "Quels outils sont autorisés ou interdits ?"
+            },
+            {
+              "left": "Délégation des tâches",
+              "right": "Que doit rester entièrement humain ?"
+            },
+            {
+              "left": "Qualité et supervision",
+              "right": "Qui relit les sorties avant usage ?"
+            },
+            {
+              "left": "Transparence",
+              "right": "Que savent financeurs et bénéficiaires de votre usage de l'IA ?"
+            }
+          ],
+          "explanation": "La politique est organisée en parties couvrant ces questions."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.7.5",
+          "type": "mcq",
+          "prompt": "Avec du temps libéré par l'IA, que conseille la leçon pour la culture d'équipe ?",
+          "explanation": "Fixer tôt des normes culturelles sur la productivité aide chacun à se sentir bien dans le travail soutenu par l'IA.",
+          "choices": [
+            "Augmenter la charge de travail sans en parler à l'équipe",
+            "Ne rien dire et laisser chacun réinvestir ce temps à sa guise",
+            "Réduire les effectifs dès que les gains de temps sont mesurés",
+            "Discuter tôt des attentes sur l'usage du temps gagné"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.7.6",
+          "type": "mcq",
+          "prompt": "Votre association envisage d'automatiser ses cartes de remerciement manuscrites aux donateurs. Que dit la leçon ?",
+          "explanation": "L'IA doit libérer du temps pour la carte manuscrite et le contact personnalisé, pas les automatiser.",
+          "choices": [
+            "C'est l'usage idéal : le temps gagné compense la perte de contact",
+            "Elle automatise précisément la touche humaine que l'organisation offre",
+            "Aucune réflexion n'est nécessaire si les donateurs ne se plaignent pas",
+            "Il faut le faire sans l'annoncer, afin d'éviter toute réticence"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-nonprofits.8",
+      "title": "Prochaines étapes",
+      "summary": "Mettre en pratique : choisir une vraie tâche cette semaine, appliquer les 4D, se servir de modèles guidés, partager le badge et continuer avec les ressources et le cours Framework & Foundations.",
+      "keyPoints": [
+        "Commencer cette semaine par une vraie tâche : demande de subvention, rapport aux donateurs, analyse de données.",
+        "Appliquer les quatre D : déléguer, décrire, discerner, agir de façon responsable.",
+        "C'est une boucle, non une ligne : on revient d'un D à l'autre.",
+        "Utiliser les modèles (blueprints) et partager le badge avec sa communauté."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-nonprofits.8.1",
+          "type": "mcq",
+          "prompt": "Quelle est la première recommandation pour appliquer ce que vous avez appris ?",
+          "explanation": "La leçon encourage à démarrer tout de suite avec une tâche réelle.",
+          "choices": [
+            "Attendre d'avoir trouvé le projet idéal avant de se lancer avec l'IA",
+            "Refaire tout le cours depuis le début avant d'essayer quoi que ce soit",
+            "Interdire à l'équipe d'utiliser l'IA le temps que chacun se forme",
+            "Choisir une vraie tâche déjà prévue cette semaine et l'aborder avec l'IA"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.8.2",
+          "type": "truefalse",
+          "prompt": "Le cadre des 4D est une ligne droite à suivre toujours dans l'ordre.",
+          "answer": false,
+          "explanation": "La leçon précise que c'est une boucle : on peut revenir du Discernement à la Délégation."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.8.3",
+          "type": "blank",
+          "prompt": "Pour la Diligence, vous prenez la ___ du résultat final, vérifiez son exactitude et êtes transparent quand c'est pertinent.",
+          "options": [
+            "mesure",
+            "responsabilité",
+            "parole",
+            "garde"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le volet responsable consiste à assumer le résultat, le vérifier et être transparent."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.8.4",
+          "type": "match",
+          "prompt": "Associez chaque D à sa question guide pour la tâche finale.",
+          "pairs": [
+            {
+              "left": "Délégation",
+              "right": "Quelles parties bénéficient de l'IA et lesquelles exigent du jugement humain ?"
+            },
+            {
+              "left": "Description",
+              "right": "Ai-je donné contexte, processus et résultat attendu ?"
+            },
+            {
+              "left": "Discernement",
+              "right": "Quelles lacunes vois-je et comment affiner ?"
+            },
+            {
+              "left": "Diligence",
+              "right": "Ai-je vérifié et assumé le résultat ?"
+            }
+          ],
+          "explanation": "La mission finale applique les quatre D à une tâche réelle."
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.8.5",
+          "type": "mcq",
+          "prompt": "Vous cherchez des guides pas à pas pour des tâches courantes d'association. Que proposer ?",
+          "explanation": "La leçon cite des guides pas à pas pour la planification de subventions, le suivi d'impact, les communications aux donateurs et l'analyse de données.",
+          "choices": [
+            "Les blueprints de la bibliothèque de cas d'usage du cours",
+            "Un forum généraliste sans lien avec le cours ni avec le secteur",
+            "Un second cours payant, indispensable pour obtenir le badge",
+            "Des modèles vendus séparément par l'équipe pédagogique en ligne"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-nonprofits.8.6",
+          "type": "mcq",
+          "prompt": "À quoi la leçon propose-t-elle d'utiliser le badge de complétion ?",
+          "explanation": "Le cours invite à partager le badge pour lancer des discussions sur la maîtrise de l'IA dans l'organisation.",
+          "choices": [
+            "À remplacer une certification officielle de compétences numériques",
+            "À justifier systématiquement une demande de subvention auprès d'un financeur",
+            "À ouvrir la conversation sur la maîtrise de l'IA dans votre organisation",
+            "À dispenser votre équipe de toute formation complémentaire à l'IA"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    }
+  ]
+}

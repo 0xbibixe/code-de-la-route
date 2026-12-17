@@ -1,0 +1,1005 @@
+{
+  "slug": "model-context-protocol-advanced-topics",
+  "title": "Model Context Protocol : Sujets avancés",
+  "url": "https://academy.claude.com/fr/courses/model-context-protocol-advanced-topics",
+  "track": "agents-mcp",
+  "level": "avance",
+  "durationMin": 90,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 11,
+  "partial": true,
+  "lessons": [
+    {
+      "id": "model-context-protocol-advanced-topics.0",
+      "title": "Échantillonnage",
+      "summary": "Le sampling permet à un serveur MCP de demander au client de faire l'appel à Claude à sa place, ce qui évite au serveur d'avoir sa propre clé d'API et de supporter le coût des tokens.",
+      "keyPoints": [
+        "Le serveur envoie une requête de sampling ; le client appelle Claude et renvoie le texte",
+        "Le client paie les tokens, le serveur n'a pas besoin d'identifiants d'API",
+        "Côté serveur : ctx.session.create_message(...) avec des SamplingMessage",
+        "Côté client : un sampling_callback passé à ClientSession",
+        "Il faut limiter le débit et laisser l'utilisateur approuver les requêtes d'un serveur non fiable"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.0.1",
+          "type": "mcq",
+          "prompt": "Quel est l'intérêt principal du sampling pour un serveur MCP public ?",
+          "choices": [
+            "Le serveur appelle Claude plus vite grâce à une connexion directe",
+            "Les réponses de Claude sont mises en cache pour tous les clients",
+            "Le client paie les tokens et le serveur n'a pas besoin de clé d'API",
+            "Le client n'a plus besoin de se connecter au serveur MCP"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le client, qui a déjà une connexion à Claude, effectue l'appel et en paie l'usage."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.0.2",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le déroulement du sampling.",
+          "items": [
+            "Le serveur termine son travail (ex. récupérer des articles)",
+            "Il construit une requête de génération de texte",
+            "Il l'envoie au client sous forme de requête de sampling",
+            "Le client appelle Claude",
+            "Le client renvoie le texte au serveur qui l'inclut dans sa réponse"
+          ],
+          "explanation": "Le serveur délègue la génération au client."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.0.3",
+          "type": "blank",
+          "prompt": "Côté client, on fournit une fonction de rappel nommée ___ lors de la création de ClientSession.",
+          "options": [
+            "model_hook",
+            "sampling_callback",
+            "llm_handler",
+            "on_generate"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cette fonction reçoit les messages et appelle Claude."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.0.4",
+          "type": "truefalse",
+          "prompt": "Un sampling_callback qui transmet chaque requête du serveur à Claude sans contrôle expose le client à des coûts imprévus.",
+          "answer": true,
+          "explanation": "Chaque requête de sampling est facturée sur la clé du client ; la leçon et la spécification recommandent une révision par l'utilisateur et une limitation du débit."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.0.5",
+          "type": "mcq",
+          "prompt": "Votre client se connecte à un serveur MCP tiers que vous ne contrôlez pas et implémente le sampling. Quelle précaution est recommandée ?",
+          "choices": [
+            "Laisser l'utilisateur refuser les requêtes et limiter leur fréquence",
+            "Chiffrer les messages de sampling avec une clé propre au serveur",
+            "Accepter automatiquement toute requête venant d'un serveur de confiance",
+            "Demander au serveur sa propre clé pour se partager les coûts"
+          ],
+          "answerIndex": 0,
+          "explanation": "La spécification recommande qu'un humain puisse toujours refuser une requête de sampling et que le client limite le débit. Sans garde-fou, un serveur peut générer des coûts sur la clé du client.",
+          "context": "Votre callback appelle Claude via le SDK Anthropic avec votre clé."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.0.6",
+          "type": "mcq",
+          "prompt": "Quelle méthode JSON-RPC un serveur utilise-t-il pour demander une génération de texte au client ?",
+          "choices": [
+            "tools/call",
+            "completion/complete",
+            "sampling/createMessage",
+            "logging/setLevel"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le serveur envoie une requête sampling/createMessage ; le client appelle le modèle puis renvoie le résultat."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.1",
+      "title": "Présentation du sampling",
+      "summary": "Mise en pratique du sampling : un outil serveur délègue la synthèse au client via la session, et le client répond par un sampling_callback qui appelle Claude.",
+      "keyPoints": [
+        "L'outil reçoit un objet Context donnant accès à la session",
+        "create_message envoie la demande de génération au client",
+        "Le callback du client renvoie un CreateMessageResult (rôle, modèle, texte)",
+        "Le client doit déclarer son callback avant d'initialiser la session"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.1.1",
+          "type": "mcq",
+          "prompt": "Dans l'exemple d'un outil de recherche qui résume des données, quel appel côté serveur déclenche la génération de texte par le client ?",
+          "choices": [
+            "ctx.session.call_tool(...)",
+            "ctx.session.create_message(...)",
+            "ctx.session.list_roots(...)",
+            "ctx.session.send_log_message(...)"
+          ],
+          "answerIndex": 1,
+          "explanation": "create_message envoie la requête de sampling au client ; send_log_message sert aux logs."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.1.2",
+          "type": "blank",
+          "prompt": "Le callback du client renvoie un objet ___ contenant le rôle, le modèle et le contenu texte.",
+          "options": [
+            "CallToolResult",
+            "CreateMessageResult",
+            "ListRootsResult",
+            "InitializeResult"
+          ],
+          "answerIndex": 1,
+          "explanation": "C'est le type de résultat attendu par le serveur."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.1.3",
+          "type": "truefalse",
+          "prompt": "Selon la spécification MCP, un client qui prend en charge le sampling doit déclarer la capacité sampling lors de l'initialisation.",
+          "answer": true,
+          "explanation": "La spécification exige que le client déclare la capacité sampling dans ses capabilities à l'initialisation."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.1.4",
+          "type": "mcq",
+          "prompt": "Un développeur obtient une erreur car le serveur lance une requête de sampling mais le client n'a rien configuré. Quelle est la cause la plus probable ?",
+          "choices": [
+            "Le serveur n'a pas activé stateless_http avant l'appel de l'outil",
+            "Le client n'a pas fourni de sampling_callback à ClientSession",
+            "Le client n'a pas appelé list_tools avant la requête",
+            "Le serveur n'a pas de clé d'API pour contacter Claude"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sans sampling_callback, le client ne peut pas traiter la requête de sampling envoyée par le serveur.",
+          "context": "Vous testez un serveur qui s'appuie sur le sampling avec un client minimal."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.1.5",
+          "type": "mcq",
+          "prompt": "Qui supporte le coût en tokens d'un appel déclenché par sampling ?",
+          "choices": [
+            "Le serveur MCP, qui héberge l'outil appelé",
+            "Anthropic, qui offre ces appels aux serveurs MCP",
+            "L'utilisateur final, via un abonnement au serveur",
+            "Le client, qui effectue l'appel à Claude"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le client utilise ses propres identifiants."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.1.6",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les étapes de configuration côté client.",
+          "items": [
+            "Écrire le sampling_callback",
+            "Passer sampling_callback à ClientSession",
+            "Appeler session.initialize()",
+            "Appeler l'outil du serveur"
+          ],
+          "explanation": "Le callback doit être en place avant l'initialisation et les appels d'outils."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.2",
+      "title": "Notifications de journalisation et de progression",
+      "summary": "Les outils longs peuvent envoyer des logs et des barres de progression au client via l'objet Context, ce qui améliore l'expérience utilisateur sans changer le résultat.",
+      "keyPoints": [
+        "context.info(msg) envoie un message de log",
+        "context.report_progress(current, total) met à jour la progression",
+        "logging_callback se passe à ClientSession",
+        "progress_callback se passe à chaque appel session.call_tool()",
+        "L'affichage dépend de l'application : terminal, WebSockets/SSE pour le web, UI pour le bureau"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.2.1",
+          "type": "mcq",
+          "prompt": "Où déclare-t-on le progress_callback côté client ?",
+          "choices": [
+            "Dans l'appel à session.call_tool(...), pour chaque outil",
+            "Dans le constructeur de ClientSession, une fois pour toutes",
+            "Dans le décorateur @mcp.tool, côté serveur",
+            "Dans le fichier de configuration du serveur MCP"
+          ],
+          "answerIndex": 0,
+          "explanation": "Il est passé par appel d'outil, contrairement au logging_callback."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.2.2",
+          "type": "blank",
+          "prompt": "Dans un outil, on appelle context.___(20, 100) pour signaler 20 % de progression.",
+          "options": [
+            "send_status",
+            "report_progress",
+            "notify_percent",
+            "update_bar"
+          ],
+          "answerIndex": 1,
+          "explanation": "report_progress(current, total) met à jour la progression."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.2.3",
+          "type": "truefalse",
+          "prompt": "Les notifications de progression et de log modifient le résultat renvoyé par l'outil.",
+          "answer": false,
+          "explanation": "Elles améliorent l'expérience utilisateur mais n'affectent pas le résultat."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.2.4",
+          "type": "mcq",
+          "prompt": "Votre outil de recherche approfondie dure plusieurs minutes et les utilisateurs pensent qu'il est bloqué. Que faites-vous ?",
+          "choices": [
+            "Augmenter le timeout du transport pour que l'appel dure plus longtemps",
+            "Renvoyer un résultat partiel vide en attendant que le traitement soit terminé",
+            "Envoyer des logs avec context.info et de la progression avec report_progress",
+            "Découper l'outil en plusieurs outils que l'utilisateur lance un à un"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ces notifications donnent un retour en continu pendant l'exécution.",
+          "context": "L'outil enchaîne recherche, rédaction et synthèse."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.2.5",
+          "type": "match",
+          "prompt": "Associez chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "context.info(...)",
+              "right": "Envoie un message de log au client"
+            },
+            {
+              "left": "logging_callback",
+              "right": "Reçoit les messages de log côté client"
+            },
+            {
+              "left": "progress_callback",
+              "right": "Reçoit la progression d'un appel d'outil précis"
+            }
+          ],
+          "explanation": "Chaque élément correspond à un côté du canal de notification."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.2.6",
+          "type": "truefalse",
+          "prompt": "Un serveur qui émet des notifications de journal doit déclarer la capacité logging.",
+          "answer": true,
+          "explanation": "La spécification exige que les serveurs émettant des notifications de log déclarent la capacité logging."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.3",
+      "title": "Présentation des notifications",
+      "summary": "Mise en pratique des notifications : le serveur émet logs et progression, le client branche ses callbacks et décide quoi afficher.",
+      "keyPoints": [
+        "Le client passe logging_callback à ClientSession",
+        "Chaque appel d'outil peut recevoir son progress_callback",
+        "Le callback de progression reçoit progress, total optionnel et message optionnel",
+        "Le client peut ignorer certaines notifications"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.3.1",
+          "type": "mcq",
+          "prompt": "Que peut recevoir un progress_callback ?",
+          "choices": [
+            "Le résultat final de l'outil et son code d'erreur",
+            "progress, un total optionnel et un message optionnel",
+            "Uniquement un pourcentage entier entre 0 et 100",
+            "Le jeton de session et la liste des outils disponibles"
+          ],
+          "answerIndex": 1,
+          "explanation": "La spécification définit progress, un total optionnel et un message optionnel. Si total est défini, on peut afficher un pourcentage."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.3.2",
+          "type": "truefalse",
+          "prompt": "Selon la spécification, la valeur progress doit augmenter à chaque notification, même lorsque le total est inconnu.",
+          "answer": true,
+          "explanation": "La spécification impose que progress augmente à chaque notification de progression ; total est facultatif."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.3.3",
+          "type": "blank",
+          "prompt": "Quand total n'est pas fourni, le callback affiche la valeur brute de ___.",
+          "options": [
+            "tokens",
+            "progress",
+            "duration",
+            "status_code"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sans total, on ne peut pas calculer de pourcentage."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.3.4",
+          "type": "mcq",
+          "prompt": "Votre client doit afficher une barre de progression en pourcentage. Quelle donnée vérifiez-vous dans le callback ?",
+          "choices": [
+            "Que total est présent, pour calculer progress/total",
+            "Que message contient déjà un pourcentage calculé",
+            "Que progress est un entier et non un nombre décimal",
+            "Que le serveur a activé le logging avant l'appel"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le pourcentage n'existe que si total est fourni.",
+          "context": "Le serveur appelle report_progress(70, 100)."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.3.5",
+          "type": "mcq",
+          "prompt": "Dans la spécification MCP, quelle méthode transporte un message de log du serveur vers le client ?",
+          "choices": [
+            "logging/setLevel",
+            "notifications/progress",
+            "notifications/message",
+            "sampling/createMessage"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le serveur envoie notifications/message ; le client règle le niveau minimal avec logging/setLevel."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.3.6",
+          "type": "mcq",
+          "prompt": "Pourquoi planifier une migration lors du passage à des révisions plus récentes de la spécification ?",
+          "choices": [
+            "Parce que les logs deviennent obligatoires dans chaque requête envoyée",
+            "Parce que le SDK Python v1 ne gère plus les callbacks côté client",
+            "Parce que la journalisation est dépréciée dans la révision du 28/07/2026",
+            "Parce que le client ne peut plus afficher le moindre message de log"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon sur les notifications signale que la révision du 28/07/2026 déprécie la journalisation ; le journal des modifications de la spécification le confirme."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.4",
+      "title": "Roots",
+      "summary": "Les roots indiquent à un serveur MCP quels dossiers de la machine de l'utilisateur il peut utiliser. Le serveur doit lui-même appliquer ces limites, le SDK ne le fait pas.",
+      "keyPoints": [
+        "Sans roots, Claude doit connaître le chemin complet d'un fichier",
+        "Le serveur demande la liste des roots au client (roots/list), puis lit les dossiers pour retrouver un fichier",
+        "Les roots définissent un périmètre, mais le serveur doit le faire respecter",
+        "Une fonction comme is_path_allowed() doit être appelée dans chaque outil qui touche au système de fichiers"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.4.1",
+          "type": "mcq",
+          "prompt": "Quel problème pratique les roots résolvent-ils ?",
+          "choices": [
+            "L'utilisateur peut dire « biking.mp4 » sans donner le chemin complet",
+            "Claude peut parcourir tout le disque de l'utilisateur sans restriction",
+            "Les fichiers vidéo sont convertis plus vite par le serveur",
+            "Le client n'a plus besoin de s'authentifier auprès du serveur"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude peut chercher dans les dossiers autorisés pour trouver le fichier."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.4.2",
+          "type": "truefalse",
+          "prompt": "Le SDK MCP applique automatiquement les restrictions de roots à tous les outils.",
+          "answer": false,
+          "explanation": "Le développeur doit implémenter les contrôles, par exemple avec is_path_allowed()."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.4.3",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le flux « convertis biking.mp4 » avec roots.",
+          "items": [
+            "L'utilisateur demande de convertir biking.mp4",
+            "Le serveur obtient les roots via roots/list",
+            "Un outil de lecture de dossier cherche le fichier dans les roots",
+            "L'outil de conversion est appelé avec le chemin complet"
+          ],
+          "explanation": "roots/list est une requête du serveur vers le client ; les roots guident la recherche avant l'appel de l'outil."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.4.4",
+          "type": "mcq",
+          "prompt": "Votre serveur a accès au Bureau seulement et Claude demande un fichier dans Téléchargements. Que doit-il se passer ?",
+          "choices": [
+            "Le fichier est lu, car le client a déjà accepté la connexion",
+            "Le serveur ajoute le dossier Téléchargements à ses roots",
+            "Le SDK bloque l'accès seul, sans code supplémentaire",
+            "Une erreur : le fichier est hors des roots approuvées"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude peut alors informer l'utilisateur que le fichier est inaccessible.",
+          "context": "Le serveur vérifie les roots avant chaque accès."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.4.5",
+          "type": "blank",
+          "prompt": "Une fonction comme is_path_allowed() vérifie si le chemin demandé se trouve dans l'une des ___ approuvées.",
+          "options": [
+            "sessions",
+            "ressources",
+            "notifications",
+            "roots"
+          ],
+          "answerIndex": 3,
+          "explanation": "Elle compare le chemin aux roots."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.4.6",
+          "type": "mcq",
+          "prompt": "Où faut-il appeler ce contrôle de chemin ?",
+          "choices": [
+            "Une seule fois, au démarrage du serveur, pour tous les outils",
+            "Dans chaque outil qui accède à des fichiers, avant l'opération",
+            "Seulement côté client, avant d'envoyer la requête d'outil",
+            "Dans le SDK, qui le fait déjà pour chaque appel d'outil"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chaque accès doit être vérifié avant d'être effectué."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.5",
+      "title": "Présentation des roots",
+      "summary": "Mise en pratique des roots : le client déclare les dossiers autorisés, le serveur les liste et vérifie chaque chemin avant d'agir.",
+      "keyPoints": [
+        "Le serveur peut demander la liste des roots au client",
+        "Les chemins sont validés avant toute lecture ou conversion",
+        "Un chemin hors roots doit produire une erreur claire",
+        "Les roots améliorent usabilité, recherche ciblée et sécurité"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.5.1",
+          "type": "mcq",
+          "prompt": "Quel avantage les roots apportent-ils à la recherche de fichiers par Claude ?",
+          "choices": [
+            "Elle s'étend automatiquement à tous les disques connectés",
+            "Elle se limite aux dossiers approuvés, donc elle est plus ciblée",
+            "Elle n'a plus besoin d'outil de lecture de dossier",
+            "Elle est confiée au client, qui ne renvoie que des noms de fichiers"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude ne cherche que dans les dossiers autorisés."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.2",
+          "type": "truefalse",
+          "prompt": "La spécification exige que l'URI d'une root soit de type file://.",
+          "answer": true,
+          "explanation": "Dans la spécification actuelle, l'URI d'une root doit être une URI file://."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.3",
+          "type": "blank",
+          "prompt": "Le serveur peut obtenir la liste des dossiers autorisés grâce à une requête de type List ___.",
+          "options": [
+            "Roots",
+            "Tools",
+            "Prompts",
+            "Models"
+          ],
+          "answerIndex": 0,
+          "explanation": "List Roots est une requête initiée par le serveur vers le client."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.4",
+          "type": "mcq",
+          "prompt": "Un outil lit un fichier sans appeler is_path_allowed. Quel risque principal apparaît ?",
+          "choices": [
+            "Une consommation excessive de tokens à chaque appel",
+            "Une incompatibilité entre le transport et la version du SDK",
+            "Une perte de la session MCP à la fin de l'outil",
+            "Un accès accidentel à des fichiers sensibles hors des roots"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les roots n'ont de valeur que si le serveur les applique.",
+          "context": "Le serveur expose un outil read_file."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.5",
+          "type": "mcq",
+          "prompt": "Quelle approche est correcte pour un serveur qui veut respecter les roots ?",
+          "choices": [
+            "Lister les roots, puis vérifier que le chemin demandé est dans l'une d'elles",
+            "Accepter tout chemin absolu fourni par le modèle de langage",
+            "Laisser le SDK refuser seul les chemins hors périmètre",
+            "Vérifier l'extension du fichier plutôt que son emplacement"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le contrôle explicite est la responsabilité du développeur."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.6",
+          "type": "match",
+          "prompt": "Associez chaque message MCP à son rôle.",
+          "pairs": [
+            {
+              "left": "roots/list",
+              "right": "Le serveur demande la liste des dossiers au client"
+            },
+            {
+              "left": "notifications/roots/list_changed",
+              "right": "Le client signale que la liste a changé"
+            },
+            {
+              "left": "sampling/createMessage",
+              "right": "Le serveur demande une génération de texte au client"
+            }
+          ],
+          "explanation": "roots/list et sampling/createMessage sont des requêtes du serveur vers le client ; list_changed est une notification du client."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.5.7",
+          "type": "truefalse",
+          "prompt": "Un client qui expose des roots doit déclarer la capacité roots lors de l'initialisation.",
+          "answer": true,
+          "explanation": "La spécification impose aux clients qui prennent en charge les roots de déclarer la capacité roots."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.6",
+      "title": "Types de messages JSON",
+      "summary": "MCP échange des messages JSON : paires requête/résultat et notifications à sens unique. Le protocole est bidirectionnel : client et serveur peuvent initier des échanges.",
+      "keyPoints": [
+        "La spécification officielle sur GitHub définit les types de messages",
+        "Les requêtes vont toujours par paire avec un résultat",
+        "Les notifications sont à sens unique, sans réponse",
+        "Le serveur peut aussi envoyer des requêtes au client",
+        "Certains transports limitent les directions possibles"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.6.1",
+          "type": "mcq",
+          "prompt": "Quelle est la source faisant autorité pour la liste des types de messages MCP ?",
+          "choices": [
+            "La documentation du SDK Python, qui définit tous les types",
+            "Le code source du client MCP le plus utilisé",
+            "La spécification MCP officielle, dans son dépôt GitHub",
+            "Les messages d'erreur renvoyés par Claude"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les types y sont définis ; les SDK en dépendent."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.6.2",
+          "type": "match",
+          "prompt": "Associez chaque message à sa catégorie.",
+          "pairs": [
+            {
+              "left": "Call Tool",
+              "right": "Requête qui attend un résultat d'exécution"
+            },
+            {
+              "left": "Progress",
+              "right": "Notification de progression à sens unique"
+            },
+            {
+              "left": "Read Resource",
+              "right": "Requête qui attend le contenu d'une ressource"
+            },
+            {
+              "left": "Tool List Changed",
+              "right": "Notification de changement de liste, sans réponse"
+            }
+          ],
+          "explanation": "Les requêtes attendent un résultat ; les notifications non."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.6.3",
+          "type": "truefalse",
+          "prompt": "Une notification MCP attend une réponse du destinataire.",
+          "answer": false,
+          "explanation": "Les notifications sont à sens unique."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.6.4",
+          "type": "mcq",
+          "prompt": "Dans l'exemple add, que contient le Call Tool Result ?",
+          "choices": [
+            "Le texte « 53 » sans champ isError",
+            "Le texte « 8 » avec isError à false",
+            "Le texte « 8 » avec isError à true",
+            "Une notification de progression à 8 %"
+          ],
+          "answerIndex": 1,
+          "explanation": "5 + 3 = 8, et la réussite est indiquée par isError false.",
+          "context": "Le client envoie a=5 et b=3 à l'outil add."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.6.5",
+          "type": "blank",
+          "prompt": "Les types de la spécification sont écrits en TypeScript uniquement pour ___ clairement les structures de données.",
+          "options": [
+            "exécuter",
+            "compiler",
+            "décrire",
+            "chiffrer"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ils servent de description, pas d'exécution."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.6.6",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui distingue une requête d'une notification MCP ?",
+          "choices": [
+            "La notification porte un identifiant et attend une réponse",
+            "La requête porte un identifiant et attend une réponse",
+            "La requête n'est envoyée que par le client",
+            "La notification n'est envoyée que par le serveur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une requête inclut un identifiant et reçoit une réponse ; une notification n'a pas d'identifiant et ne reçoit pas de réponse."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.7",
+      "title": "Le transport STDIO",
+      "summary": "Avec stdio, le client lance le serveur comme sous-processus et échange via stdin/stdout. Toute connexion commence par une poignée de main en trois messages (initialize).",
+      "keyPoints": [
+        "Le client écrit sur stdin du serveur, le serveur répond sur stdout",
+        "STDIO ne fonctionne que si client et serveur sont sur la même machine",
+        "Poignée de main : Initialize Request, Initialize Result, Initialized Notification",
+        "Le serveur peut initier des requêtes comme Create Message ou List Roots",
+        "C'est le cas de référence pour une communication entièrement bidirectionnelle"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.7.1",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre la poignée de main d'une connexion MCP (version de la leçon).",
+          "items": [
+            "Le client envoie une Initialize Request",
+            "Le serveur répond par un Initialize Result avec ses capacités",
+            "Le client envoie une Initialized Notification",
+            "Les autres requêtes peuvent commencer"
+          ],
+          "explanation": "Les requêtes d'outils ne sont possibles qu'après cette séquence."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.7.2",
+          "type": "mcq",
+          "prompt": "Quelle est la limite principale du transport STDIO ?",
+          "choices": [
+            "Client et serveur doivent tourner sur la même machine",
+            "Il ne transporte que des notifications, jamais de requêtes",
+            "Il impose un seul outil par serveur lancé en sous-processus",
+            "Il ne fonctionne qu'avec des serveurs écrits en Python"
+          ],
+          "answerIndex": 0,
+          "explanation": "Pour des machines différentes, il faut un autre transport."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.7.3",
+          "type": "truefalse",
+          "prompt": "Avec STDIO, seul le client peut envoyer des requêtes ; le serveur ne peut pas en initier.",
+          "answer": false,
+          "explanation": "Le serveur peut aussi initier des requêtes (par exemple Create Message ou List Roots)."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.7.4",
+          "type": "blank",
+          "prompt": "Le serveur répond au client en écrivant sur sa sortie standard, ___.",
+          "options": [
+            "stdout",
+            "stdin",
+            "stderr",
+            "un socket UDP"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le client écrit sur stdin et lit stdout."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.7.5",
+          "type": "mcq",
+          "prompt": "Pour tester manuellement un serveur sans écrire de client, que pouvez-vous faire d'après la leçon ?",
+          "choices": [
+            "Ouvrir le serveur dans un navigateur sur le port 80",
+            "Envoyer les requêtes avec curl vers l'URL du serveur",
+            "Lancer uv run server.py puis coller du JSON dans le terminal",
+            "Compiler le serveur puis le lancer dans un conteneur"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les échanges sont des JSON lisibles sur stdin/stdout.",
+          "context": "Vous déboguez un serveur local."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.7.6",
+          "type": "mcq",
+          "prompt": "Dans quels contextes STDIO convient-il bien ?",
+          "choices": [
+            "Un serveur public ouvert à des clients répartis sur Internet",
+            "Une application mobile qui contacte un serveur hébergé à distance",
+            "Le développement et les tests, client et serveur sur une machine",
+            "Un déploiement réparti entre plusieurs centres de données"
+          ],
+          "answerIndex": 2,
+          "explanation": "En production sur des machines différentes, d'autres transports sont nécessaires."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.8",
+      "title": "Le transport StreamableHTTP",
+      "summary": "StreamableHTTP permet de connecter des clients à des serveurs MCP hébergés à distance. Sur HTTP, les messages du serveur passent par des flux SSE optionnels, d'où des options comme stateless_http et json_response.",
+      "keyPoints": [
+        "STDIO exige une même machine ; StreamableHTTP permet des serveurs publics",
+        "Sur HTTP, les messages serveur-vers-client passent par des flux SSE optionnels",
+        "stateless_http et json_response valent false par défaut",
+        "Les activer peut limiter les fonctions serveur-vers-client (progression, logs, sampling) : à tester",
+        "Il faut choisir le transport selon le scénario de déploiement"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.8.1",
+          "type": "mcq",
+          "prompt": "Pourquoi HTTP complique-t-il certaines fonctions MCP ?",
+          "choices": [
+            "Le serveur ne peut pas facilement appeler le client",
+            "HTTP interdit l'envoi de JSON dans le corps des requêtes",
+            "Les requêtes POST sont limitées à quelques kilo-octets",
+            "HTTP impose de rouvrir une session pour chaque outil"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sur HTTP le client envoie ses messages par POST ; pour que le serveur puisse lui écrire à son initiative, il faut un flux SSE ouvert, ce qui complique ces fonctions."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.8.2",
+          "type": "truefalse",
+          "prompt": "Par défaut, stateless_http et json_response valent false dans le SDK Python v1 présenté.",
+          "answer": true,
+          "explanation": "Certains déploiements peuvent forcer leur activation."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.8.3",
+          "type": "blank",
+          "prompt": "StreamableHTTP rend possibles des serveurs MCP ___ accessibles publiquement, contrairement à STDIO.",
+          "options": [
+            "locaux",
+            "hors-ligne",
+            "chiffrés",
+            "distants"
+          ],
+          "answerIndex": 3,
+          "explanation": "STDIO nécessite la même machine."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.8.4",
+          "type": "match",
+          "prompt": "Associez chaque message affecté au type concerné.",
+          "pairs": [
+            {
+              "left": "Create Message (sampling)",
+              "right": "Requête de génération initiée par le serveur"
+            },
+            {
+              "left": "List Roots",
+              "right": "Requête de dossiers initiée par le serveur"
+            },
+            {
+              "left": "Progress",
+              "right": "Notification de progression"
+            },
+            {
+              "left": "Logging",
+              "right": "Notification de journal"
+            }
+          ],
+          "explanation": "Ces messages dépendent d'un canal serveur vers client."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.8.5",
+          "type": "mcq",
+          "prompt": "Quelle méthode HTTP le client utilise-t-il pour envoyer chaque message JSON-RPC en Streamable HTTP ?",
+          "choices": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chaque message du client est une nouvelle requête HTTP POST vers l'endpoint MCP."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.8.6",
+          "type": "truefalse",
+          "prompt": "Le transport Streamable HTTP remplace le transport HTTP+SSE de la version 2024-11-05 du protocole.",
+          "answer": true,
+          "explanation": "La spécification indique que Streamable HTTP remplace l'ancien transport HTTP+SSE."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.9",
+      "title": "StreamableHTTP en profondeur",
+      "summary": "StreamableHTTP contourne les limites de HTTP avec des flux SSE : un ID de session peut être attribué à l'initialisation, puis un GET ouvre un flux de longue durée pour les messages du serveur.",
+      "keyPoints": [
+        "Le serveur peut attribuer un en-tête mcp-session-id lors de l'initialisation",
+        "L'ID de session doit accompagner toutes les requêtes suivantes",
+        "Un GET ouvre un flux SSE de longue durée pour les messages du serveur",
+        "Un POST peut aussi recevoir sa réponse dans un flux SSE propre, fermé après la réponse",
+        "Les notifications liées à une requête suivent le flux de cette requête"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.9.1",
+          "type": "mcq",
+          "prompt": "Quel mécanisme permet au serveur d'envoyer des messages à un client sur HTTP ?",
+          "choices": [
+            "Un second serveur HTTP lancé par le client",
+            "Un flux Server-Sent Events qui reste ouvert",
+            "Un appel direct à l'URL de callback du client",
+            "Un tunnel WebSocket ouvert par le serveur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le client ouvre un GET et le serveur y pousse des messages."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.9.2",
+          "type": "blank",
+          "prompt": "Le serveur communique l'identifiant de session dans l'en-tête ___ de la réponse d'initialisation.",
+          "options": [
+            "mcp-session-id",
+            "x-request-id",
+            "authorization",
+            "content-session"
+          ],
+          "answerIndex": 0,
+          "explanation": "Cet ID doit figurer dans les requêtes suivantes."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.9.3",
+          "type": "match",
+          "prompt": "Associez chaque connexion à son rôle.",
+          "pairs": [
+            {
+              "left": "Flux SSE principal (GET)",
+              "right": "Messages du serveur sans lien avec une requête cliente ; reste ouvert"
+            },
+            {
+              "left": "Flux SSE d'un appel d'outil (POST)",
+              "right": "Porte la réponse de l'outil ; fermé une fois la réponse envoyée"
+            },
+            {
+              "left": "Notification Initialized",
+              "right": "Envoyée avec l'ID de session ; aucun résultat n'est renvoyé"
+            }
+          ],
+          "explanation": "Selon la spécification, le flux GET sert aux messages sans lien avec une requête en cours ; le flux ouvert par un POST porte la réponse puis se ferme."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.9.4",
+          "type": "truefalse",
+          "prompt": "Une fois l'ID de session attribué à l'initialisation, le client doit l'inclure dans toutes ses requêtes HTTP suivantes.",
+          "answer": true,
+          "explanation": "La spécification impose au client d'envoyer l'en-tête Mcp-Session-Id sur toutes ses requêtes HTTP suivantes."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.9.5",
+          "type": "mcq",
+          "prompt": "À quoi sert la requête GET que le client envoie à l'endpoint MCP après l'initialisation ?",
+          "choices": [
+            "À récupérer la liste des outils et des ressources du serveur",
+            "À renouveler l'identifiant de session avant son expiration",
+            "À envoyer au serveur le résultat d'un outil déjà exécuté",
+            "À ouvrir un flux SSE où le serveur peut envoyer des messages"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le GET ouvre un flux SSE de longue durée permettant au serveur d'écrire au client à tout moment."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.9.6",
+          "type": "mcq",
+          "prompt": "Un client reçoit une réponse HTTP 404 à une requête portant un Mcp-Session-Id. Que doit-il faire ?",
+          "choices": [
+            "Réessayer indéfiniment avec le même identifiant",
+            "Ouvrir un flux GET pour récupérer la session",
+            "Démarrer une nouvelle session avec une InitializeRequest sans identifiant",
+            "Envoyer une requête DELETE puis abandonner"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un 404 signifie que la session est terminée : le client doit en démarrer une nouvelle par une InitializeRequest sans identifiant de session."
+        }
+      ]
+    },
+    {
+      "id": "model-context-protocol-advanced-topics.10",
+      "title": "L'état et le transport StreamableHTTP",
+      "summary": "stateless_http et json_response servent à monter en charge derrière un répartiteur de charge, au prix de fonctions qui dépendent de la session ou du flux : sessions, requêtes serveur-vers-client, notifications.",
+      "keyPoints": [
+        "Derrière un load balancer, GET SSE et POST peuvent atterrir sur des instances différentes",
+        "stateless_http=True : transport neuf à chaque requête, sans ID ni suivi de session ; les fonctions serveur-vers-client en pâtissent",
+        "json_response=True : plus de streaming des réponses POST, seulement le résultat final en JSON",
+        "Tester avec le même transport qu'en production"
+      ],
+      "questions": [
+        {
+          "id": "model-context-protocol-advanced-topics.10.1",
+          "type": "mcq",
+          "prompt": "Pourquoi stateless_http existe-t-il ?",
+          "choices": [
+            "Réduire la taille des tokens consommés par chaque requête",
+            "Chiffrer le trafic entre le client et le serveur MCP",
+            "Faciliter la montée en charge derrière un répartiteur de charge",
+            "Remplacer le format JSON par un format binaire compact"
+          ],
+          "answerIndex": 2,
+          "explanation": "Il évite de coordonner les instances qui tiennent le flux GET et le POST."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.10.2",
+          "type": "truefalse",
+          "prompt": "Avec json_response=True, le client reçoit des messages SSE intermédiaires de progression pendant l'outil.",
+          "answer": false,
+          "explanation": "Le streaming est désactivé : seul le résultat final JSON est renvoyé."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.10.3",
+          "type": "blank",
+          "prompt": "Avec stateless_http=True, les clients n'ont pas besoin de la ___ d'initialisation et peuvent envoyer directement leurs requêtes.",
+          "options": [
+            "licence",
+            "clé API",
+            "signature",
+            "poignée de main"
+          ],
+          "answerIndex": 3,
+          "explanation": "Un avantage du mode sans état est de supprimer cette étape."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.10.4",
+          "type": "match",
+          "prompt": "Associez chaque option à sa conséquence principale.",
+          "pairs": [
+            {
+              "left": "stateless_http=True",
+              "right": "Aucune session conservée entre les requêtes"
+            },
+            {
+              "left": "json_response=True",
+              "right": "Pas de messages intermédiaires, seulement le résultat final"
+            },
+            {
+              "left": "Les deux à False (défaut)",
+              "right": "Fonctions complètes mais état à gérer"
+            }
+          ],
+          "explanation": "stateless_http supprime le suivi de session ; json_response supprime les flux SSE intermédiaires."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.10.5",
+          "type": "mcq",
+          "prompt": "Que renvoie un serveur FastMCP configuré avec json_response=True à une requête POST ?",
+          "choices": [
+            "Un flux SSE de messages intermédiaires",
+            "Un seul objet JSON, sans flux SSE",
+            "Un fichier JSON écrit sur le disque",
+            "Une réponse vide 202 Accepted"
+          ],
+          "answerIndex": 1,
+          "explanation": "Avec json_response, le serveur renvoie des réponses JSON au lieu de flux SSE ; les messages intermédiaires ne sont pas transmis."
+        },
+        {
+          "id": "model-context-protocol-advanced-topics.10.6",
+          "type": "mcq",
+          "prompt": "En mode stateless_http=True, comment le SDK Python traite-t-il chaque requête ?",
+          "choices": [
+            "Il réutilise un unique transport partagé par tous les clients",
+            "Il stocke chaque session dans une base de données",
+            "Il crée un transport neuf, sans suivi de session",
+            "Il refuse toute requête sans identifiant de session"
+          ],
+          "answerIndex": 2,
+          "explanation": "En mode sans état, un transport tout neuf est créé pour chaque requête, sans suivi de session."
+        }
+      ]
+    }
+  ]
+}

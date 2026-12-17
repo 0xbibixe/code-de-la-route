@@ -1,0 +1,1325 @@
+{
+  "slug": "deploying-claude-enterprise-with-confidence",
+  "title": "Déployer Claude Enterprise en toute confiance : les cinq décisions qui façonnent votre déploiement",
+  "url": "https://academy.claude.com/fr/courses/deploying-claude-enterprise-with-confidence",
+  "track": "entreprise",
+  "level": "intermediaire",
+  "durationMin": 150,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 14,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "deploying-claude-enterprise-with-confidence.0",
+      "title": "Les cinq décisions et le cadre",
+      "summary": "Le déploiement de Claude Enterprise repose sur cinq décisions à prendre dans l'ordre : structure et identité, accès, gouvernance, dépenses, visibilité. Chacune contraint les suivantes.",
+      "keyPoints": [
+        "Ordre : structure et identité, accès, gouvernance, dépenses, visibilité",
+        "Quatre réglages difficiles à défaire : revendication de domaine, topologie d'organisation, structure de groupes, rétention",
+        "Chaque leçon de configuration suit le cadre : votre décision, options, conséquences d'un retour en arrière",
+        "Définir d'abord un objectif de déploiement unique avec une ambition et une contrainte"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.1",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les cinq décisions.",
+          "items": [
+            "Structure et identité",
+            "Accès",
+            "Gouvernance",
+            "Dépenses",
+            "Visibilité"
+          ],
+          "explanation": "Chaque décision contraint les suivantes, d'où l'importance de l'ordre."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.2",
+          "type": "mcq",
+          "prompt": "Quel réglage est strictement irréversible une fois activé ?",
+          "choices": [
+            "La fenêtre de rétention des conversations de l'organisation",
+            "Le nom d'un groupe créé dans l'organisation",
+            "Le modèle par défaut attribué à un rôle",
+            "La revendication de domaine des comptes personnels"
+          ],
+          "answerIndex": 3,
+          "explanation": "La revendication de domaine ne peut pas être annulée ; la rétention peut changer mais le contenu supprimé est perdu."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.3",
+          "type": "truefalse",
+          "prompt": "Les différences entre unités métier se gèrent par le phasage du déploiement et la mesure, pas par des objectifs de déploiement séparés.",
+          "answer": true,
+          "explanation": "L'objectif est unique pour l'organisation ; les nuances propres à chaque unité passent par le phasage et les audiences mesurées."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.4",
+          "type": "mcq",
+          "prompt": "Votre directeur veut commencer par régler les plafonds de dépenses avant les groupes. Pourquoi est-ce une mauvaise idée ?",
+          "choices": [
+            "Les plafonds ne peuvent être réglés qu'après le premier mois",
+            "Les plafonds s'attachent aux groupes de la structure",
+            "La visibilité doit toujours être décidée en premier",
+            "Les groupes sont créés automatiquement par le plafond"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chaque décision conditionne les suivantes.",
+          "context": "Vous préparez la feuille de route d'un déploiement Enterprise."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.5",
+          "type": "blank",
+          "prompt": "Chaque leçon de configuration utilise trois rubriques : votre décision, les options et ce qu'il faut considérer avant de revenir en ___.",
+          "options": [
+            "avant",
+            "production",
+            "arrière",
+            "ligne"
+          ],
+          "answerIndex": 2,
+          "explanation": "On anticipe le coût d'une éventuelle inversion."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.0.6",
+          "type": "mcq",
+          "prompt": "Quel exemple d'objectif la leçon donne-t-elle pour l'entreprise fictive Pluto ?",
+          "choices": [
+            "Déployer Claude uniquement auprès des développeurs, avant la fin du trimestre suivant",
+            "Chaque unité utilise Claude au quotidien d'ici la fin du trimestre, sans escalade de sécurité",
+            "Migrer l'ensemble des équipes vers un autre fournisseur avant la fin du prochain trimestre",
+            "Réduire de moitié le nombre de licences en fin de trimestre, sans perte d'usage"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dans la leçon, l'objectif de Pluto est que ses cinq unités utilisent Claude au quotidien d'ici la fin du trimestre, mesuré par l'usage hebdomadaire, sans escalade de sécurité venant de Payments & Trust."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.1",
+      "title": "Propriétaires et évaluation initiale",
+      "summary": "Chaque décision a un propriétaire : Spend et Visibility dépassent généralement le rôle d'Owner. On cherche des responsabilités plutôt que des titres, puis on remplit un questionnaire d'évaluation initiale.",
+      "keyPoints": [
+        "Les décisions Dépenses et Visibilité vont souvent au-delà de l'Owner",
+        "Dépenses : celui qui engage le budget ; Visibilité : celui qui répond du risque données",
+        "Chercher des responsabilités et de l'autorité, pas des titres",
+        "Le questionnaire signale les décisions demandant de l'attention"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.1",
+          "type": "match",
+          "prompt": "Associez chaque décision à son propriétaire typique.",
+          "pairs": [
+            {
+              "left": "Structure et identité",
+              "right": "Owner et administrateurs du fournisseur d'identité"
+            },
+            {
+              "left": "Dépenses",
+              "right": "Responsable du budget (finance, direction)"
+            },
+            {
+              "left": "Visibilité",
+              "right": "Responsable du risque, sécurité ou conformité"
+            },
+            {
+              "left": "Gouvernance",
+              "right": "Responsable du changement ou centre d'excellence IA"
+            }
+          ],
+          "explanation": "Les propriétaires dépendent de l'autorité requise, pas du titre."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.2",
+          "type": "mcq",
+          "prompt": "Quelles deux décisions dépassent généralement l'Owner ?",
+          "choices": [
+            "Structure et Accès",
+            "Accès et Gouvernance",
+            "Structure et Gouvernance",
+            "Dépenses et Visibilité"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'une dépend du budget, l'autre du risque lié aux données."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.3",
+          "type": "truefalse",
+          "prompt": "Pour désigner le propriétaire d'une décision, on cherche les responsabilités et l'autorité requises plutôt qu'un titre précis.",
+          "answer": true,
+          "explanation": "Les intitulés de poste varient trop ; la leçon invite à chercher ce dont le propriétaire doit répondre et ce qu'il peut engager."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.4",
+          "type": "mcq",
+          "prompt": "Aucun responsable évident n'existe pour la gouvernance. Que suggère la leçon ?",
+          "choices": [
+            "Présenter les caractéristiques du rôle au responsable de la fonction voisine",
+            "Attendre qu'un poste dont le titre correspond soit créé dans l'entreprise",
+            "Confier la décision à la première personne disponible dans l'équipe informatique",
+            "Laisser la décision sans propriétaire jusqu'à la fin du déploiement"
+          ],
+          "answerIndex": 0,
+          "explanation": "Certains rôles n'existent peut-être pas encore.",
+          "context": "Votre entreprise n'a pas de centre d'excellence IA."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.5",
+          "type": "blank",
+          "prompt": "Chez Pluto, c'est le ___ du directeur financier qui détient la ligne budgétaire des dépenses.",
+          "options": [
+            "stagiaire",
+            "prestataire",
+            "délégué",
+            "fondateur"
+          ],
+          "answerIndex": 2,
+          "explanation": "La personne qui engage le budget porte la décision de dépenses."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.1.6",
+          "type": "mcq",
+          "prompt": "Pourquoi le responsable du risque de Payments & Trust cosigne-t-il les accès en écriture chez Pluto ?",
+          "choices": [
+            "Il détient l'outil de tickets auquel Claude se connecte",
+            "Il administre le fournisseur d'identité de l'entreprise",
+            "Il est garant du risque, car l'écriture met les données en jeu",
+            "Il gère la facturation et les contrats des connecteurs"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un connecteur en écriture peut modifier ou écraser des données."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.2",
+      "title": "Prérequis",
+      "summary": "Avant la première décision, six prérequis (dont quatre bloquants) doivent être confirmés, et la revendication de domaine est une étape facultative et irréversible.",
+      "keyPoints": [
+        "Quatre bloquants : deux Owners, domaine vérifié, IdP avec SSO appliqué, application de provisionnement",
+        "Deux non bloquants : convention de nommage des groupes, responsable de facturation",
+        "Vérification de domaine ≠ revendication de domaine",
+        "Fenêtre de migration de 30 jours après la revendication",
+        "Avec un mappage de rôles actif, seul le Propriétaire principal peut restaurer l'accès"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.1",
+          "type": "mcq",
+          "prompt": "Pourquoi faut-il au moins deux Owners avant de configurer les groupes ?",
+          "choices": [
+            "Pour répartir la facturation entre les unités métier",
+            "Parce que chaque Owner ne peut gérer qu'un seul domaine",
+            "Pour que le support d'Anthropic puisse se connecter à leur place",
+            "Pour éviter qu'une erreur de synchronisation verrouille les réglages"
+          ],
+          "answerIndex": 3,
+          "explanation": "Cela évite de perdre l'accès aux paramètres."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.2",
+          "type": "truefalse",
+          "prompt": "Vérifier un domaine revient à le revendiquer.",
+          "answer": false,
+          "explanation": "La vérification prouve la propriété ; la revendication est une étape distincte, facultative et irréversible."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.3",
+          "type": "blank",
+          "prompt": "Après la revendication, la fenêtre de migration des membres dure ___ jours.",
+          "options": [
+            "7",
+            "60",
+            "90",
+            "30"
+          ],
+          "answerIndex": 3,
+          "explanation": "Chaque membre choisit de transférer ou de repartir de zéro."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.4",
+          "type": "mcq",
+          "prompt": "Un employé du domaine n'est pas dans l'IdP et vous lancez la revendication. Que se passe-t-il ?",
+          "choices": [
+            "Il conserve son compte personnel et y accède sans limite de temps",
+            "Il est exclu, et son compte personnel est désactivé à la fin des 30 jours",
+            "Il est ajouté automatiquement à l'organisation avec le rôle User",
+            "Il reçoit un rappel et peut choisir de rester hors de l'organisation"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il faut l'ajouter à l'IdP avant de lancer la revendication.",
+          "context": "Une personne est absente de l'annuaire."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.5",
+          "type": "match",
+          "prompt": "Associez chaque lieu d'administration à ce qu'on y règle.",
+          "pairs": [
+            {
+              "left": "Paramètres de l'organisation",
+              "right": "Groupes, rôles, connecteurs, gouvernance, dépenses"
+            },
+            {
+              "left": "Fournisseur d'identité",
+              "right": "Définition et appartenance des groupes"
+            },
+            {
+              "left": "Claude Console",
+              "right": "Clés API et accès développeur"
+            }
+          ],
+          "explanation": "Avec des groupes synchronisés, l'appartenance se modifie dans l'IdP et les autorisations dans les paramètres."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.2.6",
+          "type": "mcq",
+          "prompt": "Quel élément n'est jamais transféré lors de la migration d'un compte personnel vers l'organisation ?",
+          "choices": [
+            "Les Skills personnalisés, à exporter avant la migration",
+            "Les conversations que le membre choisit de transférer",
+            "Les projets que le membre choisit de conserver",
+            "L'adresse e-mail professionnelle de chaque membre migré"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les Skills personnalisés ne sont jamais transférés : il faut les exporter avant. Les autorisations des applications connectées sont aussi révoquées et doivent être recréées."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.3",
+      "title": "Une organisation ou plusieurs",
+      "summary": "Une organisation est la frontière autour des membres, groupes, paramètres et données. Par défaut, une seule organisation suffit ; on scinde par contrat, par identité ou pour isoler des données.",
+      "keyPoints": [
+        "Les organisations ne partagent aucun contenu ni réglage",
+        "Une organisation parente peut partager IdP, vérification de domaine, SSO et provisionnement",
+        "Quatre options : une organisation, scission par contrat, par identité, par isolation des données",
+        "Fusionner ou scinder plus tard impose de tout reconstruire",
+        "JIT ne synchronise pas les groupes ; SCIM, si"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.1",
+          "type": "mcq",
+          "prompt": "Quelle est l'option par défaut si aucune des trois conditions de scission ne s'applique ?",
+          "choices": [
+            "Une organisation par unité métier, reliée à un parent commun",
+            "Une organisation par pays où l'entreprise est implantée",
+            "Une seule organisation, avec des groupes en interne",
+            "Une organisation par connecteur activé dans l'entreprise"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les contrôles vivent à un seul endroit et chaque décision se prend une fois."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.2",
+          "type": "mcq",
+          "prompt": "Deux unités utilisent des IdP impossibles à fédérer (Okta d'un côté, Entra ID de l'autre). Que choisir ?",
+          "choices": [
+            "Rester dans une seule organisation et fusionner les deux IdP",
+            "Scinder par contrat : un contrat Anthropic par unité",
+            "Scinder par identité, avec une organisation par IdP",
+            "Désactiver le SSO pour une des deux unités métier"
+          ],
+          "answerIndex": 2,
+          "explanation": "Chaque frontière d'identité reçoit son organisation.",
+          "context": "Les IdP ne peuvent pas être joints en une seule connexion."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.3",
+          "type": "truefalse",
+          "prompt": "Les projets et conversations d'une organisation sont visibles depuis une autre organisation du même groupe parent.",
+          "answer": false,
+          "explanation": "Les organisations ne partagent pas de contenu, même sous un parent."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.4",
+          "type": "blank",
+          "prompt": "Le provisionnement ___ crée un membre à sa première connexion, sans synchroniser les groupes.",
+          "options": [
+            "SCIM",
+            "SAML",
+            "JIT",
+            "OAuth"
+          ],
+          "answerIndex": 2,
+          "explanation": "SCIM, lui, pousse membres et appartenances à l'avance."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.5",
+          "type": "mcq",
+          "prompt": "Pourquoi ajouter une organisation plus tard coûte-t-il moins cher que d'en démanteler une trop consolidée ?",
+          "choices": [
+            "Fusionner ou scinder oblige à reprovisionner les membres",
+            "Anthropic migre automatiquement les données vers la nouvelle organisation",
+            "Les groupes d'une organisation sont copiés dans la nouvelle sans effort",
+            "Le SSO se reconfigure seul quand une organisation est créée"
+          ],
+          "answerIndex": 0,
+          "explanation": "Rien ne traverse la frontière d'une organisation : fusionner ou scinder exige de tout reconstruire, ce qui perturbe les personnes concernées. Ajouter une organisation distincte plus tard coûte moins que démanteler une organisation trop consolidée."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.3.6",
+          "type": "match",
+          "prompt": "Associez chaque cas à l'option adaptée.",
+          "pairs": [
+            {
+              "left": "Contrats Anthropic séparés par unité",
+              "right": "Scission par contrat"
+            },
+            {
+              "left": "Obligation réglementaire d'isoler une partie de l'entreprise",
+              "right": "Scission par isolation des données"
+            },
+            {
+              "left": "Un seul contrat, un seul IdP, aucune isolation requise",
+              "right": "Une seule organisation"
+            }
+          ],
+          "explanation": "Chaque condition déclenche une frontière précise."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.4",
+      "title": "Vos groupes",
+      "summary": "Les groupes sont l'unité à laquelle s'attachent la plupart des contrôles. Les permissions d'un membre sont l'union de celles de ses groupes ; on choisit un modèle (organigramme, risque ou hybride).",
+      "keyPoints": [
+        "RBAC : membres, groupes et rôles",
+        "Règle d'union : un groupe plus étroit ne retire jamais une permission accordée par un autre",
+        "Trois modèles : miroir de l'organigramme, par palier de risque, hybride",
+        "Le mappage IdP vers rôle est la partie risquée à modifier",
+        "Un groupe dédié isole les membres à périmètre strict"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.1",
+          "type": "mcq",
+          "prompt": "Un ingénieur appartient à Engineering (large accès aux connecteurs) et à un groupe plus restreint. Quelles sont ses permissions ?",
+          "choices": [
+            "Uniquement celles du groupe le plus restreint des deux",
+            "Uniquement celles du groupe créé en dernier",
+            "Aucune permission tant qu'un administrateur ne tranche pas",
+            "L'union des permissions accordées par ses deux groupes"
+          ],
+          "answerIndex": 3,
+          "explanation": "Un groupe plus étroit ne peut pas retirer ce qu'un autre accorde."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.2",
+          "type": "mcq",
+          "prompt": "Comment Pluto évite-t-il que les ingénieurs de Payments & Trust héritent des accès d'Engineering ?",
+          "choices": [
+            "En supprimant le rôle du groupe Engineering pour toute l'organisation",
+            "En les plaçant dans un groupe payments-eng dédié, hors d'Engineering",
+            "En désactivant la règle d'union pour ce groupe réglementé",
+            "En les nommant Owners pour qu'ils contrôlent leurs propres accès"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il faut les garder hors du groupe large qui porte la permission sensible.",
+          "context": "Ces ingénieurs travaillent sur du code réglementé."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.3",
+          "type": "truefalse",
+          "prompt": "Changer le mappage actif entre groupe IdP et rôle n'affecte que les nouveaux membres.",
+          "answer": false,
+          "explanation": "Il affecte tous les membres concernés, et l'annuler est un deuxième changement massif."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.4",
+          "type": "blank",
+          "prompt": "Le modèle ___ combine des groupes par département et des groupes dédiés là où passe une frontière de risque.",
+          "options": [
+            "miroir",
+            "plat",
+            "hybride",
+            "temporaire"
+          ],
+          "answerIndex": 2,
+          "explanation": "La plupart des organisations avec une vraie frontière de risque finissent ici."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.5",
+          "type": "match",
+          "prompt": "Associez chaque modèle de groupes à sa limite.",
+          "pairs": [
+            {
+              "left": "Miroir de l'organigramme",
+              "right": "Les frontières de risque transversales n'ont pas de groupe"
+            },
+            {
+              "left": "Palier par risque",
+              "right": "Les contrôles propres à un département s'y adaptent mal"
+            },
+            {
+              "left": "Hybride",
+              "right": "Il faut garder les membres restreints hors du groupe large"
+            }
+          ],
+          "explanation": "Chaque modèle a un compromis."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.4.6",
+          "type": "mcq",
+          "prompt": "Que peut contrôler un rôle personnalisé ?",
+          "choices": [
+            "Le prix des licences, la durée du contrat et le nombre de sièges achetés",
+            "Capacités, modèles, permissions des connecteurs et actions d'administration",
+            "Le contrat Anthropic, le domaine DNS et le fournisseur d'identité de l'entreprise",
+            "Le nom de l'organisation, son logo et la langue de l'interface"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ces réglages ne s'appliquent qu'aux membres ayant ce rôle personnalisé."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.5",
+      "title": "Surfaces que chaque groupe obtient",
+      "summary": "Une surface est un endroit où l'on utilise Claude (chat, Cowork, Claude Code, Microsoft 365). L'accès demande deux couches : le commutateur de l'organisation (plafond) et l'attribution par rôle.",
+      "keyPoints": [
+        "Le commutateur d'organisation est un plafond ; le rôle décide qui y accède dessous",
+        "Les rôles intégrés obtiennent toutes les surfaces activées ; un rôle personnalisé seulement celles incluses",
+        "Claude Code se règle via les paramètres gérés par le responsable plateforme",
+        "Le modèle par défaut oriente l'essentiel des dépenses",
+        "Ajouter une surface coûte peu ; en retirer perturbe"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.1",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il si le commutateur d'organisation d'une surface est désactivé ?",
+          "choices": [
+            "Seuls les Owners et le Primary Owner peuvent encore l'utiliser",
+            "Elle reste active pour les rôles intégrés comme Admin",
+            "Elle devient payante pour chaque membre qui l'utilise",
+            "Elle est bloquée pour tout le monde, quel que soit le rôle"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le commutateur de l'organisation agit comme un plafond."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.2",
+          "type": "mcq",
+          "prompt": "Pluto veut que Payments-eng attende Claude Code. Pourquoi ?",
+          "choices": [
+            "Le reporting de visibilité n'est pas prêt et l'on évite une escalade",
+            "Le produit n'est pas encore disponible pour les ingénieurs réglementés",
+            "Les ingénieurs de ce groupe n'ont pas besoin d'écrire du code",
+            "Le coût de Claude Code dépasse le plafond d'organisation fixé"
+          ],
+          "answerIndex": 0,
+          "explanation": "La surface est différée pour respecter l'objectif de déploiement.",
+          "context": "Payments & Trust est sous réglementation financière."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.3",
+          "type": "truefalse",
+          "prompt": "Restreindre les modèles disponibles pour un groupe ne change pas ce que ce groupe peut dépenser par interaction.",
+          "answer": false,
+          "explanation": "Les modèles consomment des tokens différemment : restreindre les modèles ou fixer un modèle par défaut plus modeste plafonne la dépense par interaction."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.4",
+          "type": "blank",
+          "prompt": "Une approche de déploiement consiste à ___ d'abord avec une équipe pilote, puis à élargir selon ses enseignements.",
+          "options": [
+            "facturer",
+            "archiver",
+            "piloter",
+            "supprimer"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les enseignements du pilote guident la suite."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre l'approche « large d'abord, spécialisé ensuite ».",
+          "items": [
+            "Accorder les surfaces générales à tous les groupes",
+            "Observer l'usage quotidien",
+            "Accorder les surfaces spécialisées là où le travail les exige",
+            "Régler les limites uniquement si nécessaire"
+          ],
+          "explanation": "On évite de configurer des limites inutiles au départ."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.5.6",
+          "type": "match",
+          "prompt": "Associez chaque réglage de modèle à sa portée.",
+          "pairs": [
+            {
+              "left": "Activation d'un modèle",
+              "right": "Interrupteur valable pour toute l'organisation"
+            },
+            {
+              "left": "Plafond d'effort par modèle",
+              "right": "Borne qu'aucun rôle ne peut dépasser"
+            },
+            {
+              "left": "Modèle par défaut d'un rôle",
+              "right": "Rôle personnalisé : remplace celui de l'organisation"
+            }
+          ],
+          "explanation": "Seuls les rôles personnalisés ont leur propre défaut."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.6",
+      "title": "Connecteurs",
+      "summary": "Un connecteur relie Claude à une autre application. Trois portes doivent être ouvertes : organisation, rôle et membre. On choisit entre lecture seule et lecture-écriture.",
+      "keyPoints": [
+        "Trois portes : organisation, rôle, membre",
+        "La lecture est le risque le plus faible ; l'écriture peut modifier ou écraser des données",
+        "Claude hérite des permissions du membre dans le système source",
+        "L'autorisation gérée par l'entreprise (EMA) provisionne l'accès via l'IdP",
+        "Restreindre l'écriture ou retirer un connecteur casse des flux existants"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.1",
+          "type": "mcq",
+          "prompt": "Un connecteur est accordé à un groupe mais un membre n'y accède toujours pas. Quelle porte est probablement fermée ?",
+          "choices": [
+            "La porte de l'organisation : le connecteur n'est pas ajouté",
+            "La porte du rôle : le rôle du groupe exclut le connecteur",
+            "La porte du membre : il n'a pas connecté son propre compte",
+            "La porte du domaine : le domaine n'est pas vérifié"
+          ],
+          "answerIndex": 2,
+          "explanation": "Sans connexion du compte par le membre, l'accès est accordé mais inutilisable.",
+          "context": "Le connecteur apparaît pour le groupe."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.2",
+          "type": "truefalse",
+          "prompt": "Via un connecteur, Claude hérite des permissions du membre dans le système source.",
+          "answer": true,
+          "explanation": "Si un membre ne peut pas accéder à un fichier ou à un canal dans le système source, cette limite s'applique aussi via le connecteur."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.3",
+          "type": "blank",
+          "prompt": "Les rôles personnalisés existants sont réglés sur « Toujours autoriser », alors qu'un nouveau rôle démarre sur « ___ requise ».",
+          "options": [
+            "Approbation",
+            "Licence",
+            "Signature",
+            "Revue"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les membres confirment alors chaque appel."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.4",
+          "type": "mcq",
+          "prompt": "Quelle approche d'accès aux connecteurs la plupart des organisations adoptent-elles d'abord ?",
+          "choices": [
+            "La lecture-écriture pour tous, avec approbation à chaque appel",
+            "La lecture-écriture pour les développeurs uniquement, sans approbation",
+            "Aucun connecteur tant que tous les membres n'ont pas été formés",
+            "La lecture seule, pour les groupes qui travaillent dans ce système"
+          ],
+          "answerIndex": 3,
+          "explanation": "La plupart des organisations s'arrêtent à la lecture seule ; l'écriture vient plus tard, quand un workflow le justifie et que le responsable du risque l'accepte."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.5",
+          "type": "match",
+          "prompt": "Associez chaque porte à son responsable.",
+          "pairs": [
+            {
+              "left": "Porte de l'organisation",
+              "right": "Un Owner la règle ; fermée, personne ne voit le connecteur"
+            },
+            {
+              "left": "Porte du rôle",
+              "right": "Un Owner la règle ; fermée, le groupe n'a pas le connecteur"
+            },
+            {
+              "left": "Porte du membre",
+              "right": "Le membre la règle en connectant son propre compte"
+            }
+          ],
+          "explanation": "Deux portes sont administrées, une dépend de l'utilisateur."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.6.6",
+          "type": "mcq",
+          "prompt": "Que permet l'autorisation gérée par l'entreprise (EMA) ?",
+          "choices": [
+            "Supprimer les rôles personnalisés liés aux connecteurs",
+            "Provisionner l'accès au connecteur de façon centralisée via l'IdP",
+            "Contourner les permissions du système source pour Claude",
+            "Rendre tous les connecteurs disponibles sans passer par l'organisation"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elle ne fonctionne que pour les connecteurs dont le fournisseur l'a implémentée."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.7",
+      "title": "Gouverner les personnalisations",
+      "summary": "Skills, plug-ins, projets et instructions d'organisation se diffusent par quatre contrôles. Trois postures : création ouverte avec diffusion vérifiée, centralisée, ou entièrement ouverte.",
+      "keyPoints": [
+        "Les Skills exigent l'exécution de code et la fonction Skills activées",
+        "Quatre contrôles : provisionnement par le propriétaire, partage de Skills, partage avec des groupes, publication",
+        "Postures : création ouverte/diffusion vérifiée, centralisée, entièrement ouverte",
+        "Assouplir est sans coût ; resserrer demande de la prudence",
+        "Supprimer un Skill de la bibliothèque est irréversible"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.1",
+          "type": "mcq",
+          "prompt": "Dans la posture « création ouverte, diffusion vérifiée », que prévoit la publication ?",
+          "choices": [
+            "« Requires review » : tout est approuvé par quelqu'un d'autre",
+            "« Open » : les soumissions sont publiées sans contrôle",
+            "« Off » : seuls les membres du groupe peuvent soumettre",
+            "Une approbation automatique par l'auteur de la soumission"
+          ],
+          "answerIndex": 0,
+          "explanation": "Personne ne peut approuver sa propre soumission."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.2",
+          "type": "mcq",
+          "prompt": "Pourquoi désactiver « Projets publics » demande-t-il de la prudence ?",
+          "choices": [
+            "Cela supprime les comptes des membres qui avaient publié des projets",
+            "Cela bloque Claude Code pour tous les groupes de l'organisation",
+            "Les projets publics deviennent privés, et le restent si on réactive",
+            "Cela change automatiquement la posture de publication des Skills"
+          ],
+          "answerIndex": 2,
+          "explanation": "Resserrer n'est pas réversible comme assouplir.",
+          "context": "Vous voulez durcir la gouvernance d'un groupe réglementé."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.3",
+          "type": "truefalse",
+          "prompt": "Un plug-in peut accorder à un membre une capacité que ses groupes ne lui donnent pas déjà.",
+          "answer": false,
+          "explanation": "Il regroupe Skills, connecteurs et sous-agents mais n'élargit pas les capacités."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.4",
+          "type": "blank",
+          "prompt": "Un Skill ne fonctionne que si le paramètre ___ est activé dans les réglages de l'organisation.",
+          "options": [
+            "de recherche web",
+            "de génération d'images",
+            "de saisie vocale",
+            "d'exécution de code"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les Skills exigent le paramètre d'exécution de code et la fonction Skills."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.5",
+          "type": "match",
+          "prompt": "Associez chaque posture à son réglage typique.",
+          "pairs": [
+            {
+              "left": "Création ouverte, diffusion vérifiée",
+              "right": "Partage de Skills activé, publication « Requires review »"
+            },
+            {
+              "left": "Centralisée",
+              "right": "Partage désactivé, publication « Off », provisionnement par Owners"
+            },
+            {
+              "left": "Entièrement ouverte",
+              "right": "Tous partages activés, publication « Open »"
+            }
+          ],
+          "explanation": "Plus la confiance est grande, plus les contrôles sont légers."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.7.6",
+          "type": "mcq",
+          "prompt": "Quelle posture Pluto applique-t-il à Payments & Trust ?",
+          "choices": [
+            "Une création libre avec partage ouvert à toute l'organisation",
+            "Aucun Skill ni aucun projet n'est autorisé pour ce groupe",
+            "Une approbation préalable : rien n'est partagé avant validation",
+            "Une publication ouverte, avec revue après coup par le réviseur"
+          ],
+          "answerIndex": 2,
+          "explanation": "C'est la posture stricte pour le groupe réglementé."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.8",
+      "title": "Plafonds de dépenses",
+      "summary": "Trois niveaux de plafonds : organisation, groupe (par membre) et exceptions individuelles. À la limite, l'usage se met en pause jusqu'au reset mensuel ou à l'approbation d'une demande.",
+      "keyPoints": [
+        "Plafond d'organisation : aucun plafond de groupe ne peut le dépasser",
+        "Plafonds de groupe : limites par membre dimensionnées à l'usage typique",
+        "Exceptions individuelles pour des cas particuliers",
+        "Pour un membre dans deux groupes plafonnés, le paramètre « Group member limit » choisit le plafond le plus haut ou le plus bas",
+        "Au plafond, l'usage se met en pause, il n'est pas mis en file d'attente"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.1",
+          "type": "mcq",
+          "prompt": "Un plafond individuel supérieur à celui du groupe est-il possible ?",
+          "choices": [
+            "Oui, via une exception individuelle fixée pour le membre",
+            "Non, le plafond du groupe s'applique toujours à chaque membre",
+            "Oui, mais seulement pour les Owners et les administrateurs",
+            "Oui, mais uniquement lors des premiers jours de chaque mois"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les exceptions couvrent les cas ponctuels, comme un analyste très gourmand."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.2",
+          "type": "mcq",
+          "prompt": "Quelques ingénieurs de Platform dépassent largement la norme. Que fait Pluto ?",
+          "choices": [
+            "Il relève le plafond du groupe Platform pour tous ses ingénieurs en même temps",
+            "Il supprime tous les plafonds de l'organisation après l'incident",
+            "Il bloque Claude Code pour le groupe Platform le mois suivant",
+            "Il fixe des exceptions individuelles, sans relever le plafond du groupe"
+          ],
+          "answerIndex": 3,
+          "explanation": "Relever le plafond du groupe lèverait la limite pour chacun.",
+          "context": "Platform atteint son plafond après un mois."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.3",
+          "type": "truefalse",
+          "prompt": "Quand un membre atteint son plafond, son usage se met en pause jusqu'au renouvellement mensuel ou à l'approbation d'une demande.",
+          "answer": true,
+          "explanation": "L'usage se met en pause : ce n'est pas une panne, et le travail en attente ne s'exécute pas plus tard."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.4",
+          "type": "blank",
+          "prompt": "Si l'organisation prépaie ses crédits, le plafond est égal au crédit ___.",
+          "options": [
+            "initial",
+            "annuel",
+            "moyen",
+            "restant"
+          ],
+          "answerIndex": 3,
+          "explanation": "À zéro, l'usage se met en pause pour toute l'organisation."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre l'escalade quand un membre atteint son plafond.",
+          "items": [
+            "L'usage du membre se met en pause",
+            "Le membre voit une invite pour demander plus",
+            "La demande apparaît sur la page Usage",
+            "Un Owner ou rôle avec Billing « Can manage » approuve ou refuse"
+          ],
+          "explanation": "Les approbateurs ne sont pas toujours les détenteurs du budget."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.8.6",
+          "type": "mcq",
+          "prompt": "Que suggère une liste d'exceptions qui ne cesse de s'allonger ?",
+          "choices": [
+            "Que les plafonds de l'organisation sont inutiles",
+            "Que ces membres ont besoin de leur propre groupe",
+            "Que le contrat avec Anthropic doit être renégocié",
+            "Que le fournisseur d'identité est défaillant"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les groupes doivent porter les allocations."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.9",
+      "title": "Gérer les dépenses",
+      "summary": "Avant de relever un plafond, on agit sur les réglages qui déplacent les dépenses : modèle et effort par défaut, instructions d'organisation, habitudes agentiques, puis on révise régulièrement via analytics.",
+      "keyPoints": [
+        "Facturation : frais par membre plus usage partagé mesuré en tokens",
+        "Le modèle et l'effort par défaut pèsent souvent plus que les changements de plafond",
+        "Les tâches agentiques et planifiées continuent de consommer le pool",
+        "Instructions d'organisation : soft guidance, pas des limites strictes",
+        "Outils : tableau de bord Analytics, Analytics chat, Analytics API"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.1",
+          "type": "mcq",
+          "prompt": "Chez Pluto, Platform atteint son plafond. Que révèle l'examen ?",
+          "choices": [
+            "Un compte de membre compromis consommait des tokens en continu",
+            "Le modèle le plus puissant servait à des résumés de PR de routine",
+            "Une erreur de facturation dans le calcul des tokens du groupe",
+            "Un bug de Cowork qui relançait les tâches planifiées du groupe"
+          ],
+          "answerIndex": 1,
+          "explanation": "Pluto abaisse le modèle par défaut du rôle au lieu de relever le plafond."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.2",
+          "type": "truefalse",
+          "prompt": "Les instructions d'organisation sont des limites strictes qui empêchent toute dépense excessive.",
+          "answer": false,
+          "explanation": "Ce sont des consignes souples ; seuls les plafonds suspendent l'usage."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.3",
+          "type": "blank",
+          "prompt": "Les tâches planifiées laissées actives continuent de consommer le pool même quand leur propriétaire ne les ___ plus.",
+          "options": [
+            "surveille",
+            "écrit",
+            "facture",
+            "crée"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les administrateurs peuvent contrôler leur exécution dans le cloud."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.4",
+          "type": "mcq",
+          "prompt": "Quel outil convient à des questions ponctuelles en langage naturel sur les dépenses, sans construire de rapport ?",
+          "choices": [
+            "L'Analytics API, qui alimente les outils financiers",
+            "Le tableau de bord, consulté lors des revues régulières",
+            "La Spend Limits API, qui fixe les limites par membre",
+            "L'Analytics chat, qui répond aux questions ad hoc"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'Analytics API sert à l'accès programmatique pour la finance, le tableau de bord aux revues régulières.",
+          "context": "Un responsable veut une réponse rapide à une question isolée."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.5",
+          "type": "match",
+          "prompt": "Associez chaque outil à son usage.",
+          "pairs": [
+            {
+              "left": "Tableau de bord Analytics",
+              "right": "Tendances d'adoption et de dépenses, revues régulières"
+            },
+            {
+              "left": "Analytics API",
+              "right": "Accès programmatique pour les outils financiers"
+            },
+            {
+              "left": "Spend Limits API",
+              "right": "Définir et approuver des limites par programme"
+            }
+          ],
+          "explanation": "Lecture d'usage et réglage des limites sont deux API distinctes."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.9.6",
+          "type": "mcq",
+          "prompt": "Que faire face à des demandes répétées d'augmentation de la part du même groupe ?",
+          "choices": [
+            "Vérifier si l'usage croît ou si le plafond est sous-dimensionné",
+            "Les approuver à chaque fois pour éviter toute interruption",
+            "Les refuser systématiquement pour protéger le budget du groupe",
+            "Supprimer le groupe et replacer ses membres dans d'autres groupes"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les révisions évitent de relever un plafond comme premier réflexe."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.10",
+      "title": "Visibilité : ce que vous pouvez mesurer",
+      "summary": "Trois éléments à configurer avant l'ouverture aux membres : Compliance API (registre du contenu), OpenTelemetry (fonctionnement des surfaces) et rétention. Les lacunes d'enregistrement ne se comblent pas après coup.",
+      "keyPoints": [
+        "La Compliance API couvre le contenu des conversations, pas seulement qui s'est connecté",
+        "Les journaux d'audit ne contiennent que des métadonnées",
+        "OpenTelemetry est optionnel et complémentaire : pour le contenu, la Compliance API fait foi",
+        "Rétention : contenu conservé indéfiniment par défaut ; fenêtre personnalisée minimale de 30 jours",
+        "Raccourcir la rétention efface définitivement l'historique"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.1",
+          "type": "mcq",
+          "prompt": "Quelle différence y a-t-il entre journaux d'audit et Compliance API ?",
+          "choices": [
+            "Seuls les journaux d'audit contiennent les prompts et réponses",
+            "La Compliance API ne conserve que les données de facturation",
+            "Seule la Compliance API couvre le contenu des conversations",
+            "Les deux sont identiques, seul leur nom change selon le plan"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les journaux d'audit ne contiennent que des métadonnées (qui a fait quoi et quand), sans prompts ni réponses ; la Compliance API couvre aussi le contenu, donc ce qui a été dit et partagé."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.2",
+          "type": "truefalse",
+          "prompt": "La fenêtre de rétention personnalisée la plus courte est de 30 jours : il n'existe pas d'option de rétention zéro.",
+          "answer": true,
+          "explanation": "La fenêtre personnalisée minimale est de 30 jours ; sans personnalisation, le contenu est conservé indéfiniment."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.3",
+          "type": "blank",
+          "prompt": "La rétention s'applique à toute l'___, d'où la nécessité de la valider avec le responsable de la gouvernance des données.",
+          "options": [
+            "organisation",
+            "conversation",
+            "équipe",
+            "sauvegarde"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une fonction réglementée qui exige une fenêtre courte l'impose à tous."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.4",
+          "type": "mcq",
+          "prompt": "Que fait Pluto face à la fenêtre courte exigée par Payments & Trust ?",
+          "choices": [
+            "Il l'applique uniquement à Payments & Trust, les autres gardant leur fenêtre",
+            "Il désactive la rétention pour éviter toute suppression de contenu",
+            "Il évite d'enregistrer les conversations de ce groupe réglementé",
+            "Il l'applique à toute l'organisation et exporte d'abord ce qui doit rester"
+          ],
+          "answerIndex": 3,
+          "explanation": "La Compliance API ne peut pas restituer ce que la rétention a supprimé.",
+          "context": "La fenêtre est plus courte que ce que souhaitent d'autres équipes."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.5",
+          "type": "match",
+          "prompt": "Associez chaque élément à ce qu'il apporte.",
+          "pairs": [
+            {
+              "left": "Compliance API",
+              "right": "Registre du contenu intégrable aux outils SIEM, DLP, eDiscovery"
+            },
+            {
+              "left": "OpenTelemetry",
+              "right": "Télémétrie opérationnelle vers la pile d'observabilité"
+            },
+            {
+              "left": "Rétention",
+              "right": "Durée de conservation du contenu avant suppression automatique"
+            }
+          ],
+          "explanation": "Les trois éléments sont complémentaires."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.10.6",
+          "type": "mcq",
+          "prompt": "Pourquoi configurer ces éléments avant que les membres aient accès ?",
+          "choices": [
+            "Pour réduire la facture mensuelle liée aux tokens",
+            "Parce qu'on ne peut pas combler les lacunes d'enregistrement après coup",
+            "Parce que le SSO exige ces réglages avant la première connexion",
+            "Parce que Claude refuse de démarrer sans ces réglages"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une période sans activation n'a ni flux d'activité ni transcriptions locales."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.11",
+      "title": "Signaux d'adoption",
+      "summary": "Les signaux d'adoption se lisent en étendue (qui utilise) et en profondeur (à quel point). Ce sont des indicateurs avancés et des diagnostics, pas des quotas.",
+      "keyPoints": [
+        "Étendue : membres actifs par groupe, membres qui reviennent chaque semaine",
+        "Profondeur : chats par membre actif, Skills et projets, connecteurs",
+        "Ce sont des diagnostics, pas des quotas",
+        "Un objectif de rythme donne un calendrier à l'objectif de déploiement",
+        "Inclure « Chat and Cowork unified » avant de juger faible la profondeur d'un groupe"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.1",
+          "type": "mcq",
+          "prompt": "Pourquoi ne faut-il pas transformer les signaux d'adoption en quotas ?",
+          "choices": [
+            "Les membres optimiseraient le chiffre plutôt que leur travail",
+            "Ces chiffres sont confidentiels et réservés au Primary Owner",
+            "Ils sont facturés à l'organisation à chaque consultation",
+            "Ils ne sont pas disponibles pour les groupes de petite taille"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ils indiquent que Claude est utilisé, pas ce que l'usage produit."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.2",
+          "type": "mcq",
+          "prompt": "Les Opérations de Pluto stagnent à environ 10 % de membres actifs après quatre semaines. Quel diagnostic la leçon retient-elle ?",
+          "choices": [
+            "Un bug du produit qui bloque les comptes du personnel de terrain",
+            "Un problème de contrat qui limite le nombre de sièges actifs",
+            "Un problème d'étendue : l'activation de l'équipe n'a pas eu lieu",
+            "Un échec du déploiement qu'il faut reprendre depuis le début"
+          ],
+          "answerIndex": 2,
+          "explanation": "La solution est une activation ciblée, pas un changement de paramètres.",
+          "context": "Le personnel de terrain manquait de temps."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.3",
+          "type": "truefalse",
+          "prompt": "Un faible nombre de chats par membre actif peut venir d'un décalage entre surfaces ou connecteurs et flux de travail.",
+          "answer": true,
+          "explanation": "C'est l'une des causes à vérifier pour un signal de profondeur."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.4",
+          "type": "blank",
+          "prompt": "Un objectif de rythme mesurable pourrait être : chaque groupe ayant accès revient chaque semaine dans un délai de huit ___.",
+          "options": [
+            "jours",
+            "mois",
+            "trimestres",
+            "semaines"
+          ],
+          "answerIndex": 3,
+          "explanation": "C'est l'exemple de la leçon."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.5",
+          "type": "match",
+          "prompt": "Associez chaque signal à son type.",
+          "pairs": [
+            {
+              "left": "Membres actifs par groupe",
+              "right": "Étendue : qui utilise Claude"
+            },
+            {
+              "left": "Chats par membre actif",
+              "right": "Profondeur : intensité d'usage"
+            },
+            {
+              "left": "Utilisation des connecteurs",
+              "right": "Profondeur : intégration au travail"
+            },
+            {
+              "left": "Membres qui reviennent chaque semaine",
+              "right": "Étendue : récurrence de l'usage"
+            }
+          ],
+          "explanation": "L'étendue mesure la propagation, la profondeur la dépendance."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.11.6",
+          "type": "mcq",
+          "prompt": "Quelle première action prévoir pour le groupe le plus susceptible de prendre du retard ?",
+          "choices": [
+            "Attendre la fin du trimestre pour examiner ses chiffres en détail",
+            "Doubler le plafond de dépenses du groupe pour encourager l'usage",
+            "Fixer à l'avance la première action si son chiffre stagne",
+            "Désactiver temporairement le groupe jusqu'à sa formation complète"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cela donne un plan avant l'écart."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.12",
+      "title": "Comment les décisions s'articulent entre elles",
+      "summary": "On vérifie que les cinq décisions servent l'objectif, on anticipe les effets en cascade (structure d'abord, visibilité en lecture transversale) et on confirme les réglages difficiles à défaire.",
+      "keyPoints": [
+        "Structure d'abord : les autres décisions attachent leurs réglages aux groupes",
+        "Ajouter un groupe exige accès, connecteurs, plafond et filtre de tableau de bord",
+        "Fonction réglementée : une posture cohérente plutôt que cinq exceptions",
+        "Confirmer domaine, nombre d'organisations, mappage des groupes et rétention",
+        "Clôturer les points ouverts avec bloqueur, besoin et échéance"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.1",
+          "type": "mcq",
+          "prompt": "Que faut-il prévoir quand Pluto ajoute un groupe ?",
+          "choices": [
+            "Surfaces, connecteurs, plafond de dépenses et filtre du tableau de bord",
+            "Rien de particulier : les paramètres de l'organisation s'appliquent seuls",
+            "Uniquement un nouveau plafond de dépenses pour le nouveau groupe",
+            "Seulement une nouvelle revendication de domaine pour ce groupe"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les décisions s'attachent aux groupes définis par la structure."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.2",
+          "type": "mcq",
+          "prompt": "Quel élément de la posture de Payments & Trust pousse la rétention de toute l'organisation vers la fenêtre la plus courte ?",
+          "choices": [
+            "Le choix du modèle par défaut attribué à chaque rôle personnalisé de l'organisation",
+            "Le nombre de connecteurs activés pour le groupe réglementé",
+            "La taille du groupe Payments & Trust dans l'organisation",
+            "Les exigences réglementaires du groupe, imposées à toute l'organisation"
+          ],
+          "answerIndex": 3,
+          "explanation": "La rétention est organisationnelle, pas par groupe.",
+          "context": "Une seule fenêtre s'applique à tous."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.3",
+          "type": "truefalse",
+          "prompt": "Dans la liste des points ouverts, un nom de propriétaire seul suffit comme plan.",
+          "answer": false,
+          "explanation": "Il faut le bloqueur, ce qui est nécessaire pour le lever et une échéance."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.4",
+          "type": "blank",
+          "prompt": "Les quatre réglages difficiles à défaire sont la revendication de domaine, le nombre d'organisations, le mappage des groupes et la ___.",
+          "options": [
+            "facturation",
+            "langue",
+            "couleur",
+            "rétention"
+          ],
+          "answerIndex": 3,
+          "explanation": "Chacun doit être décidé ou avoir un propriétaire et une date limite."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.5",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre le séquencement du déploiement.",
+          "items": [
+            "Structure",
+            "Accès",
+            "Gouvernance",
+            "Dépenses",
+            "Activation de la visibilité et mise en service groupe par groupe"
+          ],
+          "explanation": "Chaque étape reçoit un propriétaire et une date de début."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.12.6",
+          "type": "match",
+          "prompt": "Associez chaque décision de Pluto à son choix.",
+          "pairs": [
+            {
+              "left": "Accès",
+              "right": "Chat et Cowork pour tous ; Claude Code d'abord pour Engineering et Platform"
+            },
+            {
+              "left": "Gouvernance",
+              "right": "Création ouverte avec revue, pré-approbation pour Payments & Trust"
+            },
+            {
+              "left": "Dépenses",
+              "right": "Plafond d'organisation, plafonds de groupe, exceptions et revue mensuelle"
+            },
+            {
+              "left": "Visibilité",
+              "right": "Compliance API, télémétrie vers la plateforme, rétention courte"
+            }
+          ],
+          "explanation": "L'ensemble sert l'objectif d'usage quotidien sans escalade de sécurité."
+        }
+      ]
+    },
+    {
+      "id": "deploying-claude-enterprise-with-confidence.13",
+      "title": "Quand un nouveau produit arrive",
+      "summary": "La plupart de la configuration se reporte à un nouveau produit. On se pose trois questions : qui y a accès, qu'apporte-t-il, déplace-t-il le risque ? L'exemple de Claude Tag dans Slack l'illustre.",
+      "keyPoints": [
+        "Le périmètre d'organisation, les groupes, la gouvernance, les plafonds et la visibilité se reportent en général",
+        "Trois questions : qui y a accès, qu'apporte-t-il, déplace-t-il le risque",
+        "Claude Tag dans un canal agit sous sa propre identité, avec l'accès du canal",
+        "Pluto garde Claude bloqué dans les canaux avec invités (dont Slack Connect)",
+        "Le risque nouveau implique de consulter le responsable du risque"
+      ],
+      "questions": [
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.1",
+          "type": "match",
+          "prompt": "Associez chaque question à ce qu'elle revisite.",
+          "pairs": [
+            {
+              "left": "Qui y a accès ?",
+              "right": "La décision de la leçon 6 sur les surfaces et le phasage"
+            },
+            {
+              "left": "Qu'apporte-t-il ?",
+              "right": "Ses propres réglages ou connecteurs, donc les leçons précédentes rejouées"
+            },
+            {
+              "left": "Déplace-t-il le risque ?",
+              "right": "Nouvelle catégorie de données, autonomie ou personnes, avec le responsable du risque"
+            }
+          ],
+          "explanation": "Les trois questions guident l'évaluation de tout nouveau produit."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.2",
+          "type": "mcq",
+          "prompt": "Dans un canal Slack, sous quelle identité Claude Tag travaille-t-il ?",
+          "choices": [
+            "Celle de la personne qui le mentionne dans le canal",
+            "La sienne propre, avec un accès lié au canal",
+            "Celle de l'administrateur Slack du workspace",
+            "Aucune identité : il agit de façon anonyme"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tous les membres du canal ont donc la même capacité.",
+          "context": "Un membre mentionne Claude dans un canal partagé."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.3",
+          "type": "truefalse",
+          "prompt": "Pluto autorise Claude Tag dans tous les canaux, y compris ceux partagés avec d'autres entreprises.",
+          "answer": false,
+          "explanation": "Il garde le blocage par défaut des canaux avec invités, ce qui exclut les canaux Slack Connect."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.4",
+          "type": "blank",
+          "prompt": "Pluto a gardé Claude Tag désactivé pour ___, son groupe réglementé.",
+          "options": [
+            "Retail",
+            "Payments & Trust",
+            "Ops",
+            "Platform"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cela applique la posture stricte retenue ailleurs."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.5",
+          "type": "mcq",
+          "prompt": "Pourquoi la facturation de Claude Tag en canal est-elle un point d'attention pour le responsable des dépenses ?",
+          "choices": [
+            "Elle est facturée sur le siège de chaque membre qui la mentionne dans le canal",
+            "Facturée à l'organisation, elle n'a pas de plafond tant qu'on n'en fixe pas",
+            "Elle est incluse dans le forfait Slack de l'entreprise",
+            "Elle est gratuite tant que le canal compte peu de membres"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le responsable des dépenses fixe des limites à côté des plafonds existants.",
+          "context": "Le produit est à portée de canal, pas de membre."
+        },
+        {
+          "id": "deploying-claude-enterprise-with-confidence.13.6",
+          "type": "mcq",
+          "prompt": "Que se reporte-t-il « habituellement » d'un déploiement existant vers un nouveau produit ?",
+          "choices": [
+            "Rien : chaque nouveau produit se configure depuis zéro, avec ses propres règles",
+            "Uniquement les plafonds de dépenses, à réappliquer tels quels",
+            "Uniquement le domaine vérifié, qui reste l'unique point commun",
+            "L'essentiel de la structure, à revérifier face à la nouveauté du produit"
+          ],
+          "answerIndex": 3,
+          "explanation": "C'est le résultat habituel, pas une garantie."
+        }
+      ]
+    }
+  ]
+}

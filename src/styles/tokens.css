@@ -1,0 +1,141 @@
+/*
+ * Pocket Academy design tokens.
+ * Contract (relied on by the lesson player branch): every --color-*, --radius-*, --space-*,
+ * --font-*, --shadow-* and --tap-min below exists in light and dark.
+ * Dark applies via prefers-color-scheme unless [data-theme="light"] forces light;
+ * [data-theme="dark"] forces dark.
+ *
+ * Palette: Claude-inspired. Warm ivory paper, slate ink, clay (terracotta) primary, kraft accents.
+ */
+
+:root {
+  color-scheme: light;
+
+  --color-bg: #faf9f5;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0eee6;
+  --color-border: #ddd9cc;
+  --color-text: #141413;
+  --color-text-muted: #55524a;
+  --color-primary: #a64a28;
+  --color-primary-contrast: #ffffff;
+  --color-accent: #d97757;
+  --color-success: #2f6b3f;
+  --color-success-bg: #e3f0e1;
+  --color-danger: #a8321f;
+  --color-danger-bg: #fbe3dc;
+  --color-warning: #8f5300;
+
+  /* Extensions (not part of the shared contract, safe to use in this branch). */
+  --color-accent-ink: #8f3f1f;
+  --color-accent-soft: #f8e1d4;
+  --color-on-accent: #141413;
+  --color-primary-soft: #f6e3d8;
+  --color-gold: #e5a937;
+  --color-gold-ink: #5c3d00;
+  --color-gold-soft: #fff1c9;
+  --color-sky: #8a3b1d;
+  --color-sky-2: #a64a28;
+  --color-sky-text: #ffffff;
+  --color-sky-muted: #fbe3d4;
+  --color-focus: #d97757;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* 8px grid; --space-1 is the half step. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 40px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --font-sans: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+
+  --shadow-1: 0 1px 2px rgb(20 20 19 / 0.06), 0 2px 8px -2px rgb(20 20 19 / 0.08);
+  --shadow-2: 0 18px 40px -16px rgb(180 83 47 / 0.35), 0 4px 12px -4px rgb(20 20 19 / 0.12);
+
+  --tap-min: 44px;
+
+  --rail-width: 248px;
+  --content-max: 680px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --color-bg: #141413;
+    --color-surface: #1f1e1d;
+    --color-surface-2: #2b2a28;
+    --color-border: #454340;
+    --color-text: #faf9f5;
+    --color-text-muted: #c2c0b6;
+    --color-primary: #e08a68;
+    --color-primary-contrast: #141413;
+    --color-accent: #d97757;
+    --color-success: #8fcf9a;
+    --color-success-bg: #1f3a27;
+    --color-danger: #f0907a;
+    --color-danger-bg: #4a2118;
+    --color-warning: #ffc46b;
+
+    --color-accent-ink: #f0a07a;
+    --color-accent-soft: #4a2d20;
+    --color-on-accent: #141413;
+    --color-primary-soft: #4a2d20;
+    --color-gold: #eab84f;
+    --color-gold-ink: #4a3100;
+    --color-gold-soft: #3f3214;
+    --color-sky: #3a2218;
+    --color-sky-2: #6b3a26;
+    --color-sky-text: #ffffff;
+    --color-sky-muted: #f3cdb8;
+    --color-focus: #f0a07a;
+
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 2px 8px -2px rgb(0 0 0 / 0.35);
+    --shadow-2: 0 18px 40px -16px rgb(0 0 0 / 0.6), 0 4px 12px -4px rgb(0 0 0 / 0.4);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #141413;
+  --color-surface: #1f1e1d;
+  --color-surface-2: #2b2a28;
+  --color-border: #454340;
+  --color-text: #faf9f5;
+  --color-text-muted: #c2c0b6;
+  --color-primary: #e08a68;
+  --color-primary-contrast: #141413;
+  --color-accent: #d97757;
+  --color-success: #8fcf9a;
+  --color-success-bg: #1f3a27;
+  --color-danger: #f0907a;
+  --color-danger-bg: #4a2118;
+  --color-warning: #ffc46b;
+
+  --color-accent-ink: #f0a07a;
+  --color-accent-soft: #4a2d20;
+  --color-on-accent: #141413;
+  --color-primary-soft: #4a2d20;
+  --color-gold: #eab84f;
+  --color-gold-ink: #4a3100;
+  --color-gold-soft: #3f3214;
+  --color-sky: #3a2218;
+  --color-sky-2: #6b3a26;
+  --color-sky-text: #ffffff;
+  --color-sky-muted: #f3cdb8;
+  --color-focus: #f0a07a;
+
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 2px 8px -2px rgb(0 0 0 / 0.35);
+  --shadow-2: 0 18px 40px -16px rgb(0 0 0 / 0.6), 0 4px 12px -4px rgb(0 0 0 / 0.4);
+}

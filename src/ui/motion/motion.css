@@ -1,0 +1,200 @@
+/*
+ * App wiring for the pa- motion classes (src/assets/motion/keyframes.css, imported once in main.tsx).
+ * Spec: docs/design/motion-spec.md. Every decorative layer is aria-hidden and absolutely positioned,
+ * so nothing here changes layout.
+ */
+
+/* ---------------------------------------------------------------- Artwork */
+
+.mascot,
+.emblem,
+.medal {
+  display: block;
+  flex: none;
+  user-select: none;
+}
+
+/* ---------------------------------------------------------------- Streak flame */
+
+.flame {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+
+.flame img {
+  display: block;
+}
+
+.flame__ring {
+  position: absolute;
+  inset: -35%;
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.flame__count {
+  display: inline-block;
+}
+
+/* ---------------------------------------------------------------- Daily goal ring burst */
+
+.ring__burst {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ring__burst img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -8px 0 0 -8px;
+}
+
+/* ---------------------------------------------------------------- Path node unlock */
+
+.node__disc {
+  position: relative;
+}
+
+.node__lock {
+  position: absolute;
+  inset: -3px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border: 3px solid var(--color-border);
+}
+
+.node__halo {
+  position: absolute;
+  inset: -12px;
+  border: 3px solid var(--color-primary);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------- Achievements */
+
+.achievement:not(.achievement--on) .medal {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
+/* ---------------------------------------------------------------- Loading */
+
+.loading {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+}
+
+/* ---------------------------------------------------------------- In-app "Réduire les animations" */
+
+/* Mirror of the prefers-reduced-motion block in keyframes.css, driven by <html data-motion="reduced">. */
+:root[data-motion='reduced'] :is(
+    .pa-anim-flame,
+    .pa-anim-bob,
+    .pa-anim-sway,
+    .pa-anim-breathe,
+    .pa-anim-twinkle,
+    .pa-anim-jump,
+    .pa-anim-jump-loop,
+    .pa-anim-pop,
+    .pa-anim-pulse,
+    .pa-anim-shake,
+    .pa-anim-unlock,
+    .pa-anim-ring-pulse
+  ) {
+  animation: none;
+}
+
+:root[data-motion='reduced'] :is(
+    .pa-anim-confetti,
+    .pa-anim-spark-fall,
+    .pa-anim-burst,
+    .pa-anim-pop-ring,
+    .pa-anim-halo,
+    .pa-anim-shine
+  ) {
+  animation: none;
+  visibility: hidden;
+}
+
+:root[data-motion='reduced'] :is(.pa-anim-feedback-in, .pa-anim-feedback-wrong, .pa-anim-roll-in, .pa-anim-float-up) {
+  animation: pa-fade-in 160ms linear both;
+}
+
+:root[data-motion='reduced'] .pa-anim-unlock-lock {
+  animation: none;
+  opacity: 0;
+}
+
+:root[data-motion='reduced'] .pa-anim-heart-loss {
+  animation: none;
+  opacity: 0.35;
+}
+
+:root[data-motion='reduced'] .pa-anim-ring-fill {
+  animation: none;
+  stroke-dashoffset: 0;
+}
+
+:root[data-motion='reduced'] .pa-progress-fill {
+  transition: none;
+}
+
+/* ---------------------------------------------------------------- Artwork placement */
+
+.hud__value {
+  display: inline-block;
+}
+
+.track__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 2px solid var(--color-text);
+}
+
+.track__head .track__title {
+  flex: 1;
+  min-width: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.continue__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.course-head__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.course-head__row .course-head__title {
+  min-width: 0;
+}
+
+.quiz__mascot {
+  margin-left: auto;
+}
+
+/* The medal artwork carries its own disc: drop the placeholder circle behind it. */
+.achievement .achievement__icon,
+.achievement--on .achievement__icon {
+  background: transparent;
+}

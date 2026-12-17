@@ -1,0 +1,1174 @@
+{
+  "slug": "claude-101",
+  "title": "Claude 101",
+  "url": "https://academy.claude.com/fr/courses/claude-101",
+  "track": "fondamentaux",
+  "level": "debutant",
+  "durationMin": 150,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 13,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "claude-101.0",
+      "title": "Qu'est-ce que Claude ?",
+      "summary": "Claude est un assistant IA conçu comme un partenaire de réflexion, entraîné selon l'IA constitutionnelle et orientable, accessible sur claude.ai, dans Claude Code, Slack, Claude Design et Microsoft 365.",
+      "keyPoints": [
+        "Claude se présente comme un partenaire de réflexion, pas comme un simple chatbot",
+        "L'IA constitutionnelle guide son entraînement vers des valeurs humaines",
+        "Son ton, sa personnalité et son comportement peuvent être orientés",
+        "Conversations, projets, mémoire et préférences se synchronisent entre appareils",
+        "Surfaces : claude.ai, Claude Code, Claude dans Slack, Claude Design, Claude pour Microsoft 365"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.0.1",
+          "type": "mcq",
+          "prompt": "Selon la leçon, comment se distingue Claude d'un chatbot classique ?",
+          "choices": [
+            "C'est un moteur de recherche amélioré qui renvoie surtout des liens commentés",
+            "C'est un outil de génération limité aux textes marketing et aux courts messages",
+            "Un partenaire de réflexion pour écrire, rechercher, coder et raisonner",
+            "C'est un assistant vocal conçu pour piloter des appareils connectés à la maison"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon présente Claude comme bien plus qu'un chatbot : un partenaire de réflexion pour l'écriture, la recherche, le code et le raisonnement."
+        },
+        {
+          "id": "claude-101.0.2",
+          "type": "truefalse",
+          "prompt": "L'entraînement de Claude s'appuie sur l'IA constitutionnelle, qui vise à l'aligner sur des valeurs humaines et à éviter les productions toxiques ou discriminatoires.",
+          "answer": true,
+          "explanation": "La leçon indique que Claude est construit sur l'IA constitutionnelle, pour rester aligné sur des valeurs humaines."
+        },
+        {
+          "id": "claude-101.0.3",
+          "type": "blank",
+          "prompt": "D'après la leçon, la fenêtre de contexte peut atteindre environ ___ de tokens sur certains forfaits, ce qui permet d'analyser de très longs documents.",
+          "options": [
+            "1 million",
+            "8 000",
+            "32 000",
+            "10 millions"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon cite une grande fenêtre de contexte, jusqu'à environ 1 million de tokens sur certains forfaits. Cette valeur dépend du forfait et peut évoluer."
+        },
+        {
+          "id": "claude-101.0.4",
+          "type": "mcq",
+          "prompt": "Quelle surface est un outil de codage agentique capable de modifier des fichiers, d'exécuter des commandes et de créer des commits ?",
+          "choices": [
+            "Claude Design",
+            "Claude dans Slack",
+            "Claude pour Microsoft 365",
+            "Claude Code"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude Code est l'outil de codage agentique. Claude Design produit des prototypes, Slack apporte Claude dans les canaux et Microsoft 365 l'intègre aux applications Office."
+        },
+        {
+          "id": "claude-101.0.5",
+          "type": "match",
+          "prompt": "Associez chaque surface à sa fonction principale.",
+          "pairs": [
+            {
+              "left": "Claude Code",
+              "right": "Outil agentique pour coder dans une base de code"
+            },
+            {
+              "left": "Claude dans Slack",
+              "right": "Recherche dans les canaux, messages et fichiers partagés"
+            },
+            {
+              "left": "Claude Design",
+              "right": "Idées, croquis ou captures transformés en prototypes interactifs"
+            },
+            {
+              "left": "Claude pour Microsoft 365",
+              "right": "Volet latéral dans Excel, PowerPoint, Word et Outlook"
+            }
+          ],
+          "explanation": "Chaque surface cible un lieu de travail précis : code, Slack, conception d'interfaces ou suite Office."
+        },
+        {
+          "id": "claude-101.0.6",
+          "type": "mcq",
+          "prompt": "Vous souhaitez que Claude réponde sur un ton plus décontracté, avec une personnalité marquée. Quelle caractéristique mobilisez-vous ?",
+          "choices": [
+            "Sa grande fenêtre de contexte pour les documents volumineux",
+            "Sa capacité à être orienté sur le ton et la personnalité",
+            "Sa synchronisation des conversations entre tous vos appareils",
+            "Sa faculté de raisonner étape par étape avant de répondre"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les utilisateurs peuvent orienter la personnalité, le ton et le comportement de Claude.",
+          "context": "Une utilisatrice veut des réponses chaleureuses et informelles dans toutes ses conversations."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.1",
+      "title": "Votre première conversation avec Claude",
+      "summary": "Rédigez un prompt avec contexte, tâche et règles, joignez des fichiers, affinez par des relances courtes, puis choisissez un modèle et personnalisez Claude avec la mémoire et les instructions.",
+      "keyPoints": [
+        "Un bon prompt prépare trois éléments : contexte, tâche, règles",
+        "Écrire comme à un collègue : naturel, concis, conversationnel",
+        "Fichiers acceptés : PDF, CSV, documents, images et autres formats courants",
+        "Relances courtes ; l'icône en forme de crayon permet de modifier un message",
+        "Sonnet est le choix par défaut au quotidien ; Opus vise les tâches les plus complexes"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.1.1",
+          "type": "mcq",
+          "prompt": "Quels trois éléments la leçon recommande-t-elle de préparer avant une requête ?",
+          "choices": [
+            "L'objectif, le budget et l'échéance",
+            "Le titre, le corps et la conclusion",
+            "Le rôle, la source et le format de sortie",
+            "Le contexte, la tâche et les règles"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le contexte situe votre rôle et vos objectifs, la tâche décrit l'action attendue, les règles précisent style, ton et exemples."
+        },
+        {
+          "id": "claude-101.1.2",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les trois éléments de préparation d'une requête.",
+          "items": [
+            "Poser le contexte (votre rôle, vos objectifs)",
+            "Définir la tâche à accomplir",
+            "Préciser les règles de style, de ton et d'exemples"
+          ],
+          "explanation": "On situe d'abord Claude, on indique ensuite l'action attendue, puis les contraintes de rendu."
+        },
+        {
+          "id": "claude-101.1.3",
+          "type": "blank",
+          "prompt": "Pour modifier un message déjà envoyé et le renvoyer, on clique sur l'icône en forme de ___.",
+          "options": [
+            "flèche",
+            "crayon",
+            "engrenage",
+            "étoile"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le crayon sur un message permet de le modifier et de le renvoyer, plutôt que d'ajouter un nouveau message."
+        },
+        {
+          "id": "claude-101.1.4",
+          "type": "mcq",
+          "prompt": "Vous avez un fichier CSV de ventes trimestrielles et cherchez des tendances. Que faire ?",
+          "choices": [
+            "Le joindre à la conversation, puis poser vos questions dessus",
+            "Le convertir d'abord en image avant de le glisser dans la zone de message",
+            "Coller les lignes une à une, car les tableurs ne peuvent pas être lus",
+            "Passer par un connecteur, car les fichiers ne peuvent pas être joints"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude accepte PDF, DOCX, CSV, TXT et images : le fichier apparaît comme pièce jointe et Claude tente de l'analyser dès l'import.",
+          "context": "Vous êtes analyste et disposez d'un fichier CSV de ventes trimestrielles."
+        },
+        {
+          "id": "claude-101.1.5",
+          "type": "truefalse",
+          "prompt": "Selon la leçon, Sonnet est le modèle par défaut recommandé au quotidien, tandis qu'Opus est réservé aux tâches les plus complexes.",
+          "answer": true,
+          "explanation": "Sonnet allie capacités avancées et bon rapport coût-efficacité ; Opus convient aux tâches les plus complexes."
+        },
+        {
+          "id": "claude-101.1.6",
+          "type": "mcq",
+          "prompt": "Où se trouvent les instructions qui s'appliquent à toutes vos conversations ?",
+          "choices": [
+            "Dans le menu d'un projet, sous l'onglet Connecteurs",
+            "Dans la barre latérale, sous l'historique des conversations",
+            "Dans les Paramètres, en recherchant « Instructions »",
+            "Dans le sélecteur de modèle, sous l'option Effort"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ces préférences globales s'ouvrent via votre nom ou vos initiales, puis Paramètres, en recherchant « Instructions »."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.2",
+      "title": "Obtenir de meilleurs résultats",
+      "summary": "Diagnostiquez les problèmes courants, itérez avec des retours précis, découvrez les 4D de l'AI Fluency et testez Claude sur vos propres tâches avant de lui déléguer un travail récurrent.",
+      "keyPoints": [
+        "Une réponse générique vient d'un manque de contexte sur votre situation",
+        "Précisez explicitement la longueur, le format et le ton souhaités",
+        "Vérifiez les faits importants : Claude peut produire des erreurs plausibles",
+        "Les 4D : délégation, description, discernement, diligence",
+        "Un mini-test sur 5 à 10 exemples connus permet d'évaluer Claude avant de déléguer"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.2.1",
+          "type": "mcq",
+          "prompt": "Les réponses de Claude sont trop génériques. Quelle cause et quelle correction la leçon avance-t-elle ?",
+          "choices": [
+            "Le modèle est trop petit ; passer systématiquement à Opus",
+            "La requête est trop longue ; la réduire à une seule phrase",
+            "Le contexte manque ; ajouter public, rôle et contraintes",
+            "La mémoire est saturée ; la vider depuis les paramètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "Une réponse générique traduit un manque de contexte : détaillez votre public, votre rôle et vos contraintes."
+        },
+        {
+          "id": "claude-101.2.2",
+          "type": "mcq",
+          "prompt": "Claude a compris ce que vous vouliez, mais pas la forme attendue. Que faire ?",
+          "choices": [
+            "Montrer un exemple du format ou décrire la structure voulue",
+            "Répéter la même demande en majuscules pour insister sur la mise en forme",
+            "Demander une source pour chaque phrase afin de fixer la structure",
+            "Ouvrir une nouvelle conversation sans rien changer à la demande"
+          ],
+          "answerIndex": 0,
+          "explanation": "Quand Claude ignore un format, il faut le montrer par un exemple ou décrire la structure, par exemple des puces avec titres en gras."
+        },
+        {
+          "id": "claude-101.2.3",
+          "type": "truefalse",
+          "prompt": "Quand Claude formule une information avec assurance, cela garantit qu'elle est exacte.",
+          "answer": false,
+          "explanation": "Claude peut produire des informations plausibles mais fausses, surtout sur des faits précis ou des sujets de niche : il faut vérifier les points à enjeu."
+        },
+        {
+          "id": "claude-101.2.4",
+          "type": "match",
+          "prompt": "Associez chaque compétence de l'AI Fluency à sa définition.",
+          "pairs": [
+            {
+              "left": "Délégation",
+              "right": "Décider ce qui revient à l'humain ou à l'IA"
+            },
+            {
+              "left": "Description",
+              "right": "Communiquer clairement ce que l'on attend"
+            },
+            {
+              "left": "Discernement",
+              "right": "Évaluer de façon critique les productions de l'IA"
+            },
+            {
+              "left": "Diligence",
+              "right": "Utiliser l'IA de façon éthique et en assumer la responsabilité"
+            }
+          ],
+          "explanation": "Ce sont les quatre compétences du modèle des 4D, développé par Rick Dakan et Joseph Feller."
+        },
+        {
+          "id": "claude-101.2.5",
+          "type": "order",
+          "prompt": "Ordonnez la démarche simple pour évaluer Claude sur vos tâches.",
+          "items": [
+            "Rassembler 5 à 10 exemples d'une tâche récurrente",
+            "Écrire des prompts de test qui produiraient des résultats similaires",
+            "Comparer les réponses de Claude à vos exemples",
+            "Affiner les prompts ou repérer où une relecture humaine reste indispensable"
+          ],
+          "explanation": "On part d'exemples réels, on teste, on compare, puis on ajuste."
+        },
+        {
+          "id": "claude-101.2.6",
+          "type": "mcq",
+          "prompt": "Pourquoi Rio teste-t-il d'abord Claude sur les données du trimestre précédent ?",
+          "choices": [
+            "Les anciennes données sont moins volumineuses et donc plus rapides à traiter",
+            "Claude ne peut analyser que des périodes qui sont déjà terminées",
+            "Les données récentes ne peuvent pas être jointes à une conversation",
+            "Il connaît déjà les résultats et dispose d'une référence pour comparer"
+          ],
+          "answerIndex": 3,
+          "explanation": "En utilisant des données dont il connaît les résultats, Rio vérifie si Claude reproduit correctement l'analyse avant de lui déléguer la suite.",
+          "context": "Rio, responsable de programme, analyse chaque trimestre la participation et les placements professionnels."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.3",
+      "title": "Comment vous travaillerez avec Claude sur votre ordinateur",
+      "summary": "L'application de bureau propose trois façons de travailler : Chat pour échanger tour par tour, Cowork pour déléguer une tâche, et l'onglet Code pour construire des logiciels dans une base de code.",
+      "keyPoints": [
+        "Chat : échange tour par tour, accès rapide, dictée et captures (Mac)",
+        "Cowork : décrire un résultat, Claude planifie, exécute et livre des fichiers",
+        "Code : développement dans une base de code, en local ou dans le cloud",
+        "Les tâches planifiées de Cowork tournent à distance, sauf si elles utilisent des fichiers locaux",
+        "Choisir la forme selon la nature du travail, puis l'onglet"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.3.1",
+          "type": "mcq",
+          "prompt": "Quel mode correspond à un échange tour par tour où vous gardez la main à chaque étape ?",
+          "choices": [
+            "Cowork, où vous décrivez le résultat et laissez Claude planifier",
+            "Chat, où la valeur vient des allers-retours avec Claude",
+            "L'onglet Code, réservé à la livraison de logiciels",
+            "Les tâches planifiées, lancées sans aucune conversation"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chat est le partenaire de réflexion : vous demandez, Claude répond, vous orientez, Claude révise."
+        },
+        {
+          "id": "claude-101.3.2",
+          "type": "mcq",
+          "prompt": "Votre tâche compte plusieurs étapes, mêle plusieurs outils et doit livrer des fichiers finis dans un dossier. Quelle forme choisir ?",
+          "choices": [
+            "Chat, en enchaînant une question après l'autre",
+            "Code, puisque des fichiers sont produits au final",
+            "Chat avec dictée, pour décrire chaque étape à voix haute",
+            "Cowork, qui planifie, exécute puis rend le livrable"
+          ],
+          "answerIndex": 3,
+          "explanation": "Une tâche à plusieurs étapes, multi-outils et aboutissant à des fichiers est un travail à déléguer : c'est Cowork."
+        },
+        {
+          "id": "claude-101.3.3",
+          "type": "truefalse",
+          "prompt": "Les tâches planifiées de Cowork s'exécutent à distance, donc même ordinateur en veille ; celles qui utilisent des fichiers locaux exigent l'application ouverte.",
+          "answer": true,
+          "explanation": "Les tâches planifiées tournent à distance, mais celles qui utilisent des fichiers locaux nécessitent que l'application de bureau reste ouverte."
+        },
+        {
+          "id": "claude-101.3.4",
+          "type": "blank",
+          "prompt": "Dans l'onglet Code, le réglage « ___ » fait établir un plan à Claude avant toute modification.",
+          "options": [
+            "Accepter les modifications",
+            "Plan",
+            "Approuver manuellement",
+            "Local"
+          ],
+          "answerIndex": 1,
+          "explanation": "Trois niveaux d'autonomie existent : approuver manuellement, accepter les modifications, et Plan, qui produit un plan avant d'agir."
+        },
+        {
+          "id": "claude-101.3.5",
+          "type": "mcq",
+          "prompt": "Quelle différence existe-t-il entre les emplacements Local et Cloud de l'onglet Code ?",
+          "choices": [
+            "Le cloud utilise un dépôt GitHub et les sessions continuent application fermée",
+            "Le cloud s'exécute sur votre ordinateur, le local sur les serveurs d'Anthropic",
+            "Le local exige un dépôt GitHub, le cloud se contente d'un simple dossier",
+            "Le cloud est limité à la lecture du code, sans modification possible"
+          ],
+          "answerIndex": 0,
+          "explanation": "En local, Claude travaille sur un dossier de votre machine ; en cloud, il travaille sur un dépôt GitHub et les sessions continuent même application fermée."
+        },
+        {
+          "id": "claude-101.3.6",
+          "type": "mcq",
+          "prompt": "Parmi ces fonctions, laquelle relève de Chat dans l'application de bureau ?",
+          "choices": [
+            "La création de sous-agents parallèles pour traiter un gros dossier",
+            "L'accès à un dossier local pour y enregistrer directement les livrables",
+            "Le double appui sur Option (Mac) pour ouvrir Claude par-dessus le travail",
+            "Les tâches récurrentes exécutées chaque lundi matin"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'accès rapide, les captures d'écran, la dictée et les connecteurs de bureau sont propres à Chat. Dossier local, sous-agents et tâches planifiées relèvent de Cowork."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.4",
+      "title": "Introduction aux projets",
+      "summary": "Un projet est un espace de travail avec sa mémoire, ses conversations, sa base de connaissances et ses instructions. Il peut être partagé avec des collègues sur les forfaits Team et Enterprise.",
+      "keyPoints": [
+        "Les instructions d'un projet s'appliquent à toutes ses conversations",
+        "La base de connaissances évite de renvoyer les mêmes fichiers à chaque fois",
+        "Au-delà de la limite du contexte, Claude passe en recherche (RAG) pour récupérer l'utile",
+        "Niveaux de partage : peut afficher, peut modifier, propriétaire",
+        "Des noms de fichiers descriptifs aident Claude à retrouver l'information"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.4.1",
+          "type": "mcq",
+          "prompt": "Quel est le rôle des instructions d'un projet ?",
+          "choices": [
+            "Elles servent seulement à décrire le projet aux collègues qui le consultent",
+            "Elles ne valent que pour la première conversation créée dans le projet",
+            "Elles s'appliquent à chaque conversation et orientent ton, expertise et style",
+            "Elles remplacent les fichiers de la base de connaissances une fois enregistrées"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les instructions sont enregistrées une fois et s'appliquent à toutes les conversations du projet, en complément de vos préférences."
+        },
+        {
+          "id": "claude-101.4.2",
+          "type": "truefalse",
+          "prompt": "La description saisie lors de la création d'un projet est lue par Claude dans chaque conversation.",
+          "answer": false,
+          "explanation": "Claude ne voit pas directement cette description : elle sert à vous et à vos collègues pour comprendre l'objectif du projet."
+        },
+        {
+          "id": "claude-101.4.3",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il quand la base de connaissances approche la limite du contexte ?",
+          "choices": [
+            "Claude passe en recherche (RAG) et ne récupère que les extraits pertinents",
+            "Claude refuse tout nouveau fichier tant que d'anciens documents ne sont pas supprimés",
+            "Claude ignore sans prévenir les fichiers les plus anciens du projet",
+            "Claude résume chaque document en une phrase avant de le charger"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le projet bascule en mode de récupération (RAG), ce qui, d'après la leçon, multiplie la capacité jusqu'à 10 fois tout en maintenant la qualité."
+        },
+        {
+          "id": "claude-101.4.4",
+          "type": "mcq",
+          "prompt": "Un collaborateur peut consulter le projet, accéder à sa base de connaissances et discuter, sans rien modifier. Quel niveau de permission est-ce ?",
+          "choices": [
+            "Modification complète des instructions (« Can edit »)",
+            "Contrôle total, y compris la visibilité (propriétaire)",
+            "Accès limité aux seules conversations publiques du projet",
+            "Lecture avec droit de discussion (« Can view »)"
+          ],
+          "answerIndex": 3,
+          "explanation": "« Can view » donne un accès en lecture avec droit de discussion ; « Can edit » permet de modifier instructions et connaissances ; le propriétaire contrôle tout."
+        },
+        {
+          "id": "claude-101.4.5",
+          "type": "mcq",
+          "prompt": "Quelle bonne pratique la leçon recommande-t-elle pour nommer les fichiers du projet ?",
+          "choices": [
+            "Des noms courts et numérotés, pour limiter l'espace occupé dans le contexte",
+            "Des noms descriptifs, dont Claude se sert pour retrouver l'information",
+            "Des noms identiques, pour que Claude regroupe tous les documents ensemble",
+            "Des noms neutres, afin de ne pas influencer l'analyse du contenu"
+          ],
+          "answerIndex": 1,
+          "explanation": "Par exemple « Brand-Guidelines-Q4-2024.pdf » plutôt que « document1.pdf »."
+        },
+        {
+          "id": "claude-101.4.6",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre la création d'un projet.",
+          "items": [
+            "Cliquer sur « Nouveau projet » et lui donner un nom descriptif",
+            "Ajouter une brève description et choisir la visibilité",
+            "Rédiger et enregistrer les instructions du projet",
+            "Ajouter des documents à la base de connaissances"
+          ],
+          "explanation": "La leçon suit trois étapes : configurer le projet, ajouter les instructions, puis alimenter la base de connaissances."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.5",
+      "title": "Créer avec les Artefacts",
+      "summary": "Les artefacts sont des productions (documents, présentations, designs, outils) qui s'ouvrent à côté de la conversation, se modifient de trois façons, restent dans l'onglet Artefacts et se partagent par lien ou invitation.",
+      "keyPoints": [
+        "Claude Design, Slides et Docs couvrent designs, présentations et documents vivants",
+        "Trois modes de retouche : modifier directement, commenter, demander dans la conversation",
+        "Les artefacts sont privés tant qu'on ne les partage pas",
+        "Les graphiques d'un document sont un instantané : demander un rafraîchissement",
+        "Export possible vers d'autres formats, dont Google Slides et Google Docs"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.5.1",
+          "type": "mcq",
+          "prompt": "Que sont les artefacts selon la leçon ?",
+          "choices": [
+            "Des pièces jointes téléversées dans une conversation puis analysées par Claude",
+            "Des extraits de code que Claude garde en mémoire entre deux sessions",
+            "Des modèles de prompts enregistrés pour être réutilisés plus tard",
+            "Des productions de Claude (document, design) ouvertes à côté de la conversation"
+          ],
+          "answerIndex": 3,
+          "explanation": "Un artefact apparaît dans une fenêtre dédiée, prêt à être modifié, réutilisé ou partagé, et reste dans l'onglet Artefacts."
+        },
+        {
+          "id": "claude-101.5.2",
+          "type": "match",
+          "prompt": "Associez chaque outil à sa production.",
+          "pairs": [
+            {
+              "left": "Claude Design",
+              "right": "Landing pages, maquettes et prototypes d'interface"
+            },
+            {
+              "left": "Claude Slides",
+              "right": "Présentations exportables en PowerPoint, Google Slides ou PDF"
+            },
+            {
+              "left": "Claude Docs",
+              "right": "Documents vivants modifiables à plusieurs, exportables en .docx"
+            }
+          ],
+          "explanation": "Chaque outil cible un livrable courant ; ils peuvent se combiner dans une même conversation."
+        },
+        {
+          "id": "claude-101.5.3",
+          "type": "mcq",
+          "prompt": "Quelles sont les trois façons de modifier un artefact ?",
+          "choices": [
+            "Modifier directement, importer un fichier, ou régénérer l'artefact entier",
+            "Modifier directement, commenter pour Claude, ou demander dans la discussion",
+            "Commenter, exporter vers Word, ou relancer une nouvelle conversation",
+            "Demander dans la conversation, utiliser un connecteur, ou cloner l'artefact"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ces trois modes se combinent librement ; dans un document, on peut aussi mentionner Claude par @ dans un commentaire."
+        },
+        {
+          "id": "claude-101.5.4",
+          "type": "truefalse",
+          "prompt": "Les graphiques intégrés dans un document Claude Docs se mettent à jour automatiquement en temps réel depuis les outils connectés.",
+          "answer": false,
+          "explanation": "Ils sont un instantané : il faut demander à Claude de récupérer des données récentes pour actualiser le graphique."
+        },
+        {
+          "id": "claude-101.5.5",
+          "type": "mcq",
+          "prompt": "Sur les forfaits Pro et Max, que permet le partage d'un artefact ?",
+          "choices": [
+            "Le garder privé ou le partager par lien, sans exposer la conversation",
+            "Le partager uniquement avec les membres d'une même organisation vérifiée",
+            "Le rendre public avec l'historique complet de la conversation d'origine",
+            "Le partager seulement après validation par un administrateur"
+          ],
+          "answerIndex": 0,
+          "explanation": "Seul l'artefact est partagé, pas la conversation. Les destinataires ont besoin d'un compte Claude pour l'ouvrir."
+        },
+        {
+          "id": "claude-101.5.6",
+          "type": "blank",
+          "prompt": "Pour obtenir un artefact plutôt qu'une simple réponse de chat, mieux vaut demander le ___ et pas seulement le contenu.",
+          "options": [
+            "résumé",
+            "brouillon",
+            "livrable",
+            "plan"
+          ],
+          "answerIndex": 2,
+          "explanation": "« Résume nos résultats » donne une réponse de chat ; « transforme-les en document d'une page pour la direction » donne un artefact partageable."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.6",
+      "title": "Travailler avec les Skills",
+      "summary": "Un Skill est un dossier d'instructions, de scripts et de ressources que Claude charge à la demande. Anthropic fournit des Skills pour Excel, Word, PowerPoint et PDF ; vous pouvez créer les vôtres par conversation.",
+      "keyPoints": [
+        "Skills Anthropic intégrés : Excel, Word, PowerPoint, PDF, utilisés automatiquement",
+        "Les Skills personnalisés encodent un flux de travail répétable",
+        "Prérequis : activer l'exécution de code et la création de fichiers dans les paramètres",
+        "Les projets stockent des connaissances, les Skills exécutent des tâches",
+        "N'installer que des Skills de sources de confiance"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.6.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'un Skill ?",
+          "choices": [
+            "Un connecteur qui relie Claude à une application externe hébergée en ligne",
+            "Un historique de conversations épinglé que Claude relit à chaque session",
+            "Un dossier d'instructions, scripts et ressources chargé à la demande",
+            "Un modèle de langage spécialisé téléchargé en complément de Claude"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les Skills sont des « paquets d'expertise » qui apprennent à Claude à réaliser une tâche de la même façon à chaque fois."
+        },
+        {
+          "id": "claude-101.6.2",
+          "type": "mcq",
+          "prompt": "Quelle phrase résume la différence entre projets et Skills ?",
+          "choices": [
+            "Les projets stockent des connaissances, les Skills exécutent des tâches",
+            "Les projets exécutent des tâches, les Skills stockent des connaissances de référence",
+            "Les deux stockent des connaissances, seule la durée de conservation diffère",
+            "Les projets sont personnels, tandis que les Skills sont toujours partagés"
+          ],
+          "answerIndex": 0,
+          "explanation": "Un projet fournit le « quoi » (informations), un Skill fournit le « comment » (étapes, ordre, méthode)."
+        },
+        {
+          "id": "claude-101.6.3",
+          "type": "truefalse",
+          "prompt": "Pour utiliser les Skills intégrés d'Anthropic (Excel, Word, PowerPoint, PDF), il faut d'abord les ajouter manuellement à « vos skills ».",
+          "answer": false,
+          "explanation": "Les Skills intégrés d'Anthropic fonctionnent sans être ajoutés ; Claude les invoque automatiquement quand la demande s'y prête."
+        },
+        {
+          "id": "claude-101.6.4",
+          "type": "blank",
+          "prompt": "Les Skills exigent d'activer le réglage « ___ » dans Paramètres > Capacités.",
+          "options": [
+            "Mémoire à partir des conversations",
+            "Recherche web étendue",
+            "Aperçu des artefacts",
+            "Créer et modifier des fichiers"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ce réglage (parfois libellé « Exécution de code et création de fichiers ») donne accès à l'environnement isolé où les Skills s'exécutent."
+        },
+        {
+          "id": "claude-101.6.5",
+          "type": "order",
+          "prompt": "Ordonnez la création d'un Skill personnalisé par la conversation.",
+          "items": [
+            "Démarrer une conversation et décrire le Skill souhaité",
+            "Répondre aux questions de Claude sur son fonctionnement",
+            "Téléverser des documents de référence (modèles, guides de style)",
+            "Enregistrer le Skill avec le bouton de sauvegarde du fichier généré"
+          ],
+          "explanation": "Claude gère la structure technique : aucun codage n'est nécessaire."
+        },
+        {
+          "id": "claude-101.6.6",
+          "type": "mcq",
+          "prompt": "Quelle précaution de sécurité la leçon recommande-t-elle pour les Skills personnalisés ?",
+          "choices": [
+            "Les désactiver en permanence, car ils ne peuvent contenir que du texte",
+            "Se limiter aux sources de confiance et relire tout Skill externe",
+            "Les partager d'emblée avec l'équipe pour qu'elle les relise",
+            "Compter sur Anthropic, qui teste tous les Skills personnalisés"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les Skills peuvent contenir du code exécutable. Seuls les Skills intégrés sont testés et maintenus par Anthropic."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.7",
+      "title": "Connecter vos outils",
+      "summary": "Les connecteurs, fondés sur le standard ouvert MCP, donnent à Claude accès aux outils où vous travaillez : connecteurs web pour les services en ligne, extensions de bureau pour les fichiers locaux.",
+      "keyPoints": [
+        "MCP est un standard ouvert, comparé à l'USB-C de l'IA",
+        "Connecteurs web (Drive, Notion, Slack, Asana) et extensions de bureau (local)",
+        "Cinq étapes : trouver, connecter, s'authentifier, accorder les permissions, tester",
+        "Claude ne voit que ce que votre compte peut voir",
+        "Les connexions sont révocables à tout moment"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.7.1",
+          "type": "mcq",
+          "prompt": "Quel standard ouvert sert de base aux connecteurs, comparé à l'USB-C de l'IA ?",
+          "choices": [
+            "RAG (Retrieval-Augmented Generation)",
+            "OAuth, le protocole d'authentification des services",
+            "REST, l'interface standard des services web",
+            "MCP (Model Context Protocol)"
+          ],
+          "answerIndex": 3,
+          "explanation": "MCP permet à Claude de se relier à de nombreuses applications via une interface cohérente ; les développeurs peuvent créer des connecteurs pour tout outil."
+        },
+        {
+          "id": "claude-101.7.2",
+          "type": "mcq",
+          "prompt": "Quelle règle de choix la leçon donne-t-elle entre extension de bureau et connecteur web ?",
+          "choices": [
+            "Extension de bureau pour les services hébergés ; connecteur web pour les fichiers locaux",
+            "Extension pour les fichiers locaux ; connecteur web pour les services en ligne",
+            "Connecteur web pour les tâches simples ; extension de bureau pour les tâches complexes",
+            "Extension de bureau sur mobile ; connecteur web uniquement sur ordinateur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les extensions tournent localement via Claude Desktop (macOS, Windows) ; les connecteurs web relient Claude à des services cloud comme Notion ou Slack."
+        },
+        {
+          "id": "claude-101.7.3",
+          "type": "truefalse",
+          "prompt": "Connecter votre messagerie professionnelle donne à Claude accès aux boîtes mail de toute l'entreprise.",
+          "answer": false,
+          "explanation": "Claude ne peut atteindre que les données auxquelles votre propre compte a accès : connecter votre messagerie ne donne pas accès à la boîte de votre directeur."
+        },
+        {
+          "id": "claude-101.7.4",
+          "type": "order",
+          "prompt": "Ordonnez les étapes de configuration d'un connecteur web.",
+          "items": [
+            "Trouver le connecteur dans l'annuaire",
+            "Le connecter à Claude",
+            "S'authentifier sur la page de connexion du service",
+            "Accorder les permissions demandées",
+            "Tester avec une requête simple"
+          ],
+          "explanation": "Sur Team et Enterprise, un propriétaire doit d'abord ajouter le connecteur pour l'organisation."
+        },
+        {
+          "id": "claude-101.7.5",
+          "type": "blank",
+          "prompt": "Le connecteur Atlassian couvre à la fois Jira et ___.",
+          "options": [
+            "Confluence",
+            "Slack",
+            "Notion",
+            "Asana"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une entrée de l'annuaire représente un connecteur, pas une seule application : on cherche « Atlassian » plutôt que Jira ou Confluence."
+        },
+        {
+          "id": "claude-101.7.6",
+          "type": "mcq",
+          "prompt": "Comment révoquer l'accès d'un service connecté ?",
+          "choices": [
+            "Il faut supprimer le compte Claude puis le recréer",
+            "Seul un administrateur Anthropic peut retirer une connexion",
+            "Depuis la page des connecteurs, ou la sécurité du service",
+            "En désinstallant l'application de bureau puis en la réinstallant"
+          ],
+          "answerIndex": 2,
+          "explanation": "La déconnexion se fait depuis la page des connecteurs dans les paramètres du compte, ou via les paramètres de sécurité du service tiers."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.8",
+      "title": "Recherche intra-entreprise",
+      "summary": "Sur Team et Enterprise, la recherche intra-entreprise interroge les outils connectés de l'organisation (documents, messagerie, e-mails) et répond avec des sources citées, dans le respect des permissions existantes.",
+      "keyPoints": [
+        "Disponible sur Team et Enterprise, après configuration par un Owner",
+        "Fonctionne comme un projet préconfiguré pour toute l'organisation",
+        "Configuration : un connecteur de documents et un de messagerie, e-mail recommandé",
+        "Chaque utilisateur s'authentifie ensuite avec son propre compte",
+        "Ne montre que ce que l'utilisateur peut déjà voir ; les sources sont citées"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.8.1",
+          "type": "mcq",
+          "prompt": "Sur quels forfaits la recherche intra-entreprise est-elle disponible ?",
+          "choices": [
+            "Tous les forfaits payants, sans configuration préalable",
+            "Enterprise uniquement, via une demande auprès du support",
+            "Team et Enterprise, après configuration par un Owner",
+            "Free et Pro, en activant l'option dans les paramètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un Owner doit terminer la configuration initiale avant que les membres puissent l'utiliser. Free, Pro, Max et Ultra ne sont pas concernés."
+        },
+        {
+          "id": "claude-101.8.2",
+          "type": "mcq",
+          "prompt": "Quelles sources l'Owner choisit-il au minimum lors de la configuration ?",
+          "choices": [
+            "Un connecteur de documents et un de messagerie",
+            "Un connecteur d'e-mail et un connecteur de calendrier",
+            "Un connecteur CRM et un outil de gestion de projet",
+            "Un connecteur d'agenda et un annuaire d'entreprise"
+          ],
+          "answerIndex": 0,
+          "explanation": "Documents (Google Drive ou SharePoint) et messagerie (Slack ou Teams) sont requis ; un connecteur d'e-mail est recommandé mais facultatif."
+        },
+        {
+          "id": "claude-101.8.3",
+          "type": "truefalse",
+          "prompt": "La recherche intra-entreprise ne montre que les contenus auxquels l'utilisateur a déjà accès dans l'outil d'origine.",
+          "answer": true,
+          "explanation": "Les permissions de l'outil d'origine restent appliquées, les conversations restent privées et les données connectées ne sont ni indexées ni stockées à part."
+        },
+        {
+          "id": "claude-101.8.4",
+          "type": "blank",
+          "prompt": "Chaque réponse de la recherche intra-entreprise cite ses ___ pour que l'utilisateur puisse vérifier le contexte complet.",
+          "options": [
+            "auteurs",
+            "versions",
+            "brouillons",
+            "sources"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude combine les résultats des outils connectés en une réponse unique et cite toujours ses sources."
+        },
+        {
+          "id": "claude-101.8.5",
+          "type": "mcq",
+          "prompt": "Quelle question relève le mieux de la recherche intra-entreprise ?",
+          "choices": [
+            "Quel est le cours actuel d'une action cotée en bourse ?",
+            "Comment soumettre une note de frais ici ?",
+            "Quelle est l'adresse du siège social d'un concurrent ?",
+            "Comment résoudre cette équation du second degré ?"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elle sert aux questions propres à l'entreprise : politiques, processus, décisions passées, intégration de nouveaux arrivants."
+        },
+        {
+          "id": "claude-101.8.6",
+          "type": "mcq",
+          "prompt": "Comment la leçon décrit-elle la nature de cette fonction ?",
+          "choices": [
+            "Un moteur d'indexation qui copie les données de l'entreprise chez Anthropic",
+            "Un mode de recherche web réservé aux administrateurs de l'organisation",
+            "Un connecteur unique qui remplace Google Drive et SharePoint",
+            "Un projet préconfiguré pour toute l'organisation, dédié à la recherche"
+          ],
+          "answerIndex": 3,
+          "explanation": "Elle s'appuie sur des instructions personnalisées configurées par l'équipe Anthropic, contrairement à une conversation ordinaire avec connecteurs."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.9",
+      "title": "Recherche pour les analyses approfondies",
+      "summary": "Le mode Recherche mène plusieurs recherches enchaînées sur le web et les intégrations connectées, planifie son approche et produit un rapport avec citations. Il est réservé aux forfaits payants.",
+      "keyPoints": [
+        "Recherche agentique : plusieurs recherches qui s'appuient les unes sur les autres",
+        "Une exécution est plus longue qu'une réponse classique",
+        "Rapports avec citations vérifiables",
+        "Pour un fait rapide, une recherche web classique suffit",
+        "Des demandes précises (objectif, structure, contraintes) donnent de meilleurs rapports"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.9.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui distingue Recherche d'une simple recherche web ?",
+          "choices": [
+            "Une seule requête, exécutée plus lentement mais sur davantage de sites",
+            "Plusieurs recherches planifiées, chacune guidant la suivante",
+            "Des réponses sans citations, pour gagner du temps de lecture",
+            "Un accès aux seules sources internes, sans consulter le web"
+          ],
+          "answerIndex": 1,
+          "explanation": "Recherche explore plusieurs angles, peut lancer de nombreuses recherches et fusionne les résultats en un rapport cité."
+        },
+        {
+          "id": "claude-101.9.2",
+          "type": "mcq",
+          "prompt": "Pour quelle demande vaut-il mieux une recherche web classique que le mode Recherche ?",
+          "choices": [
+            "Obtenir un fait précis, comme l'adresse d'une entreprise",
+            "Comparer plusieurs prestataires selon cinq critères documentés",
+            "Rédiger un rapport de veille concurrentielle avec citations",
+            "Préparer un séminaire en croisant e-mails, agenda et documents"
+          ],
+          "answerIndex": 0,
+          "explanation": "Quand une ou deux sources suffisent et que la vitesse prime sur l'exhaustivité, la recherche web classique convient."
+        },
+        {
+          "id": "claude-101.9.3",
+          "type": "truefalse",
+          "prompt": "Le mode Recherche est disponible sur les forfaits payants (Pro, Max, Ultra, Team, Enterprise).",
+          "answer": true,
+          "explanation": "La leçon indique que Recherche est une fonction des forfaits payants."
+        },
+        {
+          "id": "claude-101.9.4",
+          "type": "order",
+          "prompt": "Ordonnez le fonctionnement de Recherche.",
+          "items": [
+            "Claude planifie son approche et découpe la demande",
+            "Claude enchaîne plusieurs recherches, chacune éclairant la suivante",
+            "Claude synthétise les résultats du web et des intégrations",
+            "Claude fournit des citations liées à chaque affirmation"
+          ],
+          "explanation": "Ces quatre étapes décrivent la démarche : planifier, chercher, synthétiser, citer."
+        },
+        {
+          "id": "claude-101.9.5",
+          "type": "mcq",
+          "prompt": "Comment améliorer une demande vague comme « parle-moi du marché des véhicules électriques » ?",
+          "choices": [
+            "La raccourcir en un mot-clé pour laisser Claude choisir l'angle",
+            "Demander un tableau unique plutôt qu'un rapport détaillé",
+            "Préciser les points à analyser, la structure et les contraintes",
+            "La répéter plusieurs fois pour obtenir des sources variées"
+          ],
+          "answerIndex": 2,
+          "explanation": "Nommez les acteurs, tendances et défis à analyser, la structure attendue et les contraintes (budget, délais, zone géographique)."
+        },
+        {
+          "id": "claude-101.9.6",
+          "type": "blank",
+          "prompt": "Pour lancer Recherche, on clique sur le bouton ___ en bas à gauche de la conversation, puis on choisit Recherche.",
+          "options": [
+            "micro",
+            "engrenage",
+            "+",
+            "crayon"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le menu « + » donne accès à Recherche, qui apparaît en surbrillance une fois activée."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.10",
+      "title": "Claude en action : cas d'utilisation par métier",
+      "summary": "La galerie de cas d'usage propose des exemples par métier (général, ventes, marketing, finance, RH, juridique, recherche), chacun avec un guide pas à pas à essayer immédiatement.",
+      "keyPoints": [
+        "Claude peut améliorer le travail dans de nombreux métiers",
+        "Chaque cas d'usage renvoie à un guide pas à pas de la galerie",
+        "Ventes : fiches concurrentielles, préparation de rendez-vous, rapports",
+        "Finance : modèles financiers, notes d'investissement, tableurs hérités",
+        "Objectif : repérer deux ou trois cas à essayer tout de suite"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.10.1",
+          "type": "mcq",
+          "prompt": "Où trouver la collection complète de cas d'usage avec guides pas à pas ?",
+          "choices": [
+            "Dans la galerie de cas d'usage",
+            "Dans l'onglet Artefacts de la barre latérale",
+            "Dans le répertoire des connecteurs de l'application",
+            "Dans la page des forfaits du compte"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon renvoie à la galerie de cas d'usage pour la collection complète d'idées pour le travail quotidien."
+        },
+        {
+          "id": "claude-101.10.2",
+          "type": "match",
+          "prompt": "Associez chaque métier à un cas d'usage de la leçon.",
+          "pairs": [
+            {
+              "left": "Ventes",
+              "right": "Constituer une bibliothèque de fiches concurrentielles"
+            },
+            {
+              "left": "Marketing",
+              "right": "Adapter un contenu à plusieurs plateformes"
+            },
+            {
+              "left": "Finance",
+              "right": "Rédiger des notes d'investissement"
+            },
+            {
+              "left": "Ressources humaines",
+              "right": "Créer des guides d'intégration pour les nouveaux arrivants"
+            }
+          ],
+          "explanation": "Chaque cas est détaillé dans un guide pas à pas de la galerie."
+        },
+        {
+          "id": "claude-101.10.3",
+          "type": "truefalse",
+          "prompt": "Chaque cas d'usage de la leçon renvoie à un guide pas à pas dans la galerie de cas d'usage.",
+          "answer": true,
+          "explanation": "La leçon indique que chaque cas d'usage est relié à un guide détaillé."
+        },
+        {
+          "id": "claude-101.10.4",
+          "type": "mcq",
+          "prompt": "Quel cas d'usage figure dans la catégorie Recherche ?",
+          "choices": [
+            "Construire un modèle financier détaillé avec projections",
+            "Suivre les échéances de la phase de découverte d'un dossier juridique",
+            "Préparer un rendez-vous commercial avec un prospect",
+            "Planifier une revue de littérature"
+          ],
+          "answerIndex": 3,
+          "explanation": "En recherche, la leçon cite la planification d'une revue de littérature et la vérification de statistiques à partir de données brutes."
+        },
+        {
+          "id": "claude-101.10.5",
+          "type": "blank",
+          "prompt": "Un cas d'usage général consiste à transformer vos règles de marque en ___ réutilisable.",
+          "options": [
+            "projet",
+            "Skill",
+            "connecteur",
+            "artefact"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon propose de packager des consignes de marque dans un Skill réutilisable."
+        },
+        {
+          "id": "claude-101.10.6",
+          "type": "mcq",
+          "prompt": "Quel est l'objectif de cette leçon ?",
+          "choices": [
+            "Maîtriser en détail la configuration de chaque connecteur proposé",
+            "Apprendre à écrire un Skill complet à partir d'un modèle fourni",
+            "Comparer les forfaits pour choisir celui adapté à chaque métier",
+            "Repérer deux ou trois cas à essayer et savoir où en trouver d'autres"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon vise à décrire deux ou trois cas d'usage immédiatement applicables et à indiquer la galerie pour la suite."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.11",
+      "title": "Autres moyens de travailler avec Claude",
+      "summary": "Claude.ai n'est qu'une interface : Claude Code, Claude dans Slack, Claude pour Microsoft 365 et Claude in Chrome l'apportent ailleurs ; Claude Design, lui, s'utilise désormais dans les conversations.",
+      "keyPoints": [
+        "Claude Code : agent de codage dans le terminal, un IDE, le navigateur ou Slack",
+        "Claude dans Slack : taguer Claude dans un canal ou un fil",
+        "Claude Design : prototypes depuis une description, un croquis ou une capture, dans toute conversation",
+        "Claude pour Microsoft 365 : volets latéraux dans Excel, PowerPoint, Word, Outlook",
+        "Claude in Chrome : extension réservée aux forfaits payants, pour des tâches à faible risque"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.11.1",
+          "type": "match",
+          "prompt": "Associez chaque surface à sa description.",
+          "pairs": [
+            {
+              "left": "Claude Code",
+              "right": "Agent de codage dans le terminal, un IDE, le navigateur ou Slack"
+            },
+            {
+              "left": "Claude dans Slack",
+              "right": "Taguer Claude pour résumer des fils et préparer des réunions"
+            },
+            {
+              "left": "Claude Design",
+              "right": "Prototypes d'interface issus d'une description ou d'une capture"
+            },
+            {
+              "left": "Claude in Chrome",
+              "right": "Extension qui ajoute Claude en volet latéral dans Chrome"
+            }
+          ],
+          "explanation": "Chaque surface apporte Claude à l'endroit où le travail se fait déjà."
+        },
+        {
+          "id": "claude-101.11.2",
+          "type": "mcq",
+          "prompt": "Que peut faire Claude pour Excel ?",
+          "choices": [
+            "Envoyer automatiquement vos classeurs par e-mail à votre équipe chaque soir",
+            "Tracer des erreurs comme #REF! ou des références circulaires et corriger",
+            "Remplacer Excel par un tableur propre à Claude, sans formules",
+            "Mettre à jour les données de votre CRM depuis une cellule du classeur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude pour Excel explique les formules, met à jour les hypothèses en préservant les dépendances et débogue les erreurs."
+        },
+        {
+          "id": "claude-101.11.3",
+          "type": "truefalse",
+          "prompt": "Claude in Chrome est disponible sur les forfaits payants (Pro, Max, Ultra, Team, Enterprise), mais pas sur le forfait gratuit.",
+          "answer": true,
+          "explanation": "Les administrateurs Team et Enterprise peuvent en plus l'activer ou le désactiver et restreindre les sites accessibles."
+        },
+        {
+          "id": "claude-101.11.4",
+          "type": "mcq",
+          "prompt": "Que recommande Anthropic pour Claude in Chrome ?",
+          "choices": [
+            "L'utiliser pour des tâches à faible risque sur des sites de confiance",
+            "L'utiliser surtout sur des sites bancaires, mieux protégés par défaut",
+            "Désactiver les demandes de confirmation pour gagner du temps",
+            "L'activer uniquement sur des sites que vous n'avez jamais visités"
+          ],
+          "answerIndex": 0,
+          "explanation": "La fréquence des confirmations dépend du mode de permission choisi, et certains sites à haut risque restent inaccessibles."
+        },
+        {
+          "id": "claude-101.11.5",
+          "type": "truefalse",
+          "prompt": "Claude Design n'est accessible que dans l'espace autonome claude.ai/design, pas dans les conversations.",
+          "answer": false,
+          "explanation": "Claude Design fonctionne dans toute conversation Claude (onglet Artefacts) ; la version autonome de Claude Design a été fermée le 14 décembre 2026."
+        },
+        {
+          "id": "claude-101.11.6",
+          "type": "blank",
+          "prompt": "Dans Slack, ___ permet de taguer Claude dans un canal ou un fil pour obtenir de l'aide.",
+          "options": [
+            "Claude Design",
+            "Claude pour Outlook",
+            "Claude Tag",
+            "Claude in Chrome"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude Tag intègre Claude à Slack : résumer des fils, préparer des réunions, passer un travail de code à Claude Code."
+        }
+      ]
+    },
+    {
+      "id": "claude-101.12",
+      "title": "Et maintenant ?",
+      "summary": "Récapitulatif du cours : premiers pas, meilleurs résultats, organisation du travail, extension de Claude, mise en pratique. La suite passe par la pratique sur une tâche récurrente réelle.",
+      "keyPoints": [
+        "Un prompt efficace : contexte, tâche, règles",
+        "L'itération et le discernement améliorent les résultats",
+        "Projets, artefacts et Skills organisent le travail",
+        "Connecteurs, recherche intra-entreprise et Recherche étendent la portée de Claude",
+        "Commencer par une tâche récurrente de la semaine, puis itérer"
+      ],
+      "questions": [
+        {
+          "id": "claude-101.12.1",
+          "type": "mcq",
+          "prompt": "Quelles quatre compétences composent le cadre d'AI Fluency récapitulé dans la leçon ?",
+          "choices": [
+            "Découverte, documentation, décision et déploiement",
+            "Délégation, diagnostic, discernement et durabilité",
+            "Délégation, description, discernement, diligence",
+            "Description, dialogue, discipline et diligence"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les quatre compétences sont Delegation, Description, Discernment et Diligence (utilisation éthique et responsable de l'IA)."
+        },
+        {
+          "id": "claude-101.12.2",
+          "type": "mcq",
+          "prompt": "Que recommande la leçon pour démarrer concrètement ?",
+          "choices": [
+            "Prendre une tâche récurrente de la semaine, observer et itérer",
+            "Attendre d'avoir configuré tous les connecteurs avant de commencer",
+            "Écrire d'abord un Skill complet pour chaque tâche récurrente",
+            "Lire l'ensemble de la documentation avant le premier test"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'étape la plus importante est de commencer à utiliser Claude, par exemple pour un e-mail, des notes de réunion ou un tableur."
+        },
+        {
+          "id": "claude-101.12.3",
+          "type": "truefalse",
+          "prompt": "Selon la leçon finale, Claude doit être vu comme un collaborateur et non comme un remplaçant.",
+          "answer": true,
+          "explanation": "Les meilleurs résultats viennent quand l'utilisateur apporte son expertise, son contexte et son jugement."
+        },
+        {
+          "id": "claude-101.12.4",
+          "type": "blank",
+          "prompt": "Un bon prompt comporte trois parties : le contexte, la tâche et les ___ (format, style).",
+          "options": [
+            "résultats",
+            "références",
+            "réponses",
+            "règles"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le contexte situe, la tâche décrit l'action, les règles fixent format et style."
+        },
+        {
+          "id": "claude-101.12.5",
+          "type": "mcq",
+          "prompt": "Quel cours gratuit la leçon cite-t-elle pour utiliser Claude dans des flux de développement ?",
+          "choices": [
+            "AI capabilities and limitations",
+            "Claude Code in action",
+            "Introduction to Claude Cowork",
+            "Claude Platform 101"
+          ],
+          "answerIndex": 1,
+          "explanation": "« Claude Code in action » est présenté comme le cours sur les flux de développement ; « Introduction to Claude Cowork » porte sur les tâches multi-étapes."
+        },
+        {
+          "id": "claude-101.12.6",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre les sections du cours récapitulées dans cette leçon.",
+          "items": [
+            "Premiers pas avec Claude",
+            "Obtenir de meilleurs résultats",
+            "Organiser votre travail",
+            "Étendre la portée de Claude",
+            "Mettre en pratique"
+          ],
+          "explanation": "Le récapitulatif suit l'ordre des sections du cours."
+        }
+      ]
+    }
+  ]
+}

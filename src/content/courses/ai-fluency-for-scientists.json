@@ -1,0 +1,3213 @@
+{
+  "slug": "ai-fluency-for-scientists",
+  "title": "AI Fluency for Scientists (beta)",
+  "url": "https://academy.claude.com/fr/courses/ai-fluency-for-scientists",
+  "track": "ai-fluency",
+  "level": "intermediaire",
+  "durationMin": 180,
+  "hasQuiz": false,
+  "hasBadge": false,
+  "lessonCountOfficial": 40,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "ai-fluency-for-scientists.0",
+      "title": "Programmer un rappel quotidien",
+      "summary": "Chaque module dure de 2 à 7 minutes : un module par jour ouvré permet de terminer le cours en environ huit semaines. On programme un rappel récurrent pour garder le rythme.",
+      "keyPoints": [
+        "Chaque module dure de 2 à 7 minutes",
+        "Un module par jour ouvré, soit environ huit semaines pour les 40 leçons",
+        "Trois façons de créer le rappel : tâche planifiée Claude, lien Google Agenda, fichier .ics",
+        "Si l'on manque un jour, on reprend là où l'on s'est arrêté"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.0.1",
+          "type": "mcq",
+          "prompt": "Quelle est la durée d'un module du cours ?",
+          "choices": [
+            "De 15 à 20 minutes",
+            "De 2 à 7 minutes",
+            "De 30 à 45 minutes",
+            "Environ une heure"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon indique que chaque module dure de 2 à 7 minutes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.0.2",
+          "type": "truefalse",
+          "prompt": "Après un jour manqué, la leçon conseille de reprendre là où l'on s'était arrêté.",
+          "answer": true,
+          "explanation": "La leçon précise : si vous manquez un jour, reprenez simplement là où vous en étiez."
+        },
+        {
+          "id": "ai-fluency-for-scientists.0.3",
+          "type": "blank",
+          "prompt": "Avec un module par jour ouvré, le cours se termine en environ huit ___.",
+          "options": [
+            "jours",
+            "mois",
+            "heures",
+            "semaines"
+          ],
+          "answerIndex": 3,
+          "explanation": "Un module par jour ouvré représente environ huit semaines pour les 40 leçons."
+        },
+        {
+          "id": "ai-fluency-for-scientists.0.4",
+          "type": "mcq",
+          "prompt": "Quelle option de rappel demande un forfait payant et peut devoir être activée par votre organisation ?",
+          "choices": [
+            "La tâche planifiée Claude",
+            "Le lien Google Agenda prérempli",
+            "Un fichier .ics importé dans l'agenda",
+            "Une alarme créée sur le téléphone"
+          ],
+          "answerIndex": 0,
+          "explanation": "La tâche planifiée créée dans claude.ai exige un forfait payant, et l'organisation peut devoir l'autoriser."
+        },
+        {
+          "id": "ai-fluency-for-scientists.0.5",
+          "type": "mcq",
+          "prompt": "Quel type de fichier demander à Claude pour un rappel dans Outlook ou Apple Agenda ?",
+          "choices": [
+            "Un fichier .csv",
+            "Un fichier .docx",
+            "Un fichier .ics",
+            "Un fichier .json"
+          ],
+          "answerIndex": 2,
+          "explanation": "Pour Outlook ou Apple Agenda, la leçon propose de demander à Claude un fichier de calendrier .ics à importer."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.1",
+      "title": "Découvrir comment les scientifiques utilisent l'IA",
+      "summary": "Quatre types de travail représentent environ 80 % des sessions de recherche sur Claude : trouver des idées, collecter des données, les analyser et rédiger. À chaque étape, c'est le scientifique qui décide qui fait quoi.",
+      "keyPoints": [
+        "Quatre types de travail : idées, collecte de données, analyse, rédaction",
+        "Environ 80 % des sessions de recherche sur Claude, d'après un rapport d'Anthropic",
+        "Dans chaque type, l'IA fait certaines étapes et le scientifique les autres",
+        "Exercice : faire diagrammer un flux de travail réel et étiqueter chaque étape"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.1.1",
+          "type": "mcq",
+          "prompt": "Selon la leçon, quels quatre types de travail représentent environ 80 % des sessions de recherche sur Claude ?",
+          "choices": [
+            "Idées, financement, enseignement, encadrement",
+            "Collecte, archivage, publication, partage de données",
+            "Analyse, programmation, traduction, présentation",
+            "Idées, collecte de données, analyse, rédaction"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ce sont les quatre types cités par la leçon. Dans le rapport d'Anthropic, ils pèsent ensemble environ 81 % des sessions sur Claude (analyse 33,7 %, rédaction 32,0 %, collecte 11,5 %, idées 4,2 %)."
+        },
+        {
+          "id": "ai-fluency-for-scientists.1.2",
+          "type": "truefalse",
+          "prompt": "Selon la leçon, il existe une seule bonne répartition des étapes entre l'IA et le scientifique.",
+          "answer": false,
+          "explanation": "La leçon dit qu'il n'y a pas de bonne réponse : c'est le scientifique qui décide de la répartition."
+        },
+        {
+          "id": "ai-fluency-for-scientists.1.3",
+          "type": "blank",
+          "prompt": "Dans chaque type de travail, l'IA prend certaines étapes, et c'est le ___ qui décide lesquelles.",
+          "options": [
+            "scientifique",
+            "fournisseur",
+            "modèle",
+            "relecteur"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon conclut : « vous décidez ce qui revient à chacun »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.1.4",
+          "type": "mcq",
+          "prompt": "Que demande le prompt de l'exercice à Claude, pour chaque type de travail ?",
+          "choices": [
+            "Rédiger l'article complet à partir de toutes vos données brutes",
+            "Classer les revues de votre domaine selon leur prestige",
+            "Prendre une tâche réelle, la diagrammer et répartir les étapes",
+            "Estimer le temps gagné grâce à l'IA sur toute une année de travail"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude choisit une tâche réelle de votre domaine, dessine le flux de travail dans la conversation et étiquette chaque étape (vous ou l'IA)."
+        },
+        {
+          "id": "ai-fluency-for-scientists.1.5",
+          "type": "truefalse",
+          "prompt": "Dans l'exercice, il faut repérer une étape confiée à l'IA que l'on garderait, et une étape à soi que l'on céderait volontiers.",
+          "answer": true,
+          "explanation": "C'est la réflexion demandée après le diagramme, sans « bonne » réponse."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.2",
+      "title": "Trouver des premiers cas d'usage de l'IA",
+      "summary": "Avant d'ouvrir Claude, on répond seul à trois questions : ce qui prend trop de temps, ce que l'on ferait avec plus de temps, ce que l'on veut garder. Claude aide à affiner, puis on écrit deux lignes à mettre à jour.",
+      "keyPoints": [
+        "Trois questions avant d'ouvrir Claude : ce qui prend trop de temps, ce que l'on ferait avec du temps illimité, ce que l'on garde",
+        "Garder peut s'expliquer par le besoin de jugement ou le désir de préserver ses compétences",
+        "Claude aide à affiner les réponses en conseillant comment l'IA peut aider",
+        "Deux lignes à conserver : ce que l'IA aide à faire, ce que l'on garde, à mettre à jour"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.2.1",
+          "type": "order",
+          "prompt": "Classez les trois étapes de la leçon.",
+          "items": [
+            "Répondre seul aux trois questions",
+            "Demander à Claude d'affiner les réponses",
+            "Écrire deux lignes : ce que l'IA aide à faire et ce que l'on garde"
+          ],
+          "explanation": "On réfléchit d'abord seul, on consulte ensuite Claude, puis on consigne sa position en deux lignes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.2.2",
+          "type": "mcq",
+          "prompt": "Laquelle de ces questions fait partie des trois posées avant d'ouvrir Claude ?",
+          "choices": [
+            "Quels collègues utilisent déjà l'IA ?",
+            "Que ferais-je avec un temps illimité ?",
+            "Quel outil mon institution a-t-elle acheté ?",
+            "Combien d'articles dois-je publier cette année ?"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les trois questions : ce qui prend trop de temps, ce que l'on ferait avec un temps illimité, ce que l'on veut garder pour soi."
+        },
+        {
+          "id": "ai-fluency-for-scientists.2.3",
+          "type": "truefalse",
+          "prompt": "Les deux lignes écrites à la fin sont à mettre à jour à mesure que l'on apprend.",
+          "answer": true,
+          "explanation": "La leçon recommande de les actualiser au fil de l'apprentissage."
+        },
+        {
+          "id": "ai-fluency-for-scientists.2.4",
+          "type": "blank",
+          "prompt": "Troisième question : qu'est-ce que je veux continuer à faire ___ ?",
+          "options": [
+            "en équipe",
+            "en dernier",
+            "moi-même",
+            "à l'oral"
+          ],
+          "answerIndex": 2,
+          "explanation": "Il s'agit du travail que l'on garde plutôt que de le confier à l'IA."
+        },
+        {
+          "id": "ai-fluency-for-scientists.2.5",
+          "type": "mcq",
+          "prompt": "Pourquoi, d'après la leçon, garder certaines tâches pour soi ?",
+          "choices": [
+            "Elles demandent votre jugement ou préservent vos compétences",
+            "Ce sont celles qui prennent le plus de temps dans la semaine",
+            "L'outil refuse de les traiter, quelle que soit la demande",
+            "Votre établissement les réserve aux chercheurs seniors"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon cite le besoin de jugement ou la volonté de garder ses propres compétences affûtées."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.3",
+      "title": "Lire la politique de confidentialité de votre outil d'IA",
+      "summary": "Avant de partager des données, on lit la politique de confidentialité de l'outil. On demande à Claude comment les données sont utilisées, stockées et si elles entraînent des modèles, puis on vérifie chaque extrait cité.",
+      "keyPoints": [
+        "Lire la politique de confidentialité de tout outil d'IA avec lequel on partage des données",
+        "Deux questions à Claude, qui doit répondre d'après le seul document, en citant des extraits",
+        "Vérifier chaque extrait dans la politique complète, section entière comprise",
+        "Plans Team et Enterprise : conditions commerciales et addendum, ou accord de l'institution",
+        "Les politiques changent : les relire de temps en temps"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.3.1",
+          "type": "mcq",
+          "prompt": "Que faire des passages que Claude cite dans la politique ?",
+          "choices": [
+            "Les accepter, puisqu'ils sont cités entre guillemets par Claude",
+            "Les retrouver dans le texte et lire la section entière",
+            "Les remplacer par un résumé fourni par Claude",
+            "Les comparer à ceux d'un autre assistant"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude indique où regarder, mais c'est la politique elle-même qui fait foi : on vérifie chaque extrait."
+        },
+        {
+          "id": "ai-fluency-for-scientists.3.2",
+          "type": "truefalse",
+          "prompt": "Les règles de votre établissement ou de vos financeurs peuvent être plus strictes que la politique du fournisseur.",
+          "answer": true,
+          "explanation": "La politique décrit seulement ce que fait le fournisseur ; établissement, financeurs et accords déterminent ce que vous pouvez partager."
+        },
+        {
+          "id": "ai-fluency-for-scientists.3.3",
+          "type": "blank",
+          "prompt": "Les politiques ___ : il faut donc les relire de temps en temps.",
+          "options": [
+            "se périment",
+            "se contredisent",
+            "se répètent",
+            "changent"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon rappelle que les politiques changent."
+        },
+        {
+          "id": "ai-fluency-for-scientists.3.4",
+          "type": "mcq",
+          "prompt": "Sur un plan Team ou Enterprise, quels termes peuvent s'appliquer ?",
+          "choices": [
+            "La politique grand public, identique pour tous les plans et tous les pays",
+            "Les conditions générales du navigateur utilisé pour se connecter à Claude",
+            "Les conditions commerciales et l'addendum, ou l'accord de l'institution",
+            "Les conditions de la version gratuite, appliquées à tous les plans payants"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon indique que ces plans relèvent des conditions commerciales et de l'addendum sur le traitement des données d'Anthropic, ou d'un accord de l'institution ; l'administrateur dit lequel s'applique."
+        },
+        {
+          "id": "ai-fluency-for-scientists.3.5",
+          "type": "mcq",
+          "prompt": "Claude ne parvient pas à ouvrir le lien de la politique. Que faire ?",
+          "choices": [
+            "Activer la recherche web ou joindre le document",
+            "Lui demander de répondre de mémoire",
+            "Coller uniquement le titre de la politique",
+            "Changer de modèle sans autre action"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon propose d'activer la recherche web ou de joindre le document, et de demander à Claude de répondre uniquement d'après ce texte."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.4",
+      "title": "Décider quelles données partager avec l'IA",
+      "summary": "Trois questions avant de partager : à qui sont les données, peuvent-elles identifier une personne, votre accord avec l'outil les couvre-t-il. On trie en quatre bacs, et on peut faire écrire du code sur un jeu factice.",
+      "keyPoints": [
+        "Trois questions : à qui sont les données, identifient-elles une personne, l'accord avec l'outil les couvre-t-il",
+        "Quatre bacs : partager, modifier d'abord, demander d'abord, ne pas partager",
+        "Le tri de la leçon est un exemple, pas une règle : politique et accords de l'établissement font foi",
+        "Faire générer du code sur un jeu factice de 40 lignes, puis l'exécuter soi-même sur les vraies données",
+        "Rédiger un fichier de règles de partage, avec « demander d'abord » en cas de doute"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.4.1",
+          "type": "match",
+          "prompt": "Associez chaque bac de tri à son sens.",
+          "pairs": [
+            {
+              "left": "Partager",
+              "right": "Envoyer tel quel à l'outil"
+            },
+            {
+              "left": "Modifier d'abord",
+              "right": "Transformer les données avant l'envoi"
+            },
+            {
+              "left": "Demander d'abord",
+              "right": "Obtenir un avis avant de décider"
+            },
+            {
+              "left": "Ne pas partager",
+              "right": "Garder hors de l'outil"
+            }
+          ],
+          "explanation": "Ce sont les quatre bacs de l'exercice de tri de la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.4.2",
+          "type": "mcq",
+          "prompt": "Laquelle de ces questions fait partie des trois posées avant de partager ?",
+          "choices": [
+            "Le fichier dépasse-t-il une taille d'environ 10 Mo ?",
+            "Les données ont-elles déjà été publiées ailleurs ?",
+            "Mon accord avec cet outil couvre-t-il ces données ?",
+            "Un collègue utilise-t-il déjà cet outil de son côté ?"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les trois questions : à qui sont les données, pourraient-elles identifier une personne, l'accord avec l'outil les couvre-t-il."
+        },
+        {
+          "id": "ai-fluency-for-scientists.4.3",
+          "type": "truefalse",
+          "prompt": "Le tri proposé dans la leçon constitue une règle à appliquer telle quelle, partout.",
+          "answer": false,
+          "explanation": "La leçon précise que c'est « son » tri, pas une règle : la politique de l'établissement et les accords décident."
+        },
+        {
+          "id": "ai-fluency-for-scientists.4.4",
+          "type": "blank",
+          "prompt": "On demande à Claude un jeu de données ___ de 40 lignes et du code d'analyse, sans partager les vraies données.",
+          "options": [
+            "chiffré",
+            "compressé",
+            "complet",
+            "factice"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le fichier factice sert à tester le code, que l'on exécute ensuite soi-même sur son ordinateur."
+        },
+        {
+          "id": "ai-fluency-for-scientists.4.5",
+          "type": "truefalse",
+          "prompt": "Le code produit sur le jeu factice est exécuté par soi-même, hors de Claude, sur les vraies données.",
+          "answer": true,
+          "explanation": "On vérifie aussi les erreurs et résultats avant de les recoller, pour n'y laisser aucune donnée protégée."
+        },
+        {
+          "id": "ai-fluency-for-scientists.4.6",
+          "type": "mcq",
+          "prompt": "Vous avez un doute sur un type de données. Quelle mention porter dans votre fichier de règles ?",
+          "choices": [
+            "« Partager »",
+            "« Demander d'abord »",
+            "« Modifier d'abord »",
+            "« Ne pas partager »"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude ne connaît pas la politique de votre établissement : ce qui est incertain est marqué « demander d'abord »."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.5",
+      "title": "Vérifier si votre équipe peut être vérifiée pour les sciences du vivant",
+      "summary": "Les modèles généralistes bloquent par précaution certaines requêtes de biologie. Le programme bêta de vérification offre des garde-fous plus permissifs ; seul un administrateur peut candidater, et le cours n'en dépend pas.",
+      "keyPoints": [
+        "Les garde-fous des modèles généralistes peuvent interrompre des travaux de recherche ordinaires",
+        "Le Life Sciences Verification Program donne accès aux modèles les plus capables avec des garde-fous affinés",
+        "Seul un administrateur peut candidater ; tous ne sont pas invités pendant la bêta",
+        "Le cours ne nécessite pas la vérification",
+        "La page d'aide du programme fait foi : les conditions changent"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.5.1",
+          "type": "truefalse",
+          "prompt": "Seul un administrateur peut candidater au programme de vérification.",
+          "answer": true,
+          "explanation": "La leçon le précise : l'organisation peut manifester son intérêt, mais seul un administrateur peut candidater."
+        },
+        {
+          "id": "ai-fluency-for-scientists.5.2",
+          "type": "mcq",
+          "prompt": "Que propose le programme de vérification aux organisations vérifiées ?",
+          "choices": [
+            "Des crédits d'API gratuits pour tous les laboratoires de recherche",
+            "Les modèles les plus capables, avec des garde-fous plus permissifs",
+            "Un badge de certification reconnu par les revues scientifiques",
+            "La suppression de toute protection sur les sujets de biologie"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les organisations vérifiées accèdent aux modèles les plus capables avec un ensemble de garde-fous affinés, plus permissifs pour la biologie."
+        },
+        {
+          "id": "ai-fluency-for-scientists.5.3",
+          "type": "mcq",
+          "prompt": "Où trouver l'autorité sur les conditions du programme, qui est en bêta ?",
+          "choices": [
+            "Dans les conditions du plan personnel",
+            "Dans ce cours, mis à jour chaque semaine",
+            "Auprès du service informatique de l'université",
+            "Sur la page d'aide du programme"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon indique que les conditions changent et que la page d'aide du programme fait foi."
+        },
+        {
+          "id": "ai-fluency-for-scientists.5.4",
+          "type": "blank",
+          "prompt": "Pour suivre ce cours, la vérification des sciences du vivant est ___.",
+          "options": [
+            "facultative",
+            "obligatoire",
+            "automatique",
+            "payante"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon précise que le cours ne nécessite pas la vérification."
+        },
+        {
+          "id": "ai-fluency-for-scientists.5.5",
+          "type": "mcq",
+          "prompt": "Un laboratoire académique est sur des plans personnels. Que suggère la leçon ?",
+          "choices": [
+            "Candidater sans passer par un administrateur",
+            "Demander à Claude de contourner les garde-fous",
+            "Regarder d'abord le Team Plan for Scientists",
+            "Attendre la fin de la bêta pour agir"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les laboratoires académiques et à but non lucratif sur plans personnels peuvent d'abord examiner le Team Plan for Scientists."
+        },
+        {
+          "id": "ai-fluency-for-scientists.5.6",
+          "type": "truefalse",
+          "prompt": "Pendant la bêta, l'invitation à rejoindre le programme est ouverte à tout laboratoire intéressé.",
+          "answer": false,
+          "explanation": "La leçon indique que tout le monde n'est pas invité pendant la bêta."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.6",
+      "title": "Donner à l'IA le bon contexte",
+      "summary": "Le contexte est tout ce que Claude lit avant de répondre : le message, la conversation et les fichiers joints. On compare deux prompts, avec et sans rôle et domaine, puis on ajuste : le moins de contexte nécessaire.",
+      "keyPoints": [
+        "Contexte : le message, le reste de la conversation et les fichiers joints",
+        "Sans mémoire, une nouvelle conversation repart de zéro",
+        "Comparer deux prompts : le second précise le rôle, le domaine et le type de sources voulu",
+        "Trois critères de comparaison : pertinence, surprise, adéquation",
+        "Fournir assez de contexte pour juger ce qui compte, sans biaiser la réponse"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.6.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce que le « contexte » pour Claude ?",
+          "choices": [
+            "Uniquement le dernier message envoyé",
+            "Le message et les fichiers, sans le reste de la conversation",
+            "Seulement les fichiers joints et les réglages du compte",
+            "Le message, le reste de la conversation et les fichiers joints"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude lit tout ce qui est fourni : message, conversation entière et pièces jointes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.6.2",
+          "type": "order",
+          "prompt": "Classez les étapes de l'exercice de comparaison.",
+          "items": [
+            "Poser la même question dans deux onglets",
+            "Ajouter rôle et domaine dans le second prompt",
+            "Attendre les deux réponses et les comparer côte à côte"
+          ],
+          "explanation": "On pose la question, on enrichit le second prompt, puis on compare les deux résultats."
+        },
+        {
+          "id": "ai-fluency-for-scientists.6.3",
+          "type": "truefalse",
+          "prompt": "Plus on fournit de contexte, meilleure est la réponse.",
+          "answer": false,
+          "explanation": "Il faut assez de contexte pour juger ce qui compte, mais pas trop : trop d'informations peuvent biaiser la réponse de Claude."
+        },
+        {
+          "id": "ai-fluency-for-scientists.6.4",
+          "type": "blank",
+          "prompt": "Règle de la leçon : fournir la quantité ___ de contexte dont l'IA a besoin pour bien faire la tâche.",
+          "options": [
+            "minimale",
+            "maximale",
+            "habituelle",
+            "totale"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon recommande le moins de contexte nécessaire, ajusté avec la pratique."
+        },
+        {
+          "id": "ai-fluency-for-scientists.6.5",
+          "type": "mcq",
+          "prompt": "Toutes les lignes du second tableau sont ce que vous attendiez. Que faire ?",
+          "choices": [
+            "Ajouter encore du contexte dans la même conversation pour confirmer",
+            "Conclure que la recherche bibliographique est exhaustive",
+            "Retirer du détail et relancer dans une nouvelle conversation",
+            "Passer le tableau en liste à puces"
+          ],
+          "answerIndex": 2,
+          "explanation": "Si tout est attendu, on retire des détails et on relance dans une nouvelle conversation ; si peu de lignes sont pertinentes, on ajoute sa question, son système modèle ou sa méthode."
+        },
+        {
+          "id": "ai-fluency-for-scientists.6.6",
+          "type": "mcq",
+          "prompt": "Que signifie le critère « surprise » lors de la comparaison ?",
+          "choices": [
+            "Les liens du premier tableau ne s'ouvrent pas correctement",
+            "Le second tableau a une ligne que vous n'auriez pas cherchée",
+            "Claude a posé une question avant de répondre à la demande",
+            "La réponse est arrivée plus vite que prévu au départ"
+          ],
+          "answerIndex": 1,
+          "explanation": "« Surprise » : le second tableau révèle-t-il une ligne que vous n'auriez pas cherchée vous-même ?"
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.7",
+      "title": "Fixer un objectif clair pour vous et pour l'IA",
+      "summary": "Un même sujet cadré par des objectifs différents donne des plans différents. On compare trois objectifs, on change celui de Claude en cours de route, puis on garde une conversation dédiée, renommée et épinglée.",
+      "keyPoints": [
+        "Le même sujet donne des plans différents selon l'objectif énoncé",
+        "On peut changer l'objectif donné à Claude sans changer le sien",
+        "Un objectif mal défini réduit les chances d'obtenir quelque chose d'utile ; cela s'apprend",
+        "Conversation dédiée, renommée et épinglée, relue en entier par Claude à chaque message"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.7.1",
+          "type": "mcq",
+          "prompt": "Dans l'onglet 3, qu'est-ce qui change à la deuxième étape de l'exercice ?",
+          "choices": [
+            "Votre propre objectif, qui passe de la qualité à la vitesse",
+            "Le modèle utilisé, remplacé par un modèle plus puissant",
+            "L'objectif donné à Claude : cinq expériences avec hypothèse",
+            "Le rôle indiqué, qui devient celui d'un étudiant"
+          ],
+          "answerIndex": 2,
+          "explanation": "On change l'objectif de Claude (cinq expériences, chacune avec une hypothèse claire) ; l'objectif de l'utilisateur reste le même."
+        },
+        {
+          "id": "ai-fluency-for-scientists.7.2",
+          "type": "truefalse",
+          "prompt": "Dans les trois onglets du départ, seul le rôle de l'utilisateur change d'un prompt à l'autre.",
+          "answer": false,
+          "explanation": "Ce sont les objectifs qui diffèrent : comprendre l'IA, accélérer son travail, améliorer sa qualité."
+        },
+        {
+          "id": "ai-fluency-for-scientists.7.3",
+          "type": "blank",
+          "prompt": "Si vous avez l'impression de tourner en rond avec l'IA, prenez le temps de réfléchir à vos ___.",
+          "options": [
+            "objectifs",
+            "habitudes",
+            "sources",
+            "réglages"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon invite à vérifier que ses objectifs sont les bons."
+        },
+        {
+          "id": "ai-fluency-for-scientists.7.4",
+          "type": "mcq",
+          "prompt": "Pourquoi réutiliser la conversation renommée et épinglée tout au long du cours ?",
+          "choices": [
+            "Les chats épinglés ne consomment aucune place dans la fenêtre de contexte",
+            "Claude relit tout le fil et garde la trace de vos cinq expériences",
+            "Seul un chat épinglé peut activer la mémoire de Claude",
+            "Une conversation renommée est protégée contre la suppression"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude lit toute la conversation à chaque fois : elle conserve donc votre travail et vos cinq expériences."
+        },
+        {
+          "id": "ai-fluency-for-scientists.7.5",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il quand la conversation devient très longue ?",
+          "choices": [
+            "Claude refuse de poursuivre l'échange tant qu'il n'est pas vidé",
+            "Claude supprime les fichiers joints",
+            "Claude relit encore chaque message mot pour mot",
+            "Claude travaille à partir d'un résumé des premières parties"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon indique que, si le chat est très long, Claude s'appuie sur un résumé des parties anciennes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.7.6",
+          "type": "truefalse",
+          "prompt": "Définir le bon objectif n'est pas trivial et s'apprend par la pratique.",
+          "answer": true,
+          "explanation": "Si aucun prompt n'a donné de résultat utile, la leçon conseille de trouver un autre objectif et de réessayer."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.8",
+      "title": "Changer sa façon de poser des questions pour obtenir des réponses vérifiables",
+      "summary": "Une réponse de l'IA vient de probabilités : à qui demande un nombre au hasard entre 1 et 10, elle répond souvent 7. Faire écrire et exécuter un programme, ou demander les hypothèses d'un classement, rend la réponse vérifiable.",
+      "keyPoints": [
+        "Les réponses viennent de probabilités statistiques, apprises dans des textes humains",
+        "Un nombre « au hasard » entre 1 et 10 donne souvent 7 chez Claude",
+        "Faire écrire et exécuter un programme donne un hasard authentique",
+        "Demander un modèle de priorisation modifiable, avec ses hypothèses, puis en changer une"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.8.1",
+          "type": "mcq",
+          "prompt": "Quel nombre Claude donne-t-il le plus souvent quand on lui demande un nombre au hasard entre 1 et 10 ?",
+          "choices": [
+            "7",
+            "3",
+            "5",
+            "10"
+          ],
+          "answerIndex": 0,
+          "explanation": "Il reflète la réponse la plus probable, comme les humains qui choisissent 7 plus souvent que tout autre nombre."
+        },
+        {
+          "id": "ai-fluency-for-scientists.8.2",
+          "type": "mcq",
+          "prompt": "Comment obtenir un hasard authentique avec Claude ?",
+          "choices": [
+            "Lui demander de répondre très vite, sans réfléchir",
+            "Reposer la question dans la même conversation jusqu'à varier",
+            "Lui faire écrire et exécuter un petit programme générateur",
+            "Lui demander un nombre « vraiment » aléatoire en majuscules"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le programme tire réellement le nombre, au lieu de prédire la réponse la plus probable."
+        },
+        {
+          "id": "ai-fluency-for-scientists.8.3",
+          "type": "truefalse",
+          "prompt": "Dans les graphiques de la leçon, toutes les barres correspondent à des mesures de l'étude de Kubovy et Psotka.",
+          "answer": false,
+          "explanation": "La leçon précise que seul le chiffre de 28 % vient de l'étude de Kubovy et Psotka (1976) ; les autres barres illustrent l'idée et n'ont pas été mesurées."
+        },
+        {
+          "id": "ai-fluency-for-scientists.8.4",
+          "type": "blank",
+          "prompt": "Pour obtenir un hasard authentique, on demande à Claude d'écrire puis d'___ un petit programme générateur.",
+          "options": [
+            "commenter",
+            "documenter",
+            "archiver",
+            "exécuter"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude écrit un court programme, l'exécute et rapporte le résultat : il ne prédit plus la réponse la plus probable."
+        },
+        {
+          "id": "ai-fluency-for-scientists.8.5",
+          "type": "mcq",
+          "prompt": "Pour valider un classement d'expériences proposé par Claude, que lui demander ?",
+          "choices": [
+            "Un classement plus long, avec dix expériences au lieu de cinq",
+            "Un modèle de priorisation modifiable, avec la liste de ses hypothèses",
+            "La même réponse reformulée avec plus d'assurance",
+            "Un résumé des textes qui ont servi à son entraînement"
+          ],
+          "answerIndex": 1,
+          "explanation": "On peut ainsi changer une hypothèse et regarder si une autre expérience passe en tête."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.9",
+      "title": "Donner à Claude un contexte persistant",
+      "summary": "Une instruction donnée dans un chat ne suit pas dans une nouvelle conversation sans mémoire. On l'ajoute aux instructions permanentes des Paramètres, puis on la supprime : on apprend à construire un système de contexte.",
+      "keyPoints": [
+        "Construire un système où Claude accède au contexte voulu sans repartir de zéro",
+        "Les instructions permanentes, dans les Paramètres, en sont une façon",
+        "Les capacités évoluent : tester, et demander à Claude pourquoi quelque chose échoue",
+        "On supprime l'instruction d'exemple à la fin"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.9.1",
+          "type": "order",
+          "prompt": "Classez les étapes de l'expérience sur les tableaux.",
+          "items": [
+            "Demander des réponses en tableau dans la conversation du cours",
+            "Poser la même question dans un nouveau chat sans mémoire : pas de tableau",
+            "Ajouter l'instruction dans les Paramètres",
+            "Reposer la question dans un nouveau chat sans mémoire : tableau obtenu",
+            "Supprimer l'instruction d'exemple des Paramètres"
+          ],
+          "explanation": "On constate d'abord la limite, on ajoute l'instruction permanente, on teste de nouveau, puis on nettoie."
+        },
+        {
+          "id": "ai-fluency-for-scientists.9.2",
+          "type": "mcq",
+          "prompt": "Où ajouter une instruction permanente que Claude suivra dans toutes les conversations ?",
+          "choices": [
+            "Dans le nom de la conversation du cours",
+            "Dans les Paramètres de Claude",
+            "Dans la section « Épinglés » de la barre latérale",
+            "Dans la description d'un profil public"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude, interrogé sur le problème, renvoie vers les Paramètres pour ajouter l'instruction permanente."
+        },
+        {
+          "id": "ai-fluency-for-scientists.9.3",
+          "type": "truefalse",
+          "prompt": "Une instruction donnée dans une conversation s'applique d'office à toutes les nouvelles conversations, mémoire désactivée.",
+          "answer": false,
+          "explanation": "Dans la leçon, le nouveau chat sans mémoire ne répond pas en tableau tant que l'instruction n'est pas ajoutée aux Paramètres."
+        },
+        {
+          "id": "ai-fluency-for-scientists.9.4",
+          "type": "blank",
+          "prompt": "À la fin de l'exercice, on ___ l'instruction de tableau des Paramètres, car ce n'était qu'un exemple.",
+          "options": [
+            "conserve",
+            "partage",
+            "archive",
+            "supprime"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon demande de retirer cette instruction, puis de dire à Claude d'arrêter les tableaux."
+        },
+        {
+          "id": "ai-fluency-for-scientists.9.5",
+          "type": "mcq",
+          "prompt": "Le nouveau chat ne donne pas de tableau. Quelle démarche la leçon conseille-t-elle ?",
+          "choices": [
+            "Décrire le problème à Claude et demander un guide pas à pas",
+            "Répéter le même prompt jusqu'à obtenir un tableau",
+            "Conclure que Claude ne sait pas faire de tableaux",
+            "Réinstaller l'application avant de réessayer"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon invite à tester les limites et à demander à Claude pourquoi quelque chose échoue."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.10",
+      "title": "Comprendre le fonctionnement de la mémoire de Claude",
+      "summary": "La mémoire reporte du contexte d'une conversation à l'autre, et c'est Claude qui décide de ce qu'elle garde. On la relit dans les Paramètres, puis on compare mémoire et dossier de fichiers que l'on gère soi-même.",
+      "keyPoints": [
+        "La mémoire reporte du contexte entre conversations ; active par défaut sur les plans personnels",
+        "Claude décide de ce qui est retenu ; avec des fichiers, c'est vous",
+        "Relire la mémoire : informations fausses ou périmées, à supprimer, ou manquantes",
+        "Mémoire sans effort mais à relire ; fichiers précis et portables mais à entretenir"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.10.1",
+          "type": "mcq",
+          "prompt": "Qui décide de ce qui est enregistré dans la mémoire de Claude ?",
+          "choices": [
+            "Vous, via un fichier de notes",
+            "L'administrateur de votre organisation",
+            "Claude, d'après ce que vous partagez",
+            "Anthropic, via le prompt système"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon résume : la mémoire est du contexte persistant, et Claude décide de ce qui y entre."
+        },
+        {
+          "id": "ai-fluency-for-scientists.10.2",
+          "type": "match",
+          "prompt": "Associez chaque élément à sa caractéristique.",
+          "pairs": [
+            {
+              "left": "Mémoire",
+              "right": "Sans effort, mais Claude choisit ce qui est gardé"
+            },
+            {
+              "left": "Dossier de fichiers",
+              "right": "Contenu exact et portable, à tenir à jour"
+            },
+            {
+              "left": "Information erronée en mémoire",
+              "right": "À modifier ou supprimer dans les Paramètres"
+            },
+            {
+              "left": "Information importante manquante",
+              "right": "À faire retenir à Claude ou à stocker en fichier"
+            }
+          ],
+          "explanation": "Ce sont les comparaisons et points de contrôle de la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.10.3",
+          "type": "truefalse",
+          "prompt": "Sur les plans personnels, la mémoire est désactivée par défaut.",
+          "answer": false,
+          "explanation": "La mémoire est activée par défaut sur les plans personnels ; sur les plans payants, Claude peut aussi chercher dans les anciennes conversations."
+        },
+        {
+          "id": "ai-fluency-for-scientists.10.4",
+          "type": "blank",
+          "prompt": "Une information fausse ou périmée en mémoire sera réutilisée : il faut donc la ___ ou la supprimer.",
+          "options": [
+            "archiver",
+            "dupliquer",
+            "ignorer",
+            "modifier"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude continue d'agir sur ce qu'il a retenu tant que l'entrée n'est pas corrigée."
+        },
+        {
+          "id": "ai-fluency-for-scientists.10.5",
+          "type": "mcq",
+          "prompt": "Quelle répartition la leçon cite-t-elle pour combiner les deux approches ?",
+          "choices": [
+            "Mémoire pour les préférences de travail, fichiers pour les détails de projet",
+            "Mémoire pour les détails de projet, fichiers pour les préférences de travail",
+            "Mémoire pour les données sensibles, fichiers pour tout le reste",
+            "Fichiers pour les préférences de travail, mémoire désactivée"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon propose « les deux » : mémoire pour vos préférences de travail, fichiers pour les détails des projets ; il n'y a pas de bonne réponse unique."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.11",
+      "title": "Donner à Claude un espace de travail",
+      "summary": "Le contexte de Claude se compose du prompt système (Anthropic), des instructions globales (vous), de la mémoire, de dossiers et de compétences. Les dossiers et compétences pèsent peu tant qu'ils ne servent pas.",
+      "keyPoints": [
+        "Prompt système : écrit par Anthropic, présent dans chaque chat",
+        "Instructions globales : écrites par vous ; mémoire : notes écrites par Claude",
+        "Un dossier de fichiers n'est lu que si la tâche l'exige ; une compétence se charge quand elle se déclenche",
+        "La structure du dossier n'a pas besoin d'être parfaite dès le départ"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.11.1",
+          "type": "match",
+          "prompt": "Associez chaque source de contexte à son auteur.",
+          "pairs": [
+            {
+              "left": "Prompt système",
+              "right": "Rédigé par Anthropic"
+            },
+            {
+              "left": "Instructions globales",
+              "right": "Rédigées par vous"
+            },
+            {
+              "left": "Mémoire",
+              "right": "Notes écrites par Claude"
+            },
+            {
+              "left": "Dossier de fichiers",
+              "right": "Écrit par vous et par Claude"
+            }
+          ],
+          "explanation": "C'est la liste de la leçon sur le contenu de la fenêtre de contexte."
+        },
+        {
+          "id": "ai-fluency-for-scientists.11.2",
+          "type": "mcq",
+          "prompt": "Quelle source prend très peu de place tant qu'elle n'est pas déclenchée ?",
+          "choices": [
+            "Le prompt système",
+            "Les instructions globales",
+            "Une compétence (skill)",
+            "La mémoire"
+          ],
+          "answerIndex": 2,
+          "explanation": "Prompt système, instructions globales et mémoire occupent de la place à chaque chat ; une compétence se charge seulement quand elle se déclenche."
+        },
+        {
+          "id": "ai-fluency-for-scientists.11.3",
+          "type": "truefalse",
+          "prompt": "Le prompt système est rédigé par l'utilisateur et envoyé avec chaque message.",
+          "answer": false,
+          "explanation": "Il est écrit par Anthropic ; ce sont les instructions globales que l'utilisateur rédige."
+        },
+        {
+          "id": "ai-fluency-for-scientists.11.4",
+          "type": "blank",
+          "prompt": "Claude lit un fichier du dossier seulement quand la ___ l'exige.",
+          "options": [
+            "langue",
+            "tâche",
+            "date",
+            "mémoire"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dans un dossier, Claude lit un fichier quand la tâche le demande ; dans un projet Claude, il peut tout lire à chaque chat."
+        },
+        {
+          "id": "ai-fluency-for-scientists.11.5",
+          "type": "mcq",
+          "prompt": "Quel est le but du dossier que Claude peut lire et écrire ?",
+          "choices": [
+            "Remplacer le prompt système qu'Anthropic envoie à chaque message",
+            "Stocker les mots de passe de tous vos outils de recherche",
+            "Qu'il ait le contexte sur votre travail sans que vous le répétiez",
+            "Désactiver la mémoire de Claude pour les projets confidentiels"
+          ],
+          "answerIndex": 2,
+          "explanation": "On cherche à ce que Claude ait le contexte voulu sur travail, objectifs et préférences sans tout restater."
+        },
+        {
+          "id": "ai-fluency-for-scientists.11.6",
+          "type": "truefalse",
+          "prompt": "La structure du dossier n'a pas besoin d'être parfaite dès le départ.",
+          "answer": true,
+          "explanation": "La leçon précise qu'elle est facile à modifier plus tard."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.12",
+      "title": "Laisser Claude vous interviewer",
+      "summary": "Plutôt que de deviner le contexte utile, on laisse Claude interviewer : une question à la fois, dix au maximum. On relit ensuite soi-même les fichiers créés, puis on crée un fichier d'expériences à trois colonnes.",
+      "keyPoints": [
+        "Demander à Claude de vous interviewer, une question à la fois, dix au maximum",
+        "Répondre vite et de façon brute, sans sortir de ses règles de partage",
+        "Relire les fichiers : erreurs, détails inventés, sections vides",
+        "Fichier d'expériences : trois colonnes Experiment, Hypothesis, Results"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.12.1",
+          "type": "mcq",
+          "prompt": "Combien de questions Claude peut-il poser lors de l'entretien ?",
+          "choices": [
+            "Dix au maximum, une à la fois",
+            "Cinq au maximum, toutes en même temps",
+            "Vingt, regroupées par thème de travail",
+            "Autant qu'il le juge utile, sans limite"
+          ],
+          "answerIndex": 0,
+          "explanation": "La consigne est : une question à la fois, dix au maximum."
+        },
+        {
+          "id": "ai-fluency-for-scientists.12.2",
+          "type": "truefalse",
+          "prompt": "Il faut ouvrir les fichiers et les relire soi-même, sans se fier au seul résumé de Claude.",
+          "answer": true,
+          "explanation": "La leçon demande de vérifier l'existence des fichiers, les erreurs, les détails inventés et les sections vides."
+        },
+        {
+          "id": "ai-fluency-for-scientists.12.3",
+          "type": "blank",
+          "prompt": "Le fichier d'expériences a trois colonnes : Experiment, Hypothesis et ___.",
+          "options": [
+            "Budget",
+            "Results",
+            "Owner",
+            "Method"
+          ],
+          "answerIndex": 1,
+          "explanation": "La colonne Results reste vide tant qu'aucune expérience n'a été menée."
+        },
+        {
+          "id": "ai-fluency-for-scientists.12.4",
+          "type": "mcq",
+          "prompt": "Que faut-il vérifier en relisant les fichiers créés par Claude ?",
+          "choices": [
+            "Que chaque fichier tienne sur une seule page",
+            "Que les noms de fichiers soient en anglais",
+            "Que Claude ait ajouté ses propres hypothèses",
+            "Les erreurs, les détails inventés et les sections vides"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude peut se tromper ou inventer des détails ; les sections vides se remplissent ou se laissent pour plus tard."
+        },
+        {
+          "id": "ai-fluency-for-scientists.12.5",
+          "type": "mcq",
+          "prompt": "Pourquoi Claude laisse-t-il parfois une section vide ?",
+          "choices": [
+            "Vous ne lui avez pas donné le contexte correspondant",
+            "Le fichier est protégé en écriture par défaut",
+            "La limite de dix questions est déjà dépassée",
+            "Il juge cette section sans intérêt pour vous"
+          ],
+          "answerIndex": 0,
+          "explanation": "Claude laisse typiquement une section vide quand il n'a pas reçu le contexte pertinent."
+        },
+        {
+          "id": "ai-fluency-for-scientists.12.6",
+          "type": "truefalse",
+          "prompt": "Dès sa création, la colonne Results du fichier d'expériences contient des résultats estimés par Claude.",
+          "answer": false,
+          "explanation": "Elle reste vide : on y note un résultat chaque fois qu'on mène une expérience."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.13",
+      "title": "S'inspirer d'autres scientifiques : à quoi servent leurs usages de l'IA",
+      "summary": "Deux exemples : un laboratoire de biologie cellulaire a transcrit en outil la méthode de son chef pour interpréter un criblage CRISPR ; une entreprise a fait relire par Claude des dossiers de fabrication de 1 061 pages.",
+      "keyPoints": [
+        "Exemple 1 : criblage CRISPR, méthode du chef de laboratoire transcrite en outil sur Claude",
+        "L'outil suggère ce que chaque groupe de gènes a en commun et indique sa confiance",
+        "Exemple 2 : dossiers de fabrication, 1 061 pages, les 11 problèmes des relecteurs retrouvés",
+        "Revue en un peu moins de trois heures au lieu de près de 26"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.13.1",
+          "type": "mcq",
+          "prompt": "Quelle part de leur temps les chimistes de fabrication consacraient-ils à la paperasse, au maximum ?",
+          "choices": [
+            "Jusqu'à 25 %",
+            "Jusqu'à 50 %",
+            "Jusqu'à 75 %",
+            "Jusqu'à 90 %"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon indique qu'ils passaient jusqu'à 75 % de leur temps sur des documents."
+        },
+        {
+          "id": "ai-fluency-for-scientists.13.2",
+          "type": "mcq",
+          "prompt": "Sur 1 061 pages, combien de problèmes repérés par les relecteurs humains Claude a-t-il aussi signalés ?",
+          "choices": [
+            "8 sur 11",
+            "5 sur 11",
+            "Seulement 2",
+            "Les 11"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sur plusieurs essais, Claude a relevé les 11 problèmes trouvés par les relecteurs humains."
+        },
+        {
+          "id": "ai-fluency-for-scientists.13.3",
+          "type": "blank",
+          "prompt": "Avec les relecteurs vérifiant les commentaires de Claude, la revue passe de plus de 25 heures à moins de ___ heures.",
+          "options": [
+            "dix",
+            "trois",
+            "douze",
+            "une"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dans un essai chronométré, la revue a duré moins de trois heures, contre plus de 25."
+        },
+        {
+          "id": "ai-fluency-for-scientists.13.4",
+          "type": "truefalse",
+          "prompt": "Dans l'exemple CRISPR, un collègue a observé comment le chef de laboratoire interprète les résultats, puis en a fait un outil sur Claude.",
+          "answer": true,
+          "explanation": "Il a notamment étudié les sources à consulter et ce qui rend un résultat intéressant."
+        },
+        {
+          "id": "ai-fluency-for-scientists.13.5",
+          "type": "mcq",
+          "prompt": "Que produit l'outil d'interprétation des groupes de gènes ?",
+          "choices": [
+            "Un article complet prêt à soumettre à une revue à comité de lecture",
+            "Les points communs d'un groupe, les gènes à suivre et sa confiance",
+            "La liste des laboratoires concurrents travaillant sur le même domaine",
+            "Les séquences à synthétiser pour la prochaine étape"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'outil suggère ce que les gènes d'un groupe ont en commun, signale ceux à suivre et dit son degré de confiance."
+        },
+        {
+          "id": "ai-fluency-for-scientists.13.6",
+          "type": "truefalse",
+          "prompt": "Dans l'exemple de fabrication, Claude a trouvé moins de problèmes que les relecteurs humains.",
+          "answer": false,
+          "explanation": "Il en a signalé les 11 trouvés par les humains et, lors d'un essai chronométré, sept de plus."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.14",
+      "title": "Traiter la première réponse comme un brouillon",
+      "summary": "La première réponse est un brouillon. Un retour vague donne des améliorations génériques ; un retour précis ou un regard d'expert donne mieux. On surveille la sur-correction et on s'arrête quand un tour change peu.",
+      "keyPoints": [
+        "Itérer est une compétence clé : donner un retour comme à un collègue",
+        "Un retour vague donne des suggestions probables mais génériques",
+        "Retour précis, puis regard d'expert d'un autre domaine, puis tableau ancien/nouveau/pourquoi",
+        "Surveiller la sur-correction et s'arrêter quand un tour change peu de choses"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.14.1",
+          "type": "mcq",
+          "prompt": "Pourquoi un retour vague produit-il des améliorations génériques ?",
+          "choices": [
+            "Claude ignore le contenu du fichier d'expériences que vous lui montrez",
+            "Claude refuse de critiquer son propre travail",
+            "Le fichier est trop long pour être lu entièrement",
+            "Ce sont les améliorations statistiquement les plus probables"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon explique que ces suggestions sont les plus probables, pas forcément les meilleures."
+        },
+        {
+          "id": "ai-fluency-for-scientists.14.2",
+          "type": "mcq",
+          "prompt": "Claude applique un retour trop littéralement. Que faire ?",
+          "choices": [
+            "Adoucir la formulation ou ajouter « utilisez votre jugement »",
+            "Répéter le même retour en le martelant davantage à chaque message",
+            "Supprimer le retour et repartir de zéro",
+            "Demander à Claude de l'appliquer partout"
+          ],
+          "answerIndex": 0,
+          "explanation": "On peut adoucir son langage, ou ajouter par exemple « use your judgment when deciding where to apply this »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.14.3",
+          "type": "truefalse",
+          "prompt": "Il faut continuer à itérer tant que Claude propose encore un changement.",
+          "answer": false,
+          "explanation": "La leçon recommande de s'arrêter quand un tour modifie peu de choses qui comptent pour vous."
+        },
+        {
+          "id": "ai-fluency-for-scientists.14.4",
+          "type": "blank",
+          "prompt": "La première réponse de l'IA doit être traitée comme un ___, auquel on donne un retour comme à un collègue.",
+          "options": [
+            "verdict",
+            "résumé",
+            "brouillon",
+            "livrable"
+          ],
+          "answerIndex": 2,
+          "explanation": "Plus le retour est précis, meilleur sera le brouillon suivant."
+        },
+        {
+          "id": "ai-fluency-for-scientists.14.5",
+          "type": "mcq",
+          "prompt": "À quoi sert de demander un retour du point de vue d'un expert de classe mondiale ?",
+          "choices": [
+            "Remplacer son propre jugement par celui d'un expert de classe mondiale",
+            "Obtenir une citation d'autorité pour la publication",
+            "Vérifier que la réponse reste statistiquement probable",
+            "Évaluer son travail avec l'œil d'un autre domaine, puis trier"
+          ],
+          "answerIndex": 3,
+          "explanation": "On demande à l'IA d'évaluer son travail avec le regard d'un expert d'un domaine qu'on ne connaît pas, puis on décide quelles recommandations garder."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.15",
+      "title": "Décomposer un flux de travail en étapes",
+      "summary": "Un travail se découpe en petites étapes, chacune avec une entrée, un processus, une sortie et un contrôle. On compare sa liste à celle de Claude : étapes oubliées, étapes trop grosses, relais mal ajustés.",
+      "keyPoints": [
+        "Commencer par de petites étapes bien définies, plus faciles à vérifier qu'un long flux",
+        "Chaque étape : entrée, processus, sortie et contrôle",
+        "Exemple en quatre étapes : nettoyer, tester, figurer, rédiger la diapositive",
+        "Comparer : étapes oubliées, étapes trop grosses, relais qui ne correspondent pas"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.15.1",
+          "type": "order",
+          "prompt": "Classez les quatre étapes de l'exemple « une diapositive pour la réunion de labo ».",
+          "items": [
+            "Nettoyer les données",
+            "Lancer les statistiques",
+            "Faire la figure",
+            "Rédiger la diapositive"
+          ],
+          "explanation": "Chaque sortie alimente l'entrée de l'étape suivante."
+        },
+        {
+          "id": "ai-fluency-for-scientists.15.2",
+          "type": "mcq",
+          "prompt": "Quand une étape est-elle « trop grosse » ?",
+          "choices": [
+            "Quand elle prend plus de dix minutes à s'exécuter, en pratique",
+            "Quand elle utilise un fichier de plus de 1 Mo en entrée",
+            "Quand son nom dépasse trois mots dans le tableau",
+            "Si elle a plusieurs sorties ou qu'on ne peut pas la vérifier"
+          ],
+          "answerIndex": 3,
+          "explanation": "Selon la leçon, une étape qui a plusieurs sorties, ou dont on ne peut pas dire comment la vérifier, est encore trop grosse : on demande à Claude de la découper."
+        },
+        {
+          "id": "ai-fluency-for-scientists.15.3",
+          "type": "truefalse",
+          "prompt": "Si la sortie d'une étape ne correspond pas exactement à l'entrée de la suivante, une étape manque probablement.",
+          "answer": true,
+          "explanation": "La leçon parle de relais mal ajustés (« mismatched handoffs »)."
+        },
+        {
+          "id": "ai-fluency-for-scientists.15.4",
+          "type": "blank",
+          "prompt": "Chaque étape d'un flux de travail a une entrée, un processus et une ___.",
+          "options": [
+            "contrainte",
+            "propriétaire",
+            "sortie",
+            "version"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon ajoute aussi la manière de vérifier que l'étape s'est bien passée."
+        },
+        {
+          "id": "ai-fluency-for-scientists.15.5",
+          "type": "mcq",
+          "prompt": "Pourquoi des étapes manquent-elles souvent dans la liste de l'utilisateur ?",
+          "choices": [
+            "Elles sont trop coûteuses pour être mentionnées dans une liste",
+            "Ce sont des gestes automatiques que l'IA ne peut pas deviner",
+            "Claude les ajoute de lui-même lors de la décomposition",
+            "Elles n'ont pas d'influence sur le résultat final"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ces étapes oubliées doivent être écrites, car l'IA ne peut pas les déduire."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.16",
+      "title": "Répartir les rôles entre vous et l'IA",
+      "summary": "Déléguer, c'est choisir pour chaque travail ce qu'on garde : à l'avant, au milieu, à l'arrière, en pilotant ou en calibrant le système. Aucun rôle n'est le meilleur, et vous restez responsable.",
+      "keyPoints": [
+        "Cinq rôles : à l'avant, au milieu, à l'arrière, piloter le système, le calibrer",
+        "Aucun rôle n'est le meilleur : cela dépend du travail et de l'endroit où compte votre jugement",
+        "Dans tous les rôles, vous restez responsable du travail",
+        "Quand la réflexion est le but, penser d'abord seul, puis faire intervenir l'IA"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.16.1",
+          "type": "match",
+          "prompt": "Associez chaque rôle à sa description.",
+          "pairs": [
+            {
+              "left": "Vous à l'avant",
+              "right": "Vous cadrez la question, l'IA fait le reste"
+            },
+            {
+              "left": "Vous au milieu",
+              "right": "Vous gardez l'interprétation des résultats"
+            },
+            {
+              "left": "Vous à l'arrière",
+              "right": "L'IA rédige tout, vous relisez avant l'envoi"
+            },
+            {
+              "left": "Vous pilotez le système",
+              "right": "Vous surveillez et corrigez l'étape la plus faible"
+            }
+          ],
+          "explanation": "Ce sont quatre des cinq rôles présentés ; le cinquième consiste à calibrer le système sur les cas difficiles."
+        },
+        {
+          "id": "ai-fluency-for-scientists.16.2",
+          "type": "mcq",
+          "prompt": "Dans quel rôle revoit-on les cas difficiles que l'IA ne sait pas juger et explique-t-on ses erreurs ?",
+          "choices": [
+            "Vous pilotez le système au quotidien",
+            "Vous êtes placé à l'arrière du flux",
+            "Vous calibrez le système",
+            "Vous cadrez la question à l'avant"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'IA exécute tout le flux mais ignore ce qu'est un bon résultat sur les cas difficiles : c'est vous qui les relisez."
+        },
+        {
+          "id": "ai-fluency-for-scientists.16.3",
+          "type": "truefalse",
+          "prompt": "Selon la leçon, un de ces rôles est meilleur que les autres quel que soit le travail.",
+          "answer": false,
+          "explanation": "La leçon précise qu'aucun rôle n'est le meilleur : cela dépend du travail et de l'endroit où votre jugement compte."
+        },
+        {
+          "id": "ai-fluency-for-scientists.16.4",
+          "type": "blank",
+          "prompt": "Quel que soit le rôle choisi, vous restez ___ du travail.",
+          "options": [
+            "responsable",
+            "spectateur",
+            "auteur unique",
+            "bénéficiaire"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon souligne que la responsabilité vous incombe dans chaque rôle."
+        },
+        {
+          "id": "ai-fluency-for-scientists.16.5",
+          "type": "mcq",
+          "prompt": "Pourquoi réfléchir seul quelques minutes avant de demander à Claude comment votre travail va changer ?",
+          "choices": [
+            "Pour économiser des jetons et réduire le coût de la conversation",
+            "Pour voir ce que l'IA ne voit pas et mieux juger ses réponses",
+            "Parce que Claude refuse un prompt sans notes",
+            "Pour que Claude recopie vos notes en mémoire"
+          ],
+          "answerIndex": 1,
+          "explanation": "Quand la réflexion est le but, on pense d'abord seul : cela fait ressortir les idées que seul vous avez."
+        },
+        {
+          "id": "ai-fluency-for-scientists.16.6",
+          "type": "mcq",
+          "prompt": "D'où viennent les « idées que vous seul aviez » dans la comparaison ?",
+          "choices": [
+            "D'un prompt plus long et plus détaillé que celui rédigé par Claude",
+            "De sources que Claude a oublié de citer",
+            "D'une mémoire d'IA activée sur votre compte",
+            "De votre connaissance de votre travail, que Claude n'a pas"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ces idées viennent de ce que vous savez de votre travail et de ce qui vous importe."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.17",
+      "title": "Essayer de parler à voix haute",
+      "summary": "Parler à voix haute aide à sortir une idée embrouillée : on dicte pendant deux minutes, on demande à Claude de reformuler ce qu'il entend, puis on corrige ce qu'il a retenu.",
+      "keyPoints": [
+        "Dicter plutôt que taper pour sortir ses idées vite ou réfléchir à voix haute",
+        "Ne pas préparer son discours : environ deux minutes, avec le minuteur",
+        "Demander à Claude de reformuler ce qu'il entend et de suggérer une marche à suivre",
+        "L'oral est plus désordonné : vérifier ce que Claude a fait de ce qui a été dit"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.17.1",
+          "type": "mcq",
+          "prompt": "Que demande le prompt d'ouverture à Claude de faire avec ce que vous dites ?",
+          "choices": [
+            "Reformuler ce qu'il entend et suggérer comment avancer",
+            "Corriger la grammaire de vos phrases à mesure que vous parlez",
+            "Transcrire sans rien commenter ni suggérer",
+            "Résumer en une phrase sans aucune suggestion"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le prompt demande de restituer ce qu'il entend puis de suggérer comment avancer."
+        },
+        {
+          "id": "ai-fluency-for-scientists.17.2",
+          "type": "mcq",
+          "prompt": "Combien de temps dure environ la prise de parole de l'exercice ?",
+          "choices": [
+            "Trente secondes",
+            "Dix minutes",
+            "Deux minutes",
+            "Une heure"
+          ],
+          "answerIndex": 2,
+          "explanation": "On règle un minuteur et on parle jusqu'à ce qu'il sonne."
+        },
+        {
+          "id": "ai-fluency-for-scientists.17.3",
+          "type": "truefalse",
+          "prompt": "Il faut bien organiser ses idées avant de commencer à parler.",
+          "answer": false,
+          "explanation": "La leçon demande de ne pas planifier : on dit pourquoi le problème compte, ce qu'on a essayé et ce qui inquiète."
+        },
+        {
+          "id": "ai-fluency-for-scientists.17.4",
+          "type": "blank",
+          "prompt": "La parole est plus ___ que l'écrit : il faut donc vérifier ce que Claude a fait de ce qui a été dit.",
+          "options": [
+            "précise",
+            "lente",
+            "formelle",
+            "désordonnée"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon invite à relire la reformulation et à corriger les erreurs."
+        },
+        {
+          "id": "ai-fluency-for-scientists.17.5",
+          "type": "mcq",
+          "prompt": "Claude s'appuie sur une remarque dite en passant. Que faire ?",
+          "choices": [
+            "Recommencer l'enregistrement en entier",
+            "Lui dire quelle remarque ignorer",
+            "Effacer toute la conversation",
+            "Accepter, car l'oral est plus fiable que l'écrit"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon conseille d'indiquer à Claude quelle remarque laisser de côté."
+        },
+        {
+          "id": "ai-fluency-for-scientists.17.6",
+          "type": "truefalse",
+          "prompt": "Parler peut clarifier ce que l'on pense avant même que Claude fasse une suggestion.",
+          "answer": true,
+          "explanation": "Parler à voix haute aide souvent à comprendre ce qu'on pense, avant la suggestion."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.18",
+      "title": "Utiliser l'IA pour modéliser des décisions, pas pour décider",
+      "summary": "Face à un choix, l'IA modélise la décision (critères, poids, scores) au lieu de décider. Un briefing liste les hypothèses et ce qui les invaliderait ; la décision reste la vôtre.",
+      "keyPoints": [
+        "Un modèle de décision : critères, poids par critère, score pour chaque option",
+        "Choisir une vraie décision à deux à quatre options, dans le cadre de ses règles de partage",
+        "Demander un briefing : hypothèses du modèle et circonstances qui les invalideraient",
+        "La décision finale reste la vôtre"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.18.1",
+          "type": "mcq",
+          "prompt": "De quoi se compose le modèle de décision de la leçon ?",
+          "choices": [
+            "D'arguments pour et contre classés par longueur",
+            "Des critères, un poids par critère et un score par option",
+            "D'une recommandation unique accompagnée de ses sources",
+            "D'un sondage auprès de plusieurs assistants d'IA"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le tableau a une ligne par option, une colonne par critère, un total et une recommandation."
+        },
+        {
+          "id": "ai-fluency-for-scientists.18.2",
+          "type": "truefalse",
+          "prompt": "L'objectif de la leçon est que Claude prenne la décision à votre place.",
+          "answer": false,
+          "explanation": "Le titre l'indique : on utilise l'IA pour modéliser la décision, pas pour décider."
+        },
+        {
+          "id": "ai-fluency-for-scientists.18.3",
+          "type": "blank",
+          "prompt": "Le briefing liste les hypothèses du modèle et les circonstances qui pourraient les ___.",
+          "options": [
+            "confirmer",
+            "simplifier",
+            "résumer",
+            "invalider"
+          ],
+          "answerIndex": 3,
+          "explanation": "Chaque circonstance qui s'applique à votre travail est une raison de ne pas s'en remettre à la recommandation en l'état."
+        },
+        {
+          "id": "ai-fluency-for-scientists.18.4",
+          "type": "mcq",
+          "prompt": "Un des poids ne vous convient pas. Que faire ?",
+          "choices": [
+            "Indiquer le poids voulu et demander de nouveaux scores",
+            "Refaire entièrement la liste des options",
+            "Ignorer le critère concerné pour la suite",
+            "Accepter le classement puisque l'IA a fixé les poids"
+          ],
+          "answerIndex": 0,
+          "explanation": "On donne le poids qu'on souhaite et Claude recalcule les scores."
+        },
+        {
+          "id": "ai-fluency-for-scientists.18.5",
+          "type": "mcq",
+          "prompt": "Quel type de décision choisir pour l'exercice ?",
+          "choices": [
+            "Une décision à dix options ou plus, pour pousser l'outil à bout",
+            "Une décision déjà prise, que l'on cherche à justifier",
+            "Une vraie décision à deux à quatre options, comme un instrument",
+            "Un choix qui impose des données hors de vos règles de partage"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon cite le choix d'un instrument, d'une méthode ou d'une revue, avec deux à quatre options."
+        },
+        {
+          "id": "ai-fluency-for-scientists.18.6",
+          "type": "truefalse",
+          "prompt": "Une hypothèse du modèle fausse pour vous doit être signalée à Claude, qui recalcule les scores.",
+          "answer": true,
+          "explanation": "Claude doit deviner des éléments que vous seul connaissez, comme votre temps disponible."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.19",
+      "title": "Écrire avec l'IA en restant responsable de ce que vous envoyez",
+      "summary": "L'IA aide à communiquer, mais vous êtes responsable de tout ce que vous envoyez. Trois règles : répondre de chaque affirmation, tout relire avant l'envoi, travailler par morceaux et par tours.",
+      "keyPoints": [
+        "Vous êtes responsable : votre nom figure sur le message",
+        "Relire tout avant l'envoi, y compris ce que Claude a rédigé, raccourci ou reformulé",
+        "Travailler par morceaux et par tours : structure, chaque partie, l'ensemble",
+        "Exercice : un mémoire d'une page sur ce qui changera dans votre travail d'ici un an"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.19.1",
+          "type": "mcq",
+          "prompt": "Que faire de ce que Claude a rédigé, raccourci ou reformulé ?",
+          "choices": [
+            "Le relire seulement s'il dépasse une page",
+            "Se fier à Claude pour les passages non modifiés",
+            "Le faire relire par un autre assistant et l'envoyer",
+            "Le relire en entier avant l'envoi"
+          ],
+          "answerIndex": 3,
+          "explanation": "Votre nom est sur le message : vous devez pouvoir défendre chaque affirmation."
+        },
+        {
+          "id": "ai-fluency-for-scientists.19.2",
+          "type": "order",
+          "prompt": "Classez les étapes de l'exercice du mémo.",
+          "items": [
+            "Choisir un lecteur",
+            "Obtenir une structure",
+            "Obtenir une thèse",
+            "Écrire soi-même le premier paragraphe puis le faire éditer"
+          ],
+          "explanation": "On progresse par rondes : structure, puis thèse, puis premier paragraphe."
+        },
+        {
+          "id": "ai-fluency-for-scientists.19.3",
+          "type": "truefalse",
+          "prompt": "Dans l'exercice, Claude rédige entièrement le premier paragraphe du mémo.",
+          "answer": false,
+          "explanation": "On écrit le premier paragraphe soi-même, puis on demande à Claude de l'éditer pour la clarté."
+        },
+        {
+          "id": "ai-fluency-for-scientists.19.4",
+          "type": "blank",
+          "prompt": "On travaille par morceaux et par ___ : structure, puis chaque partie, puis l'ensemble.",
+          "options": [
+            "tours",
+            "modèles",
+            "sources",
+            "fichiers"
+          ],
+          "answerIndex": 0,
+          "explanation": "On donne un retour à chaque étape."
+        },
+        {
+          "id": "ai-fluency-for-scientists.19.5",
+          "type": "mcq",
+          "prompt": "Que demande-t-on d'abord à Claude pour établir la structure du mémo ?",
+          "choices": [
+            "Un brouillon complet d'une page à corriger ensuite par vos soins",
+            "Dix questions groupées sur le contenu du mémo",
+            "Jusqu'à trois questions, une à la fois, sans rien rédiger",
+            "Une liste de références à citer en conclusion"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude pose jusqu'à trois questions, puis propose deux plans courts avec ce que chacun met en avant."
+        },
+        {
+          "id": "ai-fluency-for-scientists.19.6",
+          "type": "mcq",
+          "prompt": "Pour le deuxième paragraphe, que demande-t-on à Claude une fois écrit ?",
+          "choices": [
+            "Une réécriture complète du paragraphe avec un ton plus formel",
+            "Trois éléments auxquels vous ne pensez peut-être pas pour le renforcer",
+            "Une version raccourcie de moitié, pour aller à l'essentiel du propos",
+            "Une traduction du paragraphe en anglais"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cela entraîne à équilibrer sa propre réflexion et l'aide de l'IA."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.20",
+      "title": "Savoir ce qu'il faut déclarer",
+      "summary": "Revues, financeurs et institutions ont des règles sur l'IA : ce qu'il faut déclarer, qui peut être auteur, l'usage en relecture. Elles varient et changent : on lit la politique soi-même avant chaque soumission.",
+      "keyPoints": [
+        "Les règles couvrent la déclaration, le statut d'auteur et l'usage de l'IA en relecture",
+        "Elles diffèrent d'une organisation à l'autre et changent souvent",
+        "Cinq questions à poser à la politique de la revue visée, avec citation exacte et titre de section",
+        "Vérifier chaque citation dans la politique ; la politique elle-même fait foi"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.20.1",
+          "type": "mcq",
+          "prompt": "Que couvrent les règles d'IA des revues et financeurs ?",
+          "choices": [
+            "Le prix de publication, le délai et la mise en page",
+            "Le choix du modèle, la version et la licence du logiciel",
+            "La déclaration, le statut d'auteur et l'usage en relecture",
+            "La langue de rédaction, la longueur et le nombre de figures"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon cite ce qu'il faut déclarer, qui compte comme auteur et si l'on peut utiliser l'IA pour relire les travaux des autres."
+        },
+        {
+          "id": "ai-fluency-for-scientists.20.2",
+          "type": "truefalse",
+          "prompt": "Les politiques d'IA sont identiques d'une revue à l'autre et ne changent pas.",
+          "answer": false,
+          "explanation": "Elles diffèrent selon les organisations et changent souvent ; on relit la politique à chaque soumission."
+        },
+        {
+          "id": "ai-fluency-for-scientists.20.3",
+          "type": "blank",
+          "prompt": "Pour chaque question, Claude donne une réponse en une phrase, la ___ exacte et le titre de la section.",
+          "options": [
+            "citation",
+            "traduction",
+            "date",
+            "note"
+          ],
+          "answerIndex": 0,
+          "explanation": "On retrouve ensuite chaque citation dans la politique pour la vérifier."
+        },
+        {
+          "id": "ai-fluency-for-scientists.20.4",
+          "type": "mcq",
+          "prompt": "Qui est responsable du contenu soumis ?",
+          "choices": [
+            "Claude, dès lors que son usage est clairement déclaré",
+            "Vous, quelle que soit la façon dont il a été produit",
+            "L'éditeur de l'outil d'IA utilisé",
+            "La revue qui publie le manuscrit"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon le dit : vous êtes responsable du contenu, quelle que soit la façon dont il a été fait."
+        },
+        {
+          "id": "ai-fluency-for-scientists.20.5",
+          "type": "mcq",
+          "prompt": "Parmi les cinq questions posées sur la politique d'une revue, laquelle figure ?",
+          "choices": [
+            "Quel est le délai moyen avant acceptation ?",
+            "Quel est le facteur d'impact du dernier numéro ?",
+            "Quels relecteurs sont habituellement sollicités ?",
+            "Un outil d'IA peut-il être listé comme auteur ?"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les cinq questions portent sur la déclaration, les usages, le statut d'auteur, les figures ou données générées et la relecture."
+        },
+        {
+          "id": "ai-fluency-for-scientists.20.6",
+          "type": "truefalse",
+          "prompt": "Si la politique ne répond pas à une question, Claude doit le dire et nommer un autre document possible.",
+          "answer": true,
+          "explanation": "C'est la consigne donnée à Claude dans l'exercice."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.21",
+      "title": "S'inspirer d'autres scientifiques : leurs principaux enseignements",
+      "summary": "Deux exemples d'habitudes : dans un laboratoire de biologie d'Anthropic, Claude conteste la méthode choisie et l'une de ses suggestions, testée, fonctionne ; un physicien supervise Claude comme un doctorant.",
+      "keyPoints": [
+        "Exemple 1 : laisser l'IA contester sa méthode, puis vérifier ses suggestions par l'expérience",
+        "Un processus de trois jours ramené à environ 90 minutes",
+        "Exemple 2 : superviser l'IA comme un doctorant ; article terminé en deux semaines",
+        "Quatre habitudes, dont faire contrôler la première IA par une seconde, et malgré tout vérifier chaque étape"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.21.1",
+          "type": "mcq",
+          "prompt": "Que sont les « vault particles » du premier exemple ?",
+          "choices": [
+            "De grandes coques protéiques présentes dans les cellules",
+            "De petits fragments d'ADN circulant hors des cellules",
+            "Des enzymes qui copient l'ARN en ADN",
+            "Des vésicules de stockage de lipides"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon les décrit comme de grandes coques protéiques à l'intérieur des cellules."
+        },
+        {
+          "id": "ai-fluency-for-scientists.21.2",
+          "type": "mcq",
+          "prompt": "Quel gain de temps le premier exemple décrit-il ?",
+          "choices": [
+            "D'une semaine environ à trois jours",
+            "De plus de 25 heures à moins de trois heures",
+            "De trois jours à environ 90 minutes",
+            "De deux ans à dix mois environ"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude a suggéré de sauter une étape de purification ; les scientifiques ont testé et cela a fonctionné."
+        },
+        {
+          "id": "ai-fluency-for-scientists.21.3",
+          "type": "truefalse",
+          "prompt": "Dans le premier exemple, les scientifiques ont accepté sans test de sauter l'étape de purification suggérée par Claude.",
+          "answer": false,
+          "explanation": "Ils en doutaient : ils l'ont testée, et elle a fonctionné."
+        },
+        {
+          "id": "ai-fluency-for-scientists.21.4",
+          "type": "blank",
+          "prompt": "Le physicien a terminé son article en ___ semaines.",
+          "options": [
+            "six",
+            "douze",
+            "quatre",
+            "deux"
+          ],
+          "answerIndex": 3,
+          "explanation": "Il a guidé Claude à travers tout un calcul de recherche."
+        },
+        {
+          "id": "ai-fluency-for-scientists.21.5",
+          "type": "mcq",
+          "prompt": "Quelle habitude le physicien a-t-il adoptée ?",
+          "choices": [
+            "Confier tout le calcul à un seul long prompt",
+            "Faire vérifier le travail de la première IA par une seconde",
+            "Éviter les fichiers pour garder une seule conversation",
+            "Accepter les étapes que Claude juge sûres"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il découpait le travail en petites tâches, une par fichier, et demandait à Claude de montrer chaque étape ou de dire « je ne sais pas »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.21.6",
+          "type": "truefalse",
+          "prompt": "Malgré ces habitudes, le physicien a dû vérifier chaque étape.",
+          "answer": true,
+          "explanation": "La leçon précise ce caveat : la supervision humaine reste nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.22",
+      "title": "Comprendre ce qu'est une compétence (skill)",
+      "summary": "Une compétence (skill) est un dossier d'instructions écrites que Claude ouvre quand une tâche s'y prête. On en crée une très simple, on lit ses instructions, on les raccourcit, puis on la teste dans un nouveau chat.",
+      "keyPoints": [
+        "Une compétence : instructions en Markdown dans un dossier, ouvertes seulement quand la tâche le demande",
+        "Contrairement aux instructions des Paramètres, chargées à chaque conversation",
+        "Tester les instructions : un collègue avec peu de contexte serait-il perdu ?",
+        "Tester dans un nouveau chat, mémoire désactivée, pour que seule la compétence passe"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.22.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'une compétence (skill) ?",
+          "choices": [
+            "Une instruction globale chargée dans chaque conversation, utile ou non",
+            "Un dossier d'instructions que Claude ouvre quand la tâche s'y prête",
+            "Un module de calcul installé dans votre navigateur",
+            "Un historique de conversations sauvegardé par Claude"
+          ],
+          "answerIndex": 1,
+          "explanation": "Contrairement aux instructions des Paramètres, une compétence n'est lue que lorsqu'elle est utile."
+        },
+        {
+          "id": "ai-fluency-for-scientists.22.2",
+          "type": "mcq",
+          "prompt": "Quel test la leçon propose-t-elle pour juger des instructions ?",
+          "choices": [
+            "Compter les mots : au-delà de 500 mots, les instructions sont trop longues",
+            "Les traduire en anglais et comparer les résultats",
+            "Les exécuter dix fois et garder la moyenne",
+            "Les montrer à un collègue peu informé : s'il est perdu, Claude aussi"
+          ],
+          "answerIndex": 3,
+          "explanation": "« Si un collègue serait perdu, Claude le sera aussi » : on retire ce qui n'est pas nécessaire."
+        },
+        {
+          "id": "ai-fluency-for-scientists.22.3",
+          "type": "truefalse",
+          "prompt": "Les instructions saisies dans les Paramètres ne se chargent que lorsqu'elles sont pertinentes.",
+          "answer": false,
+          "explanation": "Elles se chargent dans chaque conversation, qu'elles servent ou non ; une compétence ne se charge que si la tâche le demande."
+        },
+        {
+          "id": "ai-fluency-for-scientists.22.4",
+          "type": "blank",
+          "prompt": "Dans la compétence de test, chaque mot de la description d'un chien doit commencer par la lettre ___.",
+          "options": [
+            "A",
+            "D",
+            "M",
+            "S"
+          ],
+          "answerIndex": 0,
+          "explanation": "C'est la règle unique de la compétence de test de la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.22.5",
+          "type": "mcq",
+          "prompt": "Où tester la compétence enregistrée ?",
+          "choices": [
+            "Dans la même conversation, pour que Claude se souvienne de tout",
+            "Dans un chat avec la mémoire activée, pour comparer",
+            "Dans un nouveau chat sans mémoire, où seule la compétence passe",
+            "Dans le chat où l'on a écrit la compétence"
+          ],
+          "answerIndex": 2,
+          "explanation": "Dans un nouveau chat, on envoie « Describe a dog. » et l'on vérifie que chaque mot commence par A."
+        },
+        {
+          "id": "ai-fluency-for-scientists.22.6",
+          "type": "truefalse",
+          "prompt": "Les premières lignes d'une compétence donnent son nom et le moment où l'utiliser.",
+          "answer": true,
+          "explanation": "La leçon précise cette anatomie : un dossier avec un fichier Markdown dont l'en-tête nomme la compétence."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.23",
+      "title": "Faire le travail, puis demander la compétence",
+      "summary": "On fait d'abord le travail, puis on demande à Claude de déduire les règles suivies et d'en faire une compétence. On la teste dans un nouveau chat sur un autre texte : une préférence oubliée est une règle manquante.",
+      "keyPoints": [
+        "Faire le travail soi-même révèle des étapes qu'on n'aurait pas pensé à écrire",
+        "Demander à Claude les règles implicites suivies lors de la réécriture",
+        "Créer une compétence déclenchée par une phrase comme « edit for clarity »",
+        "Tester dans un nouveau chat ; ce que l'on modifierait encore est une règle manquante"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.23.1",
+          "type": "order",
+          "prompt": "Classez les étapes de la méthode « faire le travail, puis demander la compétence ».",
+          "items": [
+            "Réécrire soi-même un paragraphe médiocre",
+            "Demander à Claude les règles implicites suivies",
+            "Créer la compétence déclenchée par « edit for clarity »",
+            "La tester dans un nouveau chat avec un autre paragraphe"
+          ],
+          "explanation": "On s'appuie sur son propre travail avant de figer des règles."
+        },
+        {
+          "id": "ai-fluency-for-scientists.23.2",
+          "type": "mcq",
+          "prompt": "Quel est l'avantage de cette méthode par rapport à écrire les instructions d'avance ?",
+          "choices": [
+            "Claude n'a plus besoin que vous relisiez le résultat produit ensuite",
+            "La compétence est enregistrée sans qu'un test soit nécessaire",
+            "Les règles obtenues sont plus nombreuses",
+            "Votre travail révèle des étapes que vous n'auriez pas pensé à écrire"
+          ],
+          "answerIndex": 3,
+          "explanation": "En faisant le travail vous-même, vous montrez à Claude des étapes implicites."
+        },
+        {
+          "id": "ai-fluency-for-scientists.23.3",
+          "type": "truefalse",
+          "prompt": "Si le résultat testé n'applique pas une de vos préférences, c'est une règle manquante à ajouter à la compétence.",
+          "answer": true,
+          "explanation": "On demande à Claude de l'ajouter pour ne plus avoir à la répéter."
+        },
+        {
+          "id": "ai-fluency-for-scientists.23.4",
+          "type": "blank",
+          "prompt": "Dans un nouveau chat, Claude ne voit pas votre réécriture : seule la ___ passe d'une conversation à l'autre.",
+          "options": [
+            "compétence",
+            "mémoire",
+            "session",
+            "discussion"
+          ],
+          "answerIndex": 0,
+          "explanation": "On désactive aussi la mémoire pour ce chat, afin que seule la compétence compte."
+        },
+        {
+          "id": "ai-fluency-for-scientists.23.5",
+          "type": "mcq",
+          "prompt": "Quelle phrase déclenche la compétence créée dans la leçon ?",
+          "choices": [
+            "« Plan my day »",
+            "« Proofread this »",
+            "« edit for clarity »",
+            "« Put this in plain English »"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les trois autres sont des exemples de compétences inventés dans la leçon précédente."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.24",
+      "title": "Cadrer une compétence pour votre travail",
+      "summary": "Une compétence bien cadrée est utile, un bon usage de l'IA (lire, trier, reformater, rédiger) et vérifiable. On la décrit en une ou deux phrases, on lit le Markdown avant de l'enregistrer, puis on ajoute un déclencheur.",
+      "keyPoints": [
+        "Trois critères : utile, bon usage de l'IA, vérifiable",
+        "Exemples : nettoyage d'export, feuille de paillasse, commentaires de relecteurs, paragraphe de méthodes, liste d'actions",
+        "Faire montrer le Markdown, retirer ce qui est confus ou inutile, puis l'enregistrer",
+        "Déclencheur facultatif : une commande slash ou une courte phrase"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.24.1",
+          "type": "mcq",
+          "prompt": "Quels sont les critères d'une compétence bien cadrée ?",
+          "choices": [
+            "Rapide, gratuite et réutilisable par d'autres équipes",
+            "Utile, bon usage de l'IA et vérifiable",
+            "Courte, créative et validée par un pair",
+            "Longue, détaillée et déclenchée automatiquement"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon demande une tâche fréquente, adaptée aux forces de l'IA (lire, trier, reformater, rédiger), et dont on peut vérifier le résultat."
+        },
+        {
+          "id": "ai-fluency-for-scientists.24.2",
+          "type": "match",
+          "prompt": "Associez chaque compétence d'exemple à son travail.",
+          "pairs": [
+            {
+              "left": "Run clean-up",
+              "right": "Mettre en tableau un export de lecteur de plaques et signaler les réplicats écartés de plus de 20 %"
+            },
+            {
+              "left": "Bench sheet",
+              "right": "Calculer les volumes de réactifs avec 10 % de marge, calcul à l'appui"
+            },
+            {
+              "left": "Reviewer comments",
+              "right": "Découper une lettre de décision en commentaires numérotés R1.1, R1.2…"
+            },
+            {
+              "left": "Action list",
+              "right": "Extraire actions, responsables et échéances, avec « unassigned » si inconnu"
+            }
+          ],
+          "explanation": "Ce sont quatre des cinq exemples de compétences bien cadrées cités dans la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.24.3",
+          "type": "truefalse",
+          "prompt": "Une compétence bien cadrée peut porter sur une tâche dont on ne pourrait pas vérifier le résultat.",
+          "answer": false,
+          "explanation": "La vérifiabilité est l'un des trois critères : on doit pouvoir contrôler que le résultat est juste."
+        },
+        {
+          "id": "ai-fluency-for-scientists.24.4",
+          "type": "blank",
+          "prompt": "Dans la compétence « liste d'actions », Claude écrit « unassigned » plutôt que de ___ un responsable.",
+          "options": [
+            "refuser",
+            "imposer",
+            "deviner",
+            "déléguer"
+          ],
+          "answerIndex": 2,
+          "explanation": "La compétence écrit « unassigned » au lieu d'inventer un responsable."
+        },
+        {
+          "id": "ai-fluency-for-scientists.24.5",
+          "type": "mcq",
+          "prompt": "Que faire avant d'enregistrer la compétence ?",
+          "choices": [
+            "Lire le Markdown et retirer ce qui est confus ou superflu",
+            "L'enregistrer d'abord et la relire le mois suivant",
+            "La faire traduire en anglais pour la rendre plus fiable",
+            "Y ajouter toutes les règles auxquelles on pense, par précaution"
+          ],
+          "answerIndex": 0,
+          "explanation": "On demande à Claude de montrer le Markdown avant l'enregistrement, puis on enregistre sous un nom dont on se souviendra."
+        },
+        {
+          "id": "ai-fluency-for-scientists.24.6",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'un déclencheur (trigger) d'une compétence ?",
+          "choices": [
+            "Un seuil de score qui valide la compétence avant son enregistrement",
+            "Une commande slash ou une courte phrase qui lance la compétence",
+            "Une règle qui limite le nombre d'utilisations",
+            "Un fichier joint qui contient les données"
+          ],
+          "answerIndex": 1,
+          "explanation": "C'est une option : on demande à Claude le texte exact à taper."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.25",
+      "title": "Tester sa compétence et l'améliorer",
+      "summary": "Une compétence est rarement juste du premier coup. On la lance dans un nouveau chat, on améliore soi-même le résultat, puis on montre sa meilleure version à Claude et on lui demande quoi changer dans les instructions.",
+      "keyPoints": [
+        "Une compétence s'améliore en la lançant et en jugeant soi-même le résultat",
+        "Nouveau chat, mémoire désactivée : Claude n'a que la compétence pour travailler",
+        "Corriger la sortie soi-même, puis la renvoyer à Claude : « voici une meilleure version »",
+        "Faire appliquer les changements, relire les instructions"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.25.1",
+          "type": "order",
+          "prompt": "Classez les étapes pour améliorer une compétence.",
+          "items": [
+            "Lancer la compétence dans un nouveau chat",
+            "Améliorer soi-même la sortie obtenue",
+            "Renvoyer sa version à Claude et demander quoi changer",
+            "Faire appliquer les changements puis relire les instructions"
+          ],
+          "explanation": "On compare sa propre version à celle de la compétence pour trouver ce qui manque aux instructions."
+        },
+        {
+          "id": "ai-fluency-for-scientists.25.2",
+          "type": "mcq",
+          "prompt": "Pourquoi lancer la compétence dans un nouveau chat, mémoire désactivée ?",
+          "choices": [
+            "Pour libérer de la place dans la liste des conversations",
+            "Parce que la compétence ne marche pas dans un chat existant",
+            "Pour que Claude oublie vos règles de partage",
+            "Pour que Claude n'ait que la compétence pour travailler"
+          ],
+          "answerIndex": 3,
+          "explanation": "Sans l'historique ni la mémoire, on voit ce que la compétence seule permet d'obtenir."
+        },
+        {
+          "id": "ai-fluency-for-scientists.25.3",
+          "type": "truefalse",
+          "prompt": "Si la sortie est déjà aussi bonne que voulu, la leçon suggère de lancer la compétence sur quelque chose de plus difficile.",
+          "answer": true,
+          "explanation": "On peut ainsi trouver ses limites et une amélioration utile."
+        },
+        {
+          "id": "ai-fluency-for-scientists.25.4",
+          "type": "blank",
+          "prompt": "Pour améliorer une compétence : la lancer, améliorer la sortie soi-même, puis montrer à Claude sa ___ version.",
+          "options": [
+            "meilleure",
+            "première",
+            "précédente",
+            "plus courte"
+          ],
+          "answerIndex": 0,
+          "explanation": "On demande ensuite à Claude ce qu'il changerait dans les instructions pour que le résultat soit plus fiable."
+        },
+        {
+          "id": "ai-fluency-for-scientists.25.5",
+          "type": "mcq",
+          "prompt": "Vous n'avez pas d'exemple réel sous la main. Que suggère la leçon ?",
+          "choices": [
+            "Attendre d'avoir une vraie tâche à confier à la compétence plus tard",
+            "Emprunter les données de recherche d'un collègue de l'équipe",
+            "Demander à Claude d'inventer une entrée réaliste pour la compétence",
+            "Utiliser la sortie d'une autre compétence"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le prompt suggéré est : « Make up a realistic input for my … skill and show it to me. »"
+        },
+        {
+          "id": "ai-fluency-for-scientists.25.6",
+          "type": "truefalse",
+          "prompt": "Une compétence est généralement correcte du premier coup, sans qu'on ait besoin de la tester.",
+          "answer": false,
+          "explanation": "La leçon l'affirme : une compétence est rarement juste du premier coup."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.26",
+      "title": "Écrire une évaluation pour votre compétence",
+      "summary": "Une évaluation (eval) est un moyen réutilisable de juger si le résultat d'une compétence est bon. On l'écrit d'abord soi-même (trois attributs, un critère de réussite chacun), puis Claude aide à l'affiner.",
+      "keyPoints": [
+        "Une éval nomme les attributs d'un bon résultat et ce que signifie réussir pour chacun",
+        "Exemple : sept critères pour relire des documents d'essais cliniques, dont « l'erreur est-elle réelle ? »",
+        "Écrire soi-même la première version, puis demander à Claude des suggestions sans réécriture",
+        "Enregistrer l'éval à la fin de la compétence, sous « How to check the result »"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.26.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'une évaluation (eval) ?",
+          "choices": [
+            "Un score public comparant plusieurs modèles d'IA sur les mêmes tâches",
+            "Un journal des erreurs rencontrées par Claude",
+            "Un questionnaire de satisfaction pour vos lecteurs",
+            "Un moyen réutilisable de juger si la compétence a bien travaillé"
+          ],
+          "answerIndex": 3,
+          "explanation": "C'est une liste d'attributs d'un bon résultat, avec pour chacun ce qu'est une réussite."
+        },
+        {
+          "id": "ai-fluency-for-scientists.26.2",
+          "type": "mcq",
+          "prompt": "Dans l'exemple d'essais cliniques, quand « l'erreur est-elle réelle ? » est-il satisfait ?",
+          "choices": [
+            "Quand un relecteur humain approuve la remarque",
+            "Quand le texte du document lui-même prouve l'erreur",
+            "Quand l'erreur figure dans une version plus ancienne du document",
+            "Quand Claude exprime une forte confiance"
+          ],
+          "answerIndex": 1,
+          "explanation": "Exemple : deux sections qui donnent des tailles d'échantillon différentes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.26.3",
+          "type": "truefalse",
+          "prompt": "Il faut confier à Claude l'écriture de la première version de l'éval, puisqu'il connaît mieux les critères.",
+          "answer": false,
+          "explanation": "La leçon demande de l'écrire soi-même d'abord, car vous savez ce qu'est un bon résultat dans votre travail."
+        },
+        {
+          "id": "ai-fluency-for-scientists.26.4",
+          "type": "blank",
+          "prompt": "Si vous n'êtes pas d'accord avec la note de Claude sur une ligne, la ligne est trop ___ : il faut la réécrire.",
+          "options": [
+            "longue",
+            "vague",
+            "complexe",
+            "stricte"
+          ],
+          "answerIndex": 1,
+          "explanation": "Un désaccord sur une ligne montre qu'elle est trop floue."
+        },
+        {
+          "id": "ai-fluency-for-scientists.26.5",
+          "type": "mcq",
+          "prompt": "Où enregistrer l'éval finale ?",
+          "choices": [
+            "Dans les instructions globales des Paramètres",
+            "Dans la mémoire de Claude",
+            "Dans un chat épinglé séparé",
+            "À la fin de la compétence, sous un titre dédié"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon propose le titre « How to check the result »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.26.6",
+          "type": "mcq",
+          "prompt": "Que contient la première version de l'éval à écrire soi-même ?",
+          "choices": [
+            "Trois attributs d'un bon résultat, chacun avec son critère",
+            "Dix cas de test tirés de la littérature scientifique de votre domaine",
+            "Un score unique sur 100 pour tout le résultat",
+            "La liste des erreurs que Claude a déjà faites"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chaque attribut est suivi d'une ligne qui dit à quoi ressemble une réussite."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.27",
+      "title": "Donner à Claude un résultat à atteindre, pas des instructions",
+      "summary": "Quand on donne les étapes, Claude fait comme vous, plus vite ; quand on donne le résultat attendu, il peut choisir une meilleure méthode. Un laboratoire l'a testé pour choisir 15 gènes à cribler sur les cils primaires.",
+      "keyPoints": [
+        "Les étapes donnent sa propre méthode, plus vite ; un résultat laisse place à une meilleure méthode",
+        "Cas : choisir les gènes d'un crible sur les cils primaires, qui peut coûter plus de 20 000 dollars",
+        "Comparer deux listes de 15 gènes : étapes ou résultat",
+        "Étapes si la méthode compte ; résultat si l'on est ouvert à mieux"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.27.1",
+          "type": "mcq",
+          "prompt": "Quel problème le laboratoire de l'exemple voulait-il résoudre ?",
+          "choices": [
+            "Compter automatiquement le nombre de cils par cellule sur des images",
+            "Rédiger la revue d'un crible déjà terminé",
+            "Choisir quels gènes tester dans un crible ciblé, au coût limité",
+            "Prédire la structure 3D des protéines d'un groupe de gènes"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les cils primaires sont des structures en forme d'antenne à la surface des cellules ; on ne peut tester qu'une liste limitée de gènes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.27.2",
+          "type": "mcq",
+          "prompt": "Combien peut coûter un seul crible ciblé, selon la leçon ?",
+          "choices": [
+            "Moins de 500 dollars",
+            "Environ 5 000 dollars",
+            "Environ 2 millions de dollars",
+            "Autour de 20 000 dollars et plus"
+          ],
+          "answerIndex": 3,
+          "explanation": "« Upwards of $20,000 » : d'où l'intérêt de bien choisir la courte liste de gènes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.27.3",
+          "type": "truefalse",
+          "prompt": "Donner les étapes à suivre donne la méthode que vous auriez utilisée ; décrire le résultat laisse place à une meilleure méthode.",
+          "answer": true,
+          "explanation": "C'est le message de la leçon : les étapes donnent votre propre méthode, plus vite."
+        },
+        {
+          "id": "ai-fluency-for-scientists.27.4",
+          "type": "blank",
+          "prompt": "Donner des étapes permet d'obtenir sa propre méthode, exécutée plus ___.",
+          "options": [
+            "vite",
+            "lentement",
+            "rarement",
+            "tôt"
+          ],
+          "answerIndex": 0,
+          "explanation": "Un résultat attendu, avec une idée claire du succès, laisse la place à mieux."
+        },
+        {
+          "id": "ai-fluency-for-scientists.27.5",
+          "type": "mcq",
+          "prompt": "Quand donner plutôt des étapes à Claude ?",
+          "choices": [
+            "Au démarrage d'un projet, car c'est l'approche la plus sûre",
+            "Quand on souhaite que Claude invente une méthode inédite",
+            "Quand la méthode compte, comme un protocole toujours identique",
+            "Quand on ignore ce que serait un succès pour le projet"
+          ],
+          "answerIndex": 2,
+          "explanation": "Aucune des deux approches n'est toujours meilleure : il faut des étapes quand la méthode compte."
+        },
+        {
+          "id": "ai-fluency-for-scientists.27.6",
+          "type": "truefalse",
+          "prompt": "Au moment de la publication d'Anthropic, le laboratoire avait déjà établi que les choix de Claude surpassaient le tableur.",
+          "answer": false,
+          "explanation": "Le laboratoire testait encore si les gènes choisis par Claude faisaient mieux que le tableur."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.28",
+      "title": "Comprendre ce qu'est un agent",
+      "summary": "Un agent est une IA qui travaille seule vers un objectif : elle agit, regarde le retour, décide de la suite, et recommence. On en construit un en faisant le travail avec Claude, en l'enregistrant en compétence, puis en le planifiant.",
+      "keyPoints": [
+        "Un agent : une IA qui travaille seule vers un objectif, étape par étape, jusqu'à la fin",
+        "Exercice : un rapport hebdomadaire sur son domaine, planifié chaque lundi à 9 h",
+        "Faire le travail une fois, l'enregistrer en compétence, puis lui donner un planning",
+        "Comparer l'anatomie d'une compétence et celle d'un agent au même objectif"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.28.1",
+          "type": "mcq",
+          "prompt": "Comment définir un agent ?",
+          "choices": [
+            "Une IA qui répond à chaque message puis s'arrête",
+            "Une IA qui poursuit un objectif seule, étape par étape",
+            "Un fichier d'instructions que Claude ouvre à la demande",
+            "Un modèle entraîné sur vos propres données"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il prend une mesure, regarde ce qui revient, décide de la suite et recommence jusqu'à la fin."
+        },
+        {
+          "id": "ai-fluency-for-scientists.28.2",
+          "type": "order",
+          "prompt": "Classez les étapes de construction de l'agent de veille hebdomadaire.",
+          "items": [
+            "Trouver les actualités et préprints de la semaine",
+            "Donner un retour et élargir le périmètre",
+            "Enregistrer une compétence qui répète le processus",
+            "Planifier l'exécution chaque lundi à 9 h"
+          ],
+          "explanation": "On fait le travail, on l'enregistre en compétence, puis on lui donne un planning."
+        },
+        {
+          "id": "ai-fluency-for-scientists.28.3",
+          "type": "truefalse",
+          "prompt": "Dans l'exercice, l'agent est planifié pour s'exécuter chaque jour à 9 h.",
+          "answer": false,
+          "explanation": "Le planning prévu est une exécution chaque lundi à 9 h."
+        },
+        {
+          "id": "ai-fluency-for-scientists.28.4",
+          "type": "blank",
+          "prompt": "Une façon de construire un agent : faire le travail avec Claude, l'enregistrer en compétence, puis lui donner un ___.",
+          "options": [
+            "badge",
+            "budget",
+            "planning",
+            "nom"
+          ],
+          "answerIndex": 2,
+          "explanation": "La compétence devient un agent quand on la planifie."
+        },
+        {
+          "id": "ai-fluency-for-scientists.28.5",
+          "type": "mcq",
+          "prompt": "L'outil ne peut pas planifier d'exécution. Que faire ?",
+          "choices": [
+            "Déclencher soi-même la compétence chaque lundi",
+            "Abandonner l'exercice",
+            "Demander à un collègue de lancer l'agent",
+            "Passer à un abonnement supérieur"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon propose de lancer la compétence à la main tous les lundis."
+        },
+        {
+          "id": "ai-fluency-for-scientists.28.6",
+          "type": "mcq",
+          "prompt": "Que demande-t-on à Claude pour voir ce qui fait d'une compétence un agent ?",
+          "choices": [
+            "Un tableau comparant les prix des deux approches par abonnement",
+            "Un schéma comparant l'anatomie d'une compétence et d'un agent",
+            "Une liste des modèles compatibles avec chacune",
+            "Un test de rapidité sur dix exécutions"
+          ],
+          "answerIndex": 1,
+          "explanation": "On compare les éléments supplémentaires qui feraient de la compétence un agent."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.29",
+      "title": "S'inspirer d'autres scientifiques : leurs compétences et agents favoris",
+      "summary": "Deux exemples : un agent de biologie auquel on a transmis, sous forme de compétence, le raisonnement d'un expert clinique ; et des revues de littérature écrites par des agents, avec un second agent qui vérifie.",
+      "keyPoints": [
+        "Exemple 1 : le processus d'un expert interviewé, écrit étape par étape, donné à Claude en compétence",
+        "Exemple 2 : environ 20 compétences et un ensemble d'agents pour des revues de littérature",
+        "Un agent rédige, un second contrôle faits et citations",
+        "Regarder le travail fait par l'outil et la façon de le vérifier"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.29.1",
+          "type": "mcq",
+          "prompt": "Comment l'équipe a-t-elle corrigé l'écart entre Claude et le clinicien ?",
+          "choices": [
+            "Elle a réentraîné le modèle sur un grand nombre de dossiers de patients",
+            "Elle a remplacé Claude par un modèle spécialisé",
+            "Elle a limité l'agent aux maladies les plus fréquentes",
+            "Elle a interviewé un expert et transcrit son processus en compétence"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'agent utilisait des centaines d'outils et de bases de données biologiques ; il a bien fonctionné une fois le processus de l'expert fourni."
+        },
+        {
+          "id": "ai-fluency-for-scientists.29.2",
+          "type": "mcq",
+          "prompt": "Comment la vérification est-elle intégrée aux revues de littérature ?",
+          "choices": [
+            "Un agent rédige, un second contrôle faits et citations",
+            "Un seul agent rédige la revue puis se relit lui-même à la fin",
+            "Les chercheurs ne relisent que l'introduction",
+            "Un script compte les mots de chaque section"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les agents lisent des milliers d'articles, notent chaque résultat principal et écrivent la revue section par section."
+        },
+        {
+          "id": "ai-fluency-for-scientists.29.3",
+          "type": "truefalse",
+          "prompt": "Dans le second exemple, rédiger une longue revue de littérature prenait environ deux mois à l'équipe.",
+          "answer": false,
+          "explanation": "Une longue revue pouvait prendre deux ans à l'équipe."
+        },
+        {
+          "id": "ai-fluency-for-scientists.29.4",
+          "type": "blank",
+          "prompt": "Un scientifique a construit environ 20 compétences ; l'équipe dispose désormais d'environ ___ revues.",
+          "options": [
+            "2",
+            "50",
+            "10",
+            "200"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'équipe disposait d'un accès anticipé à un produit d'Anthropic."
+        },
+        {
+          "id": "ai-fluency-for-scientists.29.5",
+          "type": "mcq",
+          "prompt": "À quoi la leçon invite-t-elle à prêter attention dans chaque exemple ?",
+          "choices": [
+            "Au nombre d'outils utilisés et à leur prix d'achat pour l'équipe",
+            "À la durée du projet et au nom de l'équipe",
+            "Au modèle employé et à sa date de sortie",
+            "Au travail que fait l'outil et à la manière de le vérifier"
+          ],
+          "answerIndex": 3,
+          "explanation": "On observe le travail exécuté et la façon de vérifier."
+        },
+        {
+          "id": "ai-fluency-for-scientists.29.6",
+          "type": "truefalse",
+          "prompt": "Le premier exemple a été mis en avant par le programme AI for Science d'Anthropic, qui offre des crédits d'API aux chercheurs.",
+          "answer": true,
+          "explanation": "La leçon le précise pour cet exemple."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.30",
+      "title": "Trouver la limite : essayer ce qui devrait échouer",
+      "summary": "L'IA réussit souvent aujourd'hui ce qu'elle ratait hier : on teste le modèle le plus capable sur une tâche difficile, en un seul prompt court. Exemple : un haut-parleur conçu par Claude, prototype fonctionnel mais non certifié.",
+      "keyPoints": [
+        "L'IA peut souvent faire aujourd'hui ce qu'elle ratait la dernière fois",
+        "Cas : un haut-parleur conçu par Claude (circuit, carte, boîtier, firmware) ; prototype non validé ni certifié",
+        "Choisir un appareil, envoyer son prompt tel quel, puis poser une question issue de son expérience",
+        "Faire vérifier la conception par un ingénieur avant de construire"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.30.1",
+          "type": "mcq",
+          "prompt": "Pour l'« alarme de congélateur », quand l'alarme doit-elle sonner ?",
+          "choices": [
+            "Quand elle dépasse −80 °C",
+            "Quand la sonde dépasse −70 °C",
+            "Quand elle atteint 0 °C",
+            "Quand elle descend sous −90 °C"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le congélateur est à −80 °C ; l'alarme sonne si la température monte au-dessus de −70 °C."
+        },
+        {
+          "id": "ai-fluency-for-scientists.30.2",
+          "type": "mcq",
+          "prompt": "Que conseille la leçon pour une tâche que l'IA a ratée la dernière fois ?",
+          "choices": [
+            "La confier définitivement à un humain, la dernière tentative faisant foi",
+            "La retenter avec le modèle le plus récent et le plus capable",
+            "Attendre une annonce officielle avant d'y revenir",
+            "La découper en dix prompts courts dès le départ"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ce que l'IA sait faire évolue : réessayer est le moyen de trouver sa limite."
+        },
+        {
+          "id": "ai-fluency-for-scientists.30.3",
+          "type": "truefalse",
+          "prompt": "Le prototype du haut-parleur a été validé et certifié.",
+          "answer": false,
+          "explanation": "La leçon précise que le prototype n'a été ni validé ni certifié ; il a fonctionné sans correction du circuit."
+        },
+        {
+          "id": "ai-fluency-for-scientists.30.4",
+          "type": "blank",
+          "prompt": "Après la première réponse, on pose une question issue de son expérience, par exemple : que se passe-t-il lors d'une coupure de ___ ?",
+          "options": [
+            "réseau",
+            "budget",
+            "stock",
+            "courant"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les ingénieurs du billet demandaient si l'appareil fonctionnerait sans batterie."
+        },
+        {
+          "id": "ai-fluency-for-scientists.30.5",
+          "type": "mcq",
+          "prompt": "Que faire de la conception d'un appareil produite par Claude ?",
+          "choices": [
+            "La faire vérifier par un ingénieur avant de construire",
+            "La construire d'abord pour la tester sur place",
+            "S'y fier pour protéger échantillons et équipements",
+            "La publier telle quelle"
+          ],
+          "answerIndex": 0,
+          "explanation": "La leçon met en garde : on ne se fie pas à la conception pour protéger échantillons ou équipements."
+        },
+        {
+          "id": "ai-fluency-for-scientists.30.6",
+          "type": "truefalse",
+          "prompt": "Dans le cas du haut-parleur, les ingénieurs ont construit le prototype et il a fonctionné sans correction du circuit.",
+          "answer": true,
+          "explanation": "C'est le résultat annoncé par l'équipe d'Anthropic."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.31",
+      "title": "Voir plus grand : élever ses idées",
+      "summary": "L'IA peut rendre une idée plus ambitieuse, pas seulement l'exécuter plus vite. On demande trois versions d'une expérience : altitude (viser le résultat), profondeur (la version la plus approfondie) et étendue (méthodes d'autres domaines).",
+      "keyPoints": [
+        "Demander à Claude trois versions plus ambitieuses d'une expérience du dossier",
+        "Altitude : viser directement le résultat recherché",
+        "Profondeur : la version la plus approfondie ; étendue : emprunter des méthodes d'autres domaines",
+        "Donner son retour comme à un collègue qui propose ces idées"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.31.1",
+          "type": "match",
+          "prompt": "Associez chaque dimension d'ambition à sa question.",
+          "pairs": [
+            {
+              "left": "Altitude",
+              "right": "Viser directement le résultat recherché"
+            },
+            {
+              "left": "Profondeur",
+              "right": "Faire la version la plus approfondie, comme le meilleur expert"
+            },
+            {
+              "left": "Étendue",
+              "right": "Emprunter les méthodes d'autres domaines"
+            }
+          ],
+          "explanation": "Ce sont les trois dimensions du prompt de la leçon (altitude, depth, range)."
+        },
+        {
+          "id": "ai-fluency-for-scientists.31.2",
+          "type": "mcq",
+          "prompt": "Quelle question correspond à l'altitude ?",
+          "choices": [
+            "À quoi ressemblerait la version la plus approfondie, faite par le meilleur expert ?",
+            "Quelles méthodes d'autres domaines changeraient la donne ici ?",
+            "À quel résultat sert l'expérience, et comment l'atteindre directement ?",
+            "Combien de temps l'expérience prendrait-elle ?"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les deux autres questions correspondent à la profondeur et à l'étendue."
+        },
+        {
+          "id": "ai-fluency-for-scientists.31.3",
+          "type": "truefalse",
+          "prompt": "Quand l'IA accélère le travail, la seule option est de mener le même projet plus tôt.",
+          "answer": false,
+          "explanation": "On peut aussi demander une version qui vise le résultat plus large, plus approfondie ou qui emprunte d'autres méthodes."
+        },
+        {
+          "id": "ai-fluency-for-scientists.31.4",
+          "type": "blank",
+          "prompt": "Les trois versions sont ambitieuses de façons différentes : altitude, profondeur et ___.",
+          "options": [
+            "longueur",
+            "précision",
+            "vitesse",
+            "étendue"
+          ],
+          "answerIndex": 3,
+          "explanation": "L'étendue (range) consiste à emprunter des méthodes d'autres domaines."
+        },
+        {
+          "id": "ai-fluency-for-scientists.31.5",
+          "type": "mcq",
+          "prompt": "Que faire avec les trois versions proposées ?",
+          "choices": [
+            "Les lire comme si un collègue les proposait, puis donner son retour",
+            "Choisir la plus longue des trois versions et la lancer sans la relire",
+            "Les enregistrer telles quelles dans le fichier",
+            "Demander trois autres versions sans les lire"
+          ],
+          "answerIndex": 0,
+          "explanation": "On imagine ce qu'on contesterait, ce qu'on aime, puis on transmet ce retour à Claude."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.32",
+      "title": "Pousser la visualisation : demander ce qu'elle peut montrer",
+      "summary": "Claude peut produire des visuels que l'on n'a pas le temps de faire : rendus 3D, animations, figures interactives. On choisit un jeu de données ouvert, on demande ce qui est possible, on construit une idée et on vérifie.",
+      "keyPoints": [
+        "Trois jeux ouverts : exoplanètes (NASA Exoplanet Archive), hémoglobine (PDB 4HHB), séismes récents (USGS)",
+        "D'abord demander ce que Claude pourrait montrer, avec 3D, animations ou figures interactives",
+        "Vérifier trois valeurs de la figure dans le fichier source",
+        "Rendre ensuite la figure explorable"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.32.1",
+          "type": "mcq",
+          "prompt": "Pourquoi demander d'abord ce que Claude peut montrer ?",
+          "choices": [
+            "Claude choisit seul le meilleur format de figure",
+            "Les figures interactives sont exigées par le cours",
+            "On ne peut pas demander ce dont on ignore qu'il est possible",
+            "Cela dispense de vérifier la figure obtenue"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon conclut : « vous ne pouvez pas demander ce que vous ne savez pas possible »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.32.2",
+          "type": "mcq",
+          "prompt": "Que vérifier dans la première version de la figure ?",
+          "choices": [
+            "Uniquement l'orthographe des légendes affichées",
+            "Trois valeurs comparées au fichier de données source",
+            "Rien, car Claude calcule sans se tromper",
+            "Seulement la couleur de fond choisie par défaut"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une première version peut contenir une étiquette fausse, des points manquants ou un contrôle inactif."
+        },
+        {
+          "id": "ai-fluency-for-scientists.32.3",
+          "type": "truefalse",
+          "prompt": "Une première version de la figure peut contenir une étiquette fausse, des points manquants ou un contrôle sans effet.",
+          "answer": true,
+          "explanation": "On décrit à Claude ce qu'on voit et on lui demande de corriger."
+        },
+        {
+          "id": "ai-fluency-for-scientists.32.4",
+          "type": "mcq",
+          "prompt": "Quelle source fournit les séismes de magnitude 2,5 et plus des 30 derniers jours ?",
+          "choices": [
+            "La NASA Exoplanet Archive",
+            "Le Protein Data Bank",
+            "L'US Geological Survey",
+            "UniProt"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les exoplanètes viennent de la NASA Exoplanet Archive et l'hémoglobine du Protein Data Bank."
+        },
+        {
+          "id": "ai-fluency-for-scientists.32.5",
+          "type": "mcq",
+          "prompt": "Quelle première demande formuler après avoir joint le fichier ?",
+          "choices": [
+            "Lui demander en deux lignes ce que contient le fichier",
+            "Une animation 3D complète de toutes les données du fichier",
+            "Un nettoyage de toutes les valeurs aberrantes",
+            "Un résumé statistique de chaque colonne"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le prompt est : « Tell me in two lines what is in this file »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.32.6",
+          "type": "blank",
+          "prompt": "L'entrée 4HHB du Protein Data Bank décrit la structure de l'___.",
+          "options": [
+            "insuline",
+            "hémoglobine",
+            "collagène",
+            "myoglobine"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ce fichier de structure 3D relève du domaine public (CC0)."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.33",
+      "title": "Pousser les données : rassembler ses données",
+      "summary": "On joint deux jeux de données sur l'hémoglobine humaine, la structure 3D et des notes de variants, puis on demande à Claude de les relier. On contrôle les numérotations, puis on demande quelles données collecter ensuite.",
+      "keyPoints": [
+        "Deux jeux : structure 3D (PDB 4HHB, cristallographie aux rayons X) et notes de variants (UniProt P68871)",
+        "Demander de lire les notes, grouper les variants par effet et les montrer sur la structure",
+        "Vérifier le variant de la drépanocytose : position 7 dans les notes, position 6 dans la structure",
+        "Demander trois collectes de données possibles avec la question traitée et le résultat qui surprendrait"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.33.1",
+          "type": "mcq",
+          "prompt": "Que révèle le variant de la drépanocytose lors de la vérification ?",
+          "choices": [
+            "Il est absent de la structure 3D",
+            "Les deux jeux sont en désaccord sur son existence",
+            "La structure compte une chaîne de plus que les notes de variants",
+            "Numérotation différente : 7 dans les notes, 6 dans la structure"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les deux jeux numérotent différemment ; il faut vérifier que Claude l'a remarqué."
+        },
+        {
+          "id": "ai-fluency-for-scientists.33.2",
+          "type": "mcq",
+          "prompt": "Sous quelle licence les notes de variants UniProt sont-elles diffusées dans la leçon ?",
+          "choices": [
+            "CC BY 4.0, qui exige de créditer la source",
+            "CC0, sans aucune condition d'utilisation ni de crédit",
+            "Tous droits réservés, réutilisation soumise à autorisation",
+            "GPL v3, avec obligation de partager le code dérivé"
+          ],
+          "answerIndex": 0,
+          "explanation": "La structure PDB est en CC0 (domaine public) ; les notes de variants exigent un crédit."
+        },
+        {
+          "id": "ai-fluency-for-scientists.33.3",
+          "type": "truefalse",
+          "prompt": "Les deux jeux de données de la leçon décrivent des protéines différentes.",
+          "answer": false,
+          "explanation": "Les deux décrivent l'hémoglobine humaine : l'un par sa structure, l'autre par les variants de sa chaîne bêta."
+        },
+        {
+          "id": "ai-fluency-for-scientists.33.4",
+          "type": "blank",
+          "prompt": "La structure 3D de l'hémoglobine a été mesurée par cristallographie aux rayons ___.",
+          "options": [
+            "gamma",
+            "infrarouges",
+            "X",
+            "ultraviolets"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les positions des atomes viennent de la cristallographie aux rayons X."
+        },
+        {
+          "id": "ai-fluency-for-scientists.33.5",
+          "type": "mcq",
+          "prompt": "Que demande-t-on à la fin de l'exercice ?",
+          "choices": [
+            "Trois jeux de données à supprimer du dossier pour l'alléger",
+            "Trois graphiques équivalents, dans des couleurs et des styles différents pour comparer",
+            "Trois références à citer dans la publication finale du travail",
+            "Trois collectes possibles, chacune avec sa question et son résultat surprenant"
+          ],
+          "answerIndex": 3,
+          "explanation": "On s'appuie sur le motif qu'aucun jeu ne montrait seul pour décider quoi collecter."
+        },
+        {
+          "id": "ai-fluency-for-scientists.33.6",
+          "type": "truefalse",
+          "prompt": "Relier des données très différentes était souvent trop lent pour être tenté ; on peut maintenant le demander à Claude.",
+          "answer": true,
+          "explanation": "C'est le message de la leçon."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.34",
+      "title": "S'inspirer d'autres scientifiques : comment ils repoussent les limites",
+      "summary": "Deux exemples : environ 950 agents ont réduit 200 000 enzymes à 20 candidates en 21 heures ; un chercheur a demandé à Claude de cartographier le ciel en ultraviolet et a validé en masquant des zones.",
+      "keyPoints": [
+        "Exemple 1 : environ 950 agents, 21 heures, de 200 000 enzymes à 20 candidates",
+        "Une enzyme se trouve près d'un motif d'ADN répétitif de type CRISPR ; sa fonction est inconnue",
+        "Exemple 2 : première carte complète du ciel en ultraviolet, estimations à environ 10 % des valeurs réelles",
+        "Valider en masquant des zones aux données réelles"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.34.1",
+          "type": "mcq",
+          "prompt": "En combien de temps environ 950 agents ont-ils ramené 200 000 enzymes à 20 candidates ?",
+          "choices": [
+            "2 heures",
+            "21 heures",
+            "48 heures",
+            "Une semaine"
+          ],
+          "answerIndex": 1,
+          "explanation": "C'est le chiffre donné par la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.34.2",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'une transcriptase inverse ?",
+          "choices": [
+            "Une enzyme qui copie l'ADN en ARN",
+            "Une enzyme qui copie l'ARN en ADN",
+            "Une enzyme qui découpe les protéines en acides aminés",
+            "Une enzyme qui répare les cassures de l'ADN double brin"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'équipe cherchait des transcriptases inverses dans une très grande base de données d'ADN."
+        },
+        {
+          "id": "ai-fluency-for-scientists.34.3",
+          "type": "truefalse",
+          "prompt": "Les estimations de Claude pour la carte ultraviolette s'écartaient d'environ 50 % des valeurs réelles.",
+          "answer": false,
+          "explanation": "Elles étaient à environ 10 % des valeurs réelles, sur les zones masquées."
+        },
+        {
+          "id": "ai-fluency-for-scientists.34.4",
+          "type": "blank",
+          "prompt": "Environ un ___ du ciel n'avait jamais été observé en lumière ultraviolette.",
+          "options": [
+            "quart",
+            "dixième",
+            "cinquième",
+            "tiers"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon indique qu'environ un tiers du ciel n'avait jamais été observé en ultraviolet."
+        },
+        {
+          "id": "ai-fluency-for-scientists.34.5",
+          "type": "mcq",
+          "prompt": "Comment le chercheur a-t-il validé les prédictions de la carte ?",
+          "choices": [
+            "En masquant des zones qui disposaient de vraies données",
+            "En comparant avec la carte d'un autre agent",
+            "En demandant à Claude d'estimer sa propre précision",
+            "En attendant une nouvelle campagne d'observation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Il a comparé les prédictions de Claude sur ces zones masquées aux vraies valeurs."
+        },
+        {
+          "id": "ai-fluency-for-scientists.34.6",
+          "type": "truefalse",
+          "prompt": "Au moment du récit, la fonction de l'enzyme voisine d'un motif de type CRISPR n'est pas encore connue.",
+          "answer": true,
+          "explanation": "Les scientifiques la testent en laboratoire."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.35",
+      "title": "Comprendre ce qu'est un benchmark",
+      "summary": "Un benchmark est un test standard : mêmes tâches, réponses décidées d'avance et un score. Quatre benchmarks scientifiques sont présentés, et l'on cherche celui qui se rapproche le plus de son travail.",
+      "keyPoints": [
+        "Benchmark : des tâches, des réponses décidées d'avance et un score en pourcentage",
+        "GPQA : 448 questions de biologie, physique et chimie ; experts titulaires d'un doctorat à 65 % dans leur domaine",
+        "LAB-Bench, SciCode et BixBench testent la biologie courante, le code de recherche et l'analyse de données",
+        "Un score ne renseigne que sur ce que le benchmark teste"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.35.1",
+          "type": "match",
+          "prompt": "Associez chaque benchmark à ce qu'il teste.",
+          "pairs": [
+            {
+              "left": "GPQA",
+              "right": "Connaissances expertes en biologie, physique et chimie"
+            },
+            {
+              "left": "LAB-Bench",
+              "right": "Tâches courantes de la recherche en biologie"
+            },
+            {
+              "left": "SciCode",
+              "right": "Écriture de code pour des problèmes de recherche"
+            },
+            {
+              "left": "BixBench",
+              "right": "Analyse de données biologiques réelles"
+            }
+          ],
+          "explanation": "Ce sont les quatre benchmarks scientifiques présentés dans la leçon."
+        },
+        {
+          "id": "ai-fluency-for-scientists.35.2",
+          "type": "mcq",
+          "prompt": "De quoi se compose un benchmark selon la leçon ?",
+          "choices": [
+            "Un modèle, un prix et un classement",
+            "Des questions, un jury humain et une note moyenne",
+            "Des tâches, des réponses décidées d'avance et un score",
+            "Un jeu de données, une licence et une date"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le score est le pourcentage de tâches que le modèle réussit."
+        },
+        {
+          "id": "ai-fluency-for-scientists.35.3",
+          "type": "truefalse",
+          "prompt": "Un bon score à un benchmark public prouve que l'IA réussira aussi votre propre travail.",
+          "answer": false,
+          "explanation": "Un score ne renseigne que sur ce que le benchmark teste."
+        },
+        {
+          "id": "ai-fluency-for-scientists.35.4",
+          "type": "blank",
+          "prompt": "Au test GPQA, les experts titulaires d'un doctorat ont obtenu ___ % dans leur propre domaine.",
+          "options": [
+            "35",
+            "85",
+            "95",
+            "65"
+          ],
+          "answerIndex": 3,
+          "explanation": "GPQA compte 448 questions à choix multiples en biologie, physique et chimie."
+        },
+        {
+          "id": "ai-fluency-for-scientists.35.5",
+          "type": "mcq",
+          "prompt": "Comment SciCode évalue-t-il le code produit par les modèles ?",
+          "choices": [
+            "Le code est exécuté sur des tests écrits par des scientifiques",
+            "Des relecteurs humains notent sa lisibilité et la qualité de son style",
+            "Un autre modèle le compare à une solution",
+            "On compte les lignes qui compilent"
+          ],
+          "answerIndex": 0,
+          "explanation": "SciCode compte 80 problèmes de recherche issus de 16 domaines."
+        },
+        {
+          "id": "ai-fluency-for-scientists.35.6",
+          "type": "mcq",
+          "prompt": "Que demande-t-on à Claude à propos de votre travail dans l'exercice ?",
+          "choices": [
+            "Le benchmark le plus difficile du moment, quel que soit votre domaine",
+            "Un nouveau benchmark à publier dans une revue",
+            "Le benchmark public le plus proche et ce qu'il ne teste pas chez vous",
+            "Le classement actuel des modèles sur chaque benchmark"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude nomme le benchmark le plus proche, décrit une tâche sans la copier et liste ce qu'il ne teste pas."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.36",
+      "title": "Construire un petit benchmark à partir de son travail",
+      "summary": "Les benchmarks publics disent peu de votre travail : on en construit un petit à partir de ses propres tâches. Cinq items, dont deux difficiles, entrées écrites en entier, enregistrés en compétence pour « run my benchmark ».",
+      "keyPoints": [
+        "Cinq items, dont au moins deux que l'on échouerait probablement aujourd'hui",
+        "Chaque item : une entrée écrite en entier, identique à chaque exécution, et ce qu'est une bonne réponse",
+        "Remplacer au besoin les entrées inventées par du matériel réel, dans ses règles de partage",
+        "Enregistrer en compétence : « run my benchmark » donne un tableau réussite/échec avec les raisons"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.36.1",
+          "type": "mcq",
+          "prompt": "Combien d'items le premier benchmark de la leçon compte-t-il ?",
+          "choices": [
+            "Cent, pour avoir des statistiques fiables",
+            "Cinq, dont au moins deux difficiles",
+            "Un seul, très complet",
+            "Vingt, un par jour de travail"
+          ],
+          "answerIndex": 1,
+          "explanation": "Au moins deux items doivent être assez durs pour qu'on les échoue probablement aujourd'hui."
+        },
+        {
+          "id": "ai-fluency-for-scientists.36.2",
+          "type": "mcq",
+          "prompt": "Pourquoi l'entrée de chaque item doit-elle être identique à chaque exécution ?",
+          "choices": [
+            "Pour que Claude la mémorise",
+            "Pour réduire le coût de chaque exécution du test",
+            "Sinon les résultats ne seraient pas comparables",
+            "Parce que Claude refuse les entrées nouvelles"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les entrées sont stockées mot pour mot dans la compétence."
+        },
+        {
+          "id": "ai-fluency-for-scientists.36.3",
+          "type": "truefalse",
+          "prompt": "Il suffit que la compétence décrive les entrées : Claude les rédige à chaque exécution.",
+          "answer": false,
+          "explanation": "Les entrées et critères doivent être enregistrés mot pour mot pour que la compétence tourne sans autre question."
+        },
+        {
+          "id": "ai-fluency-for-scientists.36.4",
+          "type": "blank",
+          "prompt": "Pour montrer des progrès, ce sont les items que Claude ne sait pas encore ___ qui comptent.",
+          "options": [
+            "réussir",
+            "lire",
+            "citer",
+            "traduire"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ceux qu'il échoue aujourd'hui seront ceux qui montreront les progrès."
+        },
+        {
+          "id": "ai-fluency-for-scientists.36.5",
+          "type": "mcq",
+          "prompt": "Que fait la phrase « run my benchmark » une fois la compétence enregistrée ?",
+          "choices": [
+            "Elle ouvre le benchmark public le plus proche, dans un autre onglet",
+            "Claude traite les cinq items, les note et donne un tableau avec raisons",
+            "Elle réécrit les cinq items avec de nouvelles entrées à chaque fois",
+            "Elle compare automatiquement deux modèles entre eux sur les cinq items"
+          ],
+          "answerIndex": 1,
+          "explanation": "Le tableau indique réussite ou échec pour chaque item, avec la raison."
+        },
+        {
+          "id": "ai-fluency-for-scientists.36.6",
+          "type": "truefalse",
+          "prompt": "Remplacer les entrées inventées par du matériel réel rend les résultats plus parlants, à condition de respecter ses règles de partage.",
+          "answer": true,
+          "explanation": "Les entrées seront enregistrées dans la compétence : on ne partage que ce que les règles autorisent."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.37",
+      "title": "L'exécuter deux fois",
+      "summary": "Une seule exécution d'un benchmark équivaut à une mesure unique : il faut un réplicat. Claude ne répond pas deux fois exactement pareil, et un gain inférieur à l'écart entre deux exécutions n'est pas un gain.",
+      "keyPoints": [
+        "Une exécution = une seule mesure : il faut un réplicat",
+        "Deux nouveaux chats, mémoire désactivée, avec la même phrase : « Run my benchmark »",
+        "Ce qui change entre les deux exécutions est du bruit",
+        "Garder les deux tableaux comme base de référence pour un prochain modèle"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.37.1",
+          "type": "mcq",
+          "prompt": "Pourquoi exécuter deux fois le même benchmark ?",
+          "choices": [
+            "Pour faire la moyenne des deux résultats et gagner en précision",
+            "Parce que la première exécution sert toujours d'échauffement au modèle",
+            "Pour vérifier que le tableau est bien enregistré",
+            "Pour estimer le bruit : Claude ne répond pas deux fois exactement pareil"
+          ],
+          "answerIndex": 3,
+          "explanation": "Rien n'a changé entre les deux exécutions : tout item qui diffère est du bruit."
+        },
+        {
+          "id": "ai-fluency-for-scientists.37.2",
+          "type": "truefalse",
+          "prompt": "Un gain plus petit que l'écart entre deux exécutions identiques est un vrai progrès.",
+          "answer": false,
+          "explanation": "La leçon dit qu'un gain qui n'excède pas cet écart n'est pas un gain."
+        },
+        {
+          "id": "ai-fluency-for-scientists.37.3",
+          "type": "blank",
+          "prompt": "Un item qui change entre deux exécutions identiques relève du ___.",
+          "options": [
+            "bruit",
+            "biais",
+            "seuil",
+            "score"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ce bruit sert de repère pour juger les futurs changements."
+        },
+        {
+          "id": "ai-fluency-for-scientists.37.4",
+          "type": "mcq",
+          "prompt": "Claude demande où se trouvent les entrées du benchmark. Que faire ?",
+          "choices": [
+            "Les redonner à Claude à chaque nouvelle exécution, en les collant",
+            "Lancer quand même la seconde exécution, sans les entrées",
+            "Revenir au chat de construction et y faire inscrire les entrées mot pour mot",
+            "Désactiver la mémoire pour ce chat, puis recommencer l'exécution"
+          ],
+          "answerIndex": 2,
+          "explanation": "Cela signifie que les entrées n'étaient pas enregistrées dans la compétence."
+        },
+        {
+          "id": "ai-fluency-for-scientists.37.5",
+          "type": "mcq",
+          "prompt": "Pourquoi lancer la seconde exécution dans un nouveau chat ?",
+          "choices": [
+            "Pour que la mémoire s'enrichisse avec la première exécution du test",
+            "Pour remettre le score à zéro entre les deux exécutions",
+            "Pour changer de modèle entre les deux exécutions",
+            "Pour que Claude ne puisse pas relire ses réponses précédentes"
+          ],
+          "answerIndex": 3,
+          "explanation": "On désactive aussi la mémoire pour ce chat uniquement."
+        },
+        {
+          "id": "ai-fluency-for-scientists.37.6",
+          "type": "mcq",
+          "prompt": "Que faire des deux tableaux obtenus ?",
+          "choices": [
+            "Les supprimer pour ne pas biaiser les tests futurs du benchmark",
+            "Les garder comme base de référence pour un futur modèle",
+            "Ne conserver que le meilleur des deux",
+            "Les publier dans une revue"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ils servent de point de comparaison à la sortie d'un nouveau modèle."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.38",
+      "title": "Décider ce que chaque score changerait",
+      "summary": "Un résultat de benchmark n'a de valeur que s'il change ce que l'on fait : on rédige d'avance une règle du type « quand cet item réussit de façon fiable, je change ceci et je garde ce contrôle ».",
+      "keyPoints": [
+        "Décider d'avance ce qu'un meilleur résultat changerait",
+        "Règle : quand l'item réussit de façon fiable, faire tel changement et garder tel contrôle",
+        "Tester la règle : que se passerait-il en agissant trop tôt ? Plus l'erreur coûte, plus il faut de réussites consécutives",
+        "Garder tout contrôle qui protège des patients ou qu'un régulateur exige"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.38.1",
+          "type": "mcq",
+          "prompt": "Quelle forme prend la règle à rédiger ?",
+          "choices": [
+            "Quand le score global dépasse 90 %, remplacer entièrement l'outil actuel par l'IA",
+            "Quand tel item réussit de façon fiable : tel changement, tel contrôle conservé",
+            "Si un item échoue une fois, supprimer l'item",
+            "Dès qu'un nouveau modèle sort, tout confier à l'IA"
+          ],
+          "answerIndex": 1,
+          "explanation": "La leçon demande trois règles de cette forme, générées avec Claude."
+        },
+        {
+          "id": "ai-fluency-for-scientists.38.2",
+          "type": "truefalse",
+          "prompt": "Un contrôle qui protège des patients ou qu'un régulateur exige est maintenu quel que soit le score.",
+          "answer": true,
+          "explanation": "La leçon le précise pour l'exemple de règle."
+        },
+        {
+          "id": "ai-fluency-for-scientists.38.3",
+          "type": "blank",
+          "prompt": "Plus une erreur coûterait cher, plus il faut de ___ consécutives réussies.",
+          "options": [
+            "auteurs",
+            "relectures",
+            "versions",
+            "exécutions"
+          ],
+          "answerIndex": 3,
+          "explanation": "On teste la règle en se demandant ce qui irait mal en agissant trop tôt."
+        },
+        {
+          "id": "ai-fluency-for-scientists.38.4",
+          "type": "mcq",
+          "prompt": "Quelle règle d'exemple la leçon cite-t-elle ?",
+          "choices": [
+            "Après trois réussites de suite, contrôler une plaque sur cinq",
+            "Après une seule réussite, supprimer définitivement tout contrôle",
+            "Après cinq réussites de suite, vérifier une plaque sur trois",
+            "Après trois échecs, changer de modèle"
+          ],
+          "answerIndex": 0,
+          "explanation": "L'exemple est : « When this item passes three runs in a row, I will stop checking every plate and check one in five »."
+        },
+        {
+          "id": "ai-fluency-for-scientists.38.5",
+          "type": "mcq",
+          "prompt": "Pourquoi décider d'avance ce qu'un meilleur score changerait ?",
+          "choices": [
+            "Pour éviter de relancer le benchmark à chaque nouveau modèle",
+            "Pour publier le score avant les résultats",
+            "Pour laisser la règle décider quand un nouveau modèle sort",
+            "Pour que Claude choisisse le prochain modèle"
+          ],
+          "answerIndex": 2,
+          "explanation": "On relance le benchmark à la sortie d'un nouveau modèle et la règle indique quoi faire."
+        },
+        {
+          "id": "ai-fluency-for-scientists.38.6",
+          "type": "truefalse",
+          "prompt": "Un résultat de benchmark reste utile même s'il ne change rien à ce que l'on fait.",
+          "answer": false,
+          "explanation": "La leçon l'affirme : un résultat n'est utile que s'il change ce qu'on fait."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-scientists.39",
+      "title": "S'inspirer d'autres scientifiques : les benchmarks qu'ils ont construits",
+      "summary": "Deux exemples de benchmarks construits à partir de vrais travaux : 120 demandes de séquences virales vérifiées à la main, et BioMysteryBench, avec 99 questions d'experts dont la réponse est un fait connu sur les données.",
+      "keyPoints": [
+        "Exemple 1 : 120 demandes de séquences virales, avec le nombre correct vérifié à la main",
+        "Les scores variaient beaucoup ; un outil à récupération uniforme les a portés au-dessus de 90 %",
+        "Exemple 2 : BioMysteryBench, 99 questions d'experts, réponse liée à un fait connu sur les données",
+        "Seule la réponse finale est notée ; jusqu'à cinq experts donnent un score humain"
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-scientists.39.1",
+          "type": "mcq",
+          "prompt": "Combien de demandes l'équipe de biologistes a-t-elle écrites pour son benchmark de séquences virales ?",
+          "choices": [
+            "99",
+            "60",
+            "1 000",
+            "120"
+          ],
+          "answerIndex": 3,
+          "explanation": "Pour chacune, l'équipe a vérifié à la main le nombre correct."
+        },
+        {
+          "id": "ai-fluency-for-scientists.39.2",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui a porté tous les agents au-dessus de 90 % ?",
+          "choices": [
+            "Un outil qui récupère les données toujours de la même façon",
+            "Un modèle de plus grande taille et plus récent que les précédents",
+            "Davantage de demandes d'entraînement",
+            "Une relecture humaine de chaque réponse"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les scores variaient beaucoup entre agents et entre exécutions ; l'outil à procédure fixe a réduit cette variation."
+        },
+        {
+          "id": "ai-fluency-for-scientists.39.3",
+          "type": "blank",
+          "prompt": "BioMysteryBench compte ___ questions rédigées par des experts.",
+          "options": [
+            "120",
+            "448",
+            "99",
+            "300"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un exemple de question : quel gène a été invalidé dans un ensemble d'échantillons."
+        },
+        {
+          "id": "ai-fluency-for-scientists.39.4",
+          "type": "truefalse",
+          "prompt": "Dans BioMysteryBench, seule la réponse finale est notée : Claude peut employer n'importe quelle méthode pour l'obtenir.",
+          "answer": true,
+          "explanation": "Le benchmark ne note pas la méthode."
+        },
+        {
+          "id": "ai-fluency-for-scientists.39.5",
+          "type": "mcq",
+          "prompt": "À quoi est liée chaque réponse de BioMysteryBench ?",
+          "choices": [
+            "Au consensus de trois relecteurs humains choisis parmi les experts",
+            "À un fait connu sur les données, pas à l'avis d'un scientifique",
+            "À la réponse la plus fréquente des modèles",
+            "À la méthode utilisée par Claude"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cela rend la réponse vérifiable."
+        },
+        {
+          "id": "ai-fluency-for-scientists.39.6",
+          "type": "truefalse",
+          "prompt": "Les questions de BioMysteryBench n'ont été tentées que par des modèles d'IA, sans comparaison humaine.",
+          "answer": false,
+          "explanation": "Jusqu'à cinq experts ont tenté chaque question, ce qui donne un score humain de comparaison."
+        }
+      ]
+    }
+  ]
+}

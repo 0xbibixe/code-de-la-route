@@ -1,0 +1,367 @@
+[
+  {
+    "lessonId": "claude-with-amazon-bedrock.33",
+    "field": "keyPoints",
+    "before": [
+      "Taille, structure, sémantique",
+      "Le chevauchement limite la perte de contexte",
+      "Structure : requiert des documents cohérents",
+      "Par caractères : repli le plus fiable"
+    ],
+    "after": [
+      "Taille, structure, sémantique",
+      "Le chevauchement limite la perte de contexte",
+      "Structure : requiert des documents cohérents",
+      "Par taille : repli qui n'exige aucune structure"
+    ],
+    "reason": "Original claim about characters being the most reliable fallback is unsourced; AWS default chunking is token-size based and needs no structure.",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-chunking.html"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.34",
+    "field": "keyPoints",
+    "before": [
+      "Représentation numérique du sens",
+      "Valeurs non interprétables par un humain",
+      "Titan V2 : 1024 dimensions par défaut (512 ou 256 possibles)",
+      "invoke_model avec amazon.titan-embed-text-v2:0",
+      "Comparer question et morceaux mathématiquement"
+    ],
+    "after": [
+      "Représentation numérique du sens",
+      "Utile pour la recherche sémantique et le regroupement",
+      "Titan V2 : 1024 dimensions par défaut (512 ou 256 possibles)",
+      "invoke_model avec amazon.titan-embed-text-v2:0",
+      "Comparer question et morceaux mathématiquement"
+    ],
+    "reason": "Claim that values are not human-interpretable had its question removed as unverifiable; replaced by sourced use cases.",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-embedding-models.html"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.37",
+    "field": "keyPoints",
+    "before": [
+      "Sémantique : sens ; lexical : mots exacts",
+      "BM25 pondère les termes rares",
+      "API proche de l'index vectoriel",
+      "Stratégie hybride : lancer les deux et fusionner"
+    ],
+    "after": [
+      "Sémantique : sens ; lexical : mots exacts",
+      "BM25 pondère les termes rares",
+      "Efficace pour identifiants et termes techniques",
+      "Stratégie hybride : lancer les deux et fusionner"
+    ],
+    "reason": "Course-specific API claim unverifiable (question removed); replaced by sourced BM25 strength."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.38",
+    "field": "summary",
+    "before": "Une classe Retriever enveloppe plusieurs index et fusionne leurs classements par Reciprocal Rank Fusion, qui additionne 1/(k + rang) pour chaque système.",
+    "after": "Un composant de recherche enveloppe plusieurs index (vectoriel, BM25) et fusionne leurs classements par Reciprocal Rank Fusion, qui additionne 1/(k + rang) pour chaque système.",
+    "reason": "Course-specific Retriever class design is unverified (questions removed); generalised."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.38",
+    "field": "keyPoints",
+    "before": [
+      "Interface commune : add_document, search",
+      "RRF fusionne des rangs, pas des scores bruts",
+      "RRF(d) = somme de 1/(k + rang)",
+      "Un nouvel index s'ajoute sans modifier le Retriever"
+    ],
+    "after": [
+      "Plusieurs index interrogés derrière une interface commune",
+      "RRF fusionne des rangs, pas des scores bruts",
+      "RRF(d) = somme de 1/(k + rang)",
+      "Un nouvel index s'ajoute sans modifier le Retriever"
+    ],
+    "reason": "Specific method names add_document/search unverifiable; generalised."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.38",
+    "field": "keyPoints",
+    "before": [
+      "Plusieurs index interrogés derrière une interface commune",
+      "RRF fusionne des rangs, pas des scores bruts",
+      "RRF(d) = somme de 1/(k + rang)",
+      "Un nouvel index s'ajoute sans modifier le Retriever"
+    ],
+    "after": [
+      "Plusieurs index interrogés derrière une interface commune",
+      "RRF fusionne des rangs, pas des scores bruts",
+      "RRF(d) = somme de 1/(k + rang)",
+      "Dans l'article d'origine, k vaut 60"
+    ],
+    "reason": "Replaced unverified extensibility claim with RRF k=60 sourced from Cormack et al. (SIGIR 2009)."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.39",
+    "field": "keyPoints",
+    "before": [
+      "Post-traitement par Claude",
+      "Documents balisés avec document_id et document_content",
+      "Réponse = liste d'identifiants",
+      "Meilleure précision, latence accrue"
+    ],
+    "after": [
+      "Post-traitement par Claude",
+      "Les identifiants sont plus courts que les documents : moins de jetons à générer",
+      "Réponse = liste d'identifiants",
+      "Meilleure précision, latence accrue"
+    ],
+    "reason": "Course-specific prompt tag format unverifiable (question removed); replaced with reasoning about latency."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.40",
+    "field": "keyPoints",
+    "before": [
+      "Problème : morceaux isolés du document",
+      "Claude écrit un contexte succinct pour chaque morceau",
+      "Contexte + morceau = morceau contextualisé",
+      "Gros documents : début + morceaux précédents"
+    ],
+    "after": [
+      "Problème : morceaux isolés du document",
+      "Claude écrit un contexte succinct pour chaque morceau",
+      "Contexte + morceau = morceau contextualisé",
+      "Contexte typique de 50 à 100 jetons, ajouté avant l'embedding"
+    ],
+    "reason": "Large-document handling claim unsourced (question removed); replaced with sourced contextual retrieval detail.",
+    "url": "https://www.anthropic.com/news/contextual-retrieval"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.41",
+    "field": "keyPoints",
+    "before": [
+      "Deux parties : raisonnement et texte",
+      "Signature cryptographique du raisonnement",
+      "redactedContent : chiffré mais renvoyable",
+      "budget_tokens : minimum 1024, inférieur à max_tokens",
+      "Dépréciée : les modèles 4.7+ exigent le mode adaptatif"
+    ],
+    "after": [
+      "Deux parties : raisonnement et texte",
+      "Signature cryptographique du raisonnement",
+      "redactedContent : chiffré mais renvoyable",
+      "budget_tokens : minimum 1024, inférieur à max_tokens",
+      "Rejetée par les modèles 4.7+ (erreur 400) : préférer le mode adaptatif"
+    ],
+    "reason": "'exigent le mode adaptatif' was stronger than the source, which states those models reject budget_tokens requests.",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-messages-extended-thinking.html"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.45",
+    "field": "summary",
+    "before": "Le prompt caching conserve le prétraitement d'un contenu répété : le premier appel écrit en cache, les suivants lisent. Il réduit coût et latence, pour 5 minutes.",
+    "after": "Le prompt caching conserve le prétraitement d'un contenu répété : le premier appel écrit en cache, les suivants lisent. Il réduit coût et latence ; durée de vie par défaut de 5 minutes.",
+    "reason": "Cache TTL is 5 minutes by default; 1 hour also possible (ttl 5m|1h).",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.45",
+    "field": "keyPoints",
+    "before": [
+      "Sans cache, le prétraitement est jeté",
+      "Première requête : écriture ; suivantes : lecture",
+      "Durée de vie de 5 minutes",
+      "Idéal pour contenus répétés"
+    ],
+    "after": [
+      "Sans cache, le prétraitement est jeté",
+      "Première requête : écriture ; suivantes : lecture",
+      "Durée de vie par défaut : 5 minutes",
+      "Idéal pour contenus répétés"
+    ],
+    "reason": "Same as above.",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.49",
+    "field": "keyPoints",
+    "before": [
+      "Client MCP, serveur MCP, stockage en mémoire",
+      "@doc_name pour mentionner, /command_name pour exécuter",
+      "Deux outils : lire et modifier",
+      "En production, on construit en général l'un ou l'autre"
+    ],
+    "after": [
+      "Client MCP, serveur MCP, stockage en mémoire",
+      "@doc_name pour mentionner, /command_name pour exécuter",
+      "Deux outils : lire et modifier",
+      "En production, on construit en général l'un ou l'autre",
+      "Un hôte MCP crée un client par serveur ; échanges en JSON-RPC 2.0"
+    ],
+    "reason": "Added sourced MCP architecture facts matching the replaced questions (49.1, 49.4).",
+    "url": "https://modelcontextprotocol.io/docs/learn/architecture"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.52",
+    "field": "summary",
+    "before": "Le client se compose d'une classe MCPClient et d'une ClientSession fournie par le SDK, nettoyée proprement à la fermeture. Il liste les outils et exécute list_tool / call_tool ; le format des schémas est converti pour Bedrock.",
+    "after": "Le client se compose d'une classe MCPClient et d'une ClientSession fournie par le SDK, nettoyée proprement à la fermeture. Il liste les outils et exécute list_tools / call_tool ; le format des schémas est converti pour Bedrock.",
+    "reason": "Typo: SDK method is list_tools (plural)."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.54",
+    "field": "summary",
+    "before": "Le client lit une ressource avec read_resource(AnyUrl(uri)), puis décode le contenu selon son mimeType. Les ressources alimentent par exemple l'autocomplétion et l'injection de contenu dans la requête.",
+    "after": "Le client lit une ressource avec read_resource(AnyUrl(uri)), puis décode le contenu selon son mimeType. Les ressources peuvent par exemple alimenter l'autocomplétion de mentions ou être injectées dans le contexte.",
+    "reason": "UI behaviour claims were unverifiable (questions removed); softened."
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.54",
+    "field": "keyPoints",
+    "before": [
+      "read_resource(uri) côté client",
+      "JSON si mimeType application/json",
+      "Autocomplétion des mentions @",
+      "Idéal pour des données relativement statiques"
+    ],
+    "after": [
+      "read_resource(uri) côté client",
+      "JSON si mimeType application/json",
+      "Exemple : mentions @ pour insérer une ressource",
+      "Idéal pour des données relativement statiques"
+    ],
+    "reason": "Unverified UI behaviour generalised; Claude Code documents @ resource mentions.",
+    "url": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.54",
+    "field": "keyPoints",
+    "before": [
+      "read_resource(uri) côté client",
+      "JSON si mimeType application/json",
+      "Exemple : mentions @ pour insérer une ressource",
+      "Idéal pour des données relativement statiques"
+    ],
+    "after": [
+      "read_resource(uri) côté client",
+      "JSON si mimeType application/json",
+      "Exemple : mentions @ pour insérer une ressource",
+      "Données contextuelles pilotées par l'application"
+    ],
+    "reason": "'relatively static' was unsourced; replaced with spec wording (application-driven).",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.56",
+    "field": "keyPoints",
+    "before": [
+      "list_prompts renvoie result.prompts",
+      "get_prompt(name, args) renvoie result.messages",
+      "Les arguments alimentent la fonction du prompt",
+      "Commande /format dans le CLI"
+    ],
+    "after": [
+      "list_prompts renvoie result.prompts",
+      "get_prompt(name, arguments) renvoie result.messages",
+      "Les arguments alimentent la fonction du prompt",
+      "Commande /format dans le CLI"
+    ],
+    "reason": "SDK parameter is named arguments (verification 56.3).",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.56",
+    "field": "keyPoints",
+    "before": [
+      "list_prompts renvoie result.prompts",
+      "get_prompt(name, arguments) renvoie result.messages",
+      "Les arguments alimentent la fonction du prompt",
+      "Commande /format dans le CLI"
+    ],
+    "after": [
+      "list_prompts renvoie result.prompts",
+      "get_prompt(name, arguments) renvoie result.messages",
+      "Les arguments alimentent la fonction du prompt",
+      "Prompts pilotés par l'utilisateur, par ex. commandes slash"
+    ],
+    "reason": "Course-specific /format flow unverifiable (question removed); spec says prompts are user-controlled, e.g. slash commands.",
+    "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.59",
+    "field": "summary",
+    "before": "Claude Code intègre un client MCP : claude mcp add <nom> -- <commande> connecte un serveur. Le séparateur -- évite que les options du serveur soient lues par Claude Code. Méfiez-vous des paquets homonymes.",
+    "after": "Claude Code intègre un client MCP : claude mcp add <nom> -- <commande> connecte un serveur. Le séparateur -- évite que les options du serveur soient lues par Claude Code. Ne connectez que des serveurs de confiance.",
+    "reason": "Package-name warning unverified (question removed); replaced by documented trust guidance.",
+    "url": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.59",
+    "field": "keyPoints",
+    "before": [
+      "Client MCP intégré",
+      "claude mcp add nom -- commande",
+      "-- sépare les options du serveur",
+      "Installer uniquement via la commande du fournisseur"
+    ],
+    "after": [
+      "Client MCP intégré",
+      "claude mcp add nom -- commande",
+      "-- sépare les options du serveur",
+      "Vérifier la confiance accordée à chaque serveur"
+    ],
+    "reason": "Same as above.",
+    "url": "https://code.claude.com/docs/en/mcp"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.60",
+    "field": "keyPoints",
+    "before": [
+      "Risque : conflits d'édition sur les mêmes fichiers",
+      "Git worktrees : copie isolée par branche",
+      "Commandes personnalisées dans .claude/commands",
+      "$ARGUMENTS remplacé par les arguments"
+    ],
+    "after": [
+      "Risque : conflits d'édition sur les mêmes fichiers",
+      "Git worktrees : copie isolée par branche",
+      "Commandes personnalisées : .claude/commands (format historique)",
+      "$ARGUMENTS remplacé par les arguments"
+    ],
+    "reason": "Docs describe .claude/commands as the older format that still works.",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.62",
+    "field": "keyPoints",
+    "before": [
+      "Captures d'écran, clics, saisie",
+      "Exemple : tests QA d'un composant d'autocomplétion",
+      "Environnement isolé (Docker)",
+      "Critères de réussite clairs, étapes découpées"
+    ],
+    "after": [
+      "Captures d'écran, clics, saisie",
+      "Risque : injection de prompt via pages web ou images",
+      "Environnement isolé (Docker)",
+      "Critères de réussite clairs, étapes découpées"
+    ],
+    "reason": "Course-specific QA example unverifiable (question removed); replaced by documented risk.",
+    "url": "https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool"
+  },
+  {
+    "lessonId": "claude-with-amazon-bedrock.51",
+    "field": "keyPoints",
+    "before": [
+      "Interface de test dans le navigateur",
+      "Commande mcp dev mcp_server.py",
+      "Onglets Resources, Prompts, Tools",
+      "Boucle : modifier, relancer, tester, vérifier"
+    ],
+    "after": [
+      "Interface de test dans le navigateur",
+      "Commande mcp dev mcp_server.py",
+      "Teste outils, ressources et prompts",
+      "Boucle : modifier, relancer, tester, vérifier"
+    ],
+    "reason": "Inspector tab names not confirmed in primary docs; generalised.",
+    "url": "https://modelcontextprotocol.io/docs/tools/inspector"
+  },
+  {
+    "unchanged": 16
+  }
+]

@@ -1,0 +1,789 @@
+{
+  "slug": "claude-code-in-action",
+  "title": "Claude Code en action",
+  "url": "https://academy.claude.com/fr/courses/claude-code-in-action",
+  "track": "claude-code",
+  "level": "intermediaire",
+  "durationMin": 60,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 9,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "claude-code-in-action.0",
+      "title": "Piloter les sessions longues",
+      "summary": "Cadrez le travail en mode plan, puis pilotez la session avec compactage dirigé, rewind, /goal, boucles et worktrees pour garder Claude sur la bonne voie sans tout recommencer.",
+      "keyPoints": [
+        "Corriger un plan est bien plus rapide que nettoyer une exécution défectueuse",
+        "/compact peut recevoir des consignes sur ce que le résumé doit conserver",
+        "Échap deux fois ouvre le menu de rewind sur un prompt vide",
+        "/goal fixe une condition d'achèvement vérifiée par un évaluateur",
+        "claude --worktree isole chaque session dans son propre arbre de fichiers"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.0.1",
+          "type": "mcq",
+          "prompt": "Comment guider la compaction pour que le résumé conserve l'essentiel ?",
+          "choices": [
+            "Relancer /clear juste avant, afin de repartir d'un résumé propre",
+            "Ajouter des consignes après /compact sur ce qu'il faut garder",
+            "Exécuter /context, qui fixe les éléments protégés de la compaction",
+            "Éditer à la main le fichier de résumé créé par la session"
+          ],
+          "answerIndex": 1,
+          "explanation": "Par exemple « /compact Focus on the --version flag implementation ». Sans consigne, un détail important peut être perdu."
+        },
+        {
+          "id": "claude-code-in-action.0.2",
+          "type": "mcq",
+          "prompt": "Comment ouvre-t-on le menu de rewind ?",
+          "choices": [
+            "En appuyant deux fois sur Échap avec un prompt vide",
+            "En tapant /restore suivi du numéro du point de contrôle",
+            "En appuyant sur Maj+Tab jusqu'au mode rewind",
+            "En fermant la session puis en la reprenant avec --resume"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chaque requête crée un point de contrôle : on peut restaurer code et conversation, l'un ou l'autre, ou résumer à partir d'un point."
+        },
+        {
+          "id": "claude-code-in-action.0.3",
+          "type": "mcq",
+          "prompt": "Que fait /goal ?",
+          "choices": [
+            "Il planifie une tâche récurrente dans le cloud, toutes les heures",
+            "Il enregistre un objectif dans CLAUDE.md pour les sessions futures",
+            "Il fixe une condition d'achèvement vérifiée par un évaluateur",
+            "Il verrouille les fichiers qui ne doivent surtout pas être modifiés"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude ne s'arrête pas à sa première impression d'avoir fini. On annule avec /goal clear."
+        },
+        {
+          "id": "claude-code-in-action.0.4",
+          "type": "truefalse",
+          "prompt": "L'évaluateur de /goal lit uniquement la transcription : la condition doit donc se vérifier dans la sortie réelle de Claude, comme un résultat de tests.",
+          "answer": true,
+          "explanation": "Une condition invérifiable depuis la transcription ne peut pas être jugée remplie par l'évaluateur."
+        },
+        {
+          "id": "claude-code-in-action.0.5",
+          "type": "blank",
+          "prompt": "Pour démarrer une session nommée dans un nouveau worktree : claude --___ feature-auth.",
+          "options": [
+            "branch",
+            "sandbox",
+            "worktree",
+            "isolate"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un worktree propre est supprimé automatiquement à la fin de la session ; pour une session nommée, Claude demande d'abord confirmation."
+        },
+        {
+          "id": "claude-code-in-action.0.6",
+          "type": "mcq",
+          "prompt": "À quoi sert le fichier .worktreeinclude ?",
+          "choices": [
+            "À lister les fichiers ignorés par git à copier dans chaque worktree",
+            "À lister les branches que chaque worktree doit suivre automatiquement",
+            "À exclure certains dossiers de la compaction du contexte de la session",
+            "À déclarer les sessions autorisées à modifier le même fichier"
+          ],
+          "answerIndex": 0,
+          "explanation": "Typiquement des fichiers d'environnement ou de configuration locale que l'on ne commite pas."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.1",
+      "title": "Rédiger un CLAUDE.md que Claude suit réellement",
+      "summary": "CLAUDE.md est un guide, pas une configuration imposée : plus il est court et précis, mieux il est suivi. Les règles strictes relèvent de hooks, les gros fichiers se découpent par imports.",
+      "keyPoints": [
+        "Chaque ligne concurrence les autres pour l'attention de Claude",
+        "Règle non négociable : la placer dans un hook PreToolUse",
+        "Quatre emplacements : politique gérée, utilisateur, projet, CLAUDE.local.md",
+        "Les imports @ organisent mais ne réduisent pas le contexte lu",
+        "Règles spécifiques, vérifiables, avec le remplaçant nommé, sans emphase"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.1.1",
+          "type": "mcq",
+          "prompt": "Où placer une règle strictement non négociable, comme « ne jamais pousser sur main » ?",
+          "choices": [
+            "En tête de CLAUDE.md, en majuscules, avec la mention IMPORTANT",
+            "Dans un fichier importé avec @ pour qu'elle soit chargée plus tôt",
+            "Dans CLAUDE.local.md, qui prime sur tous les autres fichiers",
+            "Dans un hook PreToolUse capable de bloquer l'action"
+          ],
+          "answerIndex": 3,
+          "explanation": "Un hook est du code qui s'exécute avant l'action et peut la bloquer ; CLAUDE.md reste une demande que Claude peut manquer."
+        },
+        {
+          "id": "claude-code-in-action.1.2",
+          "type": "truefalse",
+          "prompt": "Découper CLAUDE.md avec des imports @ réduit la quantité de contexte que Claude lit au démarrage.",
+          "answer": false,
+          "explanation": "Les imports sont chargés au démarrage avec le fichier principal : ils aident l'organisation, pas la taille du contexte."
+        },
+        {
+          "id": "claude-code-in-action.1.3",
+          "type": "mcq",
+          "prompt": "Quelle formulation de règle est la plus efficace ?",
+          "choices": [
+            "Suivre les bonnes pratiques pour toutes les routes API du projet",
+            "Placer les nouvelles routes API dans src/api/handlers",
+            "Éviter les exports par défaut dans l'ensemble du code source",
+            "IMPORTANT : respecter impérativement l'organisation des routes API"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une règle précise et vérifiable d'un coup d'œil bat une règle vague ; il faut aussi nommer le remplaçant (« exports nommés ») et éviter l'emphase."
+        },
+        {
+          "id": "claude-code-in-action.1.4",
+          "type": "mcq",
+          "prompt": "À quoi sert CLAUDE.local.md ?",
+          "choices": [
+            "À des règles d'équipe partagées, commitées avec le dépôt",
+            "À des préférences valables pour tous vos projets sur la machine",
+            "À une politique d'organisation que personne ne peut exclure",
+            "À des notes personnelles pour un dépôt, hors du dépôt via .gitignore"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le fichier utilisateur est ~/.claude/CLAUDE.md ; le fichier de projet est partagé ; la politique gérée est contrôlée par l'équipe plateforme."
+        },
+        {
+          "id": "claude-code-in-action.1.5",
+          "type": "blank",
+          "prompt": "Un CLAUDE.md trop long dilue l'attention : mieux vaut un fichier ___ et ciblé.",
+          "options": [
+            "exhaustif",
+            "court",
+            "détaillé",
+            "figé"
+          ],
+          "answerIndex": 1,
+          "explanation": "Plus le fichier est léger, plus Claude en suit les règles."
+        },
+        {
+          "id": "claude-code-in-action.1.6",
+          "type": "mcq",
+          "prompt": "Que faire quand Claude commet une erreur répétée ?",
+          "choices": [
+            "La traiter comme un bug du fichier et faire ajouter une règle",
+            "Ajouter une règle en majuscules sans la rédiger avec Claude",
+            "Vider le fichier pour repartir d'une base propre à chaque session",
+            "Désactiver CLAUDE.md et tout réexpliquer dans chaque prompt"
+          ],
+          "answerIndex": 0,
+          "explanation": "CLAUDE.md est du code vivant : Claude peut proposer la formulation. Supprimez toute ligne que vous ne pouvez pas justifier."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.2",
+      "title": "Compétences de vérification",
+      "summary": "Un skill de vérification se déclenche tout seul après le travail : il lance les tests, lit le diff, contrôle que les tests n'ont pas été affaiblis et rapporte des preuves, au lieu de dépendre de votre mémoire.",
+      "keyPoints": [
+        "Vérifier à la main dépend d'y penser ; un skill l'automatise",
+        "Un skill = dossier avec SKILL.md (nom, description déclencheuse, procédure)",
+        "Scripts et reference.md accompagnent SKILL.md sans alourdir le contexte",
+        "CLAUDE.md, skills et hooks ont chacun leur rôle",
+        "Deux fois la même consigne en plusieurs étapes : faites-en un skill"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.2.1",
+          "type": "mcq",
+          "prompt": "Que contient un skill de vérification ?",
+          "choices": [
+            "Un script unique, sans description, exécuté à chaque tour de conversation",
+            "Une liste de tests que Claude doit écrire lui-même à chaque fois",
+            "Un SKILL.md avec un nom, une description déclencheuse et la procédure",
+            "Un fichier de configuration des permissions applicables au projet"
+          ],
+          "answerIndex": 2,
+          "explanation": "Des fichiers annexes (reference.md, check.sh) peuvent détailler la procédure ; Claude lit ou exécute ces fichiers seulement au besoin."
+        },
+        {
+          "id": "claude-code-in-action.2.2",
+          "type": "mcq",
+          "prompt": "Pourquoi rendre la vérification automatique via un skill ?",
+          "choices": [
+            "Les skills sont les seuls à pouvoir lire le diff des modifications",
+            "Les skills s'exécutent toujours plus vite que les hooks du projet",
+            "La vérification manuelle dépend d'y penser ; un oubli suffit",
+            "Cela dispense d'écrire des tests dans le projet concerné"
+          ],
+          "answerIndex": 2,
+          "explanation": "« Terminé » signifie que les contrôles ont été exécutés et leurs résultats énoncés, pas que le diff semblait raisonnable."
+        },
+        {
+          "id": "claude-code-in-action.2.3",
+          "type": "match",
+          "prompt": "Associez chaque surface d'instructions à son rôle.",
+          "pairs": [
+            {
+              "left": "CLAUDE.md",
+              "right": "Conventions qui s'appliquent toujours"
+            },
+            {
+              "left": "Skills",
+              "right": "Procédures et références pour un type de tâche"
+            },
+            {
+              "left": "Hooks",
+              "right": "Règles que Claude ne doit jamais contourner"
+            }
+          ],
+          "explanation": "CLAUDE.md et les skills sont des instructions suivies ; un hook est du code qui s'exécute réellement."
+        },
+        {
+          "id": "claude-code-in-action.2.4",
+          "type": "truefalse",
+          "prompt": "Tant qu'un skill n'est pas nécessaire, seule sa description est chargée dans le contexte.",
+          "answer": true,
+          "explanation": "Empaqueter des procédures répétées dans des skills coûte donc peu de contexte."
+        },
+        {
+          "id": "claude-code-in-action.2.5",
+          "type": "blank",
+          "prompt": "Un script comme check.sh peut accompagner SKILL.md : Claude l'exécute sans charger son ___ dans le contexte.",
+          "options": [
+            "contenu",
+            "auteur",
+            "historique",
+            "nom"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les scripts s'exécutent plutôt que d'être lus ; SKILL.md reste léger."
+        },
+        {
+          "id": "claude-code-in-action.2.6",
+          "type": "mcq",
+          "prompt": "Quelle règle empirique indique qu'il faut créer un skill ?",
+          "choices": [
+            "Vous avez une consigne d'une seule étape à donner une fois",
+            "La tâche dure plus d'une heure à chaque exécution",
+            "L'équipe sécurité a demandé un contrôle supplémentaire",
+            "Vous avez retapé deux fois la même consigne multi-étapes"
+          ],
+          "answerIndex": 3,
+          "explanation": "Commencez par la vérification : placé dans .claude/skills du projet, le skill est hérité par toute l'équipe."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.3",
+      "title": "Modes de permission",
+      "summary": "Six modes définissent ce que Claude peut exécuter sans demander : manuel, accepter les modifications, planifier, automatique, ne pas demander et contourner. Le classificateur du mode auto vérifie l'alignement des actions avec votre demande.",
+      "keyPoints": [
+        "Maj+Tab fait défiler manuel, accepter les modifications, planifier, automatique",
+        "Le classificateur bloque déploiements en production, force push, fuites de données",
+        "Il vérifie l'alignement avec la demande ; pour exiger des tests réussis, un hook Stop",
+        "« Ne pas demander » (dontAsk) refuse tout ce qui demanderait un accord : pour la CI",
+        "« Contourner les permissions » : uniquement en conteneur ou machine virtuelle"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.3.1",
+          "type": "mcq",
+          "prompt": "Quels modes défilent avec Maj+Tab ?",
+          "choices": [
+            "Manuel, ne pas demander, planifier et contourner",
+            "Manuel, accepter les modifications, planifier et automatique",
+            "Planifier, automatique, ne pas demander et contourner",
+            "Manuel, accepter les modifications, automatique et ne pas demander"
+          ],
+          "answerIndex": 1,
+          "explanation": "« Ne pas demander » ne fait pas partie du cycle : on l'active au démarrage avec --permission-mode dontAsk."
+        },
+        {
+          "id": "claude-code-in-action.3.2",
+          "type": "mcq",
+          "prompt": "Qu'est-ce que le classificateur du mode automatique ne vérifie pas ?",
+          "choices": [
+            "Que l'action reste dans le périmètre de la demande initiale",
+            "Que la commande ne soit pas destructrice ou irréversible",
+            "Que les données sensibles ne partent pas vers l'extérieur",
+            "Que le code fonctionne : il contrôle l'intention, pas l'exactitude"
+          ],
+          "answerIndex": 3,
+          "explanation": "Une authentification refactorisée mais défaillante passe, car le code cassé n'est pas dangereux au sens du classificateur."
+        },
+        {
+          "id": "claude-code-in-action.3.3",
+          "type": "mcq",
+          "prompt": "Quel mode convient à un pipeline CI où personne ne peut approuver ?",
+          "choices": [
+            "Contourner les permissions, recommandé sur une machine ordinaire",
+            "Ne pas demander (dontAsk), qui refuse ce qui exige une approbation",
+            "Manuel, qui attend sagement les approbations pendant la nuit",
+            "Planifier, qui exécute les changements sans les modifier"
+          ],
+          "answerIndex": 1,
+          "explanation": "Adapté aux pipelines CI, tâches planifiées et traitements nocturnes."
+        },
+        {
+          "id": "claude-code-in-action.3.4",
+          "type": "truefalse",
+          "prompt": "Le mode « contourner les permissions » est à réserver à un conteneur isolé ou une machine virtuelle.",
+          "answer": true,
+          "explanation": "Il ignore les invites, sauf quelques actions qu'aucun mode n'approuve ; c'est l'équivalent de dangerously-skip-permissions."
+        },
+        {
+          "id": "claude-code-in-action.3.5",
+          "type": "blank",
+          "prompt": "Associez le mode automatique à un hook ___ qui exécute les tests une fois que Claude a terminé.",
+          "options": [
+            "Stop",
+            "SessionStart",
+            "Notification",
+            "PreCompact"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le mode auto surveille les tentatives pendant l'exécution ; le hook d'arrêt vérifie le résultat à la fin."
+        },
+        {
+          "id": "claude-code-in-action.3.6",
+          "type": "mcq",
+          "prompt": "Quelle action le mode automatique bloque-t-il par conception ?",
+          "choices": [
+            "Une modification de fichier dans le projet local",
+            "L'installation de dépendances depuis le fichier de verrouillage",
+            "Un force push ou un déploiement en production",
+            "Une requête en lecture seule sur une API"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les modifications locales, les dépendances du fichier de verrouillage et les lectures sont autorisées."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.4",
+      "title": "Hooks",
+      "summary": "Un hook est du code exécuté à un point fixe de la boucle de Claude : événement, matcher, commande. Le code de sortie 2 bloque, le code 1 non ; un hook garantit une règle que CLAUDE.md ne peut qu'espérer.",
+      "keyPoints": [
+        "Un hook = événement + matcher + commande, dans .claude/settings.json",
+        "Exit 2 bloque ; exit 1 laisse continuer",
+        "PreToolUse peut autoriser, refuser, demander ou réécrire l'entrée de l'outil",
+        "Hook Stop de tests : bloquer par JSON (decision: block) puis exit 0",
+        "SessionStart avec le matcher compact restaure le contexte après compaction"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.4.1",
+          "type": "mcq",
+          "prompt": "Quelles sont les trois parties d'un hook ?",
+          "choices": [
+            "Un déclencheur, une règle et un journal",
+            "Un nom, une description et une procédure",
+            "Un événement, un matcher et une commande",
+            "Un modèle, un budget et un délai"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'événement dit quand, le matcher restreint (par exemple Bash|Monitor), la commande fait le travail."
+        },
+        {
+          "id": "claude-code-in-action.4.2",
+          "type": "mcq",
+          "prompt": "Un hook PreToolUse se termine avec le code 1. Que se passe-t-il ?",
+          "choices": [
+            "L'action continue : le code 1 n'est pas bloquant",
+            "L'appel d'outil est bloqué et Claude lit stderr pour s'adapter",
+            "La session entière est interrompue avec un message pour l'utilisateur",
+            "Claude relance automatiquement le hook jusqu'à ce qu'il réussisse"
+          ],
+          "answerIndex": 0,
+          "explanation": "Seul le code 2 bloque, sur les événements qui peuvent bloquer."
+        },
+        {
+          "id": "claude-code-in-action.4.3",
+          "type": "mcq",
+          "prompt": "Quel événement permet de restaurer le contexte après une compaction ?",
+          "choices": [
+            "PostCompact, dont le texte affiché entre dans le contexte",
+            "PreToolUse avec le matcher startup",
+            "Stop avec le matcher compact",
+            "SessionStart avec le matcher compact"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le texte brut affiché par un hook SessionStart entre dans le contexte de Claude ; ce n'est pas le cas de PostCompact."
+        },
+        {
+          "id": "claude-code-in-action.4.4",
+          "type": "truefalse",
+          "prompt": "Pour un hook Stop qui lance les tests, la méthode fiable est d'afficher un JSON avec decision à block, puis de terminer avec le code 0.",
+          "answer": true,
+          "explanation": "Avec le code 2, Claude peut s'arrêter si un test signale « No such file » : le JSON évite ce piège."
+        },
+        {
+          "id": "claude-code-in-action.4.5",
+          "type": "blank",
+          "prompt": "Dans la décision JSON d'un PreToolUse, permissionDecision peut valoir allow, deny ou ___.",
+          "options": [
+            "retry",
+            "ask",
+            "skip",
+            "block"
+          ],
+          "answerIndex": 1,
+          "explanation": "« ask » remet la décision à l'utilisateur ; deny bloque l'appel avec un motif ; defer existe aussi mais n'est pas proposé ici."
+        },
+        {
+          "id": "claude-code-in-action.4.6",
+          "type": "truefalse",
+          "prompt": "Le champ updatedInput ne remplace que les champs que vous mentionnez, les autres restent intacts.",
+          "answer": false,
+          "explanation": "Il remplace tout l'objet d'entrée : il faut inclure chaque champ inchangé, sinon il est perdu."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.5",
+      "title": "Tâches planifiées et mode headless",
+      "summary": "Pour déléguer du travail récurrent : tâches planifiées cloud gérées par Anthropic, ou mode headless (-p), --bare et Agent SDK pour garder le contrôle sur votre propre infrastructure.",
+      "keyPoints": [
+        "Tâches cloud : prompt, dépôt et connecteurs, déclenchés par cron, HTTP ou événement GitHub",
+        "Au plus une exécution par heure ; fonction en préversion de recherche",
+        "claude -p lance Claude Code en une commande, utilisable dans un tube",
+        "--bare ignore hooks, skills, sous-agents, MCP, mémoire auto et CLAUDE.md",
+        "Agent SDK (TypeScript, Python) pour intégrer Claude Code à votre produit"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.5.1",
+          "type": "mcq",
+          "prompt": "Quel indicateur lance Claude Code en mode headless, sans interface interactive ?",
+          "choices": [
+            "--batch",
+            "--quiet",
+            "--detach",
+            "-p"
+          ],
+          "answerIndex": 3,
+          "explanation": "Exemple : git diff | claude -p \"summarize the changes in this diff\"."
+        },
+        {
+          "id": "claude-code-in-action.5.2",
+          "type": "mcq",
+          "prompt": "Quelle contrainte de fréquence s'applique aux planifications récurrentes cloud ?",
+          "choices": [
+            "Au plus une exécution par minute",
+            "Au plus une exécution par heure",
+            "Au plus une exécution par jour",
+            "Aucune limite de fréquence n'est appliquée"
+          ],
+          "answerIndex": 1,
+          "explanation": "Une fréquence plus élevée demande un autre outil. La fonction est en préversion de recherche : comportement et limites peuvent changer."
+        },
+        {
+          "id": "claude-code-in-action.5.3",
+          "type": "mcq",
+          "prompt": "Que fait --bare ?",
+          "choices": [
+            "Il ignore la découverte des hooks, skills, serveurs MCP et CLAUDE.md",
+            "Il désactive les outils Bash et d'édition de fichiers de Claude",
+            "Il utilise la connexion par abonnement au lieu d'une clé API",
+            "Il charge uniquement CLAUDE.md et ignore toute autre configuration"
+          ],
+          "answerIndex": 0,
+          "explanation": "Démarrage plus rapide et moins de dépendance à la configuration de chaque machine ; il exige ANTHROPIC_API_KEY."
+        },
+        {
+          "id": "claude-code-in-action.5.4",
+          "type": "truefalse",
+          "prompt": "Les tâches planifiées cloud poussent par défaut leurs changements directement sur la branche par défaut du dépôt.",
+          "answer": false,
+          "explanation": "Chaque dépôt est cloné au début de l'exécution et Claude crée des branches préfixées claude/ pour ses changements."
+        },
+        {
+          "id": "claude-code-in-action.5.5",
+          "type": "blank",
+          "prompt": "Pour contraindre la sortie, on combine --output-format json avec --___.",
+          "options": [
+            "strict-output",
+            "format-schema",
+            "json-schema",
+            "validate-json"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'objet conforme apparaît dans le champ structured_output, que jq peut extraire."
+        },
+        {
+          "id": "claude-code-in-action.5.6",
+          "type": "mcq",
+          "prompt": "Quand choisir l'Agent SDK ?",
+          "choices": [
+            "Quand aucune infrastructure ne doit être gérée de votre côté",
+            "Quand une exécution doit se lancer à heure fixe sans écrire de code",
+            "Quand le travail doit faire partie de votre propre produit",
+            "Quand une simple commande dans un script de CI suffit"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les tâches cloud sont le choix par défaut pour le travail répétitif ; -p pour s'insérer dans vos scripts ; le SDK pour votre propre application."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.6",
+      "title": "GitHub Actions et revue de code",
+      "summary": "Deux voies pour les pull requests : Code Review, service géré pour les forfaits Team et Enterprise, et l'action GitHub claude-code-action pour des jobs sur mesure, restreints par claude_args.",
+      "keyPoints": [
+        "Code Review : service géré, plan Team ou Enterprise, activé par un propriétaire",
+        "Il commente les pull requests mais n'approuve ni ne bloque rien",
+        "L'action GitHub : /install-github-app, un fichier de workflow à maintenir",
+        "Sans prompt, l'action attend une mention @claude",
+        "claude_args : --max-turns, --allowedTools, --permission-mode dontAsk"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.6.1",
+          "type": "mcq",
+          "prompt": "Quel forfait faut-il pour le service géré Code Review ?",
+          "choices": [
+            "Team ou Enterprise, configuré par un propriétaire",
+            "Tous les forfaits, y compris Free, avec une clé API",
+            "Pro uniquement, activé par chaque développeur",
+            "Enterprise uniquement, via un contrat dédié"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sans forfait Team ou Enterprise, on utilise l'action GitHub."
+        },
+        {
+          "id": "claude-code-in-action.6.2",
+          "type": "mcq",
+          "prompt": "Que fait Code Review sur une pull request ?",
+          "choices": [
+            "Il approuve automatiquement les pull requests sans constat critique",
+            "Il pousse des commits qui corrigent les défauts trouvés",
+            "Il bloque la fusion tant que tous les constats ne sont pas résolus",
+            "Il publie des commentaires en ligne, sans approuver ni bloquer la fusion"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les constats arrivent en commentaires en ligne ; la revue seule n'approuve ni ne bloque la pull request."
+        },
+        {
+          "id": "claude-code-in-action.6.3",
+          "type": "mcq",
+          "prompt": "Quelle commande installe l'action GitHub depuis Claude Code ?",
+          "choices": [
+            "/setup-actions",
+            "/install-github-app",
+            "/github-init",
+            "/install-workflow"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elle exige les droits d'administrateur du dépôt et enregistre la clé API comme secret du dépôt."
+        },
+        {
+          "id": "claude-code-in-action.6.4",
+          "type": "truefalse",
+          "prompt": "Si l'entrée prompt est absente, l'action s'exécute à chaque événement déclencheur du workflow.",
+          "answer": false,
+          "explanation": "Sans prompt, l'action attend une mention @claude ; avec un prompt, elle s'exécute dès que l'événement se produit."
+        },
+        {
+          "id": "claude-code-in-action.6.5",
+          "type": "mcq",
+          "prompt": "Quel indicateur plafonne la boucle agentique d'une exécution dans claude_args ?",
+          "choices": [
+            "--max-steps",
+            "--turn-limit",
+            "--loop-cap",
+            "--max-turns"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le plafond limite le nombre de tours de l'exécution : prévoyez de la marge pour ne pas la couper en cours de tâche."
+        },
+        {
+          "id": "claude-code-in-action.6.6",
+          "type": "mcq",
+          "prompt": "Que fait --permission-mode dontAsk dans un workflow ?",
+          "choices": [
+            "Il accepte automatiquement toutes les actions non listées",
+            "Il refuse tout ce qui exige une approbation, éditions comprises",
+            "Il demande une approbation sous forme de commentaire de pull request",
+            "Il désactive le plafond de tours de l'exécution"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tout ce qui exigerait une approbation est refusé : seuls les outils pré-approuvés passent, éditions comprises."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.7",
+      "title": "Lui faire confiance : vérifier les exécutions non supervisées",
+      "summary": "Moins une exécution est supervisée, plus il faut vérifier : mode auto, diff complet, tests en barrière par hook, et second avis à froid par un sous-agent.",
+      "keyPoints": [
+        "Préférer le mode auto au contournement des permissions",
+        "Lire le diff, pas le résumé : git status pour les fichiers non suivis",
+        "Tests en barrière : hook Stop plutôt qu'une simple promesse",
+        "--bare saute les hooks : à éviter pour ces exécutions",
+        "Second avis à froid par un sous-agent sans connaissance de la construction"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.7.1",
+          "type": "mcq",
+          "prompt": "Pourquoi préférer le mode auto au contournement pour les exécutions non supervisées ?",
+          "choices": [
+            "Un classificateur examine la plupart des actions dangereuses",
+            "Il vérifie aussi que le code produit est correct avant son exécution",
+            "Il demande une approbation humaine à chaque action sensible",
+            "Il fonctionne sans aucun modèle supplémentaire en arrière-plan"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le classificateur signale les actions dangereuses ou hors demande, mais ne remplace pas la vérification du résultat : le niveau de contrôle du code reste à vous."
+        },
+        {
+          "id": "claude-code-in-action.7.2",
+          "type": "mcq",
+          "prompt": "Pourquoi un simple git diff est-il insuffisant ?",
+          "choices": [
+            "Il n'affiche que les fichiers modifiés par des commandes shell",
+            "Il masque les suppressions de fichiers présentes dans le dépôt",
+            "Il omet les fichiers non suivis et ce qui est déjà commité",
+            "Il exige de relire chaque ligne de chaque fichier modifié"
+          ],
+          "answerIndex": 2,
+          "explanation": "Utilisez git diff <commit> contre le commit de départ, puis git status et ouvrez chaque nouveau fichier."
+        },
+        {
+          "id": "claude-code-in-action.7.3",
+          "type": "mcq",
+          "prompt": "Comment faire des tests une barrière plutôt qu'une promesse ?",
+          "choices": [
+            "Une consigne dans CLAUDE.md demandant de lancer les tests",
+            "La phrase de conclusion de Claude indiquant que tout passe",
+            "Un hook Stop qui lance les tests et bloque la fin du tour",
+            "Un hook SessionStart qui rappelle d'écrire des tests"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un hook que Claude ne peut pas contourner fait respecter la vérification ; un hook PostToolUse peut aussi lancer lint et typage."
+        },
+        {
+          "id": "claude-code-in-action.7.4",
+          "type": "truefalse",
+          "prompt": "L'indicateur --bare est recommandé pour ces exécutions, car il garantit que les hooks s'exécutent.",
+          "answer": false,
+          "explanation": "--bare saute la découverte des hooks : il ne faut pas l'utiliser quand on compte sur eux."
+        },
+        {
+          "id": "claude-code-in-action.7.5",
+          "type": "blank",
+          "prompt": "Pour un second avis à froid, on ouvre une nouvelle session ou un ___ qui relit le code sans savoir comment il a été construit.",
+          "options": [
+            "sous-agent",
+            "connecteur",
+            "worktree",
+            "plugin"
+          ],
+          "answerIndex": 0,
+          "explanation": "Un relecteur sans enjeu dans l'approche peut repérer ce que l'exécution d'origine a rationalisé."
+        },
+        {
+          "id": "claude-code-in-action.7.6",
+          "type": "mcq",
+          "prompt": "Quel indicateur arrête une exécution non supervisée quand la dépense estimée atteint un plafond ?",
+          "choices": [
+            "--spend-cap",
+            "--max-cost",
+            "--max-budget-usd",
+            "--stop-at-usd"
+          ],
+          "answerIndex": 2,
+          "explanation": "Avec --max-turns, c'est l'un des garde-fous cités pour répondre à « qu'est-ce qui l'arrête ? » avant de laisser tourner une tâche seule."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-in-action.8",
+      "title": "Plug-ins",
+      "summary": "Un plugin est un paquet installable et versionné regroupant skills, sous-agents, hooks et serveurs MCP. Lisez-le avant d'installer : il s'exécute avec vos privilèges, hooks compris.",
+      "keyPoints": [
+        "Un plugin regroupe skills, sous-agents, hooks, MCP, voire LSP et thèmes",
+        "/plugin install <plugin>@<marketplace> ; /reload-plugins ensuite",
+        "Lire hooks/hooks.json, .mcp.json et bin/ avant d'installer",
+        "Les composants s'ajoutent aux vôtres ; ils sont nommés sous l'espace du plugin",
+        "claude --plugin-dir pour tester ; retirer les originaux pour éviter les doublons"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-in-action.8.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qu'un plugin ?",
+          "choices": [
+            "Un serveur MCP hébergé qui expose des outils à distance",
+            "Un paquet de skills, sous-agents, hooks et configurations MCP",
+            "Un skill unique distribué avec un simple fichier de version",
+            "Une extension d'éditeur qui ajoute des raccourcis clavier"
+          ],
+          "answerIndex": 1,
+          "explanation": "L'installation se fait en une étape et le paquet est versionné."
+        },
+        {
+          "id": "claude-code-in-action.8.2",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il si les hooks restent aussi dans settings.json après la migration vers un plugin ?",
+          "choices": [
+            "Seul le plugin est pris en compte, le fichier est ignoré",
+            "Le hook du plugin remplace celui du fichier de paramètres",
+            "Claude Code signale une erreur et désactive le plugin",
+            "Ils s'exécutent deux fois tant que les originaux restent"
+          ],
+          "answerIndex": 3,
+          "explanation": "Après validation, supprimez les originaux de .claude et l'objet hooks de settings.json."
+        },
+        {
+          "id": "claude-code-in-action.8.3",
+          "type": "truefalse",
+          "prompt": "Le champ name est le seul champ obligatoire du manifeste .claude-plugin/plugin.json.",
+          "answer": true,
+          "explanation": "Il sert aussi d'espace de noms : /nom-du-plugin:nom-du-skill évite les collisions."
+        },
+        {
+          "id": "claude-code-in-action.8.4",
+          "type": "mcq",
+          "prompt": "Comment tester un plugin avant publication ?",
+          "choices": [
+            "Avec claude plugin publish --dry-run, sans installation réelle",
+            "Avec /plugin install ./mon-plugin dans la session de production",
+            "Avec claude --plugin-dir ./mon-plugin, pour cette session seulement",
+            "En copiant le dossier dans ~/.claude/skills de chaque développeur"
+          ],
+          "answerIndex": 2,
+          "explanation": "Une fois validé, publiez-le sur la place de marché de l'équipe et faites-le installer par tous."
+        },
+        {
+          "id": "claude-code-in-action.8.5",
+          "type": "mcq",
+          "prompt": "Comment s'invoque le skill review d'un plugin nommé my-plugin ?",
+          "choices": [
+            "/review",
+            "/my-plugin:review",
+            "/plugin:my-plugin/review",
+            "/my-plugin.review"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chaque composant est placé sous l'espace de noms du plugin, ce qui évite les collisions avec vos propres skills."
+        },
+        {
+          "id": "claude-code-in-action.8.6",
+          "type": "mcq",
+          "prompt": "Quelle commande applique les changements en attente sur les plugins sans redémarrer ?",
+          "choices": [
+            "/plugin restart",
+            "/refresh",
+            "/plugin sync",
+            "/reload-plugins"
+          ],
+          "answerIndex": 3,
+          "explanation": "/reload-plugins recharge les plugins actifs, rapporte le nombre de composants rechargés et signale les erreurs de chargement."
+        }
+      ]
+    }
+  ]
+}

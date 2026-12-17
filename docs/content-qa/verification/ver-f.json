@@ -1,0 +1,999 @@
+{
+  "id": "ver-f",
+  "course": "introduction-to-model-context-protocol + model-context-protocol-advanced-topics",
+  "lessons": "all (intro 0-9; advanced 0-10)",
+  "counts": {
+    "verified": 94,
+    "fixed": 10,
+    "removed": 22,
+    "replaced": 19
+  },
+  "items": [
+    {
+      "questionId": "introduction-to-model-context-protocol.0.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "quote": "MCP reduces development time and complexity when building, or integrating with, an AI application or agent.",
+      "note": "Lesson framing (GitHub example) is Academy-only; general claim supported."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP focuses solely on the protocol for context exchange—it does not dictate how AI applications use LLMs or manage the provided context.",
+      "note": "Tool use is the API-side mechanism; MCP is the protocol that supplies tools."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP defines three core primitives that servers can expose: Tools ... Resources ... Prompts"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.4",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Advice scenario (look for an official server first) is lesson-only; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.4",
+      "originalId": "introduction-to-model-context-protocol.0.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP Client: A component that maintains a connection to an MCP server and obtains context from an MCP server for the MCP host to use",
+      "note": "Tool-use pair relies on Claude tool-use docs (not re-fetched); distractor-free."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "\"Without MCP your server must write every tool definition\" is lesson rhetoric and overclaims (any SDK/library could supply them); no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.5",
+      "originalId": "introduction-to-model-context-protocol.0.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "The MCP host accomplishes this by creating one MCP client for each MCP server."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.0.6",
+      "originalId": "introduction-to-model-context-protocol.0.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Local MCP servers that use the STDIO transport typically serve a single MCP client, whereas remote MCP servers ... will typically serve many MCP clients."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "To discover available tools, clients send a `tools/list` request.",
+      "note": "Type names ListToolsRequest/ListToolsResult are the schema names of tools/list."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Stdio transport: Uses standard input/output streams for direct process communication between local processes on the same machine"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "a client can list the available tools (`tools/list`), provide them to a model, and execute the ones that the model calls (`tools/call`)"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.4",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "The protocol currently defines two standard transport mechanisms ... stdio ... Streamable HTTP",
+      "note": "Explanation corrected: WebSockets are not a standard transport; custom transports are allowed."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "Client->>Server: tools/call (message flow: LLM selects tool, client calls server)",
+      "note": "Spec sequence diagram: client sends tools/call."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.1.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP Client: A component that maintains a connection to an MCP server"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/fastmcp/server.py",
+      "quote": "def tool( self, name: str | None = None, title ..., description: str | None = None",
+      "note": "SDK source; @mcp.tool(name=..., description=...) valid, others do not exist."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "temperature: float = Field(description=\"Temperature in Celsius\")",
+      "note": "Pydantic Field(description=...) pattern in FastMCP docs."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.3",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "edit_document is a lesson-specific project function; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.3",
+      "originalId": "introduction-to-model-context-protocol.2.4",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/README.md",
+      "quote": "@mcp.tool() def add(a: int, b: int) -> int: \"\"\"Add two numbers\"\"\"",
+      "note": "Quickstart declares a tool from type hints only; no hand-written JSON schema."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.5",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Behaviour of the lesson project read tool (ValueError) is lesson-specific; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.4",
+      "originalId": "introduction-to-model-context-protocol.2.6",
+      "verdict": "fixed",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/README.md",
+      "quote": "mcp = FastMCP(\"Demo\", json_response=True) ... @mcp.tool()",
+      "note": "Removed the raise ValueError pair (lesson-specific); 3 pairs remain."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.5",
+      "originalId": "introduction-to-model-context-protocol.2.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "Tool Execution Errors: Reported in tool results with `isError: true`"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.2.6",
+      "originalId": "introduction-to-model-context-protocol.2.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "`inputSchema`: JSON Schema defining expected parameters"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "uv run mcp dev server.py",
+      "note": "The fastest way to test and debug your server is with the MCP Inspector."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.2",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Claim that the inspector keeps server state between calls is lesson-only; not documented."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.3",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Depends on lesson-specific state persistence claim; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.4",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Ambiguous: the inspector accepts any launch command (docs show node and uvx), so \"python\" is also defensible."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.2",
+      "originalId": "introduction-to-model-context-protocol.3.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md",
+      "quote": "Tools | Prompts | Resources tabs, shown when the server exposes the capability",
+      "note": "Other tabs exist (Servers, Logs, Protocol...) but none of the distractor sets is right."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.3",
+      "originalId": "introduction-to-model-context-protocol.3.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md",
+      "quote": "Select a tool to see its description, its input schema rendered as a form ... Fill the form and call it",
+      "note": "Launcher prints a URL to open; Execute Tool button named on the page."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.4",
+      "originalId": "introduction-to-model-context-protocol.3.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "quote": "The Inspector ... runs directly through `npx`. No installation is required"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.3.5",
+      "originalId": "introduction-to-model-context-protocol.3.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md",
+      "quote": "Console: the connected stdio server process's `stderr`"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.1",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Rationale for the lesson custom session class is lesson-only; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.1",
+      "originalId": "introduction-to-model-context-protocol.4.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "async def list_tools(",
+      "note": "ClientSession.list_tools returns ListToolsResult (.tools)."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.2",
+      "originalId": "introduction-to-model-context-protocol.4.3",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "async def call_tool( self, name: str, arguments: dict[str, Any] | None = None"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.3",
+      "originalId": "introduction-to-model-context-protocol.4.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "client = app.find_mcp_client_for_tool(tool_name) result = await client.call_tool(tool_name, arguments) conversation.add_tool_result(result.content)",
+      "note": "report.pdf is incidental."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.4",
+      "originalId": "introduction-to-model-context-protocol.4.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "a client can list the available tools (`tools/list`), provide them to a model, and execute the ones that the model calls (`tools/call`)"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.4.5",
+      "originalId": "introduction-to-model-context-protocol.4.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "a client can list the available tools (`tools/list`), provide them to a model, and execute the ones that the model calls (`tools/call`)"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Passive data sources that provide read-only access to information for context"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/README.md",
+      "quote": "@mcp.resource(\"greeting://{name}\") def get_greeting(name: str) -> str:"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Direct Resources - fixed URIs that point to specific data.",
+      "note": "Application-driven (autocomplete UI) fits a resource."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.4",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/fastmcp/server.py",
+      "quote": "mime_type: str | None = None ... mime_type: Optional MIME type for the resource"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources",
+      "quote": "Resources can contain either text or binary data ... `mimeType`",
+      "note": "Mapping JSON/plain text/PDF to structured/text/binary is natural; MIME types per IANA."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.5.6",
+      "verdict": "fixed",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "uv run mcp dev server.py",
+      "note": "Explanation changed: inspector Resources tab lists resources and templates."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Applications can access this information directly and decide how to use it - whether ... passing it all to the model.",
+      "note": "Application injects resource content as context."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.2",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "json.loads handling is the lesson client code, not SDK/spec behaviour."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.3",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Lesson client code behaviour, not SDK/spec."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.4",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Lesson client code behaviour, not SDK/spec."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.2",
+      "originalId": "introduction-to-model-context-protocol.6.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "The AI application reads each resource with a `resources/read` request",
+      "note": "Insertion in the prompt then sent to the model."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.3",
+      "originalId": "introduction-to-model-context-protocol.6.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Resources are application-driven, giving them flexibility in how they retrieve, process, and present available context."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.4",
+      "originalId": "introduction-to-model-context-protocol.6.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources",
+      "quote": "To retrieve resource contents, clients send a `resources/read` request"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.6.5",
+      "originalId": "introduction-to-model-context-protocol.6.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources",
+      "quote": "\"blob\": \"base64-encoded-data\""
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.1",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "allow MCP server authors to provide parameterized prompts for a domain, or showcase how to best use the MCP server",
+      "note": "Correct choice reworded to what the docs state (the \"tested, edge cases\" rhetoric is Academy-only)."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/README.md",
+      "quote": "@mcp.prompt() def greet_user(name: str, style: str = \"friendly\") -> str:"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts",
+      "quote": "`role`: Either \"user\" or \"assistant\" to indicate the speaker",
+      "note": "prompts/get returns a messages array."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.4",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Content of the lesson /format prompt is lesson-specific."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.4",
+      "originalId": "introduction-to-model-context-protocol.7.5",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md",
+      "quote": "renders the generated messages for the arguments you supply, which is the fastest way to confirm a prompt produces what you intended",
+      "note": "Choice reworded: inspector shows generated messages, not messages \"sent to Claude\"."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Consistency/reusability/maintenance benefits are lesson rhetoric; no primary source."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.7.5",
+      "originalId": "introduction-to-model-context-protocol.7.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompt arguments don't have types. Every value is sent as a string"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "async def get_prompt(self, name: str, arguments: dict[str, str] | None = None)"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/client.md",
+      "quote": "session.get_prompt(\"greet_user\", arguments={\"name\": \"Alice\", \"style\": \"friendly\"})",
+      "note": "Arguments map to function parameters (README greet_user(name, style))."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.3",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Slash commands (typing \"/\" to see available prompts like /plan-vacation)",
+      "note": "Explanation rewritten to state only the sourced fact (prompts = slash commands)."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "The server returns messages that the AI application adds to the conversation",
+      "note": "Model then uses its tools."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "prompts/list Discover available prompts ... prompts/get Retrieve a prompt Array of prompt messages"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.8.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts",
+      "quote": "\"prompts\": [ { \"name\": \"code_review\", ...",
+      "note": "prompts/list result.prompts; lesson client returns result.prompts."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Model / Application / User in the \"Who controls it\" column for Tools / Resources / Prompts"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Tools are model-controlled, meaning AI models can discover and invoke them automatically."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Resources are application-driven"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Dedicated UI buttons for frequently used prompts"
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompts are user-controlled, requiring explicit invocation."
+    },
+    {
+      "questionId": "introduction-to-model-context-protocol.9.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "However, implementations are free to expose tools through any interface pattern that suits their needs",
+      "note": "Same sentence in resources/prompts pages."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "enabling servers to leverage AI capabilities—with no server API keys necessary.",
+      "note": "Cost bearing inferred: client makes the call."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "Server->>Client: sampling/createMessage ... Client->>LLM: Forward approved request ... Client-->>Server: Return approved response"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.3",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "sampling_callback: SamplingFnT | None = None",
+      "note": "ClientSession constructor parameter."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "Clients SHOULD implement user approval controls ... Clients SHOULD implement rate limiting"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "there SHOULD always be a human in the loop with the ability to deny sampling requests."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Lesson example behaviour (raise on non-text) is lesson-specific; official SDK example returns str(result.content) instead."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.0.6",
+      "originalId": "model-context-protocol-advanced-topics.0.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "servers send a `sampling/createMessage` request"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "result = await ctx.session.create_message( messages=[ SamplingMessage("
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/client.md",
+      "quote": "return types.CreateMessageResult( role=\"assistant\", content=types.TextContent(...), model=\"gpt-3.5-turbo\", stopReason=\"endTurn\""
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "Clients that support sampling MUST declare the `sampling` capability during initialization"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.4",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "return types.ErrorData( code=types.INVALID_REQUEST, message=\"Sampling not supported\",",
+      "note": "Default callback when none is supplied."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "Client->>LLM: Forward approved request",
+      "note": "The client performs the LLM call, so its credentials/cost; spec states no server API keys."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.1.6",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/client.md",
+      "quote": "ClientSession(read, write, sampling_callback=handle_sampling_message) as session: ... await session.initialize()"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "progress_callback: ProgressFnT | None = None (parameter of ClientSession.call_tool)"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "await ctx.report_progress(progress, total=None, message=None) - Report operation progress"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "Notifications are sent from the client to the server or vice versa, as a one-way message. The receiver MUST NOT send a response."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.4",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/server.md",
+      "quote": "await ctx.info(f\"Starting: {task_name}\") ... await ctx.report_progress("
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.5",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/docs/client.md",
+      "quote": "Pass a `logging_callback` to receive log messages from the server",
+      "note": "ctx.info sends log; progress_callback is per call_tool."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "How a web app relays updates to the browser is an application choice; not specified by MCP, no primary source."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.2.6",
+      "originalId": "model-context-protocol-advanced-topics.2.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/logging",
+      "quote": "Servers that emit log message notifications MUST declare the `logging` capability"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/client/session.py",
+      "quote": "async def __call__(self, progress: float, total: float | None, message: str | None) -> None",
+      "note": "ProgressFnT in mcp/shared/session.py; spec progress notification."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/progress",
+      "quote": "The `progress` value MUST increase with each notification, even if the total is unknown."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/progress",
+      "quote": "Omit the total value if unknown"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/progress",
+      "quote": "An optional \"total\" value"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/logging",
+      "quote": "Servers send log messages using `notifications/message` notifications"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.3.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "quote": "Deprecate the Roots, Sampling, and Logging features",
+      "note": "Revision 2026-07-28; features remain functional during deprecation window."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Roots define the boundaries of where servers can operate within the filesystem",
+      "note": "The biking.mp4 example is Academy-only."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Servers SHOULD: ... Validate all paths against provided roots",
+      "note": "Enforcement is on the server; no automatic SDK enforcement documented."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.3",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Server->>Client: roots/list",
+      "note": "Items reworded: roots/list is a server request to the client, not something Claude calls."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Respect root boundaries during operations"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Validate all paths against provided roots"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.4.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Respect root boundaries during operations ... Validate all paths against provided roots"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Roots define the boundaries of where servers can operate within the filesystem"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "This MUST be a `file://` URI in the current specification."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "To retrieve roots, servers send a `roots/list` request"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Respect root boundaries during operations"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Validate all paths against provided roots"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Usability/targeted search/security benefit list is lesson rhetoric; no primary source."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.6",
+      "originalId": "model-context-protocol-advanced-topics.5.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Server->>Client: roots/list ... Client--)Server: notifications/roots/list_changed; sampling/createMessage"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.5.7",
+      "originalId": "model-context-protocol-advanced-topics.5.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "quote": "Clients that support roots MUST declare the `roots` capability during initialization"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "The full specification of the protocol is defined as a TypeScript schema. This is the source of truth for all protocol messages"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "Requests ... to initiate an operation. Notifications ... one-way message.",
+      "note": "Tool list changed: notifications/tools/list_changed in TOOLS page."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "The receiver MUST NOT send a response."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.4",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Claim \"some transports restrict message directions\" is vague/lesson-specific; spec says transport-agnostic bidirectional."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.4",
+      "originalId": "model-context-protocol-advanced-topics.6.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "quote": "\"content\": [ { \"type\": \"text\", ...} ], \"isError\": false",
+      "note": "5+3=8 recomputed."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.5",
+      "originalId": "model-context-protocol-advanced-topics.6.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "This is the source of truth for all protocol messages and structures. ... JSON Schema, which is automatically generated"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.6.6",
+      "originalId": "model-context-protocol-advanced-topics.6.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "quote": "Requests MUST include a string or integer ID. ... Notifications MUST NOT include an ID."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle",
+      "quote": "initialize request ... initialize response ... initialized notification"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Stdio transport: Uses standard input/output streams for direct process communication between local processes on the same machine"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "Messages are individual JSON-RPC requests, notifications, or responses.",
+      "note": "Bidirectional over stdin/stdout; sampling/roots are server requests."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "The server reads JSON-RPC messages from its standard input (`stdin`) and sends messages to its standard output (`stdout`)."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "Messages are delimited by newlines, and MUST NOT contain embedded newlines.",
+      "note": "Pasting JSON lines in a terminal is consistent with the stdio framing."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.7.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Stdio transport: ... local processes on the same machine, providing optimal performance with no network overhead."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.1",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "Server can optionally make use of Server-Sent Events (SSE) to stream multiple server messages.",
+      "note": "Explanation reworded to sourced facts."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.2",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Misleading: with stateless_http=True alone SDK still streams notifications over SSE (stateless example sends notification streams); only json_response drops them."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.2",
+      "originalId": "model-context-protocol-advanced-topics.8.3",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/fastmcp/server.py",
+      "quote": "json_response: bool = False, stateless_http: bool = False,"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.3",
+      "originalId": "model-context-protocol-advanced-topics.8.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Streamable HTTP transport ... enables remote server communication"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.4",
+      "originalId": "model-context-protocol-advanced-topics.8.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "quote": "sampling/createMessage (server request); roots/list (server request); notifications/progress; notifications/message"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Lesson advice only, and \"reconsider transport\" is not stated by any primary source; Streamable HTTP does support server requests via SSE."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.5",
+      "originalId": "model-context-protocol-advanced-topics.8.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "The client MUST use HTTP POST to send JSON-RPC messages to the MCP endpoint."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.8.6",
+      "originalId": "model-context-protocol-advanced-topics.8.8",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "This replaces the HTTP+SSE transport from protocol version 2024-11-05."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "The client MAY issue an HTTP GET to the MCP endpoint. This can be used to open an SSE stream"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "including it in an `Mcp-Session-Id` header on the HTTP response containing the `InitializeResult`",
+      "note": "HTTP headers are case-insensitive."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "These messages SHOULD be unrelated to any concurrently-running JSON-RPC request ... After the JSON-RPC response has been sent, the server SHOULD close the SSE stream.",
+      "note": "Notification input answered with 202 Accepted and no body."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.4",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "clients using the Streamable HTTP transport MUST include it in the `Mcp-Session-Id` header on all of their subsequent HTTP requests.",
+      "note": "Meta-comment about the lesson removed from the explanation."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "This can be used to open an SSE stream, allowing the server to communicate to the client"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Correct choice (\"SSE workaround may stop working\") is vague and Academy-only; replaced."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.9.6",
+      "originalId": "model-context-protocol-advanced-topics.9.7",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "quote": "When a client receives HTTP 404 ... it MUST start a new session by sending a new `InitializeRequest` without a session ID attached."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/examples/servers/simple-streamablehttp-stateless/README.md",
+      "quote": "This example is ideal ... deploy MCP servers in multi-node environments where requests can be routed to any instance."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.2",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Not supported by sources: in stateless mode the SDK still streams per-request messages; claim that sampling is impossible is unverified."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.2",
+      "originalId": "model-context-protocol-advanced-topics.10.3",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/streamable_http.py",
+      "quote": "is_json_response_enabled: If True, return JSON responses for requests instead of SSE streams.",
+      "note": "SDK code ignores intermediate notifications in JSON mode."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.3",
+      "originalId": "model-context-protocol-advanced-topics.10.4",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/session.py",
+      "quote": "InitializationState.Initialized if stateless else InitializationState.NotInitialized"
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.4",
+      "originalId": "model-context-protocol-advanced-topics.10.5",
+      "verdict": "fixed",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/streamable_http_manager.py",
+      "quote": "stateless: If True, creates a completely fresh transport for each request with no session tracking",
+      "note": "Dropped unverified \"no sampling\" claim."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.6",
+      "verdict": "removed",
+      "url": null,
+      "quote": null,
+      "note": "Generic testing advice from the lesson; no primary source."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.5",
+      "originalId": "model-context-protocol-advanced-topics.10.7",
+      "verdict": "replaced",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/streamable_http.py",
+      "quote": "is_json_response_enabled: If True, return JSON responses for requests instead of SSE streams."
+    },
+    {
+      "questionId": "model-context-protocol-advanced-topics.10.6",
+      "originalId": "model-context-protocol-advanced-topics.10.8",
+      "verdict": "replaced",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/v1.x/src/mcp/server/streamable_http_manager.py",
+      "quote": "stateless: If True, creates a completely fresh transport for each request with no session tracking"
+    }
+  ],
+  "unresolved": [
+    "Academy lesson text is login-gated (skilljar redirects to login), so Academy-only claims (project code, rhetoric) could not be read; those questions were removed or generalised to what MCP docs state.",
+    "Lessons A1/A3/A5 (rebuilt from spec) verified against spec 2025-06-18; Roots, Sampling and Logging are deprecated in spec revision 2026-07-28 but remain functional.",
+    "Several quotes combine adjacent lines or abbreviate code; SDK facts come from python-sdk branch v1.x source (not a versioned doc page).",
+    "intro.0.5 tool-use pair relies on general Claude tool-use semantics (not re-fetched in this session)."
+  ]
+}

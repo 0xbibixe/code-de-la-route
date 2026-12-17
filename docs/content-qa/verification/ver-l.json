@@ -1,0 +1,1407 @@
+{
+  "id": "ver-l",
+  "course": "ai-fluency-for-scientists",
+  "lessons": "0-39 (all 40)",
+  "counts": {
+    "verified": 224,
+    "fixed": 4,
+    "removed": 0,
+    "replaced": 1
+  },
+  "items": [
+    {
+      "questionId": "ai-fluency-for-scientists.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-daily-reminder",
+      "quote": "Each module in this course takes 2 to 7 minutes. If you do one every weekday, you will finish in about eight weeks."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-daily-reminder",
+      "quote": "If you miss a day, pick up where you left off."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-daily-reminder",
+      "quote": "Each module in this course takes 2 to 7 minutes. If you do one every weekday, you will finish in about eight weeks."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-daily-reminder",
+      "quote": "Scheduled tasks need a paid Claude plan, and your organization may have to turn them on."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-daily-reminder",
+      "quote": "Make me a calendar file (.ics) with a 10-minute event at [a time of day] every weekday for eight weeks"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.1.1",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/see-how-scientists-use-ai",
+      "quote": "four of them make up about 80% of research sessions on Claude: coming up with ideas, gathering data, analyzing data, and writing.",
+      "note": "Settles the 80% claim: the four lesson categories (analysis 33.7 + writing and communication 32.0 + data gathering 11.5 + ideation 4.2 = 81.4%) do total about 80% of sessions on Claude in the report; the earlier editor had wrongly summed with \"reading and knowledge acquisition\" (7.6%). The report does not state the sum itself; it is computed. Explanation corrected: the four categories sum to 81.4% of sessions in the report."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/see-how-scientists-use-ai",
+      "quote": "There is no right answer."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/see-how-scientists-use-ai",
+      "quote": "You decide which is which."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/see-how-scientists-use-ai",
+      "quote": "four of them make up about 80% of research sessions on Claude: coming up with ideas, gathering data, analyzing data, and writing."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/see-how-scientists-use-ai",
+      "quote": "Find one turn that Claude gave to AI that you would keep for yourself, and one turn it gave to you that you would be happy to hand over."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/come-up-with-use-cases",
+      "quote": "1. What takes too long ... 2. What you would do with more time ... 3. What stays yours"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/come-up-with-use-cases",
+      "quote": "1. What takes too long ... 2. What you would do with more time ... 3. What stays yours"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/come-up-with-use-cases",
+      "quote": "Know which work you want AI to help with, and which work you will keep. Write it down, and update it as you learn more."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/come-up-with-use-cases",
+      "quote": "1. What takes too long ... 2. What you would do with more time ... 3. What stays yours"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/come-up-with-use-cases",
+      "quote": "It might be because they need your judgment or because you want to keep your own skills sharp."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/read-the-privacy-policy",
+      "quote": "Find each quote in the policy and read the whole section around it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/read-the-privacy-policy",
+      "quote": "your institution, your funders and your data agreements decide what you can share with the tool, and their rules may be stricter."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/read-the-privacy-policy",
+      "quote": "Policies change, so read it again from time to time."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/read-the-privacy-policy",
+      "quote": "Team and Enterprise plans are covered by Anthropic’s Commercial Terms and Data Processing Addendum, or by your institution’s own agreement"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/read-the-privacy-policy",
+      "quote": "If Claude can’t open the link, turn on web search or attach the document."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "Share it / Change it first / Ask first / Don’t share it"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "Whose data is it? Could the data identify a person? Does your agreement with this tool cover this data?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "This is our sort, not a rule. Your institution’s policy and your agreements decide."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "Make up a stand-in file with 40 rows in this format."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "Run the code outside Claude, and check errors and results for patient or other restricted data before you paste them back."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "quote": "Claude doesn’t know your institution’s policy, so mark anything you aren’t sure of as “ask first.”"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.1",
+      "verdict": "verified",
+      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program",
+      "quote": "Only an Admin, Owner, or Primary Owner for your organization can submit."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.2",
+      "verdict": "verified",
+      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program",
+      "quote": "gives verified life sciences organizations access to Claude's most capable models for internal research and development."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.3",
+      "verdict": "verified",
+      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program",
+      "quote": "This program is currently in beta."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/check-life-sciences-verification",
+      "quote": "This course doesn’t require verification. The program is in beta and its terms change, so go by the help page."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/check-life-sciences-verification",
+      "quote": "Academic and nonprofit labs on personal plans can look at the Team Plan for Scientists first."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.5.6",
+      "verdict": "verified",
+      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program",
+      "quote": "Not every organization that submits the form will be invited during the beta."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "Context is everything Claude reads before it replies: your message, the rest of the chat, and any files you attach."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "In the first tab, paste this prompt ... In the second tab, fill in the blanks ... put them side by side to compare"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.3",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "give it the least amount of context it needs to perform the task well. ... More information can bias Claude.",
+      "note": "Explanation typo fixed."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "give it the least amount of context it needs to perform the task well."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "If every row is something you already expected, take detail out. Then run it again in a new chat."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-the-right-context",
+      "quote": "Surprise. Does the second table have a row you wouldn’t have searched for yourself?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "Your own goal stays the same, while your goal for what you want from Claude changes."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "My goal is to learn more about how AI works ... accelerate my work ... improve the quality of my work"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "If you feel like you are going around in circles with AI, take some time to reflect on your goals."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "Claude reads the whole chat each time, so it will keep track of your work and your five experiments."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "If the chat gets very long, Claude works from a summary of the earlier parts."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "quote": "Defining the right goal is nontrivial, and it takes practice to do well."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "quote": "if you ask it to pick a random number between 1 and 10, it often picks 7.",
+      "note": "The 28% / 558 people figure attributed to Kubovy and Psotka (1976) could not be checked at source (gwern PDF is a scanned image; arXiv 2406.10240 attributes 28.4% for digit 7 to Kubovy 1977 and does not mention 558; the abstract page for the 1976 paper has no figures). Question 8.4 relying on it was replaced; 8.3 explanation no longer repeats 558."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "quote": "It writes a short program, runs it, and reports the result."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.8.3",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "quote": "The other bars for people and for the AI are drawn to show the idea, not measured.",
+      "note": "Removed unverified 558-person detail from explanation."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.8.4",
+      "verdict": "replaced",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "quote": "It writes a short program, runs it, and reports the result.",
+      "note": "Original blank asked \"28 %\" (Kubovy and Psotka 1976); unverifiable at source, replaced by a question on the lesson text."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "quote": "Build me a prioritization model for my five experiments that I can edit. List the assumptions you are making."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.9.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "quote": "Claude probably told you to go to Settings and add this as a standing instruction."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.9.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "quote": "Claude probably told you to go to Settings and add this as a standing instruction."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.9.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "quote": "Claude likely did not answer in the form of a table"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "quote": "go back to Settings and delete the instruction now."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "quote": "the best first step is simply to tell it what problem you are having and ask it to help you solve it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "quote": "With memory, Claude decides what is worth keeping. The alternative is to manage your context yourself, in a folder of files"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "quote": "Memory takes no effort ... But Claude chooses what goes in ... A folder of files holds exactly what you put there"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.10.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "quote": "Memory is on by default on personal plans. On paid plans, Claude can also search your past chats."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.10.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "quote": "Something wrong or out of date. Claude will keep acting on it until you change it. Edit it or delete it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.10.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "quote": "Both also works: memory for how you like to work, and files for the details of each project."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "System prompt: Anthropic writes it. Global instructions: You write them. Memory: Claude writes the notes. A folder with files: You and Claude write them."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "A skill takes up little room until it is used."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "System prompt: Anthropic writes it. It is in every chat."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "Claude reads a file when the task needs it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "My goal is to ensure you have the context you need about my work, my goals, my preferences ... without me having to tell you every time."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.11.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "quote": "Don’t worry about getting the folder structure exactly right. It’s very easy to change later."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "Ask one question at a time, ten at most."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "Open the files yourself and read them. Don’t rely on the summary Claude shows you in the chat."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "a table with three columns: Experiment, Hypothesis and Results."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "Did Claude make any mistakes? ... Did Claude invent any details? ... Did Claude leave any sections blank?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "If you didn’t give it the relevant context, Claude leaves that section blank."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.12.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "quote": "Leave the Results column empty."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/what-other-scientists-use-ai-for",
+      "quote": "manufacturing chemists spent up to 75% of their time on paperwork.",
+      "note": "1,061 pages / 11 issues / ~26h to under 3h confirmed in Enveda/Business Wire release (2026-10-27). The \"up to 75% of their time\" figure is in the Academy lesson only; not found in the release (secondary source Beri attributes it to Anthropic post)."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.2",
+      "verdict": "verified",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+      "quote": "Across its runs, the CDP identified all 11 actionable issues found during the human review."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.3",
+      "verdict": "verified",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+      "quote": "reduced total review time from almost 26 hours for Enveda's four reviewers to just under three hours"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/accelerating-scientific-research",
+      "quote": "sought to build a system that would automate Cheeseman's approach."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/what-other-scientists-use-ai-for",
+      "quote": "It suggests what each cluster has in common, flags genes worth following up, and says how confident it is."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.13.6",
+      "verdict": "verified",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+      "quote": "One timed run also raised seven additional issues relevant to an auditor"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.14.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "quote": "these are statistically the most likely improvements, which does not make them the best."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.14.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "quote": "saying “use your judgment when deciding where to apply this.”"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.14.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "quote": "Diminishing returns. When a round changes little that matters to you, stop."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.14.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "quote": "Assume the first output an AI gives you is a draft."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.14.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "quote": "assess its work from the perspective of an expert in a field you don’t know, and then decide which of its recommendations to keep."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.15.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "quote": "Steps that are still too big. If a step has more than one output, or you can’t say how you would check it, ask Claude to split it.",
+      "note": "15.2 had answerIndex pointing at an invented \"ten minutes\" choice; the correct choice (several outputs / cannot be verified) was at index 3."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.15.2",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "quote": "Steps that are still too big. If a step has more than one output, or you can’t say how you would check it, ask Claude to split it.",
+      "note": "Fixed answerIndex (pointed to an invented \"ten minutes\" choice)."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.15.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "quote": "Handoffs that don’t match. The output of one step should be exactly the input of a later one. If it isn’t, a step is missing."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.15.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "quote": "Each step has inputs, a process and outputs."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.15.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "quote": "Steps you left out. These are usually steps you do automatically. An AI can’t do them automatically, so they have to be written down."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "You at the front / in the middle / at the back / running the system / calibrating the system"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "The AI doesn’t know what good looks like on the hard cases. You review those, and explain what it got wrong."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "No role is best. The right one depends on the work, and on where your judgment matters most."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "In every role, you are still accountable for the work."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "When the thinking is the point, do your own thinking first and bring in the AI second."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.16.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "quote": "Ideas only you had. These come from what you know about your work and what you care about, which Claude doesn’t know."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "Play back what you’re hearing, and give me a suggestion for the best way to move forward."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "Set a timer for two minutes and keep talking until it goes off."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "Don’t plan what you will say about it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "Speech is messier than typing, so check what it did with what you said."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "If Claude built on something you said in passing, tell it which remark to drop."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.17.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/try-speaking-out-loud",
+      "quote": "Talking often shows you what you think before Claude suggests anything."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "A decision model is a table that lists the criteria for the choice, how much each criterion counts (its weight), and a score for every option."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "Use AI to model a decision, not to make it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "the circumstances that, if true, would undermine those assumptions."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "If a criterion counts more or less for you than it does in the table, tell Claude what the weight should be and ask for new scores."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "Think of a decision you face in your work, with two to four options. For example: which instrument to buy, which method to use"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.18.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "quote": "If a guess is wrong, tell Claude and ask for new scores."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "Read everything before you send it. That includes anything Claude drafted, shortened or rephrased."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "Start with the structure ... then the thesis, then one paragraph at a time."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "Write the first paragraph of your paper, and then share it with Claude and say: Edit this for clarity."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "Work in pieces and in rounds. Start with the structure, then work on each piece, then on the whole thing."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "ask me up to three questions about what I want to say, one at a time. Then propose two different structures"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.19.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-with-ai",
+      "quote": "What are three things I may not be considering that would help me get there?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "They cover what you have to disclose, who counts as an author, and whether you may use AI when you review other people’s work."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "The rules differ from one to the next, and they change."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "give me a one-sentence answer, the exact quote it rests on, and the heading of the section the quote is in."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "You are responsible for the content, however it was made."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "3. Can an AI tool be listed as an author, and who is responsible for the content?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.20.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "quote": "If the document doesn’t answer a question, say so, and tell me which other document might."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "vault particles, which are large protein shells inside cells"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "A three-day process now takes about 90 minutes."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "They had doubts, tested it, and it worked."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "finished the paper in two weeks"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "have a second AI check the first"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.21.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-top-lessons",
+      "quote": "Even then, they had to check every step."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "A skill is a folder that contains a set of written instructions that Claude can follow. Claude reads the full instructions only when a job calls for them."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "Show your prompt to a colleague with minimal context on the task and ask them to follow it. If they’d be confused, Claude will be too."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "You could add it to your instructions in Settings, but those are added to every chat, whether or not that chat needs them."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "any time you ask Claude for a description of a dog, every word starts with the letter A."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "Start a new chat, so that Claude can’t see this conversation and only the skill carries over."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.22.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-skill-is",
+      "quote": "The lines at the top say what the skill is called and when to use it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.23.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "quote": "You will rewrite a poorly written paragraph yourself, ask Claude to work out the rules you followed, turn those rules into a skill"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.23.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "quote": "Your own work shows Claude things you would not have thought to write down."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.23.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "quote": "Anything you would still change. That is a rule you follow that the skill does not have yet."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.23.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "quote": "Start a new chat, so that Claude can’t see your rewrite or the rules and only the skill carries over."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.23.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "quote": "Make a skill so that when I say “edit for clarity” it follows those rules."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "A well-scoped skill is three things: Useful ... A good use of what AI can do ... Verifiable."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "Run clean-up ... Bench sheet ... Reviewer comments ... Methods paragraph ... Action list"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "Verifiable. You can check whether the result is right."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "Write “unassigned” rather than guess."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "Show me the markdown instructions before you save it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.24.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/scope-a-skill",
+      "quote": "A trigger is a slash command or a short phrase that runs the skill whenever you want it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "run it, improve the output yourself, and ask Claude to change the skill’s instructions"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "Start a new chat, so that Claude has only the skill to go on."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "If it is already that good, run the skill on something harder."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "This is a better version of it ... What would you change about the instructions in the skill"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "Make up a realistic input for my [name of your skill] skill and show it to me."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.25.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/test-your-skill",
+      "quote": "A skill is rarely right the first time."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "An eval is a reusable way to tell whether your skill did a good job."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "Is the error real? The document’s own text proves the error. For example, two sections give different sample sizes."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "You know what good looks like in your work, so write the first version yourself."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "Where the two of you disagree, the line is too vague, so rewrite it."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "Add the final eval to the end of my skill, under the heading “How to check the result.”"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.26.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "quote": "Write three attributes of a good output from your skill. After each one, write a line that says what passing looks like."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-an-outcome",
+      "quote": "A university lab had to choose which genes to test in a screen for primary cilia, the antenna-like structures on cells.",
+      "note": "The $20,000 figure is confirmed at Anthropic (single focused screen \"upwards of $20,000\"); primary cilia belong to the Lundberg lab (Stanford), still in progress at publication."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/accelerating-scientific-research",
+      "quote": "a single focused screen can cost upwards of $20,000"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-an-outcome",
+      "quote": "When you give Claude steps, it does the job the way you would. When you give it the outcome you want, it can choose a method"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-an-outcome",
+      "quote": "Steps get you your own method, done faster."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/give-claude-an-outcome",
+      "quote": "Give steps when the method matters, such as a protocol that must be the same every time."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.27.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/accelerating-scientific-research",
+      "quote": "whether Claude can pick candidate genes better than human experts; the comparison with a whole-genome screen has not yet been run"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "An agent is an AI that works toward a goal on its own. It takes a step, checks what came back, decides what to do next"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "do the work with Claude once, save it as a skill, and then give the skill a schedule"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "I want this to run every Monday at 9 a.m."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "do the work with Claude once, save it as a skill, and then give the skill a schedule."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "If your plan can’t schedule work, trigger the skill yourself each Monday."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.28.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-an-agent-is",
+      "quote": "Make me a visualization that compares the anatomy of this skill with the anatomy of an agent"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "the team interviewed an expert, wrote down their process step by step, and gave it to Claude as a skill"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "One agent writes, and a second agent checks the facts and citations."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "A long review could take this team two years."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "built about 20 skills ... The team now has about 10 reviews."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "notice the job each one does and how the work gets checked"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.29.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/other-scientists-skills-and-agents",
+      "quote": "Featured through Anthropic’s AI for Science program, which gives researchers free API credits."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "sounds an alarm if it rises above −70 °C"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "If it couldn’t do something the last time you tried, try again on the newest model."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "The prototype was not validated or certified."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "The engineers in the post asked about one device, “Will it work if there is no battery?”"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "Have an engineer check the design before anyone builds it, and don’t rely on it to protect samples or equipment."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.30.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/find-the-limit",
+      "quote": "Engineers built the prototype, and it worked with no fixes to the circuit."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.31.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/think-more-ambitiously",
+      "quote": "Altitude ... Depth ... Range"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.31.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/think-more-ambitiously",
+      "quote": "Altitude: what outcome is this really for, and what would going after that outcome directly look like?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.31.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/think-more-ambitiously",
+      "quote": "doing the same project sooner is only one option."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.31.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/think-more-ambitiously",
+      "quote": "Range: which other fields’ methods would change what’s possible here?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.31.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/think-more-ambitiously",
+      "quote": "Imagine that someone you work with suggested these ideas to you. What feedback would you give them?"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-visualization",
+      "quote": "You can’t ask for what you don’t know is possible."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-visualization",
+      "quote": "Check three values in the figure against the data they came from."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-visualization",
+      "quote": "A first version may have faults, such as a wrong label, missing points or a control that does nothing."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-visualization",
+      "quote": "The US Geological Survey’s list of earthquakes of magnitude 2.5 and above ... Place, time and size, past 30 days."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-visualization",
+      "quote": "Tell me in two lines what is in this file."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.32.6",
+      "verdict": "verified",
+      "url": "https://www.rcsb.org/pages/policies",
+      "quote": "data files contained in the PDB archive are available under the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.1",
+      "verdict": "verified",
+      "url": "https://rest.uniprot.org/uniprotkb/P68871.txt",
+      "quote": "FT INIT_MET 1 /note=\"Removed\" (UniProt numbers from the initiator Met, so Glu6 in the structure is position 7)",
+      "note": "Licences verified: PDB archive CC0 1.0 (wwPDB policy page), UniProt CC BY 4.0 (entry header). 7 vs 6: UniProt P68871 carries INIT_MET at position 1 \"Removed\" and the paper cited in the entry names \"VAL-7\"; the lesson states the 7 (notes) / 6 (structure) numbering."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.2",
+      "verdict": "verified",
+      "url": "https://rest.uniprot.org/uniprotkb/P68871.txt",
+      "quote": "Distributed under the Creative Commons Attribution (CC BY 4.0) License"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-data",
+      "quote": "The two datasets describe the same protein and have little else in common"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.4",
+      "verdict": "verified",
+      "url": "https://www.rcsb.org/pages/policies",
+      "quote": "4HHB: experimental method X-RAY DIFFRACTION (rcsb.org/structure/4HHB); PDB data CC0 1.0"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-data",
+      "quote": "Give me three options. For each one, say what question it would answer and what result would surprise you."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.33.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/push-data",
+      "quote": "Bringing very different kinds of data together used to be too slow to attempt."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+      "quote": "Over 21 hours, roughly 950 agents using 210 million tokens; gathered over 200,000 RTs; narrowed to the 20 most compelling candidates"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+      "quote": "enzymes that copy RNA into DNA"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/the-missing-map-of-the-sky",
+      "quote": "it was able to estimate the hidden data to within about 10% of the real UV measurements"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/the-missing-map-of-the-sky",
+      "quote": "Roughly a third of the sky has never been observed in UV."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/the-missing-map-of-the-sky",
+      "quote": "I asked Claude to take regions for which we already have UV data and deliberately hide parts of them."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.34.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+      "quote": "Although we don’t yet know its function ... Further experiments are underway"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.1",
+      "verdict": "verified",
+      "url": "https://arxiv.org/abs/2311.12022",
+      "quote": "a challenging dataset of 448 multiple-choice questions written by domain experts in biology, physics, and chemistry",
+      "note": "LAB-Bench \"over 2,400 multiple choice questions\" (arXiv 2407.10362) and BixBench \"over 50 real-world scenarios ... nearly 300 ... questions\" (arXiv 2503.00096) also confirmed."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-benchmark-is",
+      "quote": "A benchmark has three parts: Tasks ... Answers ... A score."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-benchmark-is",
+      "quote": "A score only tells you about what the benchmark tests."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.4",
+      "verdict": "verified",
+      "url": "https://arxiv.org/abs/2311.12022",
+      "quote": "experts who have or are pursuing PhDs in the corresponding domains reach 65% accuracy"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.5",
+      "verdict": "verified",
+      "url": "https://arxiv.org/abs/2407.13168",
+      "quote": "SciCode contains 338 subproblems decomposed from 80 challenging main problems ... 16 diverse natural science sub-fields; scientist-annotated test cases"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.35.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/learn-what-a-benchmark-is",
+      "quote": "Which public AI benchmark is closest to my work? ... list the parts of my work that it does not test."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "draft a five-item benchmark ... Make at least two items hard enough that you would probably fail them today."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "It has to be exactly the same every time you run the benchmark, or you can’t compare the results."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "Put the five inputs and the passing criteria inside the skill, word for word, so that it runs without asking me anything."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "The items Claude fails today are the ones that will show you progress."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "when I say “run my benchmark,” you answer all five items, grade each one, and give me a table of pass or fail with the reason."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.36.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "quote": "Use only what your sharing rules allow, because it will be saved in the skill."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "Claude doesn’t give exactly the same answer twice, so one run of a benchmark is like a single measurement. You need a replicate."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "A gain that is no bigger than the difference between those two runs is not a gain."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "Nothing changed between the runs, so any item that changed is noise."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "If Claude asks where the inputs are, they were not saved in the skill."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "Start a second new chat, so that Claude can’t reread its first answers."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.37.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/run-your-benchmark-twice",
+      "quote": "Keep both tables. They are your baseline for the next time a new model comes out."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "when this item passes this reliably, I will make this change and keep this check."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "Keep any check that protects patients or that a regulator requires."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "The more a mistake would cost, the more runs in a row you should ask for."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "When this item passes three runs in a row, I will stop checking every plate and check one in five."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "Decide in advance what a better result would change."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.38.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/decide-what-each-score-would-change",
+      "quote": "A benchmark result is only useful if it changes what you do."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/benchmarks-other-scientists-built",
+      "quote": "This team wrote 120 realistic requests for virus sequences and checked the correct count for each by hand.",
+      "note": "120 requests / >90% are from the Academy lesson only (source post not located; search blocked)."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/en/courses/ai-fluency-for-scientists/benchmarks-other-scientists-built",
+      "quote": "So they built a tool that fetches the data the same way every time. With it, every agent scored above 90%."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+      "quote": "BioMysteryBench consists of 99 questions from various fields of bioinformatics."
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+      "quote": "graded on their final answer, rather than the path the model took to get there"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+      "quote": "Each answer comes from measurable facts about the data rather than unverifiable scientific conclusions"
+    },
+    {
+      "questionId": "ai-fluency-for-scientists.39.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+      "quote": "tasked up to five domain experts to answer the question from scratch"
+    }
+  ],
+  "unresolved": [
+    "Kubovy and Psotka (1976): 28 % / 558 people could not be checked at source (scanned PDF; secondary arXiv 2406.10240 gives 28.4 % but attributes it to Kubovy 1977). Question relying on it was replaced; 8.3 still states, per the lesson, that only the 28 % comes from the study.",
+    "\"up to 75 % of their time on paperwork\" (lesson 13.1): only in the Academy lesson; not in the Enveda/Business Wire release (1,061 pages, 11 issues, 26 h to under 3 h are confirmed there).",
+    "Lesson 39 virus-sequence benchmark (120 requests, above 90 %): source post not located (search blocked); verified against the lesson text only.",
+    "Lessons 21, 29, 30 case studies (vault particles, clinician skill agent, literature reviews, speakerphone) verified against lesson text only, not the linked posts.",
+    "Lesson 1 \"about 80 %\": the report does not state the sum; 81.4 % is computed from its category shares (Claude sessions).",
+    "The Academy lesson 10 claim that memory is on by default on personal plans is version-fragile; verified against lesson text only."
+  ]
+}

@@ -1,0 +1,303 @@
+import '@testing-library/jest-dom/vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
+import { demoCourse, demoLesson, shortSession, mcq, order, truefalse } from '../../../tests/fixtures/playerCourse';
+import { createInitialState } from '../../engine/types';
+import { useLearner } from '../../store/useLearner';
+import type { Question } from '../../content/schema';
+import { coursePath } from './routes';
+import { LessonPlayer } from './LessonPlayer';
+import { answerRight, answerWrong, clickContinue } from './testHelpers';
+
+function setup(questions: Question[] = shortSession, extra: Partial<Parameters<typeof LessonPlayer>[0]> = {}) {
+  return render(
+    <MemoryRouter>
+      <LessonPlayer course={demoCourse} lesson={demoLesson} questions={questions} {...extra} />
+    </MemoryRouter>,
+  );
+}
+
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
+const next = clickContinue;
+
+beforeEach(() => {
+  useLearner.setState({ ...createInitialState(), settings: { dailyGoalXp: 30, sound: false, reducedMotion: true } });
+  useLearner.getState().startSession();
+});
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+});
+
+describe('LessonPlayer', () => {
+  it('mcq: select then check shows explanation and correct state', () => {
+    setup();
+    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
+    answerRight(mcq);
+    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeEnabled();
+    check();
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText(/température basse/)).toBeInTheDocument();
+    expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'correct');
+    expect(screen.getByRole('button', { name: /contrôle la part de hasard/ })).toHaveAttribute('data-state', 'correct');
+    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continuer' }));
+  });
+
+  it('feedback is announced politely and not by colour alone', () => {
+    setup();
+    answerWrong(mcq);
+    check();
+    const live = screen.getByText('Pas tout à fait').closest('[aria-live]');
+    expect(live).toHaveAttribute('aria-live', 'polite');
+    expect(live).toHaveAttribute('role', 'status');
+    expect(screen.getByText(/Bonne réponse/)).toBeInTheDocument();
+  });
+
+  it('wrong answer costs one heart', () => {
+    setup();
+    expect(useLearner.getState().hearts.count).toBe(5);
+    answerWrong(mcq);
+    check();
+    expect(useLearner.getState().hearts.count).toBe(4);
+  });
+
+  it('a wrong answer in practice mode (review) costs no heart', () => {
+    setup(shortSession, { practice: true });
+    answerWrong(mcq);
+    check();
+    expect(screen.getByText('Pas tout à fait')).toBeInTheDocument();
+    expect(useLearner.getState().hearts.count).toBe(5);
+  });
+
+  it('0 hearts shows practice-mode sheet, not a dead end', () => {
+    useLearner.setState({ hearts: { count: 1, since: Date.now() } });
+    setup();
+    answerWrong(mcq);
+    check();
+    const sheet = screen.getByRole('dialog', { name: /entraînement/i });
+    expect(sheet).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Continuer quand même' }));
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    next();
+    expect(screen.getByText(truefalse.prompt)).toBeInTheDocument();
+  });
+
+  it('practice mode choice yields no XP at the end', async () => {
+    useLearner.setState({ hearts: { count: 1, since: Date.now() } });
+    setup([mcq]);
+    answerWrong(mcq);
+    check();
+    fireEvent.click(screen.getByRole('button', { name: /mode entraînement/i }));
+    next();
+    expect(await screen.findByText(/Entraînement terminé/)).toBeInTheDocument();
+    expect(useLearner.getState().xp).toBe(0);
+    expect(useLearner.getState().lessonDone[demoLesson.id]).toBeUndefined();
+  });
+
+  it('does not ask a wrong question again', async () => {
+    setup([mcq, truefalse]);
+    answerWrong(mcq);
+    check();
+    next();
+    answerRight(truefalse);
+    check();
+    next();
+    expect(screen.queryByText(mcq.prompt)).toBeNull();
+    expect(document.getElementById('result-title')).not.toBeNull();
+  });
+
+  it('calls startSession once on mount', () => {
+    const spy = vi.fn();
+    useLearner.setState({ startSession: spy });
+    setup();
+    expect(spy).toHaveBeenCalledTimes(1);
+    useLearner.setState({ startSession: useLearner.getInitialState().startSession });
+  });
+
+  it('keyboard: Enter checks then continues, Escape opens quit sheet', () => {
+    setup();
+    fireEvent.keyDown(window, { key: '2' });
+    fireEvent.keyDown(window, { key: 'Enter' });
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: 'Enter' });
+    expect(screen.getByText(truefalse.prompt)).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: 'Escape' });
+    expect(screen.getByRole('dialog', { name: /quitter/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Rester' }));
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+
+  it('order exercise: tap items to reorder, check validates', () => {
+    setup([order]);
+    answerRight(order);
+    check();
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+  });
+
+  it('order exercise: wrong order is graded wrong', () => {
+    setup([order]);
+    const reversed = [...order.type === 'order' ? order.items : []].reverse();
+    for (const it of reversed) fireEvent.click(screen.getByRole('button', { name: `Ajouter : ${it}` }));
+    check();
+    expect(screen.getByText('Pas tout à fait')).toBeInTheDocument();
+  });
+
+  it('match: pairs highlight and lock when right', () => {
+    const matchQ = demoLesson.questions[4]!;
+    setup([matchQ]);
+    answerRight(matchQ);
+    expect(screen.getByRole('button', { name: 'Terme : Token' })).toHaveAttribute('data-locked', 'true');
+    check();
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+  });
+
+  it('result screen shows xp and updates store', async () => {
+    setup();
+    for (const q of shortSession) {
+      answerRight(q);
+      check();
+      next();
+    }
+    const st = useLearner.getState();
+    expect(await screen.findByText('Leçon terminée')).toBeInTheDocument();
+    expect(st.xp).toBeGreaterThan(0);
+    expect(screen.getByTestId('result-xp')).toHaveTextContent(`+${st.xp}`);
+    expect(screen.getByText('100 %')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Continuer' })).toHaveAttribute('href', coursePath('demo'));
+  });
+
+  it('completing lesson unlocks next node', async () => {
+    setup();
+    for (const q of shortSession) {
+      answerRight(q);
+      check();
+      next();
+    }
+    await screen.findByText('Leçon terminée');
+    expect(useLearner.getState().lessonDone[demoLesson.id]?.score).toBe(1);
+    expect(screen.getByText(/Première leçon/)).toBeInTheDocument();
+  });
+
+  it('shows confetti unless reduced motion', async () => {
+    setup([mcq]);
+    answerRight(mcq);
+    check();
+    next();
+    await screen.findByText('Leçon terminée');
+    expect(screen.queryByTestId('confetti')).not.toBeInTheDocument();
+    cleanup();
+    useLearner.setState({ settings: { dailyGoalXp: 30, sound: false, reducedMotion: false } });
+    setup([mcq]);
+    answerRight(mcq);
+    check();
+    await act(async () => next());
+    await waitFor(() => expect(screen.getByTestId('confetti')).toBeInTheDocument());
+  });
+
+  it('match with a wrong tap then completion is graded wrong (heart lost, not perfect)', async () => {
+    const matchQ = demoLesson.questions[4]!;
+    if (matchQ.type !== 'match') throw new Error('fixture');
+    setup([matchQ]);
+    fireEvent.click(screen.getByRole('button', { name: 'Terme : Token' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Définition : Fonction appelable' }));
+    answerRight(matchQ);
+    check();
+    expect(screen.getByText('Pas tout à fait')).toBeInTheDocument();
+    expect(screen.getByText(/Token = Unité de texte/)).toBeInTheDocument();
+    expect(screen.getByText(matchQ.explanation)).toBeInTheDocument();
+    expect(useLearner.getState().hearts.count).toBe(4);
+  });
+
+  it('match completed without mistakes is graded correct', () => {
+    const matchQ = demoLesson.questions[4]!;
+    setup([matchQ]);
+    answerRight(matchQ);
+    check();
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(useLearner.getState().hearts.count).toBe(5);
+  });
+
+  it('keeps one persistent live region that holds the verdict and explanation', () => {
+    setup();
+    const before = screen.getByTestId('feedback-live');
+    expect(before).toHaveAttribute('aria-live', 'polite');
+    expect(before).toHaveTextContent('');
+    answerWrong(mcq);
+    check();
+    const after = screen.getByTestId('feedback-live');
+    expect(after).toBe(before);
+    expect(after).toHaveTextContent('Pas tout à fait');
+    expect(after).toHaveTextContent(/température basse/);
+    const cont = screen.getByRole('button', { name: 'Continuer' });
+    const describedBy = cont.getAttribute('aria-describedby')!;
+    expect(document.getElementById(describedBy)).toHaveTextContent(/température basse/);
+    next();
+    expect(screen.getByTestId('feedback-live')).toBe(before);
+  });
+
+  it('ignores key-repeat Enter', () => {
+    setup();
+    fireEvent.keyDown(window, { key: '2' });
+    fireEvent.keyDown(window, { key: 'Enter', repeat: true });
+    expect(screen.queryByText('Correct !')).not.toBeInTheDocument();
+    fireEvent.keyDown(window, { key: 'Enter' });
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+  });
+
+  it('Enter on a focused option that is not the selection does not grade the earlier selection', () => {
+    setup();
+    fireEvent.keyDown(window, { key: '2' }); // select the right answer
+    const other = screen.getByRole('button', { name: /longueur maximale/ });
+    other.focus();
+    fireEvent.keyDown(other, { key: 'Enter' });
+    expect(screen.queryByText('Correct !')).not.toBeInTheDocument();
+    expect(screen.queryByText('Pas tout à fait')).not.toBeInTheDocument();
+    // Enter on the selected option itself still checks.
+    const selected = screen.getByRole('button', { name: /part de hasard/ });
+    selected.focus();
+    fireEvent.keyDown(selected, { key: 'Enter' });
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+  });
+
+  it('ignores a Continuer tap that lands within 300 ms of the verdict (double tap)', () => {
+    vi.setSystemTime(1_000_000);
+    setup();
+    answerRight(mcq);
+    check();
+    const cont = screen.getByRole('button', { name: 'Continuer' });
+    expect(cont).toHaveAttribute('aria-disabled', 'true');
+    vi.setSystemTime(1_000_000 + 299);
+    fireEvent.click(cont);
+    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    vi.setSystemTime(1_000_000 + 300);
+    fireEvent.click(cont);
+    expect(screen.getByText(truefalse.prompt)).toBeInTheDocument();
+  });
+
+  it('suggests practice mode when the lesson starts with 0 hearts, non-blocking', () => {
+    useLearner.setState({ hearts: { count: 0, since: Date.now() } });
+    setup();
+    expect(screen.getByRole('dialog', { name: /entraînement/i })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Continuer quand même' }));
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    answerWrong(mcq);
+    check();
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument(); // once per session
+  });
+
+  it('shows a friendly message with a back link for an empty question list', () => {
+    setup([]);
+    expect(screen.getByText(/Aucune question/)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Retour/ })).toHaveAttribute('href', coursePath('demo'));
+  });
+
+  it('moves focus to the result heading', async () => {
+    setup([mcq]);
+    answerRight(mcq);
+    check();
+    next();
+    const h = await screen.findByRole('heading', { name: 'Leçon terminée' });
+    expect(document.activeElement).toBe(h);
+  });
+});

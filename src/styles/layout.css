@@ -1,0 +1,231 @@
+/* App shell: sticky HUD on top, bottom tab bar on mobile, side rail from 1024px. */
+
+.app {
+  min-height: 100dvh;
+}
+
+.app__column {
+  min-width: 0;
+}
+
+.app__main {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-3) calc(88px + env(safe-area-inset-bottom) + var(--space-4));
+  outline: none;
+}
+
+/* Brand */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.brand__name {
+  font-family: var(--font-display);
+  font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 48;
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+/* Top bar (HUD) */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: calc(var(--space-1) + env(safe-area-inset-top)) var(--space-3) var(--space-1);
+  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.topbar__brand {
+  min-width: 0;
+}
+
+.hud {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.hud__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--tap-min);
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud__item--streak svg {
+  color: var(--color-accent);
+}
+
+.hud__item--hearts svg {
+  color: var(--color-danger);
+}
+
+.hud__item--xp svg {
+  color: var(--color-primary);
+}
+
+@media (max-width: 479px) {
+  .hud__item {
+    padding: 0 6px;
+  }
+
+  .brand__name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .brand__name {
+    display: none;
+  }
+}
+
+/* Tab bar (mobile) */
+.tabbar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 30;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tabbar__brand {
+  display: none;
+}
+
+.tabbar__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.tabbar__link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  padding: var(--space-1) 0;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.tabbar__icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  transition: background-color 0.2s var(--ease-out);
+}
+
+.tabbar__link[aria-current='page'] {
+  color: var(--color-primary);
+}
+
+.tabbar__link[aria-current='page'] .tabbar__icon {
+  background: var(--color-primary-soft);
+}
+
+.tabbar__link:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Side rail (desktop) */
+@media (min-width: 1024px) {
+  .app {
+    display: grid;
+    grid-template-columns: var(--rail-width) minmax(0, 1fr);
+    /* Paint the rail column full height even when the page is taller than the sticky rail. */
+    background: linear-gradient(
+      to right,
+      var(--color-surface) calc(var(--rail-width) - 1px),
+      var(--color-border) 0 var(--rail-width),
+      transparent 0
+    );
+  }
+
+  .tabbar {
+    position: sticky;
+    top: 0;
+    inset: auto;
+    height: 100dvh;
+    padding: var(--space-4) var(--space-3);
+    border-top: 0;
+    border-right: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+
+  .tabbar__brand {
+    display: block;
+    margin-bottom: var(--space-5);
+    padding-left: var(--space-2);
+  }
+
+  .tabbar__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .tabbar__link {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: var(--space-3);
+    min-height: 52px;
+    padding: 0 var(--space-3) 0 var(--space-1);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+  }
+
+  .tabbar__link:hover {
+    background: var(--color-surface-2);
+  }
+
+  .tabbar__link[aria-current='page'] {
+    background: var(--color-primary-soft);
+  }
+
+  .tabbar__icon {
+    width: 40px;
+    background: transparent !important;
+  }
+
+  .topbar {
+    justify-content: flex-end;
+    padding: var(--space-2) var(--space-5);
+  }
+
+  .topbar__brand {
+    display: none;
+  }
+
+  .app__main {
+    max-width: 1040px;
+    padding: var(--space-5) var(--space-5) var(--space-8);
+  }
+}

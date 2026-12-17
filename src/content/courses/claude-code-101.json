@@ -1,0 +1,1040 @@
+{
+  "slug": "claude-code-101",
+  "title": "Claude Code 101",
+  "url": "https://academy.claude.com/fr/courses/claude-code-101",
+  "track": "claude-code",
+  "level": "debutant",
+  "durationMin": 90,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 12,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "claude-code-101.0",
+      "title": "Qu'est-ce que Claude Code ?",
+      "summary": "Claude Code est un outil de codage agentique : il comprend votre base de code, modifie des fichiers, exécute des commandes et se connecte à vos outils, dans le terminal, VS Code, JetBrains, l'application de bureau ou le web.",
+      "keyPoints": [
+        "Outil agentique avec accès direct aux fichiers, au terminal et à la base de code",
+        "Un agent exécute un modèle de langage dans une boucle en temps réel, avec des outils",
+        "La fenêtre de contexte est la mémoire de travail de Claude, limitée",
+        "Permissions : demande par défaut, ou mode auto avec contrôle de sécurité en arrière-plan",
+        "Claude Code peut se tromper : rester impliqué permet de repérer les erreurs tôt"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.0.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce que Claude Code ?",
+          "choices": [
+            "Un éditeur intégré à claude.ai qui complète le code pendant que vous tapez",
+            "Un outil agentique qui comprend le code, modifie des fichiers et lance des commandes",
+            "Un assistant de chat qui propose du code à copier ensuite dans votre projet",
+            "Un service d'hébergement de dépôts qui relit automatiquement chaque commit"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude Code agit directement dans le projet : il lit, édite, exécute et se connecte aux outils de développement existants."
+        },
+        {
+          "id": "claude-code-101.0.2",
+          "type": "mcq",
+          "prompt": "Quelle différence principale avec Claude.ai pour le code ?",
+          "choices": [
+            "Il fonctionne uniquement hors ligne, sans envoyer de données à un modèle",
+            "Il utilise un autre modèle, réservé aux langages compilés comme C ou Rust",
+            "Il remplace le contrôle de version en sauvegardant chaque fichier modifié",
+            "Il accède directement à vos fichiers et au terminal, sans copier-coller"
+          ],
+          "answerIndex": 3,
+          "explanation": "Avec Claude.ai, le code est copié dans les deux sens ; Claude Code agit sur les fichiers et exécute lui-même les commandes."
+        },
+        {
+          "id": "claude-code-101.0.3",
+          "type": "truefalse",
+          "prompt": "Un agent IA exécute un grand modèle de langage dans une boucle en temps réel et peut utiliser des outils, des services externes, voire d'autres agents.",
+          "answer": true,
+          "explanation": "C'est la définition donnée dans la leçon : un logiciel qui interagit avec son environnement pour atteindre un objectif."
+        },
+        {
+          "id": "claude-code-101.0.4",
+          "type": "blank",
+          "prompt": "La fenêtre de contexte joue le rôle de la ___ de travail de Claude et sa capacité est limitée.",
+          "options": [
+            "bibliothèque",
+            "mémoire",
+            "corbeille",
+            "file d'attente"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude cherche l'information de façon ciblée plutôt que de charger toute la base de code d'un coup."
+        },
+        {
+          "id": "claude-code-101.0.5",
+          "type": "mcq",
+          "prompt": "Que fait Claude Code en mode auto ?",
+          "choices": [
+            "Il travaille sans invites de routine, un contrôle filtrant la plupart des actions",
+            "Il demande une autorisation avant chaque lecture de fichier du projet ouvert",
+            "Il désactive tout contrôle de sécurité pour accélérer l'exécution des commandes",
+            "Il bloque tout accès au réseau pendant la durée de la session"
+          ],
+          "answerIndex": 0,
+          "explanation": "Par défaut, Claude demande avant d'agir ; en mode auto, un contrôle de sécurité en arrière-plan filtre les actions."
+        },
+        {
+          "id": "claude-code-101.0.6",
+          "type": "mcq",
+          "prompt": "Dans quels environnements Claude Code est-il utilisable ?",
+          "choices": [
+            "Terminal et navigateur uniquement, sans intégration à un éditeur",
+            "IDE JetBrains uniquement, via un plugin payant à installer",
+            "Terminal, VS Code, JetBrains, application de bureau et web",
+            "Application de bureau et mobile, sans accès au terminal"
+          ],
+          "answerIndex": 2,
+          "explanation": "La leçon cite le terminal, Visual Studio Code, l'application Claude Desktop, le web et les IDE JetBrains."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.1",
+      "title": "Comment fonctionne Claude Code",
+      "summary": "Claude Code repose sur une boucle agentique (requête, contexte, action, vérification), une fenêtre de contexte compactée automatiquement, des outils et plusieurs modes de permission configurables.",
+      "keyPoints": [
+        "Boucle : requête, collecte de contexte, action, vérification, arrêt ou nouveau tour",
+        "À la limite du contexte, Claude Code compacte la conversation",
+        "Les outils distinguent un agent d'un assistant qui ne fait qu'échanger du texte",
+        "Modes courants : manuel, accepter les modifications, plan, auto",
+        "Vous pouvez interrompre ou réorienter la boucle à tout moment"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.1.1",
+          "type": "order",
+          "prompt": "Ordonnez les étapes de la boucle agentique.",
+          "items": [
+            "Vous saisissez une requête",
+            "Claude rassemble le contexte nécessaire",
+            "Claude agit, par exemple en modifiant un fichier ou en lançant une commande",
+            "Claude vérifie si le résultat atteint l'objectif",
+            "Il s'arrête, ou reboucle jusqu'à un résultat complet et vérifiable"
+          ],
+          "explanation": "À tout moment, vous pouvez ajouter du contexte, interrompre la boucle ou réorienter le modèle."
+        },
+        {
+          "id": "claude-code-101.1.2",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il quand la fenêtre de contexte atteint sa limite ?",
+          "choices": [
+            "La session se ferme et l'historique est effacé définitivement par la suite",
+            "Claude demande à l'utilisateur de choisir lui-même les messages à garder",
+            "Claude Code compacte la conversation en résumant ou supprimant ce qu'il juge utile",
+            "Les nouveaux messages sont ignorés jusqu'au prochain redémarrage de la session"
+          ],
+          "answerIndex": 2,
+          "explanation": "La compaction est automatique : Claude Code choisit seul ce qu'il supprime ou résume pour rester dans une taille utilisable."
+        },
+        {
+          "id": "claude-code-101.1.3",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui distingue un agent d'un assistant textuel classique ?",
+          "choices": [
+            "Les outils : il peut lire un fichier ou chercher sur le web",
+            "Un modèle plus grand, capable de retenir tout le dépôt en mémoire",
+            "Une interface graphique, absente des assistants textuels classiques",
+            "Un accès permanent à Internet, impossible pour un assistant classique"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les assistants classiques reçoivent et renvoient du texte ; les outils permettent à Claude Code d'agir."
+        },
+        {
+          "id": "claude-code-101.1.4",
+          "type": "mcq",
+          "prompt": "Que permet le mode « accepter les modifications » ?",
+          "choices": [
+            "Lancer toutes les commandes shell sans aucune demande de confirmation",
+            "Lire uniquement les fichiers, sans qu'aucune édition soit possible",
+            "Modifier des fichiers seulement après confirmation pour chaque édition",
+            "Éditer des fichiers et lancer mkdir, mv, rm sans demande"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les autres commandes demandent toujours confirmation, comme en mode manuel."
+        },
+        {
+          "id": "claude-code-101.1.5",
+          "type": "truefalse",
+          "prompt": "En mode plan, Claude peut lire des fichiers et exécuter des commandes shell d'analyse, mais sans modifier le code source.",
+          "answer": true,
+          "explanation": "Le mode plan sert à explorer puis à établir un plan avant d'agir."
+        },
+        {
+          "id": "claude-code-101.1.6",
+          "type": "blank",
+          "prompt": "En mode manuel, seules les commandes intégrées en lecture seule, comme ls et ___, se passent d'autorisation.",
+          "options": [
+            "git push",
+            "git status",
+            "npm install",
+            "rm"
+          ],
+          "answerIndex": 1,
+          "explanation": "Toute modification de fichier ou commande shell non exemptée demande l'accord de l'utilisateur."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.2",
+      "title": "Installation de Claude Code",
+      "summary": "Claude Code s'installe dans le terminal (script, Homebrew, winget), dans VS Code ou JetBrains, via l'application de bureau ou sur le web. Il exige un forfait payant, un compte Console ou un fournisseur cloud.",
+      "keyPoints": [
+        "Accès : forfait Pro, Max, Ultra, Team ou Enterprise, compte Console ou fournisseur cloud",
+        "Terminal : script d'installation, Homebrew ou winget, puis commande claude",
+        "JetBrains : le plugin exécute la commande claude, installée d'abord",
+        "Application de bureau : onglet Code, forfait payant requis",
+        "Web : claude.ai/code, conçu pour les dépôts GitHub"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.2.1",
+          "type": "mcq",
+          "prompt": "Quelle condition d'accès s'applique à Claude Code ?",
+          "choices": [
+            "Le forfait gratuit suffit, avec des quotas de messages plus réduits",
+            "Un abonnement Enterprise est obligatoire, quel que soit le profil",
+            "Une clé API est le seul mode d'accès, sans abonnement possible",
+            "Un forfait payant, un compte Console ou un fournisseur cloud"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le forfait gratuit n'inclut pas Claude Code ; Amazon Bedrock fait partie des fournisseurs cloud pris en charge."
+        },
+        {
+          "id": "claude-code-101.2.2",
+          "type": "blank",
+          "prompt": "Sous Windows, l'installation par winget s'écrit « winget install ___ ».",
+          "options": [
+            "Claude.Code",
+            "Anthropic.ClaudeCode",
+            "Anthropic.Claude",
+            "AnthropicAI.ClaudeCLI"
+          ],
+          "answerIndex": 1,
+          "explanation": "Homebrew et winget ne se mettent pas à jour automatiquement par défaut."
+        },
+        {
+          "id": "claude-code-101.2.3",
+          "type": "mcq",
+          "prompt": "Que faut-il faire d'abord pour utiliser le plugin JetBrains ?",
+          "choices": [
+            "Installer Claude Code au terminal, le plugin lançant la commande claude",
+            "Installer l'extension VS Code, dont le plugin JetBrains dépend pour fonctionner",
+            "Créer un projet cloud, puis relier l'IDE à ce projet par une clé d'accès",
+            "Rien du tout : le plugin embarque son propre moteur Claude"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le plugin JetBrains ouvre un panneau avec l'expérience terminal à côté de l'éditeur."
+        },
+        {
+          "id": "claude-code-101.2.4",
+          "type": "mcq",
+          "prompt": "Quelle installation de Claude Code se met à jour automatiquement en arrière-plan ?",
+          "choices": [
+            "Celle faite avec Homebrew, grâce au cask choisi",
+            "Celle faite avec winget, à chaque nouvelle version",
+            "L'installation native, sans aucune action de votre part",
+            "Aucune : il faut relancer l'installeur à chaque version"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les installations natives se mettent à jour seules ; Homebrew et winget exigent une mise à jour manuelle (brew upgrade, winget upgrade)."
+        },
+        {
+          "id": "claude-code-101.2.5",
+          "type": "mcq",
+          "prompt": "Où trouve-t-on Claude Code dans l'application de bureau Claude ?",
+          "choices": [
+            "Dans Réglages, sous la rubrique Terminal intégré",
+            "Dans une application distincte à installer à part",
+            "Dans l'onglet Code, après connexion à votre compte",
+            "Dans la section Connecteurs de la barre latérale"
+          ],
+          "answerIndex": 2,
+          "explanation": "L'application inclut Claude Code : on lance Claude, on se connecte, puis on ouvre l'onglet Code."
+        },
+        {
+          "id": "claude-code-101.2.6",
+          "type": "truefalse",
+          "prompt": "Une installation de Claude Code faite avec Homebrew se met à jour automatiquement.",
+          "answer": false,
+          "explanation": "Homebrew ne met pas à jour seul : il faut lancer brew upgrade (idem pour winget avec winget upgrade)."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.3",
+      "title": "Votre première requête",
+      "summary": "Avant de lancer une requête, choisissez un mode de permission (Maj+Tab) ; le mode plan permet à Claude d'analyser le code et de proposer un plan détaillé sans rien modifier.",
+      "keyPoints": [
+        "Maj+Tab change le mode de permission",
+        "Manuel, accepter les modifications, auto : différents niveaux de supervision",
+        "Le mode plan lit et analyse sans modifier les sources",
+        "Soyez aussi descriptif que possible dans vos prompts",
+        "Avant d'accepter un plan, vérifiez qu'il nomme les fichiers attendus"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.3.1",
+          "type": "mcq",
+          "prompt": "Pendant une session interactive, quel raccourci clavier permet de passer d'un mode de permission à l'autre ?",
+          "choices": [
+            "Maj+Tab, qui fait défiler les modes",
+            "Ctrl+M, qui ouvre la liste des modes",
+            "Échap deux fois, qui rétablit le mode par défaut",
+            "Tab seul, qui valide la suggestion et change de mode"
+          ],
+          "answerIndex": 0,
+          "explanation": "Maj+Tab fait défiler les modes de permission pendant la session (default, acceptEdits, puis plan lorsqu'il est disponible) ; la barre d'état indique le mode actif. On peut aussi fixer le mode au démarrage avec --permission-mode, mais la question porte sur le changement en cours de session."
+        },
+        {
+          "id": "claude-code-101.3.2",
+          "type": "mcq",
+          "prompt": "Que fait le mode plan ?",
+          "choices": [
+            "Claude écrit directement le code puis rédige un plan après coup, pour la forme",
+            "Claude exécute le plan sans jamais demander la moindre confirmation à l'utilisateur",
+            "Claude se limite à poser des questions, sans lire aucun fichier",
+            "Claude analyse sans modifier les sources, puis présente un plan détaillé"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le mode plan convient aux changements complexes et à la revue de code en sécurité."
+        },
+        {
+          "id": "claude-code-101.3.3",
+          "type": "order",
+          "prompt": "Ordonnez l'exemple du mode sombre.",
+          "items": [
+            "Ouvrir la racine du projet et lancer claude",
+            "Passer en mode plan avec Maj+Tab",
+            "Rédiger la demande d'un mode sombre avec bascule dans l'en-tête",
+            "Relire le plan, puis l'accepter ou demander des révisions"
+          ],
+          "explanation": "Une fois le plan accepté, Claude l'implémente en vous consultant selon le mode de permission actif."
+        },
+        {
+          "id": "claude-code-101.3.4",
+          "type": "blank",
+          "prompt": "Quand le mode plan est actif, la barre d'état affiche « plan mode ___ ».",
+          "options": [
+            "ready",
+            "on",
+            "only",
+            "active"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il faut appuyer sur Maj+Tab jusqu'à voir cet affichage avant d'envoyer la demande."
+        },
+        {
+          "id": "claude-code-101.3.5",
+          "type": "mcq",
+          "prompt": "Dans quel cas passer en mode plan est-il recommandé ?",
+          "choices": [
+            "Pour laisser Claude exécuter une longue tâche sans aucune invite",
+            "Pour programmer l'exécution d'une tâche chaque nuit dans le cloud",
+            "Pour des changements que vous voulez relire avant qu'ils démarrent",
+            "Pour réduire automatiquement la taille de la fenêtre de contexte"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le mode plan fait lire et proposer un plan à Claude avant tout travail ; on le relit puis on l'approuve."
+        },
+        {
+          "id": "claude-code-101.3.6",
+          "type": "mcq",
+          "prompt": "Quel indicateur de démarrage fixe le mode de permission d'une session ?",
+          "choices": [
+            "--mode",
+            "--permissions",
+            "--permission-mode",
+            "--approve"
+          ],
+          "answerIndex": 2,
+          "explanation": "--permission-mode accepte default (ou manual), acceptEdits, plan, auto, dontAsk et bypassPermissions."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.4",
+      "title": "Le flux de travail explorer → planifier → coder → commit",
+      "summary": "Explorer et planifier en mode plan, coder avec des critères de succès et des tests, puis relire avec un sous-agent avant de commiter : corriger un plan coûte moins cher que corriger du code.",
+      "keyPoints": [
+        "Explorer et planifier en mode plan : pas de modification de fichiers avant votre accord",
+        "Corriger le plan est moins coûteux qu'après l'écriture du code",
+        "Définir des critères de succès et disposer d'une suite de tests",
+        "Un sous-agent de revue apporte un regard neuf avant le commit",
+        "Demander à Claude de noter les problèmes récurrents dans CLAUDE.md"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.4.1",
+          "type": "mcq",
+          "prompt": "Pourquoi lancer un sous-agent de revue avant le commit ?",
+          "choices": [
+            "Il apporte un regard neuf, sans les biais de l'agent principal",
+            "Il applique automatiquement les correctifs sans validation humaine",
+            "Il remplace la rédaction du message de commit",
+            "Il exécute la suite de tests plus vite que l'agent principal"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le sous-agent relit la base de code avec un contexte propre."
+        },
+        {
+          "id": "claude-code-101.4.2",
+          "type": "truefalse",
+          "prompt": "En mode plan, Claude peut modifier les fichiers du projet tout en présentant son plan.",
+          "answer": false,
+          "explanation": "Les éditions par les outils de fichiers restent bloquées tant que vous n'avez pas approuvé le plan : Claude lit et lance des commandes d'exploration."
+        },
+        {
+          "id": "claude-code-101.4.3",
+          "type": "mcq",
+          "prompt": "Quel conseil facilite la phase de code ?",
+          "choices": [
+            "Désactiver toute vérification pour que Claude avance sans interruption",
+            "Fusionner l'exploration et le codage dans une seule requête détaillée",
+            "Définir des critères de succès et fournir une suite de tests exécutable",
+            "Effacer le contexte juste après la validation du plan"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude peut aussi écrire les tests, mais confirmez qu'ils constituent une source de vérité fiable pour éviter les faux positifs."
+        },
+        {
+          "id": "claude-code-101.4.4",
+          "type": "blank",
+          "prompt": "Si Claude retombe sans cesse sur le même problème, on lui demande d'enregistrer la solution dans son fichier ___.",
+          "options": [
+            "README.md",
+            "settings.json",
+            "CLAUDE.md",
+            "package.json"
+          ],
+          "answerIndex": 2,
+          "explanation": "CLAUDE.md conserve les consignes d'une session à l'autre."
+        },
+        {
+          "id": "claude-code-101.4.5",
+          "type": "mcq",
+          "prompt": "Quel moyen garantit qu'un contrôle de types a lieu avant que Claude n'ait terminé ?",
+          "choices": [
+            "Une ligne « typecheck avant de finir » dans CLAUDE.md",
+            "Un message de commit qui rappelle la règle à l'équipe",
+            "Un hook Stop qui lance la vérification de types",
+            "Un sous-agent qui relit le message final de Claude"
+          ],
+          "answerIndex": 2,
+          "explanation": "Un hook s'exécute à chaque fin de tour sans dépendre du modèle ; une ligne dans CLAUDE.md est seulement une demande."
+        },
+        {
+          "id": "claude-code-101.4.6",
+          "type": "truefalse",
+          "prompt": "Une ligne « Always typecheck before you finish » dans CLAUDE.md est respectée à tous les coups.",
+          "answer": false,
+          "explanation": "Elle fonctionne la plupart du temps, pas toujours : pour une garantie, on utilise un hook Stop."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.5",
+      "title": "Gestion du contexte",
+      "summary": "Le contexte est la mémoire de travail de Claude : /compact résume, /clear repart de zéro, /context montre ce qui consomme de la place ; sous-agents et consignes précises économisent le contexte.",
+      "keyPoints": [
+        "Chaque prompt, fichier lu et sortie de commande occupe du contexte",
+        "/compact résume, /clear efface, /context donne la répartition",
+        "Les prompts précis coûtent moins de contexte que les prompts vagues",
+        "Les serveurs MCP connectés occupent de l'espace même inutilisés",
+        "Un sous-agent renvoie un simple résumé, avec son propre contexte"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.5.1",
+          "type": "match",
+          "prompt": "Associez chaque commande à son effet.",
+          "pairs": [
+            {
+              "left": "/compact",
+              "right": "Résume la conversation pour libérer de l'espace"
+            },
+            {
+              "left": "/clear",
+              "right": "Efface tout le contexte pour repartir de zéro"
+            },
+            {
+              "left": "/context",
+              "right": "Affiche la taille du contexte et sa répartition par catégorie"
+            }
+          ],
+          "explanation": "/compact conserve une mémoire du travail passé ; /clear n'en garde aucune."
+        },
+        {
+          "id": "claude-code-101.5.2",
+          "type": "mcq",
+          "prompt": "Vous commencez une toute nouvelle fonctionnalité. Quelle commande choisir ?",
+          "choices": [
+            "/clear, pour que l'ancienne conversation ne biaise pas le nouveau travail",
+            "/compact, pour garder un résumé détaillé de la fonctionnalité précédente",
+            "/context, pour vider les catégories qui occupent le plus de place",
+            "/rewind, pour revenir au début de la session précédente enregistrée"
+          ],
+          "answerIndex": 0,
+          "explanation": "On compacte pour poursuivre la même fonctionnalité ; on efface pour démarrer autre chose."
+        },
+        {
+          "id": "claude-code-101.5.3",
+          "type": "mcq",
+          "prompt": "Pourquoi confier à un sous-agent la question « où sont les points d'entrée d'authentification ? »",
+          "choices": [
+            "Il est le seul à pouvoir lire les fichiers du dépôt",
+            "Il garde toutes ses lectures de fichiers dans le contexte principal",
+            "Il évite d'utiliser des outils pour répondre à la question",
+            "Il travaille dans son propre contexte et ne renvoie qu'un résumé"
+          ],
+          "answerIndex": 3,
+          "explanation": "Les sous-agents conviennent aux tâches où seule la réponse compte, sans l'historique d'exploration."
+        },
+        {
+          "id": "claude-code-101.5.4",
+          "type": "truefalse",
+          "prompt": "Un serveur MCP connecté n'occupe aucune place dans le contexte tant qu'il n'est pas utilisé.",
+          "answer": false,
+          "explanation": "Par défaut, un serveur charge ses noms d'outils et ses instructions ; mieux vaut désactiver ceux qui ne servent pas au projet."
+        },
+        {
+          "id": "claude-code-101.5.5",
+          "type": "blank",
+          "prompt": "Pour qu'une information persiste d'une session à l'autre, on la place dans ___.",
+          "options": [
+            "la commande /compact",
+            "le fichier CLAUDE.md",
+            "la sortie de /context",
+            "un sous-agent temporaire"
+          ],
+          "answerIndex": 1,
+          "explanation": "Claude n'a alors pas à la redécouvrir à chaque session."
+        },
+        {
+          "id": "claude-code-101.5.6",
+          "type": "mcq",
+          "prompt": "Avec la recherche d'outils MCP (activée par défaut), que charge Claude Code au démarrage de la session ?",
+          "choices": [
+            "La définition complète de chaque outil de chaque serveur",
+            "Rien du tout avant le premier appel d'un outil MCP",
+            "Les noms d'outils et les instructions des serveurs",
+            "Uniquement les serveurs de portée projet, sans leurs outils"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les définitions complètes sont différées jusqu'au besoin ; seuls les noms d'outils et les instructions des serveurs occupent le contexte."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.6",
+      "title": "Revue de code",
+      "summary": "Contrôlez chaque changement deux fois : lisez le diff avec /diff, puis demandez un avis à froid avec /code-review ; /rewind permet d'annuler un changement indésirable.",
+      "keyPoints": [
+        "/diff liste les modifications non commitées fichier par fichier",
+        "Chercher : changements non demandés, tests affaiblis, nouveaux paquets ou valeurs en dur",
+        "/code-review part d'un contexte vierge et ne modifie rien sans demande",
+        "/rewind annule les modifications faites avec les outils de fichiers",
+        "Trier les constats : corriger, interroger, mettre de côté"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.6.1",
+          "type": "mcq",
+          "prompt": "Quelle commande affiche les modifications non commitées fichier par fichier ?",
+          "choices": [
+            "/changes",
+            "/diff",
+            "/rewind",
+            "/compact"
+          ],
+          "answerIndex": 1,
+          "explanation": "/diff peut aussi montrer ce que chaque tour de Claude a modifié ; elle suppose un dépôt git."
+        },
+        {
+          "id": "claude-code-101.6.2",
+          "type": "mcq",
+          "prompt": "Que fait /code-review ?",
+          "choices": [
+            "Part d'un contexte vierge, rapporte des constats, ne modifie rien sans demande",
+            "Corrige automatiquement chaque défaut trouvé puis commite directement le résultat",
+            "Réutilise tout l'historique de la session pour juger son propre code",
+            "Publie ses commentaires sur la pull request de l'organisation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Elle tourne en arrière-plan et consomme de l'usage comme toute tâche. Le produit « Code Review » pour pull requests est un service d'équipe distinct."
+        },
+        {
+          "id": "claude-code-101.6.3",
+          "type": "truefalse",
+          "prompt": "/rewind peut annuler des fichiers modifiés uniquement par des commandes shell, comme l'installation d'un paquet.",
+          "answer": false,
+          "explanation": "/rewind rétablit les fichiers modifiés par les outils de fichiers de Claude, pas ceux qui ne l'ont été que par des commandes shell."
+        },
+        {
+          "id": "claude-code-101.6.4",
+          "type": "mcq",
+          "prompt": "Que demande l'option --fix de /code-review ?",
+          "choices": [
+            "Publier les constats en commentaires sur la pull request",
+            "Lancer systématiquement la revue approfondie dans le cloud",
+            "Appliquer les constats à votre arbre de travail après la revue",
+            "Réécrire l'historique git pour y intégrer les corrections"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les modifications passent par votre mode de permission ; la publication sur la PR relève de --comment."
+        },
+        {
+          "id": "claude-code-101.6.5",
+          "type": "truefalse",
+          "prompt": "Sans l'option --fix, /code-review se limite à un rapport et ne modifie pas vos fichiers.",
+          "answer": true,
+          "explanation": "Sans --fix, les instructions de la revue demandent un rapport seulement ; toute édition passerait de toute façon par votre mode de permission."
+        },
+        {
+          "id": "claude-code-101.6.6",
+          "type": "mcq",
+          "prompt": "Où s'exécute une revue /code-review lancée dans une session de terminal ?",
+          "choices": [
+            "Sur l'infrastructure d'Anthropic, comme le service Code Review",
+            "Dans une action GitHub créée pour la branche courante",
+            "Dans un subagent en arrière-plan, avec sa propre fenêtre de contexte",
+            "Dans la conversation principale, à la suite de vos messages"
+          ],
+          "answerIndex": 2,
+          "explanation": "La revue ne remplit pas votre conversation : les constats y reviennent une fois la revue terminée."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.7",
+      "title": "Le fichier CLAUDE.md",
+      "summary": "CLAUDE.md donne à Claude Code une mémoire persistante du projet, lue au début de chaque session : stack, commandes, conventions. On le crée avec /init et on le fait évoluer avec les corrections répétées.",
+      "keyPoints": [
+        "Fichier Markdown à la racine, lu automatiquement à chaque session",
+        "Contenu typique : projet, commandes, style de code",
+        "Version projet (commitée) et version utilisateur (personnelle)",
+        "Référencer des docs avec @ suivi d'un chemin",
+        "/init génère un fichier ; AGENTS.md sert de repli"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.7.1",
+          "type": "mcq",
+          "prompt": "Quel est le rôle de CLAUDE.md ?",
+          "choices": [
+            "Verrouiller des actions dangereuses pour les rendre impossibles à exécuter",
+            "Lister les dépendances du projet que le gestionnaire de paquets installe",
+            "Journaliser les commandes exécutées par Claude pendant la session",
+            "Donner à Claude Code une mémoire persistante du projet, lue à chaque session"
+          ],
+          "answerIndex": 3,
+          "explanation": "Il fonctionne comme un script d'intégration pour une base de code : sans lui, Claude doit réexplorer le projet à chaque session."
+        },
+        {
+          "id": "claude-code-101.7.2",
+          "type": "blank",
+          "prompt": "Pour que Claude génère un CLAUDE.md initial, on lance la commande ___.",
+          "options": [
+            "/new",
+            "/init",
+            "/start",
+            "/setup"
+          ],
+          "answerIndex": 1,
+          "explanation": "Relisez le fichier généré et supprimez toute ligne que vous ne diriez pas à un nouveau collègue."
+        },
+        {
+          "id": "claude-code-101.7.3",
+          "type": "mcq",
+          "prompt": "Quelle différence entre le CLAUDE.md du projet et celui de l'utilisateur ?",
+          "choices": [
+            "Le fichier du projet est personnel ; celui de l'utilisateur est partagé avec l'équipe",
+            "Les deux sont partagés, seul leur emplacement sur le disque diffère",
+            "Le fichier utilisateur n'est lu que lorsqu'un projet n'a pas de CLAUDE.md",
+            "Celui du projet, commité, sert l'équipe ; celui de l'utilisateur, tous vos projets"
+          ],
+          "answerIndex": 3,
+          "explanation": "Il existe une hiérarchie de fichiers de mémoire selon les destinataires."
+        },
+        {
+          "id": "claude-code-101.7.4",
+          "type": "truefalse",
+          "prompt": "Si un projet contient AGENTS.md mais aucun CLAUDE.md, Claude Code lit AGENTS.md par défaut.",
+          "answer": true,
+          "explanation": "C'est vrai en l'absence de CLAUDE.md et CLAUDE.local.md dans le répertoire de travail et ses parents."
+        },
+        {
+          "id": "claude-code-101.7.5",
+          "type": "mcq",
+          "prompt": "Comment référencer un document existant depuis CLAUDE.md ?",
+          "choices": [
+            "Avec une balise #include suivie du nom du fichier à intégrer",
+            "Avec le symbole @ suivi du chemin, par exemple @README.md",
+            "En collant tout son contenu dans le fichier CLAUDE.md",
+            "Avec la commande /import placée dans chaque message envoyé"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les fichiers importés se chargent à chaque session avec CLAUDE.md : n'importez que ce qui est toujours utile."
+        },
+        {
+          "id": "claude-code-101.7.6",
+          "type": "mcq",
+          "prompt": "Que faut-il écrire dans CLAUDE.md pour le garder compact ?",
+          "choices": [
+            "La documentation complète du projet, pour couvrir tous les cas",
+            "Un journal de chaque échange, pour garder tout l'historique",
+            "Seulement ce que Claude ne peut pas trouver en lisant le dépôt",
+            "Le plus grand nombre de règles possible dès la première semaine"
+          ],
+          "answerIndex": 2,
+          "explanation": "Claude lit déjà le code seul : réservez CLAUDE.md aux décisions, processus et commandes qu'il ne peut pas découvrir, en visant moins de 200 lignes par fichier."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.8",
+      "title": "Sous-agents",
+      "summary": "Un sous-agent est défini dans un fichier Markdown avec en-tête YAML ; il travaille dans son propre contexte et ne renvoie qu'un résumé. Sa portée dépend de son dossier : projet ou dossier personnel.",
+      "keyPoints": [
+        "Contexte isolé : seul un résumé revient dans la session principale",
+        "Fichier Markdown avec en-tête YAML : nom, description, prompt système",
+        ".claude/agents/ pour un projet ; ~/.claude/agents/ pour tous",
+        "La description indique à Claude quand l'invoquer",
+        "Mémoire persistante et skills préchargés en option"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.8.1",
+          "type": "mcq",
+          "prompt": "Quel est l'intérêt principal d'un sous-agent ?",
+          "choices": [
+            "Exécuter plus vite grâce à un modèle systématiquement plus petit",
+            "Partager la même fenêtre de contexte que l'agent principal",
+            "Explorer en contexte isolé et ne renvoyer qu'un résumé",
+            "Contourner les modes de permission de la session en cours"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les appels d'outils d'exploration consomment beaucoup de contexte ; le sous-agent évite d'encombrer la session principale."
+        },
+        {
+          "id": "claude-code-101.8.2",
+          "type": "mcq",
+          "prompt": "Comment un sous-agent est-il défini ?",
+          "choices": [
+            "Par un script Python placé dans le dossier hooks du projet",
+            "Par une entrée dans le fichier .mcp.json du dépôt",
+            "Par un fichier Markdown commençant par un en-tête YAML",
+            "Par un menu graphique, sans fichier de configuration"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le plus simple est de demander à Claude de le générer en décrivant son rôle et son emplacement."
+        },
+        {
+          "id": "claude-code-101.8.3",
+          "type": "mcq",
+          "prompt": "Où enregistrer un sous-agent utilisable dans tous vos projets ?",
+          "choices": [
+            "Dans ~/.claude/agents/",
+            "Dans .claude/agents/ à la racine d'un dépôt",
+            "Dans .mcp.json à la racine de chaque dépôt",
+            "Dans le fichier CLAUDE.md du dossier personnel"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le dossier .claude/agents/ d'un projet limite le sous-agent à ce projet."
+        },
+        {
+          "id": "claude-code-101.8.4",
+          "type": "truefalse",
+          "prompt": "La description d'un sous-agent indique à Claude quand l'invoquer d'après vos demandes.",
+          "answer": true,
+          "explanation": "Claude génère un nom, une description et un prompt système ; la description guide l'invocation."
+        },
+        {
+          "id": "claude-code-101.8.5",
+          "type": "mcq",
+          "prompt": "Que se passe-t-il quand on précharge des skills via la clé skills du frontmatter ?",
+          "choices": [
+            "Seuls son nom et sa description sont chargés, comme dans la session principale",
+            "Le skill est copié dans le fichier CLAUDE.md du projet",
+            "Le skill s'exécute dans la session principale, en parallèle du sous-agent",
+            "Le skill entier est chargé dans le contexte du sous-agent"
+          ],
+          "answerIndex": 3,
+          "explanation": "Contrairement aux skills de la conversation principale, ils sont chargés en entier."
+        },
+        {
+          "id": "claude-code-101.8.6",
+          "type": "truefalse",
+          "prompt": "Un subagent reçoit l'historique de la conversation principale dès son démarrage.",
+          "answer": false,
+          "explanation": "Il démarre avec une fenêtre de contexte vierge ; seul un fork hérite de la conversation du parent."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.9",
+      "title": "Skills",
+      "summary": "Un Skill est un fichier SKILL.md qui apprend à Claude une tâche une fois pour toutes. Claude l'active quand la description correspond à la demande, et le charge à la demande, contrairement à CLAUDE.md.",
+      "keyPoints": [
+        "Fichier SKILL.md ; le champ description détermine l'activation",
+        "Skills personnels (~/.claude/skills) et skills de projet (.claude/skills)",
+        "CLAUDE.md se charge à chaque conversation, un Skill seulement quand il correspond",
+        "/nom invoque un Skill ; Claude peut aussi le lancer seul",
+        "disable-model-invocation: true empêche l'invocation automatique"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.9.1",
+          "type": "mcq",
+          "prompt": "Quel fichier définit un Skill dans Claude Code ?",
+          "choices": [
+            "SKILLS.json",
+            "SKILL.md",
+            "CLAUDE.md",
+            "skill.yaml"
+          ],
+          "answerIndex": 1,
+          "explanation": "Il contient le nom, la description et les instructions du Skill."
+        },
+        {
+          "id": "claude-code-101.9.2",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui permet à Claude de décider s'il utilise un Skill ?",
+          "choices": [
+            "Le nom du dossier dans lequel le Skill est rangé",
+            "Le nombre de fois où vous l'avez déjà invoqué",
+            "La taille du fichier SKILL.md par rapport au contexte",
+            "Le champ description du fichier SKILL.md"
+          ],
+          "answerIndex": 3,
+          "explanation": "Claude compare votre demande aux descriptions de tous les Skills disponibles et active ceux qui correspondent."
+        },
+        {
+          "id": "claude-code-101.9.3",
+          "type": "mcq",
+          "prompt": "Quelle différence entre un Skill et CLAUDE.md ?",
+          "choices": [
+            "CLAUDE.md se charge à la demande ; un Skill se charge à chaque conversation",
+            "CLAUDE.md se charge toujours ; un Skill seulement si sa description correspond",
+            "Les deux se chargent à la demande, mais CLAUDE.md est limité au terminal",
+            "Un Skill remplace CLAUDE.md dès qu'il est installé dans le projet"
+          ],
+          "answerIndex": 1,
+          "explanation": "Seuls le nom et la description d'un Skill sont chargés au départ, ce qui ménage le contexte."
+        },
+        {
+          "id": "claude-code-101.9.4",
+          "type": "blank",
+          "prompt": "Pour empêcher Claude de lancer un Skill de lui-même, on ajoute ___: true dans son frontmatter.",
+          "options": [
+            "disable-model-invocation",
+            "no-auto-run",
+            "disable-autostart",
+            "manual-trigger"
+          ],
+          "answerIndex": 0,
+          "explanation": "Vous pouvez toujours l'appeler vous-même avec /nom."
+        },
+        {
+          "id": "claude-code-101.9.5",
+          "type": "truefalse",
+          "prompt": "Les Skills personnels placés dans le dossier .claude/skills du dossier personnel s'appliquent à tous vos projets.",
+          "answer": true,
+          "explanation": "Les Skills de projet, eux, sont dans .claude/skills à la racine du dépôt et suivent le dépôt."
+        },
+        {
+          "id": "claude-code-101.9.6",
+          "type": "mcq",
+          "prompt": "Où ranger un Skill que toute l'équipe doit recevoir en clonant le dépôt ?",
+          "choices": [
+            "Dans ~/.claude/skills de chaque développeur, copié à la main",
+            "Dans le fichier settings.json du dossier personnel",
+            "Dans un dossier .claude/skills à la racine du dépôt",
+            "Dans un sous-agent chargé de distribuer les Skills"
+          ],
+          "answerIndex": 2,
+          "explanation": "Quiconque clone le dépôt obtient les Skills de projet automatiquement."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.10",
+      "title": "MCP",
+      "summary": "MCP est un standard ouvert qui connecte Claude Code à des outils et sources externes. On ajoute un serveur avec claude mcp add, on le gère avec /mcp et on choisit sa portée : local, utilisateur ou projet.",
+      "keyPoints": [
+        "Standard ouvert pour relier Claude Code aux outils externes",
+        "Serveurs HTTP (services distants) et stdio (processus locaux)",
+        "Trois portées : local, utilisateur, projet (.mcp.json)",
+        "/mcp montre l'état des serveurs et permet de les désactiver",
+        "Un serveur connecté consomme du contexte ; une CLI peut être plus économe"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.10.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce que MCP ?",
+          "choices": [
+            "Un format de fichier propre à Anthropic pour décrire un projet",
+            "Un modèle spécialisé dans l'analyse de bases de code volumineuses",
+            "Un standard ouvert pour relier Claude Code à des outils externes",
+            "Un protocole de chiffrement des échanges entre terminal et cloud"
+          ],
+          "answerIndex": 2,
+          "explanation": "Beaucoup de contexte utile se trouve hors du code (bases de données, outils de productivité) : MCP comble ce manque."
+        },
+        {
+          "id": "claude-code-101.10.2",
+          "type": "mcq",
+          "prompt": "Quelle commande ajoute un serveur MCP ?",
+          "choices": [
+            "claude mcp add",
+            "claude plugin add",
+            "claude connect server",
+            "claude add --mcp"
+          ],
+          "answerIndex": 0,
+          "explanation": "On peut ajouter un serveur HTTP distant (comme Linear) ou un serveur stdio local."
+        },
+        {
+          "id": "claude-code-101.10.3",
+          "type": "mcq",
+          "prompt": "Quelle différence entre serveur HTTP et serveur stdio ?",
+          "choices": [
+            "HTTP : processus local sur votre machine ; stdio : service distant hébergé",
+            "HTTP : lecture seule ; stdio : lecture et écriture, sans autre différence",
+            "HTTP : réservé à Linear ; stdio : réservé aux scripts Python",
+            "HTTP : service distant du fournisseur ; stdio : processus local sur votre machine"
+          ],
+          "answerIndex": 3,
+          "explanation": "La leçon montre l'ajout d'un serveur HTTP Linear et d'un serveur stdio exécutant un script Python local."
+        },
+        {
+          "id": "claude-code-101.10.4",
+          "type": "mcq",
+          "prompt": "Quelle portée partage les serveurs avec toute l'équipe ?",
+          "choices": [
+            "Local, stockée dans votre configuration personnelle",
+            "Project, via un fichier .mcp.json",
+            "User, disponible dans tous vos projets personnels",
+            "Cloud, synchronisée par le compte Claude de chacun"
+          ],
+          "answerIndex": 1,
+          "explanation": "Local : ce projet et vous seul. User : tous vos projets. Project : fichier .mcp.json commité."
+        },
+        {
+          "id": "claude-code-101.10.5",
+          "type": "truefalse",
+          "prompt": "Les serveurs MCP connectés ajoutent leurs noms d'outils et leurs instructions au contexte, même quand on ne s'en sert pas.",
+          "answer": true,
+          "explanation": "Vérifiez régulièrement avec /mcp et désactivez ceux qui sont inutiles. La recherche d'outils (activée par défaut) garde les définitions complètes hors du contexte."
+        },
+        {
+          "id": "claude-code-101.10.6",
+          "type": "mcq",
+          "prompt": "Quelle portée s'applique par défaut quand on ajoute un serveur MCP sans préciser --scope ?",
+          "choices": [
+            "Project, avec un fichier .mcp.json versionné",
+            "User, valable dans tous vos projets personnels",
+            "Local, privée et limitée au projet courant",
+            "Managed, déployée par les administrateurs"
+          ],
+          "answerIndex": 2,
+          "explanation": "La portée locale est la valeur par défaut : le serveur ne se charge que dans ce projet et reste privé."
+        }
+      ]
+    },
+    {
+      "id": "claude-code-101.11",
+      "title": "Hooks",
+      "summary": "Les hooks exécutent des commandes à des moments précis du cycle de Claude Code, de façon déterministe. PostToolUse sert au formatage, PreToolUse au blocage ; ils se configurent dans settings.json.",
+      "keyPoints": [
+        "Un hook s'exécute à chaque occurrence de son événement, contrairement à une consigne",
+        "Événements courants : PreToolUse, PostToolUse, UserPromptSubmit, Stop, Notification",
+        "Code de sortie 0 : l'action continue ; 2 : elle est bloquée",
+        "/hooks affiche la liste en lecture seule des hooks configurés",
+        "Versionnez les hooks dans .claude/settings.json pour l'équipe"
+      ],
+      "questions": [
+        {
+          "id": "claude-code-101.11.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui distingue un hook d'une consigne dans CLAUDE.md ?",
+          "choices": [
+            "Un hook est plus long à écrire, mais moins fiable qu'une simple consigne écrite",
+            "Un hook s'exécute à chaque occurrence de son événement, sans dépendre de Claude",
+            "Un hook ne s'applique qu'aux fichiers de test présents dans le projet",
+            "Un hook remplace le modèle pour les tâches de mise en forme"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tout ce qui doit se produire à chaque fois, sans exception, relève d'un hook plutôt que d'un prompt."
+        },
+        {
+          "id": "claude-code-101.11.2",
+          "type": "mcq",
+          "prompt": "Quel code de sortie d'un hook PreToolUse bloque l'action ?",
+          "choices": [
+            "Le code 2, dont le message stderr est renvoyé à Claude",
+            "Le code 1, qui interrompt l'outil et affiche une erreur",
+            "Tout code différent de zéro, sans exception possible",
+            "Le code 0 accompagné d'un message d'erreur sur stderr"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le code 0 laisse passer ; les autres codes affichent une erreur non bloquante."
+        },
+        {
+          "id": "claude-code-101.11.3",
+          "type": "blank",
+          "prompt": "Pour lancer Prettier après chaque édition, on utilise un hook ___ avec le matcher « Edit|Write ».",
+          "options": [
+            "PreToolUse",
+            "UserPromptSubmit",
+            "PostToolUse",
+            "Stop"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le hook lit le chemin du fichier dans l'entrée de l'outil, puis lance prettier sur ce fichier."
+        },
+        {
+          "id": "claude-code-101.11.4",
+          "type": "mcq",
+          "prompt": "Quelle commande confirme qu'un nouveau hook est enregistré ?",
+          "choices": [
+            "/settings",
+            "/mcp",
+            "/hooks",
+            "/config"
+          ],
+          "answerIndex": 2,
+          "explanation": "/hooks ouvre une liste en lecture seule des hooks configurés."
+        },
+        {
+          "id": "claude-code-101.11.5",
+          "type": "truefalse",
+          "prompt": "Les modifications de fichiers faites par des commandes shell comme sed déclenchent le hook PostToolUse sur Edit|Write.",
+          "answer": false,
+          "explanation": "Le matcher Edit|Write ne cible que ces outils : les éditions passées par le shell ne le déclenchent pas."
+        },
+        {
+          "id": "claude-code-101.11.6",
+          "type": "mcq",
+          "prompt": "Comment partager un hook avec toute l'équipe ?",
+          "choices": [
+            "Le placer dans .claude/settings.json et le versionner dans le dépôt",
+            "Le placer dans ~/.claude/settings.json et demander à chacun de le copier",
+            "L'ajouter à chaque message envoyé à Claude pour qu'il le respecte",
+            "L'enregistrer dans un sous-agent partagé par le dépôt"
+          ],
+          "answerIndex": 0,
+          "explanation": "Utilisez la variable CLAUDE_PROJECT_DIR pour référencer les scripts du projet quel que soit le répertoire courant."
+        }
+      ]
+    }
+  ]
+}

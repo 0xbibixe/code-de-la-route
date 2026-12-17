@@ -1,0 +1,1135 @@
+{
+  "id": "ver-i",
+  "course": "claude-with-google-cloud-s-vertex-ai",
+  "lessons": "0-32",
+  "counts": {
+    "verified": 179,
+    "fixed": 4,
+    "removed": 0,
+    "replaced": 0
+  },
+  "items": [
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api\r",
+      "quote": "Ne faites jamais de requêtes API directement depuis du code côté client. [...] Exposer des identifiants dans le code client les rend visibles à n'importe qui"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api\r",
+      "quote": "Requête vers le serveur, Requête vers Vertex, Traitement par le modèle, Réponse vers le serveur et Réponse vers le client."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api\r",
+      "quote": "Claude ne choisit pas toujours le mot ayant la plus forte probabilité - il utilise un mélange de probabilité et d'aléatoire"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+      "quote": "| `stop_sequence` | Claude emitted one of your `stop_sequences`. |",
+      "note": "Lesson also lists: nombre maximum de jetons, fin naturelle, séquence d'arrêt."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api\r",
+      "quote": "Tokenisation, Embedding, Contextualisation et Génération. [...] une longue liste de nombres qui représente tous les sens possibles de ce mot"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/accessing-the-api\r",
+      "quote": "Message - Le texte généré; Usage - Le nombre de jetons d'entrée et de sortie; Raison d'arrêt - Pourquoi le modèle a arrêté de générer"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup\r",
+      "quote": "accédez à ... 'Model Garden' [...] Dans le champ 'Search models', saisissez 'Anthropic'"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.2",
+      "verdict": "fixed",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude",
+      "quote": "If the model isn't enabled for the project, the model card displays Enable or Request access.",
+      "note": "Prompt reworded to 'ni Enable ni Request access' because Google lists both buttons for a non-enabled model. Lesson: 'Si vous ne voyez pas de bouton Enable, c'est que vous avez déjà accès'."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup\r",
+      "quote": "gcloud config set project YOUR_PROJECT_ID gcloud auth application-default login"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup\r",
+      "quote": "Le SDK Anthropic utilisera automatiquement ces identifiants lors des tentatives d'accès à Vertex."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup\r",
+      "quote": "Étape 1 : s'assurer que les modèles Anthropic sont activés [...] Étape 2 : activer le modèle [...] Étape 3 : installer la CLI gcloud [...] Étape 4 : se connecter"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup\r",
+      "quote": "gcloud init gcloud auth login [...] gcloud config set project YOUR_PROJECT_ID gcloud auth application-default login"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.1.7",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "an IAM role that includes the `aiplatform.endpoints.predict` permission, such as Agent Platform User (`roles/aiplatform.user`)",
+      "note": "Console label is now 'Agent Platform User'; role id and permission unchanged."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "supports Claude Models on Google Cloud (Google managed) through `AnthropicVertex`. [...] pip install -U \"anthropic[vertex]\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/making-a-request\r",
+      "quote": "Considérez max_tokens comme un budget plutôt que comme un objectif. [...] Claude n'essaiera pas d'atteindre cette cible, il ne la dépassera simplement pas"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/making-a-request\r",
+      "quote": "Pour obtenir uniquement le texte généré par Claude, utilisez : message.content[0].text"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "replace the hyphen before the snapshot date in its ID with `@`. For example, `claude-haiku-4-5-20251001` becomes `claude-haiku-4-5@20251001`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/making-a-request\r",
+      "quote": "la fonction create, qui nécessite trois paramètres clés : model [...] max_tokens [...] messages"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/making-a-request\r",
+      "quote": "model - Le nom du modèle Claude [...] max_tokens - Une limite de sécurité sur la longueur [...] messages - L'historique [...] role (« user » ou « assistant »)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.2.7",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "| **Global** (recommended) | `\"global\"` | `aiplatform.googleapis.com` |"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+      "quote": "By default, the Messages API is stateless, so you send the full conversation history with each request."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations\r",
+      "quote": "Claude n'a aucune idée de ce à quoi vous faites référence. Il écrira une phrase sur un sujet complètement aléatoire"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations\r",
+      "quote": "Envoyez votre message utilisateur initial; ajoutez la réponse de Claude comme message d'assistant; ajoutez votre question de suivi; envoyez l'historique complet"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.4",
+      "verdict": "fixed",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/use-claude",
+      "quote": "ROLE : The role associated with a message. You can specify a user or an assistant .",
+      "note": "Explanation reworded: newer models accept a mid-conversation system-role message, so 'seuls user et assistant autorisés' was no longer universally true."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations\r",
+      "quote": "ajoutez-la à votre liste de messages en tant que message d'assistant [...] Envoyer l'historique complet des messages à chaque requête"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations\r",
+      "quote": "def add_user_message(messages, text) / def add_assistant_message(messages, text) / def chat(messages): ... return message.content[0].text"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/system-prompts\r",
+      "quote": "client.messages.create( model=model, messages=messages, max_tokens=1000, system=system_prompt )"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/system-prompts\r",
+      "quote": "l'API de Claude n'accepte pas system=None, vous devez donc inclure le paramètre system de manière conditionnelle"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/system-prompts\r",
+      "quote": "chatbot tuteur de mathématiques [...] You are a patient math tutor. Do not directly answer a student's questions."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/system-prompts\r",
+      "quote": "if system: params[\"system\"] = system"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/system-prompts\r",
+      "quote": "params = {...}; if system: params[\"system\"] = system; message = client.messages.create(**params); return message.content[0].text"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/temperature\r",
+      "quote": "À basse température (proche de 0), Claude devient très déterministe : il choisit presque toujours le jeton ayant la probabilité la plus élevée."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/temperature\r",
+      "quote": "Température basse (0,0 - 0,3) Extraction de données; moyenne (0,4 - 0,7) Résumé; élevée (0,8 - 1,0) Brainstorming"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/temperature\r",
+      "quote": "la température ne garantit pas des résultats différents : elle modifie simplement la probabilité de les obtenir."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/temperature\r",
+      "quote": "def chat(messages, system=None, temperature=1.0):"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/temperature\r",
+      "quote": "Température basse (0,0 - 0,3) Réponses factuelles Aide au codage Extraction de données Modération de contenu"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.5.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+      "quote": "The `temperature`, `top_p`, and `top_k` sampling parameters are not supported on Claude 4.7 and later models [...] non-default value returns a 400 error",
+      "note": "Also https://platform.claude.com/docs/en/build-with-claude/thinking lists Claude Opus 4.7 among models where non-default temperature returns a 400."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.1",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/response-streaming\r",
+      "quote": "permet aux utilisateurs de voir le texte apparaître morceau par morceau au fur et à mesure que Claude le génère, créant ainsi une sensation beaucoup plus réactive",
+      "note": "Explanation softened to perceived responsiveness (removed unsourced 'total time identical')."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "`message_start` [...] `content_block_start`, any number of `content_block_delta` events, and a `content_block_stop` [...] `message_delta` events [...] `message_stop`"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/response-streaming\r",
+      "quote": "Pour activer le streaming, ajoutez stream=True à votre appel messages.create"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/response-streaming\r",
+      "quote": "final_message = stream.get_final_message()"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/response-streaming\r",
+      "quote": "Chaque morceau de texte dans le flux peut contenir plusieurs mots, voire des phrases complètes"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/response-streaming\r",
+      "quote": "MessageStart - Un nouveau message [...] ContentBlockDelta - Morceaux du texte généré [...] ContentBlockStop - Le bloc de contenu en cours a été complété [...] MessageStop"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+      "quote": "A prefill is text that you write in an `assistant` message and put last in `messages`. [...] Claude continues the prefilled text"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/controlling-model-output\r",
+      "quote": "stop_sequences=[\"5\"] renvoie : « 1, 2, 3, 4, » - en s'arrêtant juste avant que le « 5 » ne soit inclus dans la sortie."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/controlling-model-output\r",
+      "quote": "utilisez plutôt stop_sequences=[\", 5\"] . Cela vous donnera un résultat plus propre : « 1, 2, 3, 4 »."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+      "quote": "Claude 4.5 and earlier models: The API accepts a prefill [...] All other models: The API returns a 400 error",
+      "note": "Also https://platform.claude.com/docs/en/build-with-claude/thinking: 'Claude 4.6 and later models ... reject a prefilled final assistant turn with a 400 error'."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/controlling-model-output\r",
+      "quote": "il s'arrête immédiatement et renvoie tout ce qu'il a généré jusqu'à ce point."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/controlling-model-output\r",
+      "quote": "particulièrement utiles pour : Limiter la longueur des listes; S'arrêter à des marqueurs ou des délimiteurs spécifiques [...] Éviter des réponses excessivement longues"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structured-data\r",
+      "quote": "add_assistant_message(messages, \"```json\"); text = chat(messages, stop_sequences=[\"```\"])"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structured-data\r",
+      "quote": "Claude lit votre message utilisateur [...] voit le message assistant pré-rempli [...] génère le contenu JSON [...] déclenche la séquence d'arrêt"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structured-data\r",
+      "quote": "parsed_json = json.loads(text.strip())"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structured-data\r",
+      "quote": "Cette technique fonctionne pour n'importe quel format de données structurées, pas seulement le JSON."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structured-data\r",
+      "quote": "Le texte renvoyé peut contenir quelques sauts de ligne superflus, mais vous pouvez facilement nettoyer cela"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.8.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+      "quote": "JSON that follows a schema: Use structured outputs, which make the response follow the schema.",
+      "note": "Vertex support: https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed lists 'Structured outputs' under supported features."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.9.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation\r",
+      "quote": "L'ingénierie de requêtes est votre boîte à outils pour rédiger et améliorer les requêtes. [...] L'évaluation des requêtes, en revanche, concerne la mesure."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.9.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation\r",
+      "quote": "vous ne pouvez pas prévoir toutes les manières dont les utilisateurs interagiront avec votre requête."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.9.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation\r",
+      "quote": "Option 2 : [...] Bien que meilleure que l'option 1, les utilisateurs fourniront souvent des entrées très inattendues que vous n'avez pas envisagées."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation\r",
+      "quote": "vous obtenez des scores mesurables [...] des indicateurs objectifs sur l'efficacité réelle de vos requêtes."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-evaluation\r",
+      "quote": "Option 1 : tester la requête une seule fois [...] Option 2 : à quelques reprises [...] Option 3 : pipeline d'évaluation"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow\r",
+      "quote": "Étape 1 : Rédiger une requête; 2 : jeu de données; 3 : Transmettre à Claude; 4 : système de notation; 5 : Modifier la requête et recommencer"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow\r",
+      "quote": "les scores de 10, 4 et 9 donnent une moyenne de 7,66",
+      "note": "Recomputed: (10+4+9)/3 = 7.67; mean is the lesson's method."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.10.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow\r",
+      "quote": "Dans des évaluations réelles, vous pourriez avoir des dizaines, des centaines, voire des milliers d'enregistrements différents, mais nous commencerons avec seulement trois"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.10.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow\r",
+      "quote": "Le score plus élevé de la v2 fournit une preuve objective que l'ajout [...] a amélioré la performance de la requête."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.10.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/a-typical-eval-workflow\r",
+      "quote": "Une fois votre score de référence établi, vous pouvez [...] modifier votre requête et relancer l'ensemble du processus"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.11.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets\r",
+      "quote": "il est judicieux d'utiliser un modèle plus rapide comme Haiku, puisque nous générons des données de test plutôt qu'une sortie de production."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets\r",
+      "quote": "un tableau d'objets JSON où chaque objet possède une propriété « task »"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets\r",
+      "quote": "add_assistant_message(messages, \"```json\"); text = chat(messages, stop_sequences=[\"```\"])"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.11.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets\r",
+      "quote": "with open('dataset.json', 'w') as f: json.dump(dataset, f, indent=2)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/generating-test-datasets\r",
+      "quote": "add_user_message(messages, prompt); add_assistant_message(messages, \"```json\"); text = chat(...); return json.loads(text) [...] json.dump"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval\r",
+      "quote": "La fonction run_prompt [...] La fonction run_test_case [...] La fonction run_eval : coordonne l'ensemble du processus d'évaluation"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.12.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval\r",
+      "quote": "Pour l'instant, nous utilisons un score codé en dur de 10."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval\r",
+      "quote": "cet espace réservé nous permet de tester l'ensemble du pipeline."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.12.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval\r",
+      "quote": "Chaque résultat contient trois informations clés : output [...] test_case [...] score"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.12.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/running-the-eval\r",
+      "quote": "même avec Claude Haiku, cela peut prendre environ 30 secondes [...] Nous aborderons les techniques d'optimisation plus tard."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "Évaluateurs par code [...] Évaluateurs par modèle [...] Évaluateurs humains : le processus est long et fastidieux."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "Cela évite que le modèle ne se contente de scores moyens comme 6 et force une évaluation plus réfléchie."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "le respect de la tâche convient mieux aux évaluateurs par modèle en raison de leur flexibilité."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "\"strengths\" [...] \"weaknesses\" [...] \"reasoning\" [...] \"score\": A number between 1-10"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "calculez un score moyen pour obtenir une mesure objective de la performance de votre requête"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.13.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/model-based-grading\r",
+      "quote": "les évaluateurs par modèle peuvent être quelque peu capricieux et bénéficier d'un meilleur guidage"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "validate_json: json.loads; validate_python: ast.parse; validate_regex: re.compile"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "except json.JSONDecodeError: return 0"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "def validate_python(text): try: ast.parse(text.strip()) return 10 except SyntaxError: return 0"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "vos cas de test doivent spécifier le format de sortie attendu : \"format\": \"python\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "score = (model_score + syntax_score) / 2 Cela accorde un poids égal à la fois à la qualité du contenu et à l'exactitude technique."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.14.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/code-based-grading\r",
+      "quote": "Le score en lui-même n'est intrinsèquement ni bon ni mauvais - ce qui compte, c'est de savoir si vous pouvez l'améliorer"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.15.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering\r",
+      "quote": "Définir un objectif; Rédiger une requête initiale; Évaluer; Appliquer des techniques; Réévaluer. Vous répétez les deux dernières étapes"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.15.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering\r",
+      "quote": "La clé est d'effectuer un seul changement à la fois, d'évaluer son impact"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.15.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering\r",
+      "quote": "un score de 2,3 sur 10 est en fait parfait comme point de départ. Cela vous laisse une grande marge"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.15.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering\r",
+      "quote": "Commencez avec une faible concurrence (1 à 3 requêtes simultanées)",
+      "note": "Quota units: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/quotas states 'The quota is specified in queries per minute (QPM) and tokens per minute (TPM).'"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.15.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/prompt-engineering\r",
+      "quote": "Recherchez des schémas récurrents sur plusieurs cas de test afin de comprendre les problèmes systématiques"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.16.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct\r",
+      "quote": "Identifie trois pays qui utilisent l'énergie géothermique. Inclus les statistiques de production pour chacun."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.16.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct\r",
+      "quote": "Utiliser des instructions, pas des questions"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.16.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct\r",
+      "quote": "Commencer par des verbes d'action directs comme « Rédige », « Crée » ou « Génère »"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.16.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct\r",
+      "quote": "le score d'évaluation est passé de 2,32 à 3,92"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.16.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-clear-and-direct\r",
+      "quote": "deux principes clés : la clarté et la franchise"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.17.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-specific\r",
+      "quote": "Consignes de qualité [...] attributs; Étapes de processus [...] étapes précises que le modèle doit suivre"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.17.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-specific\r",
+      "quote": "vous pourriez vouloir le forcer à prendre en compte les conditions du marché, les performances individuelles, les changements organisationnels et les retours des clients"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.17.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-specific\r",
+      "quote": "Les consignes de qualité fonctionnent bien pour presque toutes les requêtes que vous rédigez."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.17.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-specific\r",
+      "quote": "Faire un brainstorming de 3 talents; Choisir le talent le plus intéressant; Esquisser une scène clé qui révèle le talent"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.17.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/being-specific\r",
+      "quote": "Claude [...] fonctionne mieux lorsque vous lui donnez des instructions claires à la fois sur ce que vous voulez et sur la façon d'y parvenir."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.18.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags\r",
+      "quote": "Sans limites claires, Claude doit deviner quelles parties sont le code bogué et lesquelles sont la documentation."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.18.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags\r",
+      "quote": "Même lorsque votre contenu interpolé n'est pas massif, les balises XML peuvent tout de même améliorer la clarté."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.18.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags\r",
+      "quote": "Le nom de la balise lui-même fournit un contexte sur le type de données."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.18.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags\r",
+      "quote": "particulièrement précieuses lorsque vous travaillez avec des requêtes complexes qui mélangent instructions, données, exemples"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.18.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/structure-with-xml-tags\r",
+      "quote": "Cela rend explicite que ces valeurs représentent une entrée externe concernant l'athlète, plutôt qu'une partie de vos instructions."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Le défi ici réside dans le sarcasme. Un tweet [...] semble positif en surface, mais il est en réalité sarcastique et négatif"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Les exemples sont particulièrement précieux lorsque vous avez besoin que Claude produise une sortie structurée comme des objets JSON"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Des balises XML pour la structure : <sample_input> et <ideal_output>"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Trouvez les exemples qui ont obtenu un score de 10 (ou votre score maximal disponible)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Concentrez-vous sur les cas limites [...] Incluez un raisonnement sur les raisons pour lesquelles les exemples sont bons"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.19.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/providing-examples\r",
+      "quote": "Une introduction claire [...] Des balises XML [...] ajoutez des exemples en fonction des résultats d'évaluation",
+      "note": "Order follows the lesson's described sequence; no vendor source defines a canonical order."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.20.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use\r",
+      "quote": "Requête initiale : [...] Demande d'outil : [...] Récupération des données : [...] Réponse finale"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.20.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use\r",
+      "quote": "Par défaut, Claude ne connaît que les informations issues de ses données d'entraînement et ne peut pas accéder aux événements actuels, aux données en temps réel"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.20.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use\r",
+      "quote": "Récupération des données : Votre serveur exécute du code pour récupérer les informations demandées auprès d'API ou de bases de données externes"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.20.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use\r",
+      "quote": "Demande d'outil : Claude analyse la question et détermine qu'il a besoin d'informations supplémentaires"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.20.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/introducing-tool-use\r",
+      "quote": "Informations en temps réel : Accédez à des données actuelles qui n'étaient pas disponibles pendant l'entraînement de Claude"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.21.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/project-overview\r",
+      "quote": "Obtenir la date et l'heure actuelles; Ajouter une durée à une date et une heure; Définir un rappel"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.21.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/project-overview\r",
+      "quote": "Claude ne gère pas toujours bien l'addition de durées, en particulier lorsqu'il s'agit de se projeter de nombreux jours dans le futur"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.21.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/project-overview\r",
+      "quote": "Claude ne sait pas comment définir un rappel !"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.21.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/project-overview\r",
+      "quote": "en commençant par l'outil de date et heure pour comprendre le fonctionnement de l'appel d'outils"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.21.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/project-overview\r",
+      "quote": "Claude ne sait pas ce que signifie réellement « dans 24 heures » sans connaître l'heure actuelle."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.22.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-functions\r",
+      "quote": "Lorsque Claude rencontre une erreur, il voit le message d'erreur exact. Cette boucle de rétroaction permet à Claude d'ajuster son approche"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.22.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-functions\r",
+      "quote": "La vérification de validation if not date_format: garantit que nous n'essayons pas de formater une date avec une chaîne vide."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.22.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-functions\r",
+      "quote": "Une fonction d'outil est une simple fonction Python"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.22.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-functions\r",
+      "quote": "get_current_datetime(\"%H:%M\") # Returns \"14:30\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.22.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-functions\r",
+      "quote": "Utilisez des noms descriptifs; Validez les entrées; Fournissez des messages d'erreur pertinents"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.23.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas\r",
+      "quote": "name - Le nom de la fonction; description - Ce que fait l'outil et quand l'utiliser; input_schema - Le schéma JSON proprement dit"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.23.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas\r",
+      "quote": "Visez 3 à 4 phrases. Fournissez également des descriptions détaillées pour chaque argument"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.23.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas\r",
+      "quote": "\"required\": [] (date_format optionnel, avec valeur par défaut)",
+      "note": "JSON Schema semantics: properties absent from required are optional."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.23.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas\r",
+      "quote": "input_schema décrit les paramètres de votre fonction en utilisant le format JSON Schema standard"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.23.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tool-schemas\r",
+      "quote": "Plutôt que d'écrire des schémas JSON à partir de zéro, vous pouvez utiliser Claude lui-même pour les générer."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.24.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks\r",
+      "quote": "vous devez inclure un paramètre tools dans votre appel API"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.24.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks\r",
+      "quote": "Le bloc ToolUse comprend : Un identifiant [...] Le nom de la fonction [...] Les paramètres d'entrée [...] Le type désigné \"tool_use\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.24.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks\r",
+      "quote": "Au lieu de simplement extraire le texte, vous devez ajouter l'intégralité du contenu de la réponse"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.24.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks\r",
+      "quote": "messages.append({\"role\": \"assistant\", \"content\": response.content})"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.24.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/handling-message-blocks\r",
+      "quote": "Envoyer un message utilisateur avec le schéma d'outil; Recevoir un message assistant à blocs multiples; Extraire [...] exécuter; Renvoyer le résultat; Recevoir la réponse finale"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/sending-tool-results\r",
+      "quote": "Recherchez le bloc par son type, et non par sa position. [...] un index fixe tel que response.content[1] peut générer une IndexError"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/sending-tool-results\r",
+      "quote": "tool_use_id - Doit correspondre à l'ID du bloc d'utilisation d'outils d'origine"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/sending-tool-results\r",
+      "quote": "Claude peut demander plusieurs appels d'outils dans une seule réponse."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "When a client tool fails or a call is invalid, send a `tool_result` block with `is_error` set to `true`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+      "quote": "return one `tool_result` for each `tool_use` block, all together in the next user message. Match each result to its call with `tool_use_id`"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.25.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/sending-tool-results\r",
+      "quote": "tool_use_id [...] content - La sortie de votre fonction d'outil, convertie en chaîne [...] is_error - Défini sur true si une erreur s'est produite"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.26.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools\r",
+      "quote": "response = chat(messages); add_assistant_message(...); if response isn't asking for a tool: break; tool_result_blocks = run_tools(response); add_user_message(...)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.26.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools\r",
+      "quote": "Claude répond avec un bloc d'utilisation d'outils demandant get_current_datetime [...] demande add_duration_to_datetime"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.26.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools\r",
+      "quote": "Renvoyer les résultats des outils à Claude sous forme de message utilisateur",
+      "note": "Docs agree: https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls 'In the user message containing tool results, the tool_result blocks must come FIRST'."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.26.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools\r",
+      "quote": "def text_from_message(message): ... for block in message.content if block.type == \"text\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.26.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/multi-turn-conversations-with-tools\r",
+      "quote": "Préservation complète des messages - Vous conservez toutes les informations fournies par Claude, pas seulement les parties textuelles"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.27.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+      "quote": "| `tool_use` | Claude is calling a tool. | Run the tool and return the result."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.27.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+      "quote": "`tool_use` | Claude is calling a tool. [...] `end_turn` | Claude completed its response naturally."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.27.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/implementing-multiple-turns\r",
+      "quote": "Lorsqu'un outil échoue, nous devons tout de même renvoyer un bloc de résultat d'outil, mais avec des informations d'erreur"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.27.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/implementing-multiple-turns\r",
+      "quote": "Cette approche facilite l'ajout de nouveaux outils sans modifier la logique de conversation principale."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.27.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/implementing-multiple-turns\r",
+      "quote": "tool_requests = [block for block in message.content if block.type == \"tool_use\"]"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.28.1",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools\r",
+      "quote": "Ajouter le schéma de l'outil à la liste des outils; Ajouter un cas pour le nouvel outil dans la fonction run_tool; Implémenter la fonction d'outil réelle",
+      "note": "Fixed: items reordered to the lesson's order and prompt says 'tel que présenté dans le cours' to remove ambiguity."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.28.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools\r",
+      "quote": "Calculer la date 177 jours après le 1er janvier 2050; Définir un rappel pour cette date calculée",
+      "note": "Recomputed: 1 Jan 2050 + 177 days = 27 Jun 2050, matches lesson."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.28.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools\r",
+      "quote": "La fonction set_reminder est un simple espace réservé qui affiche les détails de confirmation plutôt que de réellement définir des rappels système."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.28.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools\r",
+      "quote": "return add_duration_to_datetime(**tool_input)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.28.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/using-multiple-tools\r",
+      "quote": "response = chat(messages, tools=[get_current_datetime_schema, add_duration_to_datetime_schema, set_reminder_schema])"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "un outil spécial qui accepte une liste d'autres appels d'outils à exécuter simultanément. [...] Cela réduit la latence"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "Il s'agit essentiellement d'une solution de contournement qui incite Claude à effectuer plusieurs appels d'outils en même temps."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "\"invocations\": {\"type\": \"array\", ... \"items\": {\"type\": \"object\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "tool_output = run_tool(name, args); batch_output.append({\"tool_name\": name, \"output\": tool_output})"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "elif tool_name == \"batch_tool\": return run_batch(**tool_input)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.29.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-batch-tool\r",
+      "quote": "Vous définissez un schéma; Claude appelle l'outil de traitement par lots avec une liste d'invocations; Votre code traite cette liste; Vous renvoyez les résultats combinés"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data\r",
+      "quote": "{\"type\": \"auto\"} - Le modèle décide [...] {\"type\": \"any\"} - Le modèle doit utiliser un outil [...] {\"type\": \"tool\", \"name\": \"TOOL_NAME\"} - doit utiliser l'outil spécifié"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data\r",
+      "quote": "La réponse contiendra un bloc d'utilisation d'outil avec vos données structurées dans le champ input."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data\r",
+      "quote": "Aucune réponse de suivi n'est nécessaire : vous avez terminé dès que vous obtenez les données"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data\r",
+      "quote": "tool_choice={\"type\": \"tool\", \"name\": \"article_summary\"}"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/tools-for-structured-data\r",
+      "quote": "Utilisez les outils lorsque vous avez besoin d'une fiabilité garantie et que vous pouvez gérer la complexité de configuration supplémentaire."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.30.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "Forced tool use (`tool_choice: {\"type\": \"any\"}` or `{\"type\": \"tool\", ...}`) is incompatible with manual extended thinking but works with adaptive thinking. The exceptions are Claude Opus 5.5, Claude Sonnet 5.5"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.31.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-text-edit-tool\r",
+      "quote": "Claude sait comment demander des opérations sur des fichiers, mais vous devez écrire le code qui effectue réellement ces opérations."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.31.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-text-edit-tool\r",
+      "quote": "vous devez tout de même fournir l'implémentation proprement dite."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.31.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+      "quote": "Provide the text editor tool (named `str_replace_based_edit_tool`) to Claude using the Messages API. [...] \"type\": \"text_editor_20250728\"",
+      "note": "Lesson: if model.startswith('claude-haiku-4-5'): type text_editor_20250728."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.31.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+      "quote": "`old_str`: The text to replace (must match exactly, including whitespace and indentation) / `new_str`: The new text to insert"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.31.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-text-edit-tool\r",
+      "quote": "Utiliser l'outil d'édition de texte pour afficher le fichier; Lire le contenu; Vous fournir un résumé"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "quote": "The `max_uses` parameter limits the number of searches in a single turn.",
+      "note": "Lesson: 'Le champ max_uses limite le nombre de recherches que Claude peut effectuer en un seul tour.'"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-web-search-tool\r",
+      "quote": "Vous pouvez limiter les recherches à des domaines spécifiques à l'aide du champ facultatif allowed_domains."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-web-search-tool\r",
+      "quote": "Claude gère automatiquement l'ensemble du processus de recherche : il vous suffit de fournir un schéma simple."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-web-search-tool\r",
+      "quote": "ServerToolUseBlock - Affiche la requête de recherche exacte utilisée par Claude"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-with-google-cloud-s-vertex-ai/the-web-search-tool\r",
+      "quote": "TextBlock - L'explication par Claude [...] WebSearchToolResultBlock [...] WebSearchResultBlock - Résultats de recherche individuels avec titres et URL"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.6",
+      "verdict": "verified",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/web-search",
+      "quote": "the constraints/vertexai.allowedPartnerModelFeatures organization policy constraint disables web search by default. [...] fail with an HTTP 400 FAILED_PRECONDITION error"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.32.7",
+      "verdict": "verified",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/web-search",
+      "quote": "requests that include the web_search_20250305 tool fail with an HTTP 400 FAILED_PRECONDITION error",
+      "note": "Anthropic page https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool also uses type web_search_20250305."
+    }
+  ],
+  "unresolved": [
+    "Most quotes come from the Claude Academy French lesson pages themselves (academy.claude.com/fr/...), which is the course's own text; quotes are elided with [...] and some exceed 25 words only through elision.",
+    "Several questions encode course-specific conventions (temperature ranges by task, 3-4 sentence tool descriptions, 1-3 concurrent requests, 'preuve objective'): verified against the lesson text only, no vendor reference exists.",
+    "The course is pinned to Claude Haiku 4.5 and anthropic<1; lessons 5/7/8/30 are correct for that setup while newer models reject temperature, prefill and forced tool use (covered by questions 5.6, 7.4, 8.6, 30.6).",
+    "Order questions 19.6 and 28.1 rely on the lesson's listed sequence; no vendor source defines a canonical order."
+  ]
+}

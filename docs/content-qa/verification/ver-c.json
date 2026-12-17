@@ -1,0 +1,1659 @@
+{
+  "id": "ver-c",
+  "course": "claude-platform-101, tool-use-with-the-messages-api, introduction-to-evals, building-effective-human-agent-teams, ai-native-sdlc-playbook",
+  "lessons": "all lessons of the 5 courses",
+  "counts": {
+    "verified": 261,
+    "fixed": 8,
+    "removed": 1,
+    "replaced": 0
+  },
+  "items": [
+    {
+      "questionId": "claude-platform-101.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-the-claude-platform",
+      "quote": "construisez avec les primitives, évoluez sur l'infrastructure, exploitez avec les contrôles."
+    },
+    {
+      "questionId": "claude-platform-101.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-the-claude-platform",
+      "quote": "plafonne la longueur de la réponse de Claude."
+    },
+    {
+      "questionId": "claude-platform-101.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-the-claude-platform",
+      "quote": "l'invite système, où vous définissez le rôle que joue Claude."
+    },
+    {
+      "questionId": "claude-platform-101.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-the-claude-platform",
+      "quote": "Une API REST que vous pouvez appeler depuis n'importe quel langage."
+    },
+    {
+      "questionId": "claude-platform-101.0.5",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "Faites d'abord passer vos exemples par Haiku.",
+      "note": "fixed: explanation no longer cites a version-fragile model id; models overview lists Haiku 5.5 as Fastest"
+    },
+    {
+      "questionId": "claude-platform-101.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-the-claude-platform",
+      "quote": "la page Sessions \"répertorie les sessions de vos agents gérés\" ; la page Usage \"affiche votre utilisation de l'API\"."
+    },
+    {
+      "questionId": "claude-platform-101.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/your-first-api-call",
+      "quote": "Ajoutez le fichier à `.gitignore` afin qu'il reste hors du contrôle de version."
+    },
+    {
+      "questionId": "claude-platform-101.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/your-first-api-call",
+      "quote": "Le message.content de la réponse est un tableau de blocs, pas une chaîne de caractères."
+    },
+    {
+      "questionId": "claude-platform-101.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/your-first-api-call",
+      "quote": "You are a terse senior code reviewer. Give feedback in one paragraph."
+    },
+    {
+      "questionId": "claude-platform-101.1.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/get-started",
+      "quote": "npm install @anthropic-ai/sdk"
+    },
+    {
+      "questionId": "claude-platform-101.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/your-first-api-call",
+      "quote": "Le message.content de la réponse est un tableau de blocs, pas une chaîne de caractères."
+    },
+    {
+      "questionId": "claude-platform-101.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/your-first-api-call",
+      "quote": "Avant votre premier appel API, vérifiez que vous disposez de crédit sur la page Billing"
+    },
+    {
+      "questionId": "claude-platform-101.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "Faites d'abord passer vos exemples par Haiku."
+    },
+    {
+      "questionId": "claude-platform-101.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "Faites d'abord passer vos exemples par Haiku."
+    },
+    {
+      "questionId": "claude-platform-101.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "Faites d'abord passer vos exemples par Haiku."
+    },
+    {
+      "questionId": "claude-platform-101.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "response.usage vous renvoie directement les jetons d'entrée et de sortie depuis l'API"
+    },
+    {
+      "questionId": "claude-platform-101.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/choosing-the-right-model",
+      "quote": "Chaque fichier entrant est classé avec Haiku. Les mises à jour client sont rédigées avec Sonnet."
+    },
+    {
+      "questionId": "claude-platform-101.2.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "Thinking tokens count toward `max_tokens`, so set it high enough to leave room for both the thinking and the response text."
+    },
+    {
+      "questionId": "claude-platform-101.3.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+      "quote": "tool_use: Claude is calling a tool that you need to run."
+    },
+    {
+      "questionId": "claude-platform-101.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/the-agent-loop-explained",
+      "quote": "`end_turn` signifie que Claude a terminé"
+    },
+    {
+      "questionId": "claude-platform-101.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/the-agent-loop-explained",
+      "quote": "la boucle renvoie la même requête encore et encore et vous la payez à chaque fois."
+    },
+    {
+      "questionId": "claude-platform-101.3.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "It calls a tool when the request maps to that tool's described capability and the answer isn't already in context."
+    },
+    {
+      "questionId": "claude-platform-101.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/the-agent-loop-explained",
+      "quote": "Votre code exécute cet outil."
+    },
+    {
+      "questionId": "claude-platform-101.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/the-agent-loop-explained",
+      "quote": "les agents gérés exécutent cette même boucle pour vous sur l'infrastructure d'Anthropic."
+    },
+    {
+      "questionId": "claude-platform-101.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-tool-use",
+      "quote": "Si vous écrivez une description vague, vous obtenez une mauvaise utilisation d'outils."
+    },
+    {
+      "questionId": "claude-platform-101.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-tool-use",
+      "quote": "un nom, une description et un schéma d'entrée."
+    },
+    {
+      "questionId": "claude-platform-101.4.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Your code runs the operation and sends back a `tool_result`."
+    },
+    {
+      "questionId": "claude-platform-101.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-tool-use",
+      "quote": "un message utilisateur contenant un bloc `tool_result` lié à l'id de l'appel d'outil."
+    },
+    {
+      "questionId": "claude-platform-101.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-tool-use",
+      "quote": "ajoutez un cas à l'instruction switch."
+    },
+    {
+      "questionId": "claude-platform-101.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-tool-use",
+      "quote": "un court schéma Zod par outil, qui valide également l'entrée envoyée par Claude."
+    },
+    {
+      "questionId": "claude-platform-101.5.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "quote": "Messages API: Set `output_config.effort` on the request. With no value, the model's default level applies."
+    },
+    {
+      "questionId": "claude-platform-101.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-thinking",
+      "quote": "Évitez-la pour la classification simple, l'extraction, ou les tâches répétitives."
+    },
+    {
+      "questionId": "claude-platform-101.5.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "quote": "`low` | Most efficient. Significant token savings with some capability reduction.",
+      "note": "order low<medium<high<xhigh<max verified in the levels table; default is model-dependent (high on most)"
+    },
+    {
+      "questionId": "claude-platform-101.5.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "For a proof, a tricky bug, or a long agentic task, the first approach is often not the best one."
+    },
+    {
+      "questionId": "claude-platform-101.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-is-thinking",
+      "quote": "# Renvoyez la réponse de Claude inchangée, blocs de réflexion inclus."
+    },
+    {
+      "questionId": "claude-platform-101.5.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "\"summarized\" returns it, whereas \"omitted\", the default on many models, returns thinking blocks with an empty `thinking` field."
+    },
+    {
+      "questionId": "claude-platform-101.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/built-in-tools",
+      "quote": "Les outils client s'exécutent là où votre code s'exécute."
+    },
+    {
+      "questionId": "claude-platform-101.6.2",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/built-in-tools",
+      "quote": "Il n'y a pas de boucle d'agent ici.",
+      "note": "fixed: explanation no longer claims code never looks at stop_reason (pause_turn exists for server tools)"
+    },
+    {
+      "questionId": "claude-platform-101.6.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Client tools (including user-defined tools and tools with Anthropic-defined schemas, such as `bash` and `text_editor`) run in your application."
+    },
+    {
+      "questionId": "claude-platform-101.6.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "quote": "The response includes citations for sources drawn from search results."
+    },
+    {
+      "questionId": "claude-platform-101.6.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "quote": "The code execution tool allows Claude to run Bash commands and manipulate files, including writing code, in a secure, sandboxed environment."
+    },
+    {
+      "questionId": "claude-platform-101.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/built-in-tools",
+      "quote": "ce n'est pas parce que quelque chose est validé sur internet que c'est vrai."
+    },
+    {
+      "questionId": "claude-platform-101.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "Les outils connectent Claude à des données et des actions."
+    },
+    {
+      "questionId": "claude-platform-101.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "Seuls le nom et la description se chargent au départ."
+    },
+    {
+      "questionId": "claude-platform-101.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "chaque entrée nomme un `skill_id` et une `version`."
+    },
+    {
+      "questionId": "claude-platform-101.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "Téléchargez une fois avec `client.skills.create`"
+    },
+    {
+      "questionId": "claude-platform-101.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "sur l'API, les Skills s'exécutent à l'intérieur du conteneur de l'outil d'exécution de code."
+    },
+    {
+      "questionId": "claude-platform-101.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/skills",
+      "quote": "chaque chef de projet obtient la même structure, le même ton, les mêmes sections"
+    },
+    {
+      "questionId": "claude-platform-101.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/mcp",
+      "quote": "les outils sont pour vos propres éléments, les Skills sont pour vos processus"
+    },
+    {
+      "questionId": "claude-platform-101.8.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "quote": "Default configuration applied to all tools in this set. Individual tool configs in `configs` override these defaults."
+    },
+    {
+      "questionId": "claude-platform-101.8.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "quote": "If a tool name in `configs` doesn't exist on the MCP server, a backend warning is logged but no error is returned"
+    },
+    {
+      "questionId": "claude-platform-101.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/mcp",
+      "quote": "la permission de lecture"
+    },
+    {
+      "questionId": "claude-platform-101.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/mcp",
+      "quote": "Lorsque leur API change, ils mettent à jour leur serveur"
+    },
+    {
+      "questionId": "claude-platform-101.8.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/mcp",
+      "quote": "Claude inspecte le serveur, récupère la liste des outils et leurs schémas"
+    },
+    {
+      "questionId": "claude-platform-101.9.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/context-management",
+      "quote": "la compaction côté serveur d'Anthropic résume les anciens tours en un seul bloc",
+      "note": "match pairings confirmed by the lesson quotes (4,000-token caching example, compaction, client-side memory backend)"
+    },
+    {
+      "questionId": "claude-platform-101.9.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/context-management",
+      "quote": "il appelle un outil `lookup_building_code` lorsqu'il a besoin d'une section spécifique"
+    },
+    {
+      "questionId": "claude-platform-101.9.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+      "quote": "The memory tool operates client-side"
+    },
+    {
+      "questionId": "claude-platform-101.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/context-management",
+      "quote": "Si votre invite système compte 4 000 tokens et que vous l'appelez 100 fois par heure"
+    },
+    {
+      "questionId": "claude-platform-101.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/context-management",
+      "quote": "la compaction côté serveur d'Anthropic résume les anciens tours en un seul bloc"
+    },
+    {
+      "questionId": "claude-platform-101.9.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/context-management",
+      "quote": "les agents gérés par Claude, qui sont livrés avec la mise en cache et la compaction activées par défaut"
+    },
+    {
+      "questionId": "claude-platform-101.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "Sessions — des exécutions individuelles que vous déclenchez depuis votre propre application"
+    },
+    {
+      "questionId": "claude-platform-101.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "les coûts de calcul ont baissé de 15 % depuis la semaine dernière"
+    },
+    {
+      "questionId": "claude-platform-101.10.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "Chaque spécialiste s'exécute dans sa propre fenêtre de contexte sur le même système de fichiers partagé."
+    },
+    {
+      "questionId": "claude-platform-101.10.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "Avant que le résumé ne soit envoyé sur Slack, la politique d'autorisation se déclenche."
+    },
+    {
+      "questionId": "claude-platform-101.10.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "Un évaluateur distinct, s'exécutant dans sa propre fenêtre de contexte"
+    },
+    {
+      "questionId": "claude-platform-101.10.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/what-are-managed-agents",
+      "quote": "Chaque appel d'outil est renvoyé en temps réel vers le tableau via le flux d'événements"
+    },
+    {
+      "questionId": "claude-platform-101.11.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/managed-agents/events-and-streaming",
+      "quote": "A stream delivers only the events emitted after"
+    },
+    {
+      "questionId": "claude-platform-101.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-your-first-managed-agent",
+      "quote": "ouvrez-le toujours avant d'envoyer le message de lancement."
+    },
+    {
+      "questionId": "claude-platform-101.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-your-first-managed-agent",
+      "quote": "`requires_action` signifie qu'un appel d'outil nécessite une réponse de votre part."
+    },
+    {
+      "questionId": "claude-platform-101.11.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-your-first-managed-agent",
+      "quote": "ouvrez un nouveau flux, listez les événements passés pour voir ce que vous avez manqué."
+    },
+    {
+      "questionId": "claude-platform-101.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-your-first-managed-agent",
+      "quote": "Avec `limited`, le bac à sable et les outils web n'atteignent que les hôtes que vous listez dans `allowed_hosts`."
+    },
+    {
+      "questionId": "claude-platform-101.11.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-your-first-managed-agent",
+      "quote": "Faites appel à une boucle manuelle lorsque vous souhaitez un contrôle total."
+    },
+    {
+      "questionId": "claude-platform-101.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-with-claude-code",
+      "quote": "Il nomme le fichier que vous voulez modifier."
+    },
+    {
+      "questionId": "claude-platform-101.12.2",
+      "verdict": "verified",
+      "url": "https://code.claude.com/docs/en/skills",
+      "quote": "The bundled `/claude-api` skill loads Claude API and Managed Agents"
+    },
+    {
+      "questionId": "claude-platform-101.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-with-claude-code",
+      "quote": "Ébauchez-le, déléguez-le, relisez le diff."
+    },
+    {
+      "questionId": "claude-platform-101.12.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+      "quote": "The tool runner handles the agentic loop, error wrapping, and type safety so you don't have to."
+    },
+    {
+      "questionId": "claude-platform-101.12.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+      "quote": "Use `betaZodTool()` for type-safe tool definitions with Zod validation"
+    },
+    {
+      "questionId": "claude-platform-101.12.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/claude-platform-101/building-with-claude-code",
+      "quote": "Si une erreur survient, il lit le message d'erreur et corrige le code directement."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks",
+      "quote": "Lorsque Claude choisit le mauvais outil, examinez d'abord la définition de l'outil."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks",
+      "quote": "Il transmet `0142` alors que votre code attend `MEG-2026-0142`."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Claude determines when to call a tool based on the user's request and the tool's description."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks",
+      "quote": "Chaque exemple doit être valide par rapport à `input_schema`, sinon l'API renvoie une erreur 400."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks",
+      "quote": "Des quatre parties, la description est celle qui compte le plus."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.0.6",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks",
+      "quote": "Six outils deviennent trois.",
+      "note": "fixed: explanation trimmed to what the lesson states (14/30 to 26/30, six tools to three); removed unverified detail about which tools were merged"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+      "quote": "Set `\"strict\": true` as a top-level property in your tool definition, alongside `name`, `description`, and `input_schema`."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/strict-tool-use",
+      "quote": "L'utilisation stricte d'outils fait correspondre l'entrée écrite par Claude à votre schéma"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/strict-tool-use",
+      "quote": "Sur les 100 requêtes, 28 ne mentionnent jamais de licence."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/strict-tool-use",
+      "quote": "`\"extra\": \"forbid\"` devient `\"additionalProperties\": false`"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "quote": "Not supported: Numerical constraints (such as `minimum`, `maximum`, `multipleOf`) ... String constraints (`minLength`, `maxLength`)"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.1.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+      "quote": "Do not include PHI in `input_schema` property names, `enum` values, `const` values, or `pattern` regular expressions."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "Add a `user` message with one `tool_result` block for each `tool_use` block in that content, even if the tool failed."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "Add a `user` message with one `tool_result` block for each `tool_use` block in that content, even if the tool failed."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+      "quote": "still return a `tool_result` for it with `is_error: true` and a brief explanation."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "When Claude's response contains `tool_use` blocks, your code runs each tool and sends back `tool_result` blocks"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+      "quote": "Tools with side effects, shared state, or ordering requirements might be better run sequentially."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.2.6",
+      "verdict": "fixed",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+      "quote": "Add a `user` message with one `tool_result` block for each `tool_use` block in that content, even if the tool failed.",
+      "note": "fixed: removed the 'execute tools' step from the order (its position relative to appending the assistant message was ambiguous); remaining 4 steps are unambiguous"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01T1x1fJ34qAmk2tNTrN7Up6\",\"name\":\"get_weather\",\"input\":{}}"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "The deltas for `tool_use` content blocks correspond to updates for the `input` field of the block ... partial JSON strings"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "The SDK's message-accumulation helper, `stream.get_final_message()`"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "You can accumulate the string deltas and parse the JSON once you receive a `content_block_stop` event"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "each of which has a `content_block_start`, any number of `content_block_delta` events, and a `content_block_stop` event."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.3.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "quote": "\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01T1x1fJ34qAmk2tNTrN7Up6\",\"name\":\"get_weather\",\"input\":{}}",
+      "note": "tool name is available at the first event; the UX advice is derived from that"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Server tools (such as `web_search`, `web_fetch`, `code_execution`, and `tool_search`) run on Anthropic's infrastructure"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "quote": "Reference the file in your message using a `container_upload` content block."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "quote": "You may provide the response back as-is in a subsequent request to let Claude continue its turn"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Server tools (such as `web_search`, `web_fetch`, `code_execution`, and `tool_search`) run on Anthropic's infrastructure"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "quote": "Reference the file in your message using a `container_upload` content block."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.4.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "quote": "`code_execution_20260120` adds REPL state persistence and programmatic tool calling"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.1",
+      "verdict": "fixed",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "quote": "Provide `allowed_domains` or `blocked_domains`, not both."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/web-search",
+      "quote": "la quatrième est erronée"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/web-search",
+      "quote": "Assemblez donc tous les blocs `text` pour obtenir la réponse complète."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/web-search",
+      "quote": "Indiquez chaque élément sous forme de domaine nu, sans `https://`, et ses sous-domaines sont inclus."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/web-search",
+      "quote": "chaque résultat comporte un `title` et une `url`."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/web-search",
+      "quote": "en plus de ce que vous payez pour les jetons."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "C'est lui qui exécute chaque action sur le bureau et renvoie le résultat."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "L'utilisation de l'ordinateur est destinée aux logiciels qui ne disposent d'aucun de ces éléments"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "Chaque capture d'écran reste dans la conversation, donc chaque étape coûte plus cher que la précédente."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "Le conteneur ne contient aucun identifiant et aucun répertoire monté depuis l'hôte."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.5",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "`confirm` voit l'action et son entrée, mais pas l'écran.",
+      "note": "fixed: explanation no longer asserts an unverified detail about how the lesson's operator receives actions"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/computer-use",
+      "quote": "C'est lui qui exécute chaque action sur le bureau et renvoie le résultat.",
+      "note": "loop order is the request/execute/return cycle described in the lesson"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "The additional tokens from tool use come from: ... `tool_result` content blocks in API requests",
+      "note": "the 606 and 47,905 figures are lesson-specific (read on the lesson page); the mechanism is documented here"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows",
+      "quote": "Les 40 feuilles de temps de Meridian restent avec le script"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows",
+      "quote": "Attribuez à chacun un champ `allowed_callers` qui désigne l'outil d'exécution de code"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching",
+      "quote": "Place `cache_control: {\"type\": \"ephemeral\"}` on the last"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.5",
+      "verdict": "removed",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching",
+      "quote": "Place `cache_control: {\"type\": \"ephemeral\"}` on the last",
+      "note": "duplicate of 7.4 (identical question and answer); removed, 7.6 renumbered to 7.5"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows",
+      "quote": "Commencez par la mémorisation."
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "Bien gérer les appels d'outils / Raccourcir l'attente et montrer ce qui se passe / Utiliser les outils fournis par Anthropic / Dépenser moins"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "le problème qui vous dérange le plus"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "répertorie chaque symptôme avec sa cause probable et le correctif"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "un cours Academy où vous créez des serveurs et des clients MCP à l'aide du SDK Python"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "qui s'exécutent du côté d'Anthropic"
+    },
+    {
+      "questionId": "tool-use-with-the-messages-api.8.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/tool-use-with-the-messages-api/next-steps",
+      "quote": "Bien gérer les appels d'outils / Raccourcir l'attente et montrer ce qui se passe / Utiliser les outils fournis par Anthropic / Dépenser moins"
+    },
+    {
+      "questionId": "introduction-to-evals.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/when-to-use-what-model",
+      "quote": "Vous divisez par les tâches accomplies, et non par les appels."
+    },
+    {
+      "questionId": "introduction-to-evals.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/when-to-use-what-model",
+      "quote": "comme 5 sur 50 représente 10 %, le seuil de Meridian est de 90 %.",
+      "note": "recomputed: 5/50 = 10% errors -> 90% threshold"
+    },
+    {
+      "questionId": "introduction-to-evals.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/when-to-use-what-model",
+      "quote": "Déterminer le niveau de précision requis pour un modèle"
+    },
+    {
+      "questionId": "introduction-to-evals.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/when-to-use-what-model",
+      "quote": "un bloc `usage` qui contient le nombre exact de jetons pour lesquels vous êtes facturé."
+    },
+    {
+      "questionId": "introduction-to-evals.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/when-to-use-what-model",
+      "quote": "Déterminer le niveau de précision requis pour un modèle ... Choisir le modèle offrant la précision requise au coût le plus bas"
+    },
+    {
+      "questionId": "introduction-to-evals.0.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "quote": "Batch API requests are 50% off"
+    },
+    {
+      "questionId": "introduction-to-evals.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Le code, avec une correspondance exacte, car le champ ne peut être que `on_track`, `at_risk` ou `delayed`"
+    },
+    {
+      "questionId": "introduction-to-evals.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Votre réponse attendue ne figure pas dans la requête, car le juge décide à partir du rapport lui-même."
+    },
+    {
+      "questionId": "introduction-to-evals.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Privilégiez le volume au raffinement."
+    },
+    {
+      "questionId": "introduction-to-evals.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Sans elle, le juge doit deviner entre les deux autres options chaque fois qu'il n'est pas sûr."
+    },
+    {
+      "questionId": "introduction-to-evals.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Le code, avec une correspondance exacte, car le champ ne peut être que `on_track`, `at_risk` ou `delayed`"
+    },
+    {
+      "questionId": "introduction-to-evals.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/build-a-minimum-viable-eval",
+      "quote": "Notez vous-même un échantillon."
+    },
+    {
+      "questionId": "introduction-to-evals.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "fait passer le moins cher des trois modèles Claude testés par Meridian de 84 % à 100 %"
+    },
+    {
+      "questionId": "introduction-to-evals.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "<source>none</source>"
+    },
+    {
+      "questionId": "introduction-to-evals.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "Un modèle peut répondre différemment au même cas d'une exécution à l'autre"
+    },
+    {
+      "questionId": "introduction-to-evals.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "relancer chaque configuration au moins deux fois avant de faire confiance à un score"
+    },
+    {
+      "questionId": "introduction-to-evals.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "un niveau d'effort plus élevé"
+    },
+    {
+      "questionId": "introduction-to-evals.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/iterate-the-prompt-before-you-upgrade-the-model",
+      "quote": "c'est que le modèle manque d'une capacité, et c'est le moment de passer à un modèle supérieur"
+    },
+    {
+      "questionId": "introduction-to-evals.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "une vérification qui doit réussir avant qu'une pull request puisse être fusionnée."
+    },
+    {
+      "questionId": "introduction-to-evals.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "L'évaluation rapide obtient un score de 80 % et n'atteint pas le seuil de 88 %."
+    },
+    {
+      "questionId": "introduction-to-evals.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "Seule l'évaluation rapide, dont dépend une fusion, reste sur"
+    },
+    {
+      "questionId": "introduction-to-evals.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "cette étiquette, qui doit être unique au sein du lot."
+    },
+    {
+      "questionId": "introduction-to-evals.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "Seule l'évaluation rapide, dont dépend une fusion, reste sur"
+    },
+    {
+      "questionId": "introduction-to-evals.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/introduction-to-evals/evals-in-production",
+      "quote": "Il s'agit d'un score nocturne inférieur de plus de deux écarts types à la référence glissante."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "les informations peuvent facilement se retrouver cloisonnées."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "chaque humain et chaque agent présent dans l'espace partagé peut le voir."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "un seul agent IA partagé comme vous y répondait une fois, de façon visible pour tous."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "L'IA monojoueur, c'est comme enfiler un costume de super-héros au travail."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "Cela permet aux humains et aux agents de travailler de manière proactive au service d'un objectif commun."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters",
+      "quote": "Listez trois questions que votre équipe pose la plupart des semaines."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Un agent multijoueur possède trois capacités clés"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Agit-il sous son propre nom et sa propre connexion, ou sous la mienne ?"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Il possède les identifiants que vous avez et sait ce que vous savez."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.4",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Désactivez une capacité à la fois et observez comment la semaine change.",
+      "note": "fixed: explanation cited the exercise as 'Prenez une capacité'; lesson heading is 'retirez une capacité'"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Un agent multijoueur possède trois capacités clés"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ",
+      "quote": "Quelle décision récente a été prise à voix haute et jamais consignée par écrit ?"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like",
+      "quote": "Ce sont toujours les humains qui la fixent."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like",
+      "quote": "Pour un agent, si ce n'est pas écrit et accessible, cela n'existe pas."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like",
+      "quote": "Accordez de l'autonomie à la mesure de la fiabilité démontrée, puis élargissez-la délibérément."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like",
+      "quote": "Ajoutez la fréquence à laquelle elle se déroule et comment le travail est vérifié."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like",
+      "quote": "le coût du désalignement et des erreurs l'est également"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Sans clarté des rôles, le travail est dupliqué."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Sans clarté des rôles, le travail est dupliqué.",
+      "note": "each pairing of the match is confirmed on this page (DMs, roles, no access, verification)"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Une grille d'évaluation, un test ou l'examen par un second agent"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Sans objectif clair, ni les personnes ni les agents ne peuvent anticiper ce qui est nécessaire ensuite."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "les agents auront du mal à rester à jour."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Ouvert et consultable."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/organizational-checklist",
+      "quote": "Une grille d'évaluation, un test ou l'examen par un second agent"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Choisissez un espace de collaboration, trois à cinq personnes et un agent."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Un point du matin partagé avec toute l'équipe est une excellente tâche pour commencer."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Une fois que l'agent a bien géré un type de tâche plusieurs fois de suite."
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.4",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Lorsque vous expliquez la même chose deux fois, transformez-la en instructions écrites pour l'agent.",
+      "note": "fixed: removed unverified claim that the lesson links to a Skills tutorial"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Configurez un agent multijoueur.",
+      "note": "order checked against the lesson's 10 numbered steps (space, agent, open by default, north star, first task)"
+    },
+    {
+      "questionId": "building-effective-human-agent-teams.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+      "quote": "Utilisez une rétrospective hebdomadaire pour améliorer votre processus."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "un fichier court, versionné, qui énonce ce qui est souhaité, pourquoi, et sous quelles contraintes"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "commencez par Le CLAUDE.md"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "Planifier, Concevoir, Construire, Tester, Déployer, Maintenir"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "Les six plays de la rangée supérieure du graphe ci-dessus n'ont aucun prérequis"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "Toute bande de contrôle franchie est diagnostiquée et reconsignée dans la boucle sous la forme d'un nouveau intent.md"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/introduction",
+      "quote": "Évaluations continues tissées tout au long de l'implémentation"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "Pour un seul produit, l'emplacement le plus simple est un dossier `intent/` dans le dépôt du produit."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "L'initiateur décrit le problème à Claude avec ses propres mots."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "Un connecteur capable d'écrire dans le système de contrôle de version"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "Le taux de survie, ou la part des fichiers `intent.md` que le propriétaire du produit accepte"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "Le propriétaire du produit relit et corrige l'`intent.md` rédigé par l'agent"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/capture-intent",
+      "quote": "Temps entre la première conversation et un `intent.md` validé (commit)."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "Claude prend `intent.md` et produit une spécification d'exigences et de conception"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "breaks 'existing authentication only'"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "Le product owner examine cette spécification, mais ne la rédige pas"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "Comptez les validations de `spec.md` datées après la première validation de `plan.md`"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "Le product owner examine cette spécification, mais ne la rédige pas",
+      "note": "order matches the lesson's execution steps (open session with Skills + intent.md, prompt, check vs idea, resolve concerns, approve spec.md with intent.md)"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/requirements-and-design",
+      "quote": "sont tous enregistrés dans le contrôle de version."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "L'ingénieur corrige le plan avant que le code ne soit écrit"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "un ingénieur n'ayant jamais vu la conversation puisse mettre en œuvre la modification"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "mettez à jour `plan.md` dans le même commit"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "Validez le plan approuvé sous forme de `plan.md`"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "Le dépôt comme source de vérité / Le système existant fait foi / La liaison comme exigence minimale"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/plan-mode",
+      "quote": "le mode automatique devient la norme par défaut pour le travail courant"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "Claude génère un `CLAUDE.md` de départ à partir de ce qu'il trouve."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "Lorsque Claude commet une erreur deux fois, la correction est ajoutée à `CLAUDE.md`."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "Gardez-le sous une page, car Claude le lit intégralement au début d'une session"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "les propriétaires du code approuvent ces modifications lors de la revue de PR."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "## Commands ... ## Conventions"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/claude-md",
+      "quote": "Le temps écoulé jusqu'à la première PR fusionnée pour un nouveau membre de l'équipe"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "Une politique qui doit toujours être respectée nécessite un mécanisme déterministe derrière le Skill."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "Un hook `Edit|Write` ne se déclenche pas lorsqu'une commande shell réécrit le fichier."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "les hooks de phase de construction soient rapides et limités au fichier modifié."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "Le hook est enregistré dans `.claude/settings.json`."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "Lorsque la politique change, modifiez le Skill et faites approuver le changement par le propriétaire de la politique."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge",
+      "quote": "lesquelles devraient tendre vers zéro."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "Chaque tâche parallèle obtient son propre worktree"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "Deux ou trois sessions constituent un bon point de départ"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "Un message ne transporte que le texte écrit par Claude, pas l'historique de la conversation ni les fichiers."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "Do not fix anything; report only."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "un vérificateur qui exécute l'application et contrôle son comportement"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents",
+      "quote": "Un dépôt Git, car l'isolation provient des worktrees"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "Un test qui existait avant la correction, et que l'agent n'a pas pu réécrire, est la preuve que le bug a disparu."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "Pour les corrections de bugs, écrivez d'abord le test qui échoue."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "La boucle de feedback ne doit pas être confondue avec un sous-agent vérificateur."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "Un hook qui bloque les modifications des fichiers de test pendant une tâche de correction permet d'y parvenir."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "If a test fails, fix the code, not the test."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop",
+      "quote": "Le taux de réussite de l'intégration continue (CI) dès la première tentative"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/continuous-evals-in-ci",
+      "quote": "à chaque modification de `CLAUDE.md`, des Skills ou des hooks."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.2",
+      "verdict": "verified",
+      "url": "https://code.claude.com/docs/en/cli-reference",
+      "quote": "`--bare` | Minimal mode: skip auto-discovery of your hooks and of skills, custom commands, subagents, MCP servers, auto memory, and CLAUDE.md"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/continuous-evals-in-ci",
+      "quote": "Chaque incident de production donne lieu à une évaluation."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/continuous-evals-in-ci",
+      "quote": "Le champ `from` de l'évaluation correspond au dernier commit précédant cette pull request."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/continuous-evals-in-ci",
+      "quote": "Le premier contrôle fait échouer toute exécution qui laisse `status.py` inchangé."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.8.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/continuous-evals-in-ci",
+      "quote": "`next_step` est du texte libre,"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "Le responsable technique rédige la politique de revue sous forme de `REVIEW.md` à la racine du dépôt"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "`plan.md` indique qu'il doit mettre en cache, car claims-core n'autorise que 50 requêtes par seconde"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "Les constats n'approuvent ni ne bloquent une PR d'eux-mêmes"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "la protection de branche exige toujours l'approbation d'un propriétaire de code"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "Le service géré Code Review permet le démarrage le plus rapide.",
+      "note": "order of the listed steps matches the lesson's step sequence (one lesson step, feeding findings into CLAUDE.md, is not in the question; relative order preserved)"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.9.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop",
+      "quote": "Lorsqu'une revue signale une erreur pour la deuxième fois, la correction est intégrée à `CLAUDE.md`"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/hooks-as-approval-gates",
+      "quote": "Les paramètres propres d'un ingénieur ne peuvent pas désactiver une porte figurant dans les paramètres gérés."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/hooks-as-approval-gates",
+      "quote": "Production needs an approved change ticket."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/hooks-as-approval-gates",
+      "quote": "personne ne peut répondre à un `ask`, donc Claude Code refuse l'appel."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.4",
+      "verdict": "verified",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "quote": "`onFailure` | Whether the action that triggered the hook goes ahead when the hook fails: `\"continue\"` or `\"block\"`."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/hooks-as-approval-gates",
+      "quote": "dev needs no approval"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.10.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/hooks-as-approval-gates",
+      "quote": "dans un dossier où seul un administrateur peut écrire"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment",
+      "quote": "Une règle qui autorise un outil MCP nomme le serveur et l'outil, et non les arguments de l'outil."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment",
+      "quote": "avec `release` absent de la liste d'autorisation, l'`allow` du hook est le seul moyen de passer."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment",
+      "quote": "une seule commande que l'agent peut exécuter et qui est mise en pratique régulièrement en pré-production."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.4",
+      "verdict": "verified",
+      "url": "https://code.claude.com/docs/en/permission-modes",
+      "quote": "`dontAsk` | File reads inside your working directories and pre-approved tools; anything that would prompt is denied"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment",
+      "quote": "L'ingénieur de plateforme commence par des étapes de jugement en lecture seule."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.11.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment",
+      "quote": "l'agent peut agir jusqu'à la porte de production mais ne peut pas la franchir."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "la détection reste entièrement déterministe, sans aucun modèle impliqué."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "À 1σ, le script se contente de consigner"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "à 3σ Claude peut agir, mais uniquement en ouvrant une PR vers la porte de revue"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "environ un sur six se situe au-dessus de 1σ",
+      "note": "normal one-sided tail P(Z>1)=15.9%, about 1 in 6"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "Lorsqu'un correctif est déployé, ajoutez une évaluation pour l'incident"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.12.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics",
+      "quote": "The 5xx rate on GET /claims/{id}/status read 1.9% at 14:00. The 30-day mean is 0.2%.",
+      "note": "recomputed: (1.9-0.2)/0.02 = 85 sigma, far above 3 sigma"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "Cette transformation maintient le jugement humain au cœur du processus."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "à peu près dans l'ordre dans lequel vous les déploieriez"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "Configurer Claude Code pour votre organisation (la carte de décision pour les administrateurs ; commencez ici)"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "les véritables bonnes pratiques que notre équipe Applied AI met en œuvre quotidiennement pour nos clients."
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "API de conformité (flux d'activité Enterprise, récupération et suppression des conversations)"
+    },
+    {
+      "questionId": "ai-native-sdlc-playbook.13.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/fr/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources",
+      "quote": "à peu près dans l'ordre dans lequel vous les déploieriez"
+    }
+  ],
+  "unresolved": [
+    "Several lesson-specific figures (e.g. 14/30 to 26/30, 28/100, 606 to 47,905 tokens, 84% to 100%) are verified only against the Academy lesson text, not independently.",
+    "claude-platform-101 5.3 (effort order): levels order verified; the default level is model-dependent (high on most, medium on Opus 5.5/Haiku 5.5) and the explanation says 'la plupart'.",
+    "ai-native-sdlc-playbook 3.6 (auto mode): lesson says routine work with precise spec, small blast radius and tested code; option wording 'garde-fous mûrs' matches the lesson's mature-guardrails sentence, kept.",
+    "ai-native-sdlc-playbook 9.5 and 2.5 order questions omit one lesson step each; relative order preserved."
+  ]
+}

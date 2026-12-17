@@ -1,0 +1,1382 @@
+{
+  "id": "ver-j",
+  "course": "claude-with-google-cloud-s-vertex-ai",
+  "lessons": "33..65",
+  "counts": {
+    "verified": 143,
+    "fixed": 15,
+    "removed": 29,
+    "replaced": 24
+  },
+  "items": [
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "quote": "As token count grows, accuracy and recall degrade, a phenomenon known as context rot."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "RAG works by preprocessing a knowledge base"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "this chunk on its own doesn't specify which company it's referring to"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Use an embedding model to convert these chunks into vector embeddings that encode meaning.",
+      "note": "definition-level: preprocess/chunk, embed, retrieve"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "RAG works by preprocessing a knowledge base"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.33.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "your knowledge base is smaller than 200,000 tokens"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "The choice of chunk size, chunk boundary, and chunk overlap can affect retrieval performance.",
+      "note": "definitional match of the three strategy names; self-contained definitions"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.2",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "The choice of chunk size, chunk boundary, and chunk overlap can affect retrieval performance.",
+      "note": "original (overlap-preserves-context claim) not sourced; generalised to what Anthropic states"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "false: overgeneralisation with toujours"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "\"most reliable\" ranking of strategies is an opinion with no primary source"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.4",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "In markdown a level-2 heading starts with \"## \"; regex \\n## splits on them"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.6",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "cost/complexity of semantic chunking: only secondary blogs found"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.5",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "this chunk on its own doesn't specify which company it's referring to"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.34.6",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "usually no more than a few hundred tokens"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "Anthropic does not offer its own embedding model."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Error code TS-999",
+      "note": "CR: BM25 strong on exact identifiers while embeddings capture meaning; semantic search finds related content with different words"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.3",
+      "verdict": "fixed",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "One embeddings provider with a wide variety of models and capabilities is Voyage AI by MongoDB.",
+      "note": "replaced genai.Client(vertexai=True) blank: current Google docs show enterprise=True / env var, parameter name version-fragile"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.4",
+      "verdict": "verified",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/embeddings/get-text-embeddings",
+      "quote": "dense vectors are designed to better represent the meaning of a piece of text.",
+      "note": "Google table lists text-embedding-005; embeddings are lists of floats"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.5",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "claim that embedding values are not individually interpretable has no primary source"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.35.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Use an embedding model to convert these chunks into vector embeddings that encode meaning."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Use an embedding model to convert these chunks into vector embeddings that encode meaning."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.2",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "cosine of 0, 90, 180 degrees = 1, 0, -1"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "definition: cosine distance = 1 - cosine similarity"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "Voyage AI embeddings are normalized to length 1",
+      "note": "normalised vectors: cosine = dot product"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.5",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "cosine of the angle between vectors"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.36.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "RAG works by preprocessing a knowledge base"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.1",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "a vector alone cannot be shown or injected into a prompt"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Use an embedding model to convert these chunks into vector embeddings that encode meaning."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "smaller distance = closer = more similar"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "store.search is the course-specific VectorIndex API; not documented anywhere"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "use the `input_type` parameter to specify whether the input text is a query or document",
+      "note": "query and documents must be embedded with the same model"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.5",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "0.3 and 0.35 are both small distances, lowest first = most relevant"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.37.6",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "use the `input_type` parameter to specify whether the input text is a query or document"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Error code TS-999",
+      "note": "BM25 matches exact strings/identifiers; embeddings capture meaning"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.2",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "BM25 definition: term matching weighted by rarity (IDF)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "IDF: rare terms weigh more"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "rank fusion techniques"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Error code TS-999"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.6",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "BM25Index/store same-API claim is course-specific code"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.38.6",
+      "verdict": "replaced",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "RRF is used when two or more queries execute in parallel, such as hybrid queries"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.1",
+      "verdict": "verified",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "Each algorithm has its own range and magnitude."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.2",
+      "verdict": "verified",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "The score is calculated as `1/(rank + k)`"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "1/(1+1)+1/(1+2)=0.5+0.333=0.833"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.4",
+      "verdict": "verified",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "give higher importance to items that are ranked higher in multiple lists"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.5",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "VectorIndex/BM25Index/Retriever are course-specific classes"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.6",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "Retriever modularity is course-specific; distractor also asserted k=60 fixed"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.5",
+      "verdict": "replaced",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "Experiments show the algorithm performs best when you set `k` to a small value, such as 60.",
+      "note": "RRF k=60 constant now checked (Microsoft docs; vendor-neutral algorithm constant)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.39.6",
+      "verdict": "replaced",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
+      "quote": "Upper limit is bounded by the number of queries being fused"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.1",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Reranking is a commonly used filtering technique to ensure that only the most relevant chunks are passed to the model.",
+      "note": "original described a JSON-ids implementation detail specific to the course"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "adds a small amount of latency",
+      "note": "fetch-tool paraphrase of CR: reranking adds a small amount of latency (and a model call)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.3",
+      "verdict": "fixed",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+      "quote": "rerankers, which take a query and a list of documents and return them ranked by relevance to the query",
+      "note": "replaces course-specific blank about document identifier"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "scenario outcome (software section ranked first) is a course demo result, not verifiable"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Reranking is a commonly used filtering technique to ensure that only the most relevant chunks are passed to the model."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.40.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "adds a small amount of latency",
+      "note": "trade-off to be tested per use case (CR)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "this chunk on its own doesn't specify which company it's referring to"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.2",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "handling of documents larger than the context window is a course-specific recipe step"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "contextual BM25",
+      "note": "CR title: Contextual Embeddings and Contextual BM25 (fetch summary)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "the one-time cost to generate contextualized chunks",
+      "note": "CR gives a cost for contextualisation"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.5",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "use-case judgement match not sourced"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "this chunk on its own doesn't specify which company it's referring to",
+      "note": "context is prepended to the chunk before embedding/indexing"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.41.5",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/news/contextual-retrieval",
+      "quote": "Prompt caching",
+      "note": "CR: caching lets you avoid resending the full reference document per chunk (fetch summary, not verbatim)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.1",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "\"only if results remain insufficient\" is course advice, not in docs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "one or more `thinking` content blocks arrive before the `text` blocks"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+      "quote": "Less than `max_tokens`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+      "quote": "Thinking tokens count toward the `max_tokens` limit for the turn",
+      "note": "4000-1024=2976 recomputed; budget is a target not a strict cap"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "an encrypted copy of the full reasoning that you pass back unchanged"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking",
+      "quote": "pass `redacted_thinking` blocks back to the API unchanged"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+      "quote": "You use a model numbered 4.7 or higher, where `type: \"enabled\"` returns a 400 error."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.42.7",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+      "quote": "Minimum of 1,024 tokens. The API rejects smaller values."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "quote": "On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, only base64-encoded sources are available."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.2",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "counting-reliability claim: no limitation statement found on current vision page"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "quote": "\"media_type\": \"image/jpeg\", \"data\": \"$BASE64_IMAGE_DATA\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "step-by-step counting method is course advice, not in docs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "quote": "100 for each request on the API, for models with a 200k-token context window",
+      "note": "10 MB base64 on Google (Google managed); 8000x8000 px"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.6",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "satellite fire-risk prompt advice is course content, not in docs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "URL sources for images and documents",
+      "note": "Google-managed platform does not support URL sources"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.5",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "quote": "If a single API request contains more than 20 images, a stricter per-image dimension limit applies"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.43.6",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "Agent Platform limits request payloads to 30 MB."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "\"citations\": {\"enabled\": true}"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "Plain text | ... | Character indices (0-indexed)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "\"document_title\": \"My Document\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "Ground Claude's responses in your source documents."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "\"start_page_number\": 1, // 1-indexed",
+      "note": "page_location is for PDFs; cited_text and document_index per docs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.6",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "typical hover UI is not documented"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.44.6",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "quote": "The `cited_text` field is provided for convenience and does not count toward output tokens."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.45.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "By default, the cache has a 5-minute lifetime.",
+      "note": "reprocessing avoided: cache prefix reused"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.45.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "By default, the cache has a 5-minute lifetime."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.45.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache hits require 100 percent identical prompt segments"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.45.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "The cache is refreshed for no additional cost each time the cached content is used."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.45.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "cache_creation_input_tokens: Number of tokens written to the cache when creating a new entry"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.1",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "You can define up to 4 cache breakpoints"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "You can define up to 4 cache breakpoints"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache prefixes are created in the following order: `tools`, `system`, then `messages`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Any requests to cache fewer than this number of tokens are processed without caching, and no error is returned."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Changes at each level invalidate that level and all subsequent levels."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.46.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "cache_read_input_tokens: Number of tokens retrieved from the cache for this request"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.1",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "avoid mutating the original tool definitions; API does not require a copy"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache hits require 100 percent identical prompt segments"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Cache prefixes are created in the following order: `tools`, `system`, then `messages`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Changes at each level invalidate that level and all subsequent levels."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "Any requests to cache fewer than this number of tokens are processed without caching, and no error is returned."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.47.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "quote": "cache_read_input_tokens: Number of tokens retrieved from the cache for this request"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP Server: A program that provides context to MCP clients"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.2",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "To connect to Model Context Protocol (MCP) servers, see the MCP connector.",
+      "note": "tool use = Claude calls functions; MCP = protocol to reach servers"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "The MCP host accomplishes this by creating one MCP client for each MCP server.",
+      "note": "host app creates MCP clients"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "The official Sentry MCP server runs on the Sentry platform",
+      "note": "servers can be built by anyone; official vendor servers exist"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.5",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Claude determines when to call a tool based on the user's request and the tool's description."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.48.6",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "quote": "Agent infrastructure: Agent Skills, MCP connector, and programmatic tool calling"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.49.1",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "tools/list | Discover available tools ; tools/call | Execute a specific tool",
+      "note": "SDK class names (ListToolsRequest...) are version-fragile; generalised to protocol method names"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.49.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Stdio transport: Uses standard input/output streams for direct process communication between local processes on the same machine"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.49.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "a client can list the available tools (`tools/list`), provide them to a model, and execute the ones that the model calls (`tools/call`)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.49.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "The transport layer abstracts communication details from the protocol layer"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.49.5",
+      "verdict": "verified",
+      "url": "https://py.sdk.modelcontextprotocol.io/migration/",
+      "quote": "The old decorator accepted several return types and auto-wrapped them into `CallToolResult`"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.1",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course rationale for building both sides, not in docs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.2",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course starter-repo detail"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.1",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "uv run mcp dev server.py",
+      "note": "uv run <command> form shown in README"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course starter-repo convention"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.5",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course starter-repo detail"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.2",
+      "verdict": "replaced",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "uv add \"mcp[cli]\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.3",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "MCP supports two transport mechanisms"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.4",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "The MCP host accomplishes this by creating one MCP client for each MCP server."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.50.5",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "Local MCP servers that use the STDIO transport typically serve a single MCP client"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.1",
+      "verdict": "verified",
+      "url": "https://py.sdk.modelcontextprotocol.io/whats-new/",
+      "quote": "input schemas still come from your type hints"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.2",
+      "verdict": "verified",
+      "url": "https://py.sdk.modelcontextprotocol.io/whats-new/",
+      "quote": "`@mcp.tool()`, `@mcp.resource()`, and `@mcp.prompt()` accept what they accepted in v1."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.3",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "edit_document is a course-specific function"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "read_doc_contents/ValueError is course-specific code"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.3",
+      "verdict": "verified",
+      "url": "https://py.sdk.modelcontextprotocol.io/migration/",
+      "quote": "The `FastMCP` class has been renamed to `MCPServer`",
+      "note": "pin: \"keep a `<2` upper bound until you've migrated\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.4",
+      "verdict": "fixed",
+      "url": "https://py.sdk.modelcontextprotocol.io/whats-new/",
+      "quote": "`@mcp.tool()`, `@mcp.resource()`, and `@mcp.prompt()`",
+      "note": "course-specific Field/ValueError pairs replaced"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.51.5",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Tools are model-controlled, meaning AI models can discover and invoke them automatically."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "quote": "Interactive developer tooling for testing and debugging MCP servers"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "The `cli` extra adds the `mcp` command-line tool (`mcp dev`, `mcp run`, `mcp install`)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.3",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "chaining claim not documented on the pages read"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "uses course-specific deposition.md/edit_document"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "quote": "The Inspector requires **Node.js 22.23.4+, 24.22.1+, or 26.12.1+** and runs directly through `npx`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.4",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "quote": "providing **three clients behind one binary**"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.52.5",
+      "verdict": "replaced",
+      "url": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "quote": "npx @modelcontextprotocol/inspector"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "result = await client.call_tool(tool_name, arguments)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "quote": "tools_response = await client.list_tools()",
+      "note": "result exposes .tools (migration guide: ListToolsResult(tools=[...]))"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.3",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course test command"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "course design rationale for the wrapper class"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.3",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Claude responds with `stop_reason: \"tool_use\"` and one or more `tool_use` blocks. Your code runs the operation and sends back a `tool_result`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.4",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Claude responds with `stop_reason: \"tool_use\"` and one or more `tool_use` blocks."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.53.5",
+      "verdict": "replaced",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "The `Client` can also launch a local server as a stdio subprocess",
+      "note": "from README fetch summary, not verbatim"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "**Direct Resources** - fixed URIs that point to specific data.",
+      "note": "and Resource Templates - parameterized URIs"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.2",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "@mcp.resource(\"greeting://{name}\") ... def greeting(name: str)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.3",
+      "verdict": "verified",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "quote": "@mcp.resource(\"greeting://{name}\")"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "**Direct Resources** - fixed URIs that point to specific data."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "The AI application retrieves these resources and decides how to process them"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.54.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Each resource has a unique URI (e.g., `file:///path/to/document.md`) and can declare its MIME type"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.55.1",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "can declare its MIME type for appropriate content handling",
+      "note": "original described the course client code (json.loads)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.55.2",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "`resources/read` | Retrieve resource contents",
+      "note": "original AnyUrl blank is SDK-version dependent"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.55.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Tools are model-controlled, meaning AI models can discover and invoke them automatically."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.55.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Resources are application-driven"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.55.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "The AI application reads each resource with a `resources/read` request"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.56.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompts provide reusable templates. They allow MCP server authors to provide parameterized prompts for a domain"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.56.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "`prompts/get` | Retrieve a prompt | Array of prompt messages"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.56.3",
+      "verdict": "verified",
+      "url": "https://py.sdk.modelcontextprotocol.io/whats-new/",
+      "quote": "`@mcp.tool()`, `@mcp.resource()`, and `@mcp.prompt()` accept what they accepted in v1."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.56.4",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompt arguments don't have types. Every value is sent as a string",
+      "note": "original asked about course-specific format prompt"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.56.5",
+      "verdict": "fixed",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "`prompts/list` | Discover available prompts ; `prompts/get` | Retrieve a prompt"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.57.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "`prompts/get` | Retrieve a prompt | Array of prompt messages"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.57.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompt arguments don't have types. Every value is sent as a string"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.57.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompts are structured templates that define expected inputs and interaction patterns."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.57.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Arguments are optional unless `required` is `true`.",
+      "note": "required argument => the app must collect it before prompts/get"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.57.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "The user picks \"Plan a vacation\" and fills in its arguments. The client sends a `prompts/get` request",
+      "note": "flow: user picks prompt, args, prompts/get, model uses tools"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.1",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Model / Application / User (Who controls it column: Tools, Resources, Prompts)",
+      "note": "table row values"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.2",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Resources are application-driven"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.3",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Dedicated UI buttons for frequently used prompts"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.4",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Tools are model-controlled, meaning AI models can discover and invoke them automatically."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.5",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Resources are application-driven"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.58.6",
+      "verdict": "verified",
+      "url": "https://modelcontextprotocol.io/docs/learn/server-concepts",
+      "quote": "Prompts are user-controlled, requiring explicit invocation"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.2",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "Image-to-CAD flow is a course example (CadQuery), not documented"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "one LLM call generates a response while another provides evaluation and feedback in a loop."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "agents are the better option when flexibility and model-driven decision-making are needed at scale."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks.",
+      "note": "patterns as reusable starting points (BEA presents common workflow patterns)"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.59.5",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "LLMs \"dynamically direct their own processes and tool usage\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.60.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Breaking a task into independent subtasks run in parallel."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.60.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Breaking a task into independent subtasks run in parallel."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.60.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "subtasks are specialised, so prompts differ"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.60.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Breaking a task into independent subtasks run in parallel.",
+      "note": "aggregation of outputs is the final step"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.60.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Breaking a task into independent subtasks run in parallel."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.61.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "The main goal is to trade off latency for higher accuracy, by making each LLM call an easier task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.61.2",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "each LLM call processes the output of the previous one.",
+      "note": "replaces course-specific short-video chain"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.61.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "each LLM call processes the output of the previous one.",
+      "note": "programmatic checks can sit between calls"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.61.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "by making each LLM call an easier task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.61.5",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "The main goal is to trade off latency for higher accuracy, by making each LLM call an easier task.",
+      "note": "original answer omitted the latency trade-off"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing classifies an input and directs it to a specialized followup task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing classifies an input and directs it to a specialized followup task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing classifies an input and directs it to a specialized followup task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.4",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing classifies an input and directs it to a specialized followup task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.5",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "advantages match is course wording not in source"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.5",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "specialised pipelines/prompts must be built upfront"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.62.6",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Routing classifies an input and directs it to a specialized followup task."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.1",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "Carefully craft your agent-computer interface (ACI) through thorough tool documentation and testing.",
+      "note": "original \"general tools\" recommendation not found in sources"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.2",
+      "verdict": "verified",
+      "url": "https://code.claude.com/docs/en/tools-reference",
+      "quote": "`Bash` | Executes shell commands in your environment.",
+      "note": "Read, Edit, Grep, Glob, Write also listed"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.3",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "need current date, then add 11 days: two tools"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "FFmpeg/generate_image video agent is a course example"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Claude Opus is much more likely to recognize that a parameter is missing and ask for it."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.63.5",
+      "verdict": "replaced",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "LLMs \"dynamically direct their own processes and tool usage\""
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "gain \"ground truth\" from the environment at each step"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.2",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "gain \"ground truth\" from the environment at each step",
+      "note": "reading main.py before editing is environment inspection"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.3",
+      "verdict": "fixed",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "quote": "Add the verification instruction to the system prompt.",
+      "note": "original said screenshots are returned automatically after every action; docs say Claude typically ends a batch with a screenshot"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.4",
+      "verdict": "removed",
+      "url": "n/a",
+      "quote": "n/a",
+      "note": "whisper.cpp/FFmpeg video-agent match is course-specific"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.4",
+      "verdict": "verified",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "quote": "Add the verification instruction to the system prompt."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.64.5",
+      "verdict": "replaced",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "quote": "Your code runs the operation and sends back a `tool_result`."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.1",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.2",
+      "verdict": "fixed",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks.",
+      "note": "removed unsourced \"lower success rate\" pairing"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.3",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.4",
+      "verdict": "verified",
+      "url": "self-contained",
+      "quote": "self-contained",
+      "note": "analogy: known ingredients and steps = predefined code path"
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.5",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "workflows offer predictability and consistency for well-defined tasks."
+    },
+    {
+      "questionId": "claude-with-google-cloud-s-vertex-ai.65.6",
+      "verdict": "verified",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "quote": "agents are the better option when flexibility and model-driven decision-making are needed at scale."
+    }
+  ],
+  "unresolved": [
+    "Academy lesson text unreachable (SPA); course-specific code/scenario questions were removed rather than guessed (29 removed).",
+    "Several verified items rest on fetch-tool paraphrases of anthropic.com/news/contextual-retrieval (BM25 exact-match, rank fusion, reranking latency, contextual BM25, prompt caching for contextualisation), not verbatim quotes.",
+    "Chunking strategies (size/structure/semantic) and BM25/IDF/cosine definitions have no vendor primary source: kept as self-contained definitions or generalised.",
+    "RRF k=60: only Microsoft Azure AI Search docs state it (\"such as 60\"); question phrased as that doc example.",
+    "Python SDK v2 (MCPServer) vs v1 (FastMCP) is version-fragile; 51.5 relies on py.sdk.modelcontextprotocol.io/migration.",
+    "MCP Inspector v2 UI wording: no such question exists in lessons 33-65; nothing to verify or drop.",
+    "genai.Client(vertexai=True) blank removed: current Google docs show enterprise=True / env var."
+  ]
+}

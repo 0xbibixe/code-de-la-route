@@ -1,0 +1,938 @@
+{
+  "slug": "ai-fluency-for-k-12-educators",
+  "title": "AI Fluency, pour les enseignants de la maternelle au lycée",
+  "url": "https://academy.claude.com/fr/courses/ai-fluency-for-k-12-educators",
+  "track": "ai-fluency",
+  "level": "debutant",
+  "durationMin": null,
+  "hasQuiz": true,
+  "hasBadge": true,
+  "lessonCountOfficial": 10,
+  "partial": false,
+  "lessons": [
+    {
+      "id": "ai-fluency-for-k-12-educators.0",
+      "title": "Comment ce cours a été créé",
+      "summary": "Présentation de la collaboration entre Anthropic et Teach For America : une formation fondée sur des recherches auprès d'enseignants, nourrie d'exemples de classe et testée avec des enseignants.",
+      "keyPoints": [
+        "Le cours est le fruit d'un partenariat entre Anthropic et Teach For America (TFA).",
+        "Il s'appuie sur des recherches auprès d'enseignants de la maternelle au lycée : besoins, craintes, espoirs.",
+        "TFA a apporté des exemples de classe, son expertise pédagogique et des essais d'exercices avec des enseignants.",
+        "Objectif commun : un usage de l'IA efficace, efficient, éthique et sûr."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.0.1",
+          "type": "mcq",
+          "prompt": "Avec quelle organisation Anthropic a-t-elle créé ce cours ?",
+          "explanation": "Le cours est présenté comme un partenariat entre Anthropic et Teach For America.",
+          "choices": [
+            "Teach For America, organisation de leaders de l'éducation",
+            "Un ministère national de l'Éducation et ses académies partenaires locales",
+            "Un éditeur de manuels scolaires présent dans de nombreux pays",
+            "Une plateforme de cours particuliers en ligne destinée aux lycéens"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.0.2",
+          "type": "truefalse",
+          "prompt": "Les exercices du cours ont été testés avec des enseignants pour recueillir des retours pratiques.",
+          "answer": true,
+          "explanation": "TFA a piloté des exercices avec des enseignants afin que le contenu reflète leur façon réelle d'enseigner."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.0.3",
+          "type": "blank",
+          "prompt": "TFA est une organisation de développement du ___ dont la mission est de transformer l'éducation.",
+          "options": [
+            "leadership",
+            "numérique",
+            "patrimoine",
+            "bénévolat"
+          ],
+          "answerIndex": 0,
+          "explanation": "TFA se définit comme une organisation qui trouve, forme et soutient des leaders capables de transformer l'éducation."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.0.4",
+          "type": "mcq",
+          "prompt": "Quel rôle Teach For America a-t-elle joué dans la conception du cours ?",
+          "explanation": "TFA a contribué des exemples réels de classe, son expertise pédagogique et le pilotage d'exercices avec des enseignants.",
+          "choices": [
+            "Prêter surtout sa marque pour promouvoir le cours auprès des écoles",
+            "Développer le modèle d'IA utilisé dans les exercices du cours en ligne",
+            "Apporter des exemples de classe, son expertise pédagogique et des essais",
+            "Fixer les tarifs d'accès pour les écoles partenaires du réseau"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.0.5",
+          "type": "match",
+          "prompt": "Associez chaque élément à la contribution décrite dans la leçon.",
+          "pairs": [
+            {
+              "left": "Recherches auprès d'enseignants",
+              "right": "Comprendre besoins, craintes et espoirs liés à l'IA"
+            },
+            {
+              "left": "Exemples de classe",
+              "right": "Ancrer le cours dans la pratique réelle"
+            },
+            {
+              "left": "Essais d'exercices",
+              "right": "Recueillir des retours pratiques d'enseignants"
+            }
+          ],
+          "explanation": "La leçon distingue la recherche amont, l'apport d'exemples et le test des exercices."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.0.6",
+          "type": "mcq",
+          "prompt": "Quel objectif partagé les deux organisations affichent-elles ?",
+          "explanation": "Le but est de développer la maîtrise de l'IA pour un usage efficace, efficient, éthique et sûr.",
+          "choices": [
+            "Remplacer progressivement certaines tâches des enseignants par l'IA",
+            "Aider les enseignants à utiliser l'IA de façon efficace et sûre",
+            "Convaincre toutes les écoles d'adopter un seul outil d'IA unique",
+            "Limiter l'usage de l'IA aux seuls enseignants les plus expérimentés"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.1",
+      "title": "Bienvenue dans AI Fluency pour les enseignants",
+      "summary": "Définition de la maîtrise de l'IA, présentation du cadre des 4D et de ses deux boucles, aperçu du parcours du cours et premier accès à un modèle de langage.",
+      "keyPoints": [
+        "La maîtrise de l'IA : utiliser l'IA de façon efficace, efficiente, éthique et sûre.",
+        "Les 4D : Délégation, Description, Discernement, Diligence.",
+        "Boucle Délégation-Diligence pour les décisions d'ensemble ; boucle Description-Discernement pour l'interaction.",
+        "L'expertise de l'enseignant est son plus grand atout face à l'IA."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.1.1",
+          "type": "mcq",
+          "prompt": "Comment le cours définit-il la maîtrise de l'IA ?",
+          "explanation": "La maîtrise de l'IA combine compétences pratiques, connaissances et valeurs pour un usage efficace, efficient, éthique et sûr.",
+          "choices": [
+            "Savoir programmer et entraîner ses propres modèles de langage",
+            "Connaître tous les outils d'IA existants et leurs fonctions",
+            "Éviter toute utilisation de l'IA dans la classe et l'école",
+            "L'utiliser de façon efficace, efficiente, éthique et sûre"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.1.2",
+          "type": "match",
+          "prompt": "Associez chaque élément à sa description.",
+          "pairs": [
+            {
+              "left": "Délégation-Diligence",
+              "right": "Décisions réfléchies sur quand et comment utiliser l'IA"
+            },
+            {
+              "left": "Description-Discernement",
+              "right": "Interactions itératives pour tirer plus de l'IA"
+            },
+            {
+              "left": "Compétences d'enseignant",
+              "right": "Un point de départ : vous pratiquez déjà la description et le discernement"
+            }
+          ],
+          "explanation": "Les boucles du cadre se complètent, et les enseignants ont déjà une longueur d'avance : décrire et évaluer font partie de leur métier."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.1.3",
+          "type": "truefalse",
+          "prompt": "Selon le cours, l'expertise de l'enseignant est secondaire face à celle de l'IA.",
+          "explanation": "Au contraire : la vidéo présente l'expertise pédagogique de l'enseignant comme son plus grand atout face à l'IA.",
+          "answer": false
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.1.4",
+          "type": "blank",
+          "prompt": "Pour les activités du cours, un compte ___ suffit : aucun abonnement payant n'est requis.",
+          "options": [
+            "Premium",
+            "professionnel",
+            "gratuit",
+            "institutionnel"
+          ],
+          "answerIndex": 2,
+          "explanation": "Le cours précise qu'un compte gratuit suffit pour toutes les activités."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.1.5",
+          "type": "mcq",
+          "prompt": "Un collègue pense qu'il faut être expert en informatique pour suivre ce cours. Que lui répondre ?",
+          "explanation": "Le cours valorise l'expertise pédagogique ; un compte gratuit sur un modèle de langage suffit pour les activités.",
+          "choices": [
+            "Non : votre expertise d'enseignant et un modèle de langage suffisent",
+            "Oui : il faut des bases solides en programmation et en statistiques",
+            "Oui : le cours est réservé aux enseignants de lycée spécialisés en sciences",
+            "Non, mais seulement après une formation certifiante sur l'IA"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.1.6",
+          "type": "order",
+          "prompt": "Remettez dans l'ordre la feuille de route du cours, de l'introduction aux prochaines étapes.",
+          "items": [
+            "Le cadre des 4D",
+            "Capacités et limites de l'IA",
+            "Utiliser l'IA de façon responsable",
+            "Tout relier ensemble",
+            "Prochaines étapes"
+          ],
+          "explanation": "La feuille de route avance du cadre aux capacités, à l'usage responsable, puis à la synthèse et aux prochaines étapes."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.2",
+      "title": "Le cadre des 4D",
+      "summary": "Les quatre compétences du cadre et leurs deux boucles, appliquées au quotidien d'un enseignant ; construction d'un document de contexte qui commence par vos valeurs.",
+      "keyPoints": [
+        "Délégation : décider ce qui revient à l'humain et ce qui revient à l'IA.",
+        "Diligence : assumer la responsabilité de la façon dont on utilise l'IA.",
+        "Description : communiquer clairement avec l'IA ; Discernement : évaluer de façon critique ses productions.",
+        "Les enseignants possèdent déjà ces compétences : décrire ressemble à planifier, discerner à évaluer des travaux."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.2.1",
+          "type": "match",
+          "prompt": "Associez chaque D à sa définition.",
+          "pairs": [
+            {
+              "left": "Délégation",
+              "right": "Décider ce qui est fait par l'humain ou par l'IA"
+            },
+            {
+              "left": "Diligence",
+              "right": "Assumer la responsabilité de son usage de l'IA"
+            },
+            {
+              "left": "Description",
+              "right": "Communiquer clairement avec les systèmes d'IA"
+            },
+            {
+              "left": "Discernement",
+              "right": "Évaluer de façon critique ce que produit l'IA"
+            }
+          ],
+          "explanation": "Ces quatre définitions résument le cadre tel que présenté dans la leçon."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.2.2",
+          "type": "mcq",
+          "prompt": "Selon la leçon, à quelle activité d'enseignant la Description ressemble-t-elle ?",
+          "explanation": "Décrire à l'IA ce que l'on veut rappelle la planification de leçon : résultats visés, étapes et critères de réussite.",
+          "choices": [
+            "À la surveillance d'un examen : consignes, temps, vérifications des copies",
+            "À la gestion d'un conseil de classe : tours de parole et décisions finales",
+            "À l'accueil des parents : tonalité, accessibilité, calendrier des rencontres",
+            "À la planification d'une leçon : objectifs, étapes, critères de réussite"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.2.3",
+          "type": "truefalse",
+          "prompt": "Le Discernement ressemble à l'évaluation de travaux d'élèves ou de supports pédagogiques, le collaborateur étant ici une IA.",
+          "answer": true,
+          "explanation": "La leçon souligne que les enseignants exercent déjà cette compétence ; ce qui change, c'est qui produit le travail évalué."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.2.4",
+          "type": "blank",
+          "prompt": "La boucle Délégation-Diligence concerne les décisions de ___ niveau, tandis que Description-Discernement concerne les interactions quotidiennes.",
+          "options": [
+            "bas",
+            "haut",
+            "moyen",
+            "technique"
+          ],
+          "answerIndex": 1,
+          "explanation": "La première boucle porte sur les décisions d'ensemble, la seconde sur le travail au fil des échanges."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.2.5",
+          "type": "mcq",
+          "prompt": "Vous construisez votre document de contexte. Que faut-il éviter d'y inclure ?",
+          "explanation": "La consigne est de ne partager aucun détail identifiant des élèves dans la conversation avec l'IA.",
+          "choices": [
+            "Vos objectifs les plus ambitieux pour votre classe cette année",
+            "Votre rôle, vos contraintes et le cadre dans lequel vous enseignez",
+            "Vos valeurs d'enseignant et ce que vous voulez transmettre",
+            "Toute information permettant d'identifier des élèves"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.2.6",
+          "type": "mcq",
+          "prompt": "Dans l'exercice, par où commence le document de contexte rédigé avec l'IA ?",
+          "explanation": "La synthèse demandée à l'IA commence par vos valeurs, avant le rôle, les élèves et les objectifs.",
+          "choices": [
+            "Par la liste nominative de vos élèves et de leurs résultats",
+            "Par vos valeurs, puis votre rôle, vos élèves et vos objectifs",
+            "Par la comparaison des outils d'IA disponibles et de leurs tarifs",
+            "Par le règlement intérieur complet de votre établissement scolaire"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.3",
+      "title": "Explorez !",
+      "summary": "Explorateur d'indicateurs : des comportements concrets de maîtrise de l'IA répartis entre les quatre compétences, avec des exemples de formulations et des pistes à essayer en classe.",
+      "keyPoints": [
+        "L'explorateur regroupe quatre compétences : Description, Délégation, Discernement, Diligence.",
+        "Chaque indicateur est illustré par des exemples de phrases d'enseignant et des pistes à essayer.",
+        "Description : définir le public, le format, le ton, découper la tâche, donner des exemples, fixer des limites.",
+        "Après au moins trois allers-retours sans progrès, mieux vaut s'arrêter et reformuler son besoin."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.3.1",
+          "type": "mcq",
+          "prompt": "Dans l'explorateur, lequel de ces gestes illustre la Description plutôt qu'une autre compétence ?",
+          "explanation": "Définir le public, le format ou le ton fait partie des indicateurs de Description ; les autres gestes relèvent du Discernement, de la Diligence et de la Délégation.",
+          "choices": [
+            "Préciser que le texte vise des élèves de 7e année, de niveaux de lecture variés",
+            "Vérifier une explication scientifique dans le manuel avant de l'utiliser",
+            "Retirer les noms des élèves avant de téléverser un tableur",
+            "Écrire soi-même les commentaires du bulletin, car on connaît les élèves"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.3.2",
+          "type": "match",
+          "prompt": "Associez chaque exemple de formulation à la compétence qu'il illustre.",
+          "explanation": "Chaque compétence de l'explorateur est illustrée par des phrases d'enseignant : cadrer le comportement de l'IA (Description), consulter avant d'agir (Délégation), vérifier le raisonnement (Discernement), protéger les données (Diligence).",
+          "pairs": [
+            {
+              "left": "« Agis comme un coach pédagogique et pose-moi des questions avant de rédiger. »",
+              "right": "Description"
+            },
+            {
+              "left": "« Avant de commencer, quelle approche pour différencier ce texte en trois niveaux ? »",
+              "right": "Délégation"
+            },
+            {
+              "left": "« Explique-moi le lien entre cette activité et la norme visée. »",
+              "right": "Discernement"
+            },
+            {
+              "left": "« Je remplace les noms par Élève 1, Élève 2 avant de téléverser. »",
+              "right": "Diligence"
+            }
+          ]
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.3.3",
+          "type": "truefalse",
+          "prompt": "Dans l'explorateur, la Diligence inclut le fait d'être honnête sur le rôle de l'IA dans son travail quand cela compte.",
+          "explanation": "Un indicateur de Diligence est d'être honnête sur le rôle de l'IA, par exemple en précisant qu'on a vérifié un brouillon généré.",
+          "answer": true
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.3.4",
+          "type": "truefalse",
+          "prompt": "Quand un échange tourne en rond après plusieurs allers-retours, l'explorateur conseille de relancer l'IA sans rien changer.",
+          "explanation": "Après au moins trois allers-retours sans progrès, il vaut mieux s'arrêter et reformuler ce dont on a réellement besoin.",
+          "answer": false
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.3.5",
+          "type": "mcq",
+          "prompt": "Vous avez fait au moins trois allers-retours avec l'IA sans progresser. Que suggère l'explorateur ?",
+          "explanation": "C'est un indicateur de Discernement : évaluer si l'on progresse vraiment avec l'IA, et reformuler sinon.",
+          "choices": [
+            "Relancer la même demande mot pour mot jusqu'à un meilleur résultat",
+            "Laisser l'IA décider seule de la direction à prendre ensuite",
+            "S'arrêter et reformuler ce dont vous avez réellement besoin",
+            "Abandonner l'outil et ne plus l'utiliser pour cette tâche"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.3.6",
+          "type": "blank",
+          "prompt": "Avant de recourir à l'IA, on se demande si la tâche exige sa voix, son ___ ou sa relation avec la personne concernée.",
+          "explanation": "Indicateur de Délégation : reconnaître quand une tâche n'est pas faite pour l'IA, parce qu'elle demande votre voix, votre jugement ou votre relation.",
+          "options": [
+            "autorité",
+            "jugement",
+            "ancienneté",
+            "matériel"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.4",
+      "title": "Capacités et limites de l'IA",
+      "summary": "Ce qu'est l'IA générative, comment elle est entraînée, ses forces actuelles et ses limites (date limite de connaissances, hallucinations, fenêtre de contexte, raisonnement complexe).",
+      "keyPoints": [
+        "L'IA générative crée de nouveaux contenus (texte, images, code) au lieu de seulement retrouver des données.",
+        "Entraînement massif puis ajustement expliquent la polyvalence et l'assurance parfois trompeuse.",
+        "Limites : date limite de connaissances, hallucinations, fenêtre de contexte, raisonnement complexe.",
+        "Les meilleures utilisations associent les forces humaines et celles de l'IA."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.4.1",
+          "type": "mcq",
+          "prompt": "Qu'est-ce qui distingue l'IA générative d'autres formes d'IA ?",
+          "explanation": "L'IA générative produit des contenus nouveaux : texte, images, code.",
+          "choices": [
+            "Elle ne produit que des images, jamais de texte ni de code écrit",
+            "Elle fonctionne sans entraînement préalable sur des données textuelles",
+            "Elle garantit des réponses exactes et à jour sur tout sujet",
+            "Elle crée de nouveaux contenus au lieu de seulement retrouver des données"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.4.2",
+          "type": "truefalse",
+          "prompt": "Une IA peut paraître très sûre d'elle tout en se trompant.",
+          "answer": true,
+          "explanation": "La leçon explique que l'entraînement conduit à une assurance apparente qui ne garantit pas l'exactitude."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.4.3",
+          "type": "blank",
+          "prompt": "Une affirmation inventée ou inexacte produite avec aplomb par un modèle s'appelle une ___.",
+          "options": [
+            "paraphrase",
+            "extrapolation",
+            "hallucination",
+            "approximation"
+          ],
+          "answerIndex": 2,
+          "explanation": "Les hallucinations sont des contenus inventés ou inexacts, une limite majeure de l'IA générative."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.4.4",
+          "type": "match",
+          "prompt": "Associez chaque limite à sa description.",
+          "pairs": [
+            {
+              "left": "Date limite de connaissances",
+              "right": "Le modèle ignore ce qui s'est passé après son entraînement"
+            },
+            {
+              "left": "Fenêtre de contexte",
+              "right": "La quantité de texte traitable en une fois est limitée"
+            },
+            {
+              "left": "Hallucination",
+              "right": "Contenu inventé présenté comme vrai"
+            },
+            {
+              "left": "Raisonnement complexe",
+              "right": "La performance peut baisser sur de longues chaînes de logique"
+            }
+          ],
+          "explanation": "Ces quatre limites sont citées dans la leçon comme repères pour savoir quand vérifier."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.4.5",
+          "type": "mcq",
+          "prompt": "Vous demandez à une IA le calendrier officiel des examens de cette année et une norme récemment révisée. Que faire ?",
+          "explanation": "L'exercice « tester les limites » vise à voir si l'IA signale une possible information périmée.",
+          "choices": [
+            "Vérifier auprès de sources officielles, en notant si l'IA signale un doute",
+            "Faire confiance à la réponse, car les modèles sont à jour en continu",
+            "Redemander plusieurs fois jusqu'à obtenir deux fois la même réponse",
+            "Éviter désormais toute question liée à l'actualité ou aux normes"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.4.6",
+          "type": "mcq",
+          "prompt": "Dans l'exercice sur les hallucinations, que demande-t-on à l'IA ?",
+          "explanation": "On demande 2 ou 3 ressources précises (livre, vidéo, programme) puis on contrôle qu'au moins une existe réellement.",
+          "choices": [
+            "Deux ou trois ressources précises, à vérifier ensuite",
+            "Un résumé détaillé de ses propres erreurs passées pour les corriger ensuite",
+            "La liste complète des ressources officielles de l'année en cours dans la région",
+            "Une prévision détaillée des résultats futurs de toute la classe cette année"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.5",
+      "title": "Créer des résultats IA de haute qualité",
+      "summary": "La boucle Description-Discernement pour produire des supports différenciés : décrire avec précision le contexte, évaluer l'exactitude et le niveau, puis itérer par des demandes de révision spécifiques.",
+      "keyPoints": [
+        "Description : formuler sa vision assez clairement pour que le modèle puisse agir.",
+        "Discernement : juger qualité, pertinence et biais, et nourrir la demande suivante.",
+        "L'itération est normale : le premier prompt atteint rarement la cible.",
+        "Téléverser ses propres documents aide l'IA à coller à votre ton et à votre exigence."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.5.1",
+          "type": "mcq",
+          "prompt": "Quelle demande de révision correspond le mieux à l'esprit de la leçon ?",
+          "explanation": "La leçon encourage des demandes de révision concrètes plutôt que vagues.",
+          "choices": [
+            "« Fais-le mieux, je ne suis pas satisfait de cette version. »",
+            "« Recommence tout depuis le début sans rien changer à la demande. »",
+            "« Raccourcis les consignes et ajoute un repère visuel à chaque étape. »",
+            "« Rends-le plus agréable et plus professionnel pour mes collègues. »"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.5.2",
+          "type": "truefalse",
+          "prompt": "Le Discernement est facultatif lorsque l'IA produit un texte bien rédigé.",
+          "answer": false,
+          "explanation": "Le Discernement est essentiel : il faut vérifier l'exactitude et signaler les affirmations à contrôler, surtout quand la précision compte."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.5.3",
+          "type": "blank",
+          "prompt": "Pour qu'une IA s'aligne sur votre ton et votre niveau d'exigence, vous pouvez lui fournir vos ___ existants, comme plans d'unité ou grilles d'évaluation.",
+          "options": [
+            "relevés bancaires",
+            "documents",
+            "bulletins d'élèves",
+            "courriels privés"
+          ],
+          "answerIndex": 1,
+          "explanation": "Téléverser plans d'unité, grilles et bons exemples aide l'IA à s'ajuster à votre manière de travailler."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.5.4",
+          "type": "mcq",
+          "prompt": "Mme Okafor, professeure de sciences en 7e année, reçoit un texte informatif différencié rédigé par l'IA. Que fait-elle d'abord ?",
+          "explanation": "Dans l'exemple, la professeure évalue le texte avec son expertise de contenu avant de le réviser.",
+          "choices": [
+            "Elle le distribue aussitôt, le texte venant d'un outil d'IA fiable",
+            "Elle le fait d'abord corriger par un élève avant de s'en servir",
+            "Elle le rejette sans le lire, par principe de précaution générale",
+            "Elle vérifie exactitude, niveau et adéquation grâce à son expertise"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.5.5",
+          "type": "order",
+          "prompt": "Ordonnez le cycle Description-Discernement.",
+          "items": [
+            "Décrire votre objectif et le contexte",
+            "Obtenir une première production",
+            "Juger qualité, niveau et biais",
+            "Rédiger une demande de révision précise"
+          ],
+          "explanation": "Le cycle va de la description à la production, au jugement, puis à une nouvelle description affinée."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.5.6",
+          "type": "match",
+          "prompt": "Associez chaque question de la liste de contrôle à ce qu'elle évalue.",
+          "pairs": [
+            {
+              "left": "Le contenu est-il exact pour ma matière ?",
+              "right": "Exactitude"
+            },
+            {
+              "left": "Le vocabulaire clé est-il introduit et soutenu ?",
+              "right": "Niveau"
+            },
+            {
+              "left": "Cela sert-il l'usage prévu par les élèves ?",
+              "right": "Adéquation à l'usage"
+            }
+          ],
+          "explanation": "La checklist de la leçon couvre exactitude, niveau et adéquation à l'usage pédagogique."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.6",
+      "title": "Éthique et utilisation responsable de l'IA",
+      "summary": "La boucle Délégation-Diligence appliquée aux données d'élèves : tensions éthiques (dépendance, biais, équité, etc.), outils approuvés par le district et rédaction d'engagements personnels.",
+      "keyPoints": [
+        "Des lois comme FERPA s'appliquent aux outils d'IA : n'utiliser que des outils approuvés pour les données d'élèves.",
+        "Les politiques ne couvrent pas tout : le jugement professionnel reste nécessaire.",
+        "Tensions à nommer : dépendance, désocialisation, biais, autonomie des élèves, équité d'accès, impact environnemental.",
+        "Les engagements éthiques sont personnels et se révisent dans le temps."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.6.1",
+          "type": "mcq",
+          "prompt": "Vous voulez que l'IA vous aide à analyser des résultats d'élèves. Que recommande la leçon ?",
+          "explanation": "Des lois comme FERPA s'appliquent aux outils d'IA : on utilise des outils approuvés pour toute information sur les élèves.",
+          "choices": [
+            "Utiliser n'importe quel outil gratuit, en supprimant les prénoms ensuite",
+            "Renoncer à toute analyse de données pour écarter les risques légaux",
+            "N'utiliser que des outils approuvés par le district pour ces données",
+            "Laisser l'IA décider elle-même quels élèves méritent un accompagnement"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.6.2",
+          "type": "truefalse",
+          "prompt": "Les politiques officielles couvrent tous les cas, ce qui dispense du jugement professionnel.",
+          "answer": false,
+          "explanation": "La leçon souligne que les politiques ne couvriront pas toutes les zones grises et que l'enseignant devra décider."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.6.3",
+          "type": "blank",
+          "prompt": "Dans la boucle, la ___ consiste à vérifier la production, être transparent sur le rôle de l'IA et assumer le résultat final.",
+          "options": [
+            "Diligence",
+            "Description",
+            "Distribution",
+            "Duplication"
+          ],
+          "answerIndex": 0,
+          "explanation": "La Diligence regroupe vérification, transparence et responsabilité du résultat final."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.6.4",
+          "type": "match",
+          "prompt": "Associez chaque tension éthique à la question qu'elle pose.",
+          "pairs": [
+            {
+              "left": "Dépendance",
+              "right": "L'IA remplace-t-elle une réflexion que l'élève devrait faire ?"
+            },
+            {
+              "left": "Biais",
+              "right": "L'IA renforce-t-elle des stéréotypes ou des inégalités ?"
+            },
+            {
+              "left": "Équité d'accès",
+              "right": "Qui profite de l'IA et qui en est exclu ?"
+            },
+            {
+              "left": "Autonomie des élèves",
+              "right": "Qui décide de l'usage : élève, enseignant ou système ?"
+            }
+          ],
+          "explanation": "Ces tensions figurent parmi celles que la leçon invite à nommer."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.6.5",
+          "type": "mcq",
+          "prompt": "Que signifie « rédiger ses engagements éthiques » dans la leçon ?",
+          "explanation": "La leçon insiste sur un positionnement personnel qu'aucun outil ne peut produire, à réviser au fil du temps.",
+          "choices": [
+            "Recopier telle quelle la charte d'un autre établissement scolaire",
+            "Faire signer à vos élèves une charte entièrement rédigée par l'IA",
+            "Demander à l'IA de définir vos valeurs éthiques à votre place",
+            "Compléter des phrases en vos mots, dont ce que vous ne déléguerez pas"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.6.6",
+          "type": "order",
+          "prompt": "Ordonnez la démarche pour une décision de délégation de données.",
+          "items": [
+            "Décider à l'avance ce qui vaut d'être confié à l'IA (tâche, outil, données)",
+            "Utiliser l'IA sur cette tâche",
+            "Vérifier la production par rapport à ce que vous savez",
+            "Assumer le résultat et être transparent sur le rôle de l'IA"
+          ],
+          "explanation": "La boucle va de la décision de délégation à la vérification puis à la responsabilité assumée."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.7",
+      "title": "La constitution de l'IA, la pédagogie, et vous",
+      "summary": "Les modèles d'IA ont des personnalités différentes, adaptées à des tâches différentes. L'enseignant rédige un document de valeurs (intentions, principes, limites) : l'IA n'est pas la pédagogie, c'est vous.",
+      "keyPoints": [
+        "Différents modèles d'IA ont différentes personnalités et conviennent à différentes tâches.",
+        "Dire clairement ce que l'on fera et ne fera pas avec l'IA aide à tenir ses lignes rouges.",
+        "Le document de valeurs comprend trois sections : intentions, principes et limites.",
+        "L'IA n'est pas la pédagogie : vos valeurs vous gardent aux commandes."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.7.1",
+          "type": "mcq",
+          "prompt": "Quelles sont les trois sections du document de valeurs demandé ?",
+          "explanation": "Le document de valeurs est structuré en intentions, principes et limites.",
+          "choices": [
+            "Budget, calendrier et outils retenus",
+            "Intentions, principes et limites",
+            "Objectifs, évaluations et bulletins",
+            "Problèmes, solutions et échéances"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.7.2",
+          "type": "truefalse",
+          "prompt": "Tous les modèles d'IA ont la même personnalité et conviennent à toutes les tâches.",
+          "answer": false,
+          "explanation": "La leçon souligne que les modèles diffèrent et qu'il faut associer le bon modèle à la bonne tâche."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.7.3",
+          "type": "blank",
+          "prompt": "La leçon rappelle : « L'IA n'est pas la ___ ; c'est vous. »",
+          "options": [
+            "classe",
+            "technologie",
+            "règle",
+            "pédagogie"
+          ],
+          "answerIndex": 3,
+          "explanation": "Le message clé est que l'enseignant, ses valeurs et son jugement incarnent la pédagogie."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.7.4",
+          "type": "mcq",
+          "prompt": "Votre document de valeurs doit comporter un élément particulier. Lequel ?",
+          "explanation": "La leçon demande 2 ou 3 règles et le type de travail que l'on fera toujours soi-même.",
+          "choices": [
+            "Le nom de votre fournisseur d'IA préféré et son abonnement",
+            "Le type de travail que vous ferez toujours vous-même",
+            "La liste des tarifs d'abonnement de chaque outil utilisé",
+            "L'identité des élèves qui rencontrent le plus de difficultés"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.7.5",
+          "type": "mcq",
+          "prompt": "Quelle démarche est proposée pour garder ses valeurs à jour ?",
+          "explanation": "Parmi les pistes : suivre des voix fiables, revoir les directives du district chaque semestre, débriefer avec des collègues, tester les nouveaux outils en contexte à faible risque.",
+          "choices": [
+            "Relire les directives chaque semestre, en parler à des collègues",
+            "Les rédiger une fois pour toutes puis ne plus jamais y revenir",
+            "Les confier entièrement à l'IA pour qu'elle les actualise seule",
+            "Les remplacer à chaque apparition d'un nouvel outil sur le marché"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.7.6",
+          "type": "match",
+          "prompt": "Associez chaque étape à son objectif.",
+          "pairs": [
+            {
+              "left": "Demander à l'IA une première version",
+              "right": "Obtenir un document court, clair et structuré en trois sections"
+            },
+            {
+              "left": "Relire et corriger",
+              "right": "Faire en sorte que le document vous ressemble"
+            },
+            {
+              "left": "Comparer avec un collègue",
+              "right": "Voir comment contexte et rôle façonnent les valeurs"
+            }
+          ],
+          "explanation": "L'exercice demande à l'IA une version structurée, que vous relisez pour qu'elle vous ressemble, puis que vous comparez avec un collègue."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.8",
+      "title": "Tout relier ensemble",
+      "summary": "Appliquer les quatre D à une vraie tâche, de bout en bout, en passant de l'un à l'autre selon les besoins et en assumant pleinement la responsabilité du processus et du résultat.",
+      "keyPoints": [
+        "Le flux de travail complet applique Délégation, Description, Discernement et Diligence à une tâche réelle.",
+        "Une tâche n'est pas terminée simplement parce que l'IA a terminé.",
+        "La compétence visée est la maîtrise du processus, pas seulement du résultat.",
+        "Bien utilisés, les quatre D deviennent presque invisibles."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.8.1",
+          "type": "mcq",
+          "prompt": "Que signifie « une tâche n'est pas terminée parce que l'IA a terminé » ?",
+          "explanation": "L'enseignant reste dans la boucle : décider, évaluer, compléter et assumer.",
+          "choices": [
+            "L'IA termine seule : le travail humain n'est plus requis ensuite",
+            "Il faut relancer l'IA jusqu'à ce qu'elle se déclare satisfaite",
+            "L'enseignant doit encore évaluer, ajuster et assumer le résultat",
+            "Seul un collègue peut valider une tâche réalisée avec l'IA"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.8.2",
+          "type": "truefalse",
+          "prompt": "Avant de commencer, il est conseillé de définir ce que « terminé » veut dire et quelles parties resteront de votre ressort.",
+          "answer": true,
+          "explanation": "L'exercice demande de préciser ce que l'IA peut faire et ce qui reste à l'enseignant avant d'engager le travail."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.8.3",
+          "type": "blank",
+          "prompt": "Avant de lancer la tâche, il faut confirmer que toutes les données d'élèves ont été ___.",
+          "options": [
+            "exportées",
+            "retirées",
+            "archivées",
+            "synchronisées"
+          ],
+          "answerIndex": 1,
+          "explanation": "La consigne est de retirer toute donnée d'élèves, de collègues ou d'employés et de choisir un outil approprié."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.8.4",
+          "type": "mcq",
+          "prompt": "Lequel de ces éléments fait partie des notes à prendre pendant le flux de travail ?",
+          "explanation": "On note la demande, les forces et faiblesses de la production, les choix opérés et l'apport propre de l'enseignant.",
+          "choices": [
+            "Le nombre de mots produits par l'IA à chaque nouvelle réponse",
+            "Le temps de réponse de l'outil à chacune de vos requêtes",
+            "Le nom du modèle utilisé et sa version à chaque essai",
+            "Ce que vous avez gardé, modifié ou rejeté, et pourquoi"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.8.5",
+          "type": "mcq",
+          "prompt": "Votre production est prête et vous hésitez à la signer. Quelle question est dans l'esprit de la leçon ?",
+          "explanation": "La leçon invite à se demander si l'on mettrait son nom au résultat et s'il faut être transparent sur sa production.",
+          "choices": [
+            "L'IA a-t-elle utilisé beaucoup de mots pour répondre ?",
+            "Quel est le meilleur moment de la semaine pour l'envoyer ?",
+            "Dois-je dévoiler comment ce travail a été produit ?",
+            "L'IA serait-elle satisfaite du résultat que je présente ?"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.8.6",
+          "type": "order",
+          "prompt": "Ordonnez les parties de l'exercice de bout en bout.",
+          "items": [
+            "Choisir une tâche réelle et définir « terminé »",
+            "Réaliser le flux complet avec l'IA en prenant des notes",
+            "Débriefer sur la place de chaque D",
+            "Partager son journal avec un collègue"
+          ],
+          "explanation": "L'exercice enchaîne choix de tâche, réalisation annotée, débriefing et partage du processus."
+        }
+      ]
+    },
+    {
+      "id": "ai-fluency-for-k-12-educators.9",
+      "title": "Clôture et enrichissement",
+      "summary": "Récapitulation du cadre des 4D comme boucle durable, ressources pour continuer (bibliothèque de cas d'usage) et un dernier exercice : construire quelque chose pour résoudre un problème de votre pratique.",
+      "keyPoints": [
+        "Le cadre des 4D est une boucle, pas un processus linéaire.",
+        "Des modèles de la bibliothèque de cas d'usage guident des tâches courantes d'enseignement.",
+        "Votre badge peut ouvrir la discussion dans votre école.",
+        "Dernier exercice : concevoir un outil qui résout un problème précis de votre pratique."
+      ],
+      "questions": [
+        {
+          "id": "ai-fluency-for-k-12-educators.9.1",
+          "type": "mcq",
+          "prompt": "Pourquoi dit-on que le cadre des 4D est une boucle ?",
+          "explanation": "Le cadre est une boucle, pas une ligne : on peut passer de la Délégation à la Description, puis au Discernement, et revenir à la Délégation.",
+          "choices": [
+            "On circule d'un D à l'autre, en revenant en arrière si besoin",
+            "Il faut refaire entièrement le cycle complet à chaque nouvelle leçon",
+            "Le cadre est conçu pour ne jamais aboutir à un résultat final concret",
+            "Les quatre D doivent toujours rester dans un ordre strictement fixe"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.9.2",
+          "type": "truefalse",
+          "prompt": "Le dernier exercice consiste à construire quelque chose qui résout un problème de votre pratique, et pas seulement à accomplir une tâche avec l'IA.",
+          "answer": true,
+          "explanation": "La leçon fait passer de l'usage de l'IA pour une tâche à la conception de quelque chose qui résout un problème."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.9.3",
+          "type": "mcq",
+          "prompt": "Quelle amorce la leçon propose-t-elle pour identifier le problème à résoudre ?",
+          "explanation": "L'exercice suggère des amorces comme « J'aimerais qu'il existe... » ou « Je passe trop de temps sur... ».",
+          "choices": [
+            "« Je passe trop de temps sur... »",
+            "« Mon élève préféré est... »",
+            "« Le règlement précise que... »",
+            "« L'IA devrait me remplacer pour... »"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.9.4",
+          "type": "mcq",
+          "prompt": "Dans la première version de votre outil, que vérifie le Discernement ?",
+          "explanation": "Le Discernement consiste à tester : l'outil résout-il réellement le problème, et jusqu'à quel point ?",
+          "choices": [
+            "Si l'interface est élégante et agréable à utiliser en classe",
+            "Si le nombre d'utilisateurs potentiels est suffisamment élevé",
+            "S'il résout vraiment le problème, dans quelle mesure et comment",
+            "Si le coût de l'outil reste inférieur à celui d'un manuel"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.9.5",
+          "type": "match",
+          "prompt": "Associez chaque D à la question guide du dernier exercice.",
+          "pairs": [
+            {
+              "left": "Délégation",
+              "right": "Qu'est-ce qui doit rester humain ?"
+            },
+            {
+              "left": "Description",
+              "right": "L'objectif et le public sont-ils clairs ?"
+            },
+            {
+              "left": "Discernement",
+              "right": "Cela résout-il le problème ?"
+            },
+            {
+              "left": "Diligence",
+              "right": "Le présenterais-je tel quel aux élèves ou collègues ?"
+            }
+          ],
+          "explanation": "Chaque D a sa question guide dans la première version de l'outil."
+        },
+        {
+          "id": "ai-fluency-for-k-12-educators.9.6",
+          "type": "mcq",
+          "prompt": "À quoi la leçon propose-t-elle d'utiliser votre badge de complétion ?",
+          "explanation": "Le cours invite à partager le badge pour ouvrir la conversation sur la maîtrise de l'IA dans l'école.",
+          "choices": [
+            "À remplacer officiellement votre diplôme d'enseignant ou une certification",
+            "À lancer des discussions sur la maîtrise de l'IA dans votre école",
+            "À obtenir un accès gratuit et durable à tous les outils d'IA",
+            "À vous dispenser de toute formation complémentaire sur l'IA"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  ]
+}

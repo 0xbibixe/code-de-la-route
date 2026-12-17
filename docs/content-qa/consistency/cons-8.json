@@ -1,0 +1,240 @@
+[
+  {
+    "lessonId": "claude-101.1",
+    "field": "keyPoints",
+    "before": "Fichiers acceptés : PDF, DOCX, CSV, TXT et images courantes (PNG, JPEG)",
+    "after": "Fichiers acceptés : PDF, CSV, documents, images et autres formats courants",
+    "reason": "Exact format list not supported by lesson quote (\"PDF, CSV, docs, and more\"); generalised"
+  },
+  {
+    "lessonId": "claude-101.2",
+    "field": "keyPoints",
+    "before": "Les 4D : délégation, description, discernement, démarche responsable",
+    "after": "Les 4D : délégation, description, discernement, diligence",
+    "reason": "Fourth AI Fluency competency is Diligence (matches fixed question)"
+  },
+  {
+    "lessonId": "claude-101.5",
+    "field": "keyPoints",
+    "before": "Export possible : .pptx, PDF, HTML, Google Slides, Google Docs, .docx",
+    "after": "Export possible vers d'autres formats, dont Google Slides et Google Docs",
+    "reason": "Full format list not supported by verification quote (only \"Export to Google\"); generalised"
+  },
+  {
+    "lessonId": "claude-101.6",
+    "field": "keyPoints",
+    "before": "Prérequis : activer « Créer et modifier des fichiers » (Paramètres > Capacités)",
+    "after": "Prérequis : activer l'exécution de code et la création de fichiers dans les paramètres",
+    "reason": "Lesson quote names \"Code execution and file creation\"; exact UI label unsupported"
+  },
+  {
+    "lessonId": "claude-101.9",
+    "field": "keyPoints",
+    "before": "Une exécution prend quelques minutes ou plus",
+    "after": "Une exécution est plus longue qu'une réponse classique",
+    "reason": "Duration claim unsupported; generalised"
+  },
+  {
+    "lessonId": "claude-101.11",
+    "field": "keyPoints",
+    "before": "Claude Design : prototypes interactifs depuis une description, un croquis ou une capture",
+    "after": "Claude Design : prototypes depuis une description, un croquis ou une capture, dans toute conversation",
+    "reason": "Standalone Claude Design closed Dec 14 2026 (fixed question 101.11.5); it works inside conversations"
+  },
+  {
+    "lessonId": "claude-101.11",
+    "field": "summary",
+    "before": "Claude.ai n'est qu'une interface : Claude Code, Claude dans Slack, Claude Design, Claude pour Microsoft 365 et Claude in Chrome l'apportent dans d'autres environnements de travail.",
+    "after": "Claude.ai n'est qu'une interface : Claude Code, Claude dans Slack, Claude pour Microsoft 365 et Claude in Chrome l'apportent ailleurs ; Claude Design, lui, s'utilise désormais dans les conversations.",
+    "reason": "Standalone Claude Design closed Dec 14 2026 (fixed question 101.11.5)"
+  },
+  {
+    "course": "claude-101",
+    "unchanged": 7
+  },
+  {
+    "lessonId": "claude-code-101.1",
+    "field": "summary",
+    "before": "des outils et quatre modes de permission configurables.",
+    "after": "des outils et plusieurs modes de permission configurables.",
+    "reason": "Docs list more than four modes (manual, accept edits, plan, auto, dontAsk, bypass)",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  },
+  {
+    "lessonId": "claude-code-101.1",
+    "field": "keyPoints",
+    "before": "Quatre modes : manuel, accepter les modifications, plan, auto",
+    "after": "Modes courants : manuel, accepter les modifications, plan, auto",
+    "reason": "Docs list more than four modes",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  },
+  {
+    "lessonId": "claude-code-101.2",
+    "field": "keyPoints",
+    "before": "Web : claude.ai/code, limité aux dépôts GitHub",
+    "after": "Web : claude.ai/code, conçu pour les dépôts GitHub",
+    "reason": "Docs say GitHub is the main path, other hosts have platform restrictions rather than a hard limit",
+    "url": "https://code.claude.com/docs/en/claude-code-on-the-web"
+  },
+  {
+    "lessonId": "claude-code-101.4",
+    "field": "keyPoints",
+    "before": "Explorer et planifier en mode plan : Claude ne peut pas modifier de fichiers",
+    "after": "Explorer et planifier en mode plan : pas de modification de fichiers avant votre accord",
+    "reason": "Fixed question: file-tool edits blocked until approval; shell exploration allowed",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  },
+  {
+    "course": "claude-code-101",
+    "unchanged": 8
+  },
+  {
+    "lessonId": "claude-code-in-action.3",
+    "field": "summary",
+    "before": "Le classificateur du mode auto contrôle l'intention, pas la justesse du code.",
+    "after": "Le classificateur du mode auto vérifie l'alignement des actions avec votre demande.",
+    "reason": "\"Never checks code correctness\" is unsourced (fixed question 7); docs say classifier checks alignment with the request",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  },
+  {
+    "lessonId": "claude-code-in-action.3",
+    "field": "keyPoints",
+    "before": "Il vérifie l'intention, pas l'exactitude : associer un hook Stop qui lance les tests",
+    "after": "Il vérifie l'alignement avec la demande ; pour exiger des tests réussis, un hook Stop",
+    "reason": "Same as above; docs: enforcing a passing typecheck is a job for a Stop hook",
+    "url": "https://code.claude.com/docs/en/permission-modes"
+  },
+  {
+    "lessonId": "claude-code-in-action.5",
+    "field": "keyPoints",
+    "before": "--bare ignore hooks, skills, plugins, MCP et CLAUDE.md",
+    "after": "--bare ignore hooks, skills, sous-agents, MCP, mémoire auto et CLAUDE.md",
+    "reason": "\"plugins\" not in the documented --bare skip list (fixed question 5.3)",
+    "url": "https://code.claude.com/docs/en/headless"
+  },
+  {
+    "lessonId": "claude-code-in-action.6",
+    "field": "keyPoints",
+    "before": "Il commente les pull requests mais n'approuve, ne bloque et ne corrige rien",
+    "after": "Il commente les pull requests mais n'approuve ni ne bloque rien",
+    "reason": "Docs only state a review does not approve or block the PR; \"corrige\" unsourced",
+    "url": "https://code.claude.com/docs/en/code-review"
+  },
+  {
+    "lessonId": "introduction-to-subagents.0",
+    "field": "keyPoints",
+    "before": "Contexte séparé : prompt système personnalisé + description de tâche écrite par l'agent parent",
+    "after": "Contexte isolé : le subagent ne voit pas l'historique de votre conversation",
+    "reason": "Fixed question: subagent also loads CLAUDE.md and project memory, so \"system prompt + task description only\" was too absolute",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  },
+  {
+    "lessonId": "introduction-to-subagents.1",
+    "field": "summary",
+    "before": "(name, description, tools, model, color)",
+    "after": "(par ex. name, description, tools, model)",
+    "reason": "Frontmatter has more fields than listed; present as examples",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  },
+  {
+    "lessonId": "introduction-to-subagents.2",
+    "field": "keyPoints",
+    "before": "Limiter les outils réduit les effets de bord",
+    "after": "Limiter les outils réduit les effets de bord (Bash permet encore de modifier des fichiers)",
+    "reason": "Fixed question 2: tool restriction caveat, Bash can still change files",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  },
+  {
+    "lessonId": "introduction-to-subagents.3",
+    "field": "summary",
+    "before": "Évitez personas d'experts, pipelines séquentiels et exécuteurs de tests.",
+    "after": "Évitez les pipelines séquentiels dont les phases partagent beaucoup de contexte.",
+    "reason": "Docs list running tests as a good subagent use; persona anti-pattern removed from questions as unsourced",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  },
+  {
+    "lessonId": "introduction-to-subagents.3",
+    "field": "keyPoints",
+    "before": "Anti-patrons : personas d'expert, pipelines séquentiels, subagent exécuteur de tests",
+    "after": "À éviter : pipelines séquentiels dont les phases partagent beaucoup de contexte",
+    "reason": "Docs recommend subagents for running tests (high-volume output); sequential phases belong in main conversation",
+    "url": "https://code.claude.com/docs/en/sub-agents"
+  },
+  {
+    "course": "introduction-to-subagents",
+    "unchanged": 0
+  },
+  {
+    "lessonId": "introduction-to-agent-skills.0",
+    "field": "keyPoints",
+    "before": "SKILL.md contient un frontmatter YAML (name, description) puis les instructions",
+    "after": "SKILL.md contient un frontmatter YAML (description recommandée, name facultatif) puis les instructions",
+    "reason": "Fixed question: in Claude Code all frontmatter fields are optional, description recommended, name defaults to directory name",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "lessonId": "introduction-to-agent-skills.1",
+    "field": "keyPoints",
+    "before": "Le name doit correspondre au nom du répertoire",
+    "after": "Le name, facultatif, reprend par défaut le nom du répertoire",
+    "reason": "Claude Code docs: name defaults to the directory name (open spec requires a match, but it is not mandatory in Claude Code)",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "lessonId": "introduction-to-agent-skills.3",
+    "field": "keyPoints",
+    "before": "Les subagents travaillent dans un contexte séparé ; les Skills enrichissent la conversation courante",
+    "after": "Les subagents travaillent dans un contexte séparé ; les Skills enrichissent par défaut la conversation courante",
+    "reason": "Fixed question: with context: fork a skill can run in a subagent, so \"never isolated\" was too absolute",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "lessonId": "introduction-to-agent-skills.5",
+    "field": "keyPoints",
+    "before": "claude --debug et le journal ~/.claude/debug/ aident, mais n'indiquent pas les erreurs structurelles",
+    "after": "claude --debug et le journal de débogage aident, mais n'indiquent pas toutes les erreurs structurelles",
+    "reason": "Exact debug log path unsourced (fixed question 5); generalised",
+    "url": "https://code.claude.com/docs/en/skills"
+  },
+  {
+    "course": "introduction-to-agent-skills",
+    "unchanged": 2
+  },
+  {
+    "lessonId": "introduction-to-claude-cowork.1",
+    "field": "summary",
+    "before": "comprenez ses demandes d'autorisation : « Demander avant d'agir » par défaut, confirmation toujours exigée avant une suppression définitive.",
+    "after": "comprenez ses demandes d'autorisation : confirmation avant d'agir par défaut, et toujours avant une suppression définitive.",
+    "reason": "Mode labels vary between lesson and current docs; phrased neutrally per protocol"
+  },
+  {
+    "lessonId": "introduction-to-claude-cowork.1",
+    "field": "keyPoints",
+    "before": "Deux modes : « Demander avant d'agir » (défaut) et « Agir sans demander »",
+    "after": "Deux modes d'autorisation : demander avant d'agir (défaut) ou agir sans demander",
+    "reason": "Mode labels vary (lesson vs current Manual/Auto); phrased neutrally per protocol"
+  },
+  {
+    "lessonId": "introduction-to-claude-cowork.10",
+    "field": "keyPoints",
+    "before": "Pas de piste d'audit dans Cowork : éviter les workflows réglementés",
+    "after": "Activité Cowork absente des journaux d'audit et des exports : prudence pour les workflows réglementés",
+    "reason": "Lesson quote: activity not captured in audit logs/data exports, but Compliance API returns session transcripts; \"no audit trail\" was too absolute"
+  },
+  {
+    "course": "introduction-to-claude-cowork",
+    "unchanged": 12
+  },
+  {
+    "course": "introduction-to-claude-tag",
+    "unchanged": 11
+  },
+  {
+    "course": "deploying-claude-enterprise-with-confidence",
+    "unchanged": 14
+  },
+  {
+    "course": "claude-code-in-action",
+    "unchanged": 6
+  }
+]

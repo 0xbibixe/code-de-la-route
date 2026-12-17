@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Academy · Étincelle & motion (aperçu)</title>
+<!-- Standalone preview, no build step: open this file directly in a browser. -->
+<link rel="stylesheet" href="../src/assets/motion/keyframes.css">
+<style>
+  :root { --bg: #f4f3fb; --surface: #fff; --surface-2: #eae8f7; --text: #1b1846; --muted: #514d78; --primary: #3b31c4; --accent: #ff8a2b; --accent-ink: #a44400; --accent-soft: #ffe7d1; --ok: #0a7458; --ok-bg: #dcf2e9; --ko: #b3213e; --ko-bg: #fbe4e9; --border: #d3d0ea; color-scheme: light; }
+  [data-theme='dark'] { --bg: #121036; --surface: #1b184a; --surface-2: #252160; --text: #f1efff; --muted: #b9b5e6; --primary: #9d96ff; --accent: #ff9a45; --accent-ink: #ffb070; --accent-soft: #4a2a1c; --ok: #4fd3a6; --ok-bg: #10393a; --ko: #ff8098; --ko-bg: #4a1834; --border: #3a357e; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 32px 64px; }
+  h1 { font: 700 34px/1.1 Fraunces, Georgia, serif; margin: 8px 0 4px; }
+  h2 { font: 700 20px/1.2 Fraunces, Georgia, serif; margin: 36px 0 12px; }
+  p.lead { color: var(--muted); margin: 0 0 8px; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  button { font: inherit; font-weight: 700; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+  button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  [data-theme='dark'] button.primary { color: #121036; }
+  .appbar { display: flex; align-items: center; gap: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 10px 16px; width: fit-content; }
+  .appbar .stat { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; }
+  .appbar .streak { color: var(--accent-ink); }
+  .grid { display: grid; gap: 16px; }
+  .moods { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+  .card small { color: var(--muted); font-size: 12px; }
+  .card b { font-size: 13px; }
+  .mascot-img { color: var(--text); display: block; }
+  .emblems { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .emblems .card { padding: 10px; gap: 8px; }
+  .row3 { display: flex; gap: 6px; }
+  .achs { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .lab { grid-template-columns: repeat(3, 1fr); }
+  .stage { position: relative; height: 180px; width: 100%; display: grid; place-items: center; overflow: hidden; border-radius: 14px; background: var(--surface-2); }
+  .stage.sky { background: #2a2392; }
+  .lab .card { align-items: stretch; text-align: left; }
+  .lab .card header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .lab .card button { min-height: 36px; padding: 0 12px; font-size: 13px; }
+  .xp-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px 8px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; font-size: 22px; }
+  .xp-wrap { position: relative; }
+  .xp-gain { position: absolute; right: -6px; top: -30px; color: var(--accent-ink); font-weight: 700; font-size: 20px; opacity: 0; }
+  .feedback { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px 18px; border-radius: 18px 18px 0 0; display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; }
+  .feedback i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-style: normal; }
+  .feedback.ok { background: var(--ok-bg); color: var(--ok); } .feedback.ok i { background: var(--ok); }
+  .feedback.ko { background: var(--ko-bg); color: var(--ko); } .feedback.ko i { background: var(--ko); }
+  [data-theme='dark'] .feedback i { color: #121036; }
+  .confetti-layer, .rain-layer { position: absolute; inset: 0; pointer-events: none; }
+  .confetti-layer span { position: absolute; left: 50%; top: 50%; width: 10px; height: 5px; border-radius: 1.5px; opacity: 0; }
+  .confetti-layer span.dot { width: 8px; height: 8px; border-radius: 50%; }
+  .rain-layer img { position: absolute; top: -24px; opacity: 0; }
+  .progress { width: 80%; height: 16px; border-radius: 8px; background: var(--bg); position: relative; overflow: hidden; }
+  .progress .pa-progress-fill { height: 100%; width: 25%; border-radius: 8px; background: var(--accent); }
+  .progress .shine { position: absolute; top: 5px; left: 8px; width: 24px; height: 6px; border-radius: 3px; background: #fff; opacity: 0; }
+  .node { position: relative; width: 80px; height: 80px; }
+  .node .disc { position: absolute; inset: 0; border-radius: 50%; background: #3b31c4; display: grid; place-items: center; box-shadow: 0 6px 0 #1b1670; }
+  .node .halo { position: absolute; inset: -16px; border-radius: 50%; background: #9d96ff; opacity: 0; }
+  .node .lock { position: absolute; right: -10px; bottom: -6px; width: 32px; height: 32px; }
+  .hearts { display: flex; gap: 14px; }
+  .ring-wrap { position: relative; width: 120px; height: 120px; }
+  .ring-wrap svg { width: 120px; height: 120px; transform: rotate(-90deg); overflow: visible; }
+  .ring-wrap .check { position: absolute; inset: 0; display: grid; place-items: center; font-size: 40px; color: var(--ok); font-weight: 700; }
+  .ring-wrap .burst { position: absolute; left: 50%; top: 50%; margin: -8px 0 0 -8px; width: 16px; opacity: 0; }
+  .note { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Étincelle & motion</h1>
+  <p class="lead">Aperçu des assets de <code>src/assets/</code> et des keyframes <code>pa-*</code>. Figma : « Pocket Academy — Étincelle & Motion ».</p>
+  <div class="toolbar">
+    <button class="primary" id="replay-all" type="button">Tout rejouer</button>
+    <button id="theme" type="button" aria-pressed="false">Thème sombre</button>
+  </div>
+
+  <h2>En-tête (24 px)</h2>
+  <div class="appbar" aria-label="Exemple d'en-tête">
+    <img src="../src/assets/mascot/icon.svg" width="24" height="24" alt="Étincelle">
+    <span class="stat streak"><img class="pa-anim-flame" src="../src/assets/motion/flame.svg" width="24" height="24" alt="">7</span>
+    <span class="stat"><img src="../src/assets/motion/heart.svg" width="22" height="22" alt="">5</span>
+    <span class="stat" style="color:var(--accent-ink)"><img src="../src/assets/motion/xp.svg" width="22" height="22" alt="">120</span>
+    <span class="note">icône 24 px · comparer :</span>
+    <img src="../src/assets/mascot/idle.svg" width="24" height="24" alt="Étincelle (pleine silhouette)">
+  </div>
+
+  <h2>Humeurs (160 px)</h2>
+  <div class="grid moods" id="moods"></div>
+
+  <h2>Emblèmes de parcours (96 px · débloqué / verrouillé / or)</h2>
+  <div class="grid emblems" id="emblems"></div>
+
+  <h2>Succès (64 px)</h2>
+  <div class="grid achs" id="achs"></div>
+
+  <h2>Animations</h2>
+  <div class="grid lab">
+    <section class="card" data-demo="streak">
+      <header><b>Série +1 (pa-pop)</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div style="position:relative;display:flex;align-items:center;gap:12px">
+        <span style="position:relative;display:grid;place-items:center">
+          <span class="ring" style="position:absolute;width:96px;height:96px;border:4px solid var(--accent);border-radius:50%;opacity:0"></span>
+          <img class="flame pa-anim-flame" src="../src/assets/motion/flame.svg" width="72" height="72" alt="">
+        </span>
+        <span class="count" style="font:700 56px/1 Fraunces,Georgia,serif;color:var(--accent-ink)">7</span>
+      </div></div>
+    </section>
+    <section class="card" data-demo="xp">
+      <header><b>XP count-up + pulse</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="xp-wrap"><span class="xp-chip"><img src="../src/assets/motion/xp.svg" width="32" height="32" alt=""><span class="xp-val">120</span> XP</span><span class="xp-gain">+10</span></div></div>
+    </section>
+    <section class="card" data-demo="feedback-ok">
+      <header><b>Feedback correct</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="feedback ok"><i aria-hidden="true">✓</i>Bonne réponse !</div></div>
+    </section>
+    <section class="card" data-demo="feedback-ko">
+      <header><b>Feedback faux (doux)</b><button type="button">Rejouer</button></header>
+      <div class="stage"><img src="../src/assets/mascot/sad.svg" width="96" height="96" alt="" style="margin-bottom:56px"><div class="feedback ko"><i aria-hidden="true">!</i>Pas tout à fait… on réessaie ?</div></div>
+    </section>
+    <section class="card" data-demo="confetti">
+      <header><b>Leçon terminée</b><button type="button">Rejouer</button></header>
+      <div class="stage sky"><img class="mascot" src="../src/assets/mascot/celebrate.svg" width="120" height="120" alt=""><div class="confetti-layer"></div><div class="rain-layer"></div></div>
+    </section>
+    <section class="card" data-demo="progress">
+      <header><b>Progression</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="progress"><div class="pa-progress-fill"></div><span class="shine"></span></div></div>
+    </section>
+    <section class="card" data-demo="unlock">
+      <header><b>Nœud débloqué</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="node"><span class="halo"></span><span class="disc"><img src="../src/assets/motion/spark.svg" width="36" height="36" alt=""></span></div></div>
+    </section>
+    <section class="card" data-demo="heart">
+      <header><b>Cœur perdu</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="hearts"><img src="../src/assets/motion/heart.svg" width="48" height="48" alt=""><img src="../src/assets/motion/heart.svg" width="48" height="48" alt=""><img class="lost" src="../src/assets/motion/heart.svg" width="48" height="48" alt=""></div></div>
+    </section>
+    <section class="card" data-demo="goal">
+      <header><b>Objectif du jour</b><button type="button">Rejouer</button></header>
+      <div class="stage"><div class="ring-wrap">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="none" stroke="var(--bg)" stroke-width="12"/><circle class="arc" cx="60" cy="60" r="54" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" pathLength="1" stroke-dasharray="1" style="--pa-ring-from:.35"/></svg>
+        <span class="check" aria-hidden="true">✓</span>
+      </div></div>
+    </section>
+  </div>
+  <p class="note">Sous <code>prefers-reduced-motion: reduce</code>, boucles et particules sont coupées ; les entrées deviennent un fondu de 160 ms.</p>
+</main>
+<script>
+  const A = '../src/assets/';
+  const MOODS = [['idle', 'au repos', 'pa-anim-bob'], ['happy', 'bonne réponse', 'pa-anim-bob'], ['sad', 'encourageant', 'pa-anim-breathe'], ['celebrate', 'leçon terminée', 'pa-anim-jump-loop'], ['thinking', 'réflexion', 'pa-anim-sway'], ['sleepy', 'série en danger', 'pa-anim-breathe'], ['proud', 'cours réussi', 'pa-anim-bob']];
+  const TRACKS = ['fondamentaux', 'claude-code', 'api', 'agents-mcp', 'cloud', 'ai-fluency', 'entreprise'];
+  const ACHS = [['first-lesson', 'Première leçon'], ['perfect-lesson', 'Leçon parfaite'], ['streak-3', 'Série 3 jours'], ['streak-7', 'Série 7 jours'], ['streak-30', 'Série 30 jours'], ['first-course', 'Premier cours'], ['questions-100', '100 questions']];
+  const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+  const moods = document.getElementById('moods');
+  for (const [m, label, anim] of MOODS) moods.append(el(`<div class="card"><img class="mascot-img ${anim}" src="${A}mascot/${m}.svg" width="160" height="160" alt="Étincelle ${label}"><b>${m}</b><small>${label}</small></div>`));
+  const emb = document.getElementById('emblems');
+  for (const t of TRACKS) emb.append(el(`<div class="card"><img src="${A}tracks/${t}.svg" width="96" height="96" alt="${t}"><div class="row3"><img src="${A}tracks/${t}-locked.svg" width="40" height="40" alt="${t} verrouillé"><img src="${A}tracks/${t}-gold.svg" width="40" height="40" alt="${t} or"></div><small>${t}</small></div>`));
+  const achs = document.getElementById('achs');
+  for (const [id, label] of ACHS) achs.append(el(`<div class="card"><img src="${A}achievements/${id}.svg" width="64" height="64" alt=""><small>${label}</small></div>`));
+
+  const replay = (node, cls) => { node.classList.remove(cls); void node.offsetWidth; node.classList.add(cls); };
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const COLORS = ['#FF8A2B', '#FFD36B', '#9D96FF', '#FF6B8B', '#4FD3A6', '#FFFFFF'];
+  const demos = {
+    streak(c) { replay(c.querySelector('.flame'), 'pa-anim-pop'); replay(c.querySelector('.ring'), 'pa-anim-pop-ring'); const n = c.querySelector('.count'); n.textContent = '7'; replay(n, 'pa-anim-roll-in'); },
+    xp(c) {
+      const v = c.querySelector('.xp-val'), from = 110, to = 120, d = reduced ? 0 : 700, t0 = performance.now();
+      replay(c.querySelector('.xp-gain'), 'pa-anim-float-up');
+      const tick = (t) => { const p = d ? Math.min(1, (t - t0) / d) : 1; v.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); else replay(c.querySelector('.xp-chip'), 'pa-anim-pulse'); };
+      requestAnimationFrame(tick);
+    },
+    'feedback-ok'(c) { replay(c.querySelector('.feedback'), 'pa-anim-feedback-in'); },
+    'feedback-ko'(c) { replay(c.querySelector('.feedback'), 'pa-anim-feedback-wrong'); },
+    confetti(c) {
+      replay(c.querySelector('.mascot'), 'pa-anim-jump');
+      const layer = c.querySelector('.confetti-layer'), rain = c.querySelector('.rain-layer');
+      layer.replaceChildren(); rain.replaceChildren();
+      for (let i = 0; i < 16; i++) {
+        const a = (i * 22.5 + (i % 2 ? 9 : -6)) * Math.PI / 180, dist = 95 + (i * 37 % 50);
+        const s = el(`<span class="${i % 3 ? '' : 'dot'} pa-anim-confetti"></span>`);
+        s.style.background = COLORS[i % COLORS.length];
+        s.style.setProperty('--pa-dx', `${Math.cos(a) * dist}px`); s.style.setProperty('--pa-dy', `${Math.sin(a) * dist * 0.8}px`);
+        s.style.setProperty('--pa-rot', `${(i % 2 ? 1 : -1) * (200 + i * 23)}deg`);
+        layer.append(s);
+      }
+      for (let i = 0; i < 8; i++) {
+        const s = el(`<img class="pa-anim-spark-fall" src="${A}motion/spark.svg" width="${12 + (i % 3) * 4}" alt="">`);
+        s.style.left = `${6 + i * 12}%`; s.style.animationDelay = `${300 + ((i * 3) % 8) * 80}ms`; s.style.setProperty('--pa-fall', '230px');
+        rain.append(s);
+      }
+    },
+    progress(c) { const f = c.querySelector('.pa-progress-fill'); f.style.transition = 'none'; f.style.width = '25%'; void f.offsetWidth; f.style.transition = ''; f.style.width = '75%'; c.querySelector('.shine').style.setProperty('--pa-shine-distance', '240px'); replay(c.querySelector('.shine'), 'pa-anim-shine'); },
+    unlock(c) {
+      const node = c.querySelector('.node');
+      node.querySelectorAll('.lock').forEach((n) => n.remove());
+      const lock = el(`<svg class="lock" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#514D78" stroke="#fff" stroke-width="2"/><path d="M11 15v-3.5a5 5 0 0 1 10 0V15" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><rect x="8.5" y="14.5" width="15" height="11" rx="2.5" fill="#fff"/></svg>`);
+      node.append(lock);
+      replay(lock, 'pa-anim-unlock-lock'); replay(c.querySelector('.disc'), 'pa-anim-unlock'); replay(c.querySelector('.halo'), 'pa-anim-halo');
+    },
+    heart(c) { replay(c.querySelector('.lost'), 'pa-anim-heart-loss'); },
+    goal(c) {
+      replay(c.querySelector('.arc'), 'pa-anim-ring-fill'); replay(c.querySelector('.ring-wrap'), 'pa-anim-ring-pulse');
+      const wrap = c.querySelector('.ring-wrap'); wrap.querySelectorAll('.burst').forEach((n) => n.remove());
+      for (let i = 0; i < 8; i++) {
+        const a = i * Math.PI / 4 - Math.PI / 2, b = el(`<img class="burst pa-anim-burst" src="${A}motion/spark.svg" alt="">`);
+        b.style.setProperty('--pa-dx', `${Math.cos(a) * 82}px`); b.style.setProperty('--pa-dy', `${Math.sin(a) * 82}px`); b.style.animationDelay = '720ms';
+        wrap.append(b);
+      }
+    },
+  };
+  const run = (card) => demos[card.dataset.demo]?.(card);
+  document.querySelectorAll('[data-demo]').forEach((card) => card.querySelector('button').addEventListener('click', () => run(card)));
+  document.getElementById('replay-all').addEventListener('click', () => document.querySelectorAll('[data-demo]').forEach(run));
+  const themeBtn = document.getElementById('theme');
+  const setTheme = (dark) => { document.documentElement.dataset.theme = dark ? 'dark' : 'light'; themeBtn.setAttribute('aria-pressed', String(dark)); themeBtn.textContent = dark ? 'Thème clair' : 'Thème sombre'; };
+  themeBtn.addEventListener('click', () => setTheme(document.documentElement.dataset.theme !== 'dark'));
+  if (new URLSearchParams(location.search).get('theme') === 'dark') setTheme(true);
+  window.addEventListener('load', () => document.querySelectorAll('[data-demo]').forEach(run));
+</script>
+</body>
+</html>

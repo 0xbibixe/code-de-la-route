@@ -1,0 +1,23 @@
+/* Dev-only stand-in for the ui-shell token contract (light + dark). Not shipped. */
+:root {
+  color-scheme: light dark;
+  --color-bg: #faf9f6; --color-surface: #ffffff; --color-surface-2: #f0eee8; --color-border: #d6d1c4;
+  --color-text: #1c1b22; --color-text-muted: #5d5a66;
+  --color-primary: #4338ca; --color-primary-contrast: #ffffff; --color-accent: #f59e0b;
+  --color-success: #15803d; --color-success-bg: #dcfce7; --color-danger: #b91c1c; --color-danger-bg: #fee2e2;
+  --color-warning: #b45309;
+  --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif; --font-display: var(--font-sans);
+  --tap-min: 44px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #14131a; --color-surface: #1e1d27; --color-surface-2: #292836; --color-border: #3b3a4b;
+    --color-text: #f1f0f6; --color-text-muted: #aeacbd;
+    --color-primary: #8b85ff; --color-primary-contrast: #0f0e17; --color-accent: #fbbf24;
+    --color-success: #4ade80; --color-success-bg: #12301f; --color-danger: #f87171; --color-danger-bg: #3a1616;
+    --color-warning: #fbbf24;
+  }
+}
+body { margin: 0; background: var(--color-bg); }

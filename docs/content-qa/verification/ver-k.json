@@ -1,0 +1,1611 @@
+{
+  "id": "ver-k",
+  "course": "ai-fluency-framework-foundations, ai-capabilities-and-limitations, ai-fluency-for-builders, ai-fluency-for-creative-work",
+  "lessons": "all lessons of each course",
+  "counts": {
+    "verified": 255,
+    "fixed": 5,
+    "removed": 0,
+    "replaced": 4
+  },
+  "items": [
+    {
+      "questionId": "ai-fluency-framework-foundations.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+      "quote": "Effective AI collaboration requires both practical skills and a fundamental shift in how we think about working with AI."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+      "quote": "The goal is to develop lasting skills that remain relevant as AI technology evolves."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.0.3",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "The four core competencies of AI Fluency: Delegation, Description, Discernment, and Diligence."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+      "quote": "Effective AI collaboration requires both practical skills and a fundamental shift in how we think about working with AI."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.0.5",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Delegation: Deciding on what work should be done by humans, what work should be done by AI"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+      "quote": "No paid subscriptions required to complete course activities."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Automation: \"The AI completes specific tasks based on your instructions.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Augmentation: \"You and AI collaborate as creative thinking and task execution partners.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Agency: \"You configure AI to work independently on your behalf.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Agency: \"You configure AI to work independently on your behalf.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Agency: \"You configure AI to work independently on your behalf.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "AI Fluency involves \"developing practical skills, knowledge, insights, and values.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      "quote": "Delegation: \"Thoughtfully deciding what work to do with AI vs. doing yourself.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      "quote": "Discernment: \"Evaluating AI outputs and behavior with a critical eye.\" Diligence: \"Ensuring you interact with AI responsibly.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      "quote": "The 4Ds apply across all three ways of working with AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      "quote": "Discernment exercise: \"What criteria would help you evaluate whether the AI-drafted emails meet your needs?\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.5",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Agency: The human establishes the AI's knowledge and behavior patterns rather than specifying exact actions."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      "quote": "Diligence exercise: \"What ethical considerations might arise when publishing AI-assisted research?\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"Traditional AI might sort an email as spam; generative AI can write a new one.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"the transformer architecture, large amounts of digital text, and enough computing power to train on it\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"In pre-training, the model learns patterns by predicting what comes next.\" \"In fine-tuning, it learns to follow instructions and be helpful.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"In pre-training, the model learns patterns by predicting what comes next.\" \"In fine-tuning, it learns to follow instructions and be helpful.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"It generates text that follows from your prompt.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/generative-ai-fundamentals",
+      "quote": "\"The context window is its working memory.\" \"It can only use what fits there, unless it has tools such as web search.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.1",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Hallucination: A type of error when AI confidently states something that sounds plausible, but is actually incorrect."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.2",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Knowledge cutoff date: The point after which an AI model has no built-in knowledge of the world, based on when it was trained."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.3",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Knowledge cutoff date: The point after which an AI model has no built-in knowledge of the world, based on when it was trained."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/capabilities-limitations",
+      "quote": "Current limitations include knowledge cutoff dates, potential for hallucinations... challenges with complex reasoning. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/capabilities-limitations",
+      "quote": "\"The most effective applications combine human and AI strengths.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.4.6",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Context window: The amount of information an AI can consider at one time, including the conversation history and any documents you've shared."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Problem Awareness: \"Understanding your goals and the work involved to achieve it.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Platform Awareness: \"Knowing what different AI systems can do.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Task Delegation: \"Strategically dividing work between you and AI.\" The aim is not to automate everything. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Task Delegation: \"Strategically dividing work between you and AI.\" The aim is not to automate everything. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Problem Awareness: \"Understanding your goals and the work involved to achieve it.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "quote": "Effective delegation takes both subject-matter expertise and an understanding of AI capabilities. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Manageable within \"about 1 hour of work\"; substantial enough to involve multiple types of tasks."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Manageable within \"about 1 hour of work\"; substantial enough to involve multiple types of tasks."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Share your project idea with Claude and invite it to ask you questions."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Which parts benefit from uniquely human strengths? Which parts could leverage AI capabilities well? Where might collaboration have the most impact?"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Save the plan. You'll return to it later to practice Description, Discernment, and Diligence."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "quote": "Challenge assumptions, ask for clarification, and stay open to unexpected insights."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "Product Description: outputs, format, audience, style. Process Description: how the AI should approach your request. Performance Description: concise or detailed, challenging or supportive. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "Product Description: outputs, format, audience, style. Process Description: how the AI should approach your request. Performance Description: concise or detailed, challenging or supportive. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "AI can't read your mind, so result quality depends on how clearly you explain your needs. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "\"AI systems are interactive partners, not databases or vending machines.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "Product Description: outputs, format, audience, style. Process Description: how the AI should approach your request. Performance Description: concise or detailed, challenging or supportive. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "quote": "Description goes beyond writing a single prompt and aims to create a collaborative environment. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Show examples: demonstrate the style or format you're after. Specify constraints: define the format, length, and other output requirements. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Show examples: demonstrate the style or format you're after. Specify constraints: define the format, length, and other output requirements. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Iterate: expect to refine your prompts based on results. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Six foundational techniques: give context, show examples, specify constraints, break tasks into steps, ask it to think first, define role or tone. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Six foundational techniques: give context, show examples, specify constraints, break tasks into steps, ask it to think first, define role or tone. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.8.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "quote": "Ask it to think first: give the AI room to work through its process before answering. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.1",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Product Discernment: Evaluating the quality of what AI produces (accuracy, appropriateness, coherence, relevance)"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.2",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Process Discernment: Evaluating how the AI arrived at its output, looking for logical errors, lapses in attention, or inappropriate reasoning steps"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment",
+      "quote": "Even advanced AI systems need human judgment and oversight. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment",
+      "quote": "Discernment is \"the flip side of Description\". [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment",
+      "quote": "Domain knowledge is what lets you catch errors a novice might miss. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.9.6",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Performance Discernment: ...considering whether its communication style is effective for your needs"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Execute using the loop, for each task: 1. Describe 2. Discern 3. Refine 4. Integrate. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Integrate: \"Add your own expertise, decide what to keep, modify, or discard, and take responsibility for the final output.\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Refine: give feedback, adjust your description, and request iterations until the result satisfies you. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Plan three kinds of description: Product, Process, Performance. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Integrate: \"Add your own expertise, decide what to keep, modify, or discard, and take responsibility for the final output.\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.10.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "Reflection: Which descriptions produced the best outcomes, and what did they have in common?"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "Creation Diligence: \"Being thoughtful about which AI systems you choose and how you work with them.\" Transparency: \"Being open about AI's role in your work.\"..."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "Creation Diligence: \"Being thoughtful about which AI systems you choose and how you work with them.\" Transparency: \"Being open about AI's role in your work.\"..."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "Expectations vary by context (personal, academic, professional). [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "A diligence statement is \"a transparent acknowledgment of AI's role in your work,\" plus your commitment to responsibility for the final output."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "The statement names the AI systems used, describes their contributions, explains your review process, asserts your responsibility. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.11.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "quote": "Diligence addresses \"ethical and safety aspects that are equally crucial\". [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "Fluency grows through deliberate practice of the four competencies. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "Good description means communicating clearly enough to connect your intent with what the AI can do. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "The 4Ds apply across Automation, Augmentation, and Agency. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "\"AI systems are powerful but not magical solutions.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "Your expertise and judgment stay central when delegating work to AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.12.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/conclusion",
+      "quote": "Your expertise and judgment stay central when delegating work to AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.1",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Description: Effectively communicating with AI systems."
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.2",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Pre-training: The initial training phase where AI models learn patterns... Fine-tuning: Additional training after pre-training"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/why-do-we-need-ai-fluency",
+      "quote": "Augmentation: \"You and AI collaborate as creative thinking and task execution partners.\""
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.4",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Product Discernment: Evaluating the quality of what AI produces (accuracy, appropriateness, coherence, relevance)"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.5",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Transparency Diligence: Being honest about AI's role in your work with everyone who needs to know"
+    },
+    {
+      "questionId": "ai-fluency-framework-foundations.13.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "quote": "For each task, repeat four stages: Describe, Discern, Refine, Integrate. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+      "quote": "The 4D Framework describes human competencies; this course describes the machine properties those competencies respond to. Together, they form one system. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Where do the answers come from? (Next Token Prediction) / What does it know? (Knowledge) / What's it paying attention to? (Working Memory) / How..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+      "quote": "\"Boundaries shift but the properties remain the same.\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Four properties: Next Token Prediction, Knowledge, Working Memory, Steerability. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+      "quote": "\"Boundaries shift but the properties remain the same.\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+      "quote": "Exercise: list 4 to 6 tasks... Keep the list, since you'll revisit it in later lessons. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Generative AI \"produces new content\" rather than classifying existing content; spam filters, recommendations and fraud detection are not generative. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "AI is strong in some areas and weak in others, along four axes. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Calibrated trust: judge where your specific task falls on the continuum. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Each property is a spectrum. The same mechanism that makes a capability possible can also cause a limitation. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "Generative AI \"produces new content\" rather than classifying existing content; spam filters, recommendations and fraud detection are not generative. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+      "quote": "\"Where do the answers come from?\" / \"What does it know?\" / \"What's it paying attention to?\" / \"How much am I in control?\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Pretraining: a \"document completer with no inherent concept of helping you\"; fine-tuning adds assistant behavior. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Human judgments leave four fingerprints: sycophancy, verbosity, over-caution, loose calibration between stated confidence and actual reliability. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Human judgments leave four fingerprints: sycophancy, verbosity, over-caution, loose calibration between stated confidence and actual reliability. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Human judgments leave four fingerprints: sycophancy, verbosity, over-caution, loose calibration between stated confidence and actual reliability. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Exercise: a prompt that opens with a wrong assumption, to see whether the AI validates it or pushes back. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+      "quote": "Exercise: ask a one-sentence-answer question normally and then with \"Answer in one sentence\" to measure the verbosity default. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Generative AI works more like a very sophisticated autocomplete than a search engine; it produces text word by word, based on what tends to follow..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Where fabrication concentrates: specific details like names, dates, statistics, citations, URLs, and quotes. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Capability zone: tasks resembling patterns seen often, such as summarizing, reformatting, explaining common concepts. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "The same mechanism that makes its output fluent also makes it fabricate. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Where fabrication concentrates: specific details like names, dates, statistics, citations, URLs, and quotes. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.3.6",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Temperature: A setting that controls how random an AI's responses are."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Exercise: check five facts you can verify in your own field; probes: a well-known concept, five specific checkable details, the same request in a fresh..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Exercise: check five facts you can verify in your own field; probes: a well-known concept, five specific checkable details, the same request in a fresh..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.3",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Hallucination: A type of error when AI confidently states something that sounds plausible, but is actually incorrect."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.4",
+      "verdict": "verified",
+      "url": "https://assets.claude.com/4396730ed190e691a3712cf2fd6bfe35509deca2.pdf",
+      "quote": "Temperature: A setting that controls how random an AI's responses are."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Where fabrication concentrates: names, dates, statistics, citations, URLs, quotes. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+      "quote": "Stretch goal repeats the specifics probe with citations enabled. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "A model knows only what appeared in its training data, and that knowledge stops at a fixed cutoff. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Four failures: Staleness, Uneven coverage, Inherited bias, Source amnesia. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Weak: rare, post-cutoff, niche, local, or contested topics. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Fixes: web search, retrieval (RAG or MCPs), and tool use give the model access to information it wasn't trained on. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "A model knows only what appeared in its training data, and that knowledge stops at a fixed cutoff. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Fixes: web search, retrieval (RAG or MCPs), and tool use give the model access to information it wasn't trained on. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Outsider Test probes: coverage (mainstream vs niche), staleness, default assumptions. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Staleness probe: see whether the model acknowledges its cutoff, presents old information as current, or declines to answer. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Stretch goal: re-run the staleness probe with web search enabled and compare the results. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Flag each task as one where you can rely on the model's knowledge, or one where you need to supply the knowledge yourself through context,..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Default assumptions probe: ask a question that would reveal whether the model defaults to an outsider's view. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+      "quote": "Flag each task as one where you can rely on the model's knowledge, or one where you need to supply the knowledge yourself through context,..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "A cliff, not a slope: silent truncation is the main failure mode, with no warning. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "No learning from corrections: teaching it something in one chat doesn't carry over to a new one. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "A cliff, not a slope: silent truncation is the main failure mode, with no warning. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Limitation zones: very long documents or conversations, continuity across sessions, burying critical information in the middle of a long input. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Limitation zones: very long documents or conversations, continuity across sessions, burying critical information in the middle of a long input. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Product features: memory, compaction, projects, larger windows, multi-agent workflows all aim to push the cliff further out. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Probe: a cold-start request compared with one with context supplied. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Probe: an instruction buried mid-document versus one placed at the top. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Probe: whether the AI remembers a correction in a new chat. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.4",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Probe: whether the AI remembers a correction in a new chat. [page summary]",
+      "note": "Explanation corrected (it described an unrelated idea); answer unchanged."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.5",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Note which tasks need standing context, such as a project, saved instructions, or reference docs, and which work fine cold. [page summary]",
+      "note": "Explanation corrected (it referred to a reordering test not in the source)."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.8.6",
+      "verdict": "replaced",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+      "quote": "Leverage strategies: front-load important material, chunk long work, and re-supply critical context. [page summary]",
+      "note": "Old question (context as \"levier\") not supported by the page and had a mismatched explanation."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Tightest control: short, concrete, verifiable instructions, such as format specs, length limits, and explicit roles. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Failures: reasoning drift, letter-over-spirit, brittle arithmetic. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "\"If an instruction is followed literally but uselessly, restate the goal.\" Repeating it more forcefully won't close the gap. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: an instruction paired with an explicit goal (letter vs. spirit). [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: an instruction paired with an explicit goal (letter vs. spirit). [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.9.6",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: a multi-step task with a mid-process checkpoint (reasoning drift). [page summary]",
+      "note": "Removed the unsourced \"four or five steps\" figure from the prompt; answer unchanged."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: write a one-sentence goal for a real task, then test a simple format rule (tight control), a multi-step task with a checkpoint (drift), and..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: write a one-sentence goal for a real task, then test a simple format rule (tight control), a multi-step task with a checkpoint (drift), and..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.3",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Looser control: long reasoning chains, abstract or ambiguous instructions. Failure: reasoning drift. [page summary]",
+      "note": "Removed the unsourced \"four or five steps\" figure; the source says multi-step task with a mid-process checkpoint."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: write a one-sentence goal for a real task, then test a simple format rule (tight control), a multi-step task with a checkpoint (drift), and..."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.5",
+      "verdict": "fixed",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Exercise: write a one-sentence goal for a real task, then test a simple format rule (tight control), a multi-step task with a checkpoint (drift), and...",
+      "note": "Removed an invented example quote from the explanation."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.10.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+      "quote": "Practical rule: restate the goal rather than repeating the instruction more forcefully. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "Diagnostic pairs: Next Token Prediction + Knowledge produces hallucinated specifics; Working Memory + Steerability causes drift in long conversations. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "Diagnostic pairs: Next Token Prediction + Knowledge produces hallucinated specifics; Working Memory + Steerability causes drift in long conversations. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "Fixes by limiting property: verify specifics, re-supply context, offload to code execution, invite pushback. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "\"Most real failures are two of them intersecting.\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "\"Most real failures are two of them intersecting.\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.11.6",
+      "verdict": "replaced",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "\"Most real failures are two of them intersecting.\"",
+      "note": "Old question (diagnosis linked to discernment) not stated in the source."
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+      "quote": "\"The properties explain what the 4D competencies are responding to.\""
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+      "quote": "Models will keep changing, but the shape of these properties should stay useful even as exact boundaries shift. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+      "quote": "Calibrated trust means locating a task on each continuum and matching your verification and context habits to where it falls. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+      "quote": "Pick one task and one change to make, such as a verification step, a standing-context setup, a checkpoint, or stating your goal. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+      "quote": "Fixes: verify specifics, re-supply context, offload to code execution, invite pushback. [page summary]"
+    },
+    {
+      "questionId": "ai-capabilities-and-limitations.12.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+      "quote": "Revisit your Lesson 1 task list: where each task falls on each property's continuum and what mitigations it might need. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "The page's objectives say delegating implementation is safe but delegating judgment is not. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "quote": "Audience: builders, including product people, engineers, and makers. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.3",
+      "verdict": "replaced",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "quote": "Helps builders use AI to increase their impact while owning the work from initial problem to shipped solution. [course page summary]",
+      "note": "The \"problème client\" wording could not be confirmed (welcome lesson page returns 404); rewritten to the course description."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "quote": "Created by Anthropic, in partnership with CodePath, a nonprofit focused on computer science education. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "quote": "Recommended to first complete AI Fluency: Framework & Foundations. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "quote": "The course teaches the 4D Framework (Delegation, Description, Discernment, Diligence) as applied to real builder tasks. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Inner loop (Description and Discernment) guides daily interactions. Outer loop (Delegation and Diligence) guides bigger decisions about when and how to use AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Inner loop (Description and Discernment) guides daily interactions. Outer loop (Delegation and Diligence) guides bigger decisions about when and how to use AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Diligence: owning the final result, regardless of AI's role. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Exercise: before using AI, note which competencies apply and what \"good enough\" looks like. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Inner loop (Description and Discernment) guides daily interactions. Outer loop (Delegation and Diligence) guides bigger decisions about when and how to use AI. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.1.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/the-4d-framework",
+      "quote": "Delegation: deciding what AI handles and what stays with you; Description: communicating; Discernment: evaluating; Diligence: owning the result. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Exercise: ask for library or documentation recommendations, then verify they exist, the APIs are accurate, and the versions are current. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Modern LLMs depend on the transformer architecture, vast training data, and massive compute; training has pre-training and fine-tuning stages. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Ask about a recent update to see whether the AI flags possibly outdated information. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Modern LLMs depend on the transformer architecture, vast training data, and massive compute; training has pre-training and fine-tuning stages. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Ask about a recent update to see whether the AI flags possibly outdated information. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/ai-capabilities-and-limitations",
+      "quote": "Pick a domain you know well... note what any competent engineer should get right, a common misconception, and a recent change. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "Write acceptance tests before code. They give you and AI a shared definition of done. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "Write acceptance tests before code. They give you and AI a shared definition of done. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "Automation: AI does the work, you check it. Augmentation: you and AI work together. Agency: AI operates with latitude inside boundaries you set. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "Acceptance tests: five to seven concrete pass/fail statements; example: a patient with a basic smartphone finding the wait time in under 30 seconds without an..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "As AI speeds up implementation, your value moves to framing problems and raising the bar. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/delegation-the-builder-s-toolkit",
+      "quote": "Automation: AI does the work, you check it. Augmentation: you and AI work together. Agency: AI operates with latitude inside boundaries you set. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "The Description Chain runs from a user's need to a product requirement, then a technical spec, then an AI instruction. Prompt writing is only one..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "Code can work while the product fails. Treat that as a description failure and trace it back to the link that broke. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "The Description Chain runs from a user's need to a product requirement, then a technical spec, then an AI instruction. Prompt writing is only one..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "Product requirement: every adjective, such as \"fast\" or \"simple,\" should be a decision you can defend. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "Technical spec: about half a page naming the pieces and how they communicate. Use AI to propose an approach, then push back where it conflicts..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/description-building-great-things",
+      "quote": "Technical spec: about half a page naming the pieces and how they communicate. Use AI to propose an approach, then push back where it conflicts..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Five lenses for review: correctness, quality, fit, experience, and responsibility. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Predictable blind spots: AI tends to struggle with concurrency, security, and problems that appear only at scale; it can fail in production even when it..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Predictable blind spots: AI tends to struggle with concurrency, security, and problems that appear only at scale; it can fail in production even when it..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Predictable blind spots: AI tends to struggle with concurrency, security, and problems that appear only at scale; it can fail in production even when it..."
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Exercise: write three changes and map each to one of the five lenses. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-code",
+      "quote": "Taste: AI delivers functional output. Making a product worth using is the builder's responsibility. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "\"Make it look good\" is \"a wish, not a spec\"; describe the experience with the same precision you'd use for a function. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "Accessibility isn't automatic. AI doesn't get it right by default, so you need to specify it and then audit the output. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "Work that is technically correct may be \"experientially flat.\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "Four criteria: Clarity & Mental Model; Information Hierarchy; Accessibility (contrast, screen reader, keyboard); Feedback & Error Handling. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "A critique is written for a colleague, while an AI description must be actionable. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/discernment-for-user-experience",
+      "quote": "Four criteria: Clarity & Mental Model; Information Hierarchy; Accessibility (contrast, screen reader, keyboard); Feedback & Error Handling. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "\"You own the outcome, not the output.\" Saying \"AI wrote it\" neither explains nor excuses a problem. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "Five pre-deploy questions: Understanding, Testing, Access, Responsibility, Feedback loop. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "Tests are your safety net after launch, which is why a test-first habit lets you keep changing things confidently. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "The guiding principle is to \"prototype freely, ship selectively.\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "Access: Who does the build not serve well? [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/stand-behind-what-you-build",
+      "quote": "For each project, you decide whether to ship it, fix it, or stop it. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "\"AI is strongest in the middle of the toolkit.\" Hand off implementation, and keep empathy, judgment, and shipping decisions yourself. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "The 4Ds are dynamic: fluency means moving fluidly between them, not following them in order. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "AI output often passes \"Does it work?\" but can fail \"Is it the right thing?\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "Before shipping, ask: Do I understand what this does? Is there a feedback loop? Would I stand behind it? [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "Description chain: user voice to requirement, spec, AI instruction, and tests. A failure at any link carries through to the links after it. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-builders.8.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders/closure-looking-forward",
+      "quote": "Final exercise: choose one real, concrete task from your current work and tackle it with AI support this week; work through all four competencies. [page..."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work",
+      "quote": "\"The starting place is no AI.\""
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work",
+      "quote": "Choosing not to use AI and choosing to integrate it are both legitimate, as long as either comes from analysis rather than default. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work",
+      "quote": "Decisions first: the important choices happen before you write a prompt. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work",
+      "quote": "Five concerns: authenticity anxiety, dependence, settling for good enough, slop fatigue and guilt by association, feeling that one's work is worthless. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work",
+      "quote": "The course starts from no AI and offers two analytical tools, the Creative Value Lens and the Production Lens. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.0.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/welcome-to-ai-fluency-for-creative-work",
+      "quote": "Exercise: write a starting position snapshot... You'll revisit it in the final lesson to see what changed. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "Expression: \"the experience the work produces.\" Connection: \"the relationship it facilitates.\" Distinctiveness: \"what makes it unlike any other work.\""
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "Authenticity has two parts, the creator's decisions in the work and the audience's perception of it, and it relates most closely to Connection. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "The three dimensions can pull against each other, and introducing AI changes that balance. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "Mismatches: gaps between the creator's priorities and the audience's or market's priorities are worth identifying. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "Exercise: find one mismatch with your audience, and consider a trade-off where strengthening one dimension weakens another. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.1.6",
+      "verdict": "replaced",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-creative-value-lens",
+      "quote": "Exercise: find one mismatch with your audience, and consider a trade-off where strengthening one dimension weakens another. [page summary]",
+      "note": "Old question (justify notes with work-specific elements) not stated in the source."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "Production Constraints: the baseline costs of making creative work, which are Time, Effort, and Resources. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "Technology doesn't simply remove constraints. It \"rearranges them.\" [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "AI mainly shifts effort from execution to direction. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "Audit: map what the tool lowers, raises, shifts, and introduces. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "As production costs fall, the Creative Value Lens becomes more important. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.2.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-production-lens",
+      "quote": "Judge honestly whether the new and shifted costs outweigh the savings. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "Inner loop: Description and Discernment run inside the work. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "Outer loop: Delegation and Diligence run around the work... the responsibilities you carry when the work goes public. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "The four competencies form \"Two Nested Loops\". [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "Outer loop: Delegation and Diligence run around the work... the responsibilities you carry when the work goes public. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "Inner loop: Description and Discernment run inside the work. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.3.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/the-4d-framework",
+      "quote": "Part II: ...what a human collaborator did that you had to do yourself. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "\"AI cannot serve a practice you have not described.\" Practice has three layers: Product, Process, and Performance (what you make, how you make it, how..."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "Performance refers to how you behave as a working creator. AI tends to affect this layer the most over time. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "Turn descriptions into standards that a peer, or you, could use to evaluate work. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "Turn descriptions into standards that a peer, or you, could use to evaluate work. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "Check standards against older work to confirm they can separate adequate work from excellent work. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.4.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/description-and-discernment",
+      "quote": "Process standards should be set at the level of individual steps, to assess whether AI at a given step helped or hurt. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Delegation has three steps in order: Problem Awareness, Platform Awareness, Task Delegation. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Delegation has three steps in order: Problem Awareness, Platform Awareness, Task Delegation. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Diligence has three checks: Creation, Transparency, Deployment; finished work should be checked against your own standards. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Diligence has three checks: Creation, Transparency, Deployment; finished work should be checked against your own standards. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Pitfalls: long-term convergence and skill atrophy; immediate: reaching for AI before you know what you want. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.5.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/delegation-and-diligence",
+      "quote": "Exercise: The Decision Memo... write a one-page decision you can defend. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "Off the line (no AI-generated material in the final work): No AI, Consultant, Tool Builder. On the line: Co-Creator and Medium. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "The roles are grouped by one question: does AI-generated material appear in the final work the audience encounters? [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "Off the line (no AI-generated material in the final work): No AI, Consultant, Tool Builder. On the line: Co-Creator and Medium. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "Off the line (no AI-generated material in the final work): No AI, Consultant, Tool Builder. On the line: Co-Creator and Medium. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "Off the line (no AI-generated material in the final work): No AI, Consultant, Tool Builder. On the line: Co-Creator and Medium. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.6.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/ai-roles-as-delegation-outcomes",
+      "quote": "Exercise: map where AI shows up in your work, then rehearse how a boundary could quietly be crossed. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.1",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "Workflow: articulate your practice, analyze your work through the lenses, apply Delegation and Diligence. [page summary]"
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.2",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "Three questions anchor a personal policy: where AI fits and where it doesn't, what you disclose and to whom, and when you'll revisit the policy...."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.3",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "A policy without revision triggers \"goes stale silently.\""
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.4",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "\"There is no single position on AI usage.\" AI use is decided by mode and task."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.5",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "\"There is no single position on AI usage.\" AI use is decided by mode and task."
+    },
+    {
+      "questionId": "ai-fluency-for-creative-work.7.6",
+      "verdict": "verified",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work/putting-it-all-together",
+      "quote": "Exercise: stress-test the policy against three real situations, and sign it. [page summary]"
+    }
+  ],
+  "unresolved": [
+    "The fetch tool returns condensed page text, not raw HTML: quotes tagged [page summary] are close paraphrases of the fetched lesson text; quotes in double quotation marks and the cheat-sheet PDF quotes (pdftotext) are verbatim.",
+    "ai-capabilities-and-limitations: Essayez-le lessons (indices 4, 6, 8, 10) have no readable body of their own; their questions were checked against the exercise sections of the parent lesson pages.",
+    "ai-fluency-for-builders: welcome lesson page returned 404; only the course page was readable for lesson 0."
+  ]
+}
