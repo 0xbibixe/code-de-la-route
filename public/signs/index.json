@@ -1,0 +1,682 @@
+[
+ {
+  "code": "A1a",
+  "name": "Virage à droite",
+  "file": "/signs/A1a.svg"
+ },
+ {
+  "code": "A1b",
+  "name": "Virage à gauche",
+  "file": "/signs/A1b.svg"
+ },
+ {
+  "code": "A1c",
+  "name": "Succession de virages dont le premier est à droite",
+  "file": "/signs/A1c.svg"
+ },
+ {
+  "code": "A1d",
+  "name": "Succession de virages dont le premier est à gauche",
+  "file": "/signs/A1d.svg"
+ },
+ {
+  "code": "A2a",
+  "name": "Cassis ou dos-d'âne",
+  "file": "/signs/A2a.svg"
+ },
+ {
+  "code": "A2b",
+  "name": "Ralentisseur de type dos-d'âne",
+  "file": "/signs/A2b.svg"
+ },
+ {
+  "code": "A3",
+  "name": "Chaussée rétrécie",
+  "file": "/signs/A3.svg"
+ },
+ {
+  "code": "A3a",
+  "name": "Chaussée rétrécie par la droite",
+  "file": "/signs/A3a.svg"
+ },
+ {
+  "code": "A3b",
+  "name": "Chaussée rétrécie par la gauche",
+  "file": "/signs/A3b.svg"
+ },
+ {
+  "code": "A4",
+  "name": "Chaussée particulièrement glissante",
+  "file": "/signs/A4.svg"
+ },
+ {
+  "code": "A6",
+  "name": "Pont mobile",
+  "file": "/signs/A6.svg"
+ },
+ {
+  "code": "A7",
+  "name": "Passage à niveau muni de barrières ou demi-barrières (manuelles ou automatiques ; panonceau M9 « signal automatique » si automatique)",
+  "file": "/signs/A7.svg"
+ },
+ {
+  "code": "A8",
+  "name": "Passage à niveau sans barrière ni demi-barrière (variantes : + panonceau M9 feux clignotants ; + panonceau M5 STOP avec AB4)",
+  "file": "/signs/A8.svg"
+ },
+ {
+  "code": "A9a",
+  "name": "Traversée de voie de véhicules des services réguliers de transport",
+  "file": "/signs/A9a.svg"
+ },
+ {
+  "code": "A9b",
+  "name": "Traversée de voie de tramway",
+  "file": "/signs/A9b.svg"
+ },
+ {
+  "code": "A13a",
+  "name": "Endroit fréquenté par les enfants",
+  "file": "/signs/A13a.svg"
+ },
+ {
+  "code": "A13b",
+  "name": "Passage pour piétons",
+  "file": "/signs/A13b.svg"
+ },
+ {
+  "code": "A14",
+  "name": "Autres dangers. La nature du danger pouvant ou non être précisée par un panonceau",
+  "file": "/signs/A14.svg"
+ },
+ {
+  "code": "A15a1",
+  "name": "Passage d'animaux domestiques (variante 1)",
+  "file": "/signs/A15a1.svg"
+ },
+ {
+  "code": "A15a2",
+  "name": "Passage d'animaux domestiques (variante 2)",
+  "file": "/signs/A15a2.svg"
+ },
+ {
+  "code": "A15b",
+  "name": "Passage d'animaux sauvages",
+  "file": "/signs/A15b.svg"
+ },
+ {
+  "code": "A15c",
+  "name": "Passage de cavaliers",
+  "file": "/signs/A15c.svg"
+ },
+ {
+  "code": "A16",
+  "name": "Descente dangereuse",
+  "file": "/signs/A16.svg"
+ },
+ {
+  "code": "A17",
+  "name": "Annonce de feux tricolores",
+  "file": "/signs/A17.svg"
+ },
+ {
+  "code": "A18",
+  "name": "Circulation dans les deux sens",
+  "file": "/signs/A18.svg"
+ },
+ {
+  "code": "A19",
+  "name": "Risque de chute de pierres ou de présence sur la route de pierres tombées",
+  "file": "/signs/A19.svg"
+ },
+ {
+  "code": "A20",
+  "name": "Débouché sur un quai ou une berge",
+  "file": "/signs/A20.svg"
+ },
+ {
+  "code": "A21",
+  "name": "Débouché de cyclistes venant de droite ou de gauche",
+  "file": "/signs/A21.svg"
+ },
+ {
+  "code": "A23",
+  "name": "Traversée d'une aire de danger aérien",
+  "file": "/signs/A23.svg"
+ },
+ {
+  "code": "A24",
+  "name": "Vent latéral",
+  "file": "/signs/A24.svg"
+ },
+ {
+  "code": "AB1",
+  "name": "Intersection où le conducteur est tenu de céder le passage aux véhicules débouchant de la ou des routes situées à sa droite",
+  "file": "/signs/AB1.svg"
+ },
+ {
+  "code": "AB2",
+  "name": "Intersection avec une route dont les usagers doivent céder le passage dans le cas où un panneau AB 6 ne peut être utilisé",
+  "file": "/signs/AB2.svg"
+ },
+ {
+  "code": "AB3a",
+  "name": "Cédez le passage à l'intersection",
+  "file": "/signs/AB3a.svg"
+ },
+ {
+  "code": "AB3b",
+  "name": "Cédez le passage à l'intersection",
+  "file": "/signs/AB3b.svg"
+ },
+ {
+  "code": "AB4",
+  "name": "Arrêt à l'intersection dans les conditions définies à l'article R 415-6 du code de la route",
+  "file": "/signs/AB4.svg"
+ },
+ {
+  "code": "AB6",
+  "name": "Indication du caractère prioritaire d'une route",
+  "file": "/signs/AB6.svg"
+ },
+ {
+  "code": "AB7",
+  "name": "Fin du caractère prioritaire d'une route",
+  "file": "/signs/AB7.svg"
+ },
+ {
+  "code": "AB25",
+  "name": "Carrefour à sens giratoire",
+  "file": "/signs/AB25.svg"
+ },
+ {
+  "code": "B0",
+  "name": "Circulation interdite à tout véhicule dans les deux sens",
+  "file": "/signs/B0.svg"
+ },
+ {
+  "code": "B1",
+  "name": "Sens interdit à tout véhicule",
+  "file": "/signs/B1.svg"
+ },
+ {
+  "code": "B2a",
+  "name": "Interdiction de tourner à gauche à la prochaine intersection",
+  "file": "/signs/B2a.svg"
+ },
+ {
+  "code": "B2b",
+  "name": "Interdiction de tourner à droite à la prochaine intersection",
+  "file": "/signs/B2b.svg"
+ },
+ {
+  "code": "B2c",
+  "name": "Interdiction de faire demi-tour sur la route suivie jusqu'à la prochaine intersection",
+  "file": "/signs/B2c.svg"
+ },
+ {
+  "code": "B3",
+  "name": "Interdiction de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car",
+  "file": "/signs/B3.svg"
+ },
+ {
+  "code": "B3a",
+  "name": "Interdiction aux véhicules automobiles, véhicules articulés, trains doubles ou ensembles de véhicules, affectés au transport de marchandises dont le poids total autorisé en charge ou le poids total roulant autorisé est supérieur à 3,5 tonnes, de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car",
+  "file": "/signs/B3a.svg"
+ },
+ {
+  "code": "B6a1",
+  "name": "Stationnement interdit",
+  "file": "/signs/B6a1.svg"
+ },
+ {
+  "code": "B6d",
+  "name": "Arrêt et stationnement interdits",
+  "file": "/signs/B6d.svg"
+ },
+ {
+  "code": "B6b1",
+  "name": "Entrée d'une zone à stationnement interdit",
+  "file": "/signs/B6b1.svg"
+ },
+ {
+  "code": "B8",
+  "name": "Accès interdit aux véhicules affectés au transport de marchandises",
+  "file": "/signs/B8.svg"
+ },
+ {
+  "code": "B9a",
+  "name": "Accès interdit aux piétons",
+  "file": "/signs/B9a.svg"
+ },
+ {
+  "code": "B9b",
+  "name": "Accès interdit aux cycles ",
+  "file": "/signs/B9b.svg"
+ },
+ {
+  "code": "B9d",
+  "name": "Accès interdit aux véhicules agricoles à moteur",
+  "file": "/signs/B9d.svg"
+ },
+ {
+  "code": "B9f",
+  "name": "Accès interdit aux véhicules de transport en commun de personnes",
+  "file": "/signs/B9f.svg"
+ },
+ {
+  "code": "B9g",
+  "name": "Accès interdit aux cyclomoteurs",
+  "file": "/signs/B9g.svg"
+ },
+ {
+  "code": "B9h",
+  "name": "Accès interdit aux motocyclettes et motocyclettes légères, au sens de l'article R. 311-1 du code de la route",
+  "file": "/signs/B9h.svg"
+ },
+ {
+  "code": "B9i",
+  "name": "Accès interdit aux véhicules tractant une caravane ou une remorque de plus de 250 kg, tel que le poids total roulant autorisé, véhicule et caravane ou remorque, ne dépasse pas 3,5 t",
+  "file": "/signs/B9i.svg"
+ },
+ {
+  "code": "B10a",
+  "name": "Accès interdit aux véhicules, véhicules articulés, trains doubles ou ensemble de véhicules dont la longueur est supérieure au nombre indiqué",
+  "file": "/signs/B10a.svg"
+ },
+ {
+  "code": "B11",
+  "name": "Accès interdit aux véhicules dont la largeur, chargement compris, est supérieure au nombre indiqué",
+  "file": "/signs/B11.svg"
+ },
+ {
+  "code": "B12",
+  "name": "Accès interdit aux véhicules dont la hauteur, chargement compris, est supérieure au nombre indiqué",
+  "file": "/signs/B12.svg"
+ },
+ {
+  "code": "B13",
+  "name": "Accès interdit aux véhicules, véhicules articulés, trains doubles ou ensemble de véhicules dont le poids total autorisé en charge ou le poids total roulant autorisé excède le nombre indiqué",
+  "file": "/signs/B13.svg"
+ },
+ {
+  "code": "B13a",
+  "name": "Accès interdit aux véhicules pesant sur un essieu plus que le nombre indiqué",
+  "file": "/signs/B13a.svg"
+ },
+ {
+  "code": "B14",
+  "name": "Limitation de vitesse",
+  "file": "/signs/B14.svg"
+ },
+ {
+  "code": "B14-20",
+  "name": "Limitation de vitesse à 20 km/h",
+  "file": "/signs/B14-20.svg"
+ },
+ {
+  "code": "B14-30",
+  "name": "Limitation de vitesse à 30 km/h",
+  "file": "/signs/B14-30.svg"
+ },
+ {
+  "code": "B14-40",
+  "name": "Limitation de vitesse à 40 km/h",
+  "file": "/signs/B14-40.svg"
+ },
+ {
+  "code": "B14-50",
+  "name": "Limitation de vitesse à 50 km/h",
+  "file": "/signs/B14-50.svg"
+ },
+ {
+  "code": "B14-60",
+  "name": "Limitation de vitesse à 60 km/h",
+  "file": "/signs/B14-60.svg"
+ },
+ {
+  "code": "B14-70",
+  "name": "Limitation de vitesse à 70 km/h",
+  "file": "/signs/B14-70.svg"
+ },
+ {
+  "code": "B14-80",
+  "name": "Limitation de vitesse à 80 km/h",
+  "file": "/signs/B14-80.svg"
+ },
+ {
+  "code": "B14-90",
+  "name": "Limitation de vitesse à 90 km/h",
+  "file": "/signs/B14-90.svg"
+ },
+ {
+  "code": "B14-110",
+  "name": "Limitation de vitesse à 110 km/h",
+  "file": "/signs/B14-110.svg"
+ },
+ {
+  "code": "B14-130",
+  "name": "Limitation de vitesse à 130 km/h",
+  "file": "/signs/B14-130.svg"
+ },
+ {
+  "code": "B15",
+  "name": "Cédez le passage à la circulation venant en sens inverse",
+  "file": "/signs/B15.svg"
+ },
+ {
+  "code": "B16",
+  "name": "Signaux sonores interdits",
+  "file": "/signs/B16.svg"
+ },
+ {
+  "code": "B17",
+  "name": "Interdiction aux véhicules de circuler sans maintenir entre eux un intervalle au moins égal au nombre indiqué",
+  "file": "/signs/B17.svg"
+ },
+ {
+  "code": "B21-1",
+  "name": "Obligation de tourner à droite avant le panneau",
+  "file": "/signs/B21-1.svg"
+ },
+ {
+  "code": "B21-2",
+  "name": "Obligation de tourner à gauche avant le panneau",
+  "file": "/signs/B21-2.svg"
+ },
+ {
+  "code": "B21a1",
+  "name": "Contournement obligatoire par la droite",
+  "file": "/signs/B21a1.svg"
+ },
+ {
+  "code": "B21a2",
+  "name": "Contournement obligatoire par la gauche",
+  "file": "/signs/B21a2.svg"
+ },
+ {
+  "code": "B21b",
+  "name": "Direction obligatoire à la prochaine intersection : tout droit",
+  "file": "/signs/B21b.svg"
+ },
+ {
+  "code": "B21c1",
+  "name": "Direction obligatoire à la prochaine intersection : à droite",
+  "file": "/signs/B21c1.svg"
+ },
+ {
+  "code": "B21c2",
+  "name": "Direction obligatoire à la prochaine intersection : à gauche",
+  "file": "/signs/B21c2.svg"
+ },
+ {
+  "code": "B21d1",
+  "name": "Directions obligatoires à la prochaine intersection : tout droit ou à droite",
+  "file": "/signs/B21d1.svg"
+ },
+ {
+  "code": "B21d2",
+  "name": "Directions obligatoires à la prochaine intersection : tout droit ou à gauche",
+  "file": "/signs/B21d2.svg"
+ },
+ {
+  "code": "B21e",
+  "name": "Directions obligatoires à la prochaine intersection : à droite ou à gauche",
+  "file": "/signs/B21e.svg"
+ },
+ {
+  "code": "B22a",
+  "name": "Piste ou bande obligatoire pour les cycles sans side-car ou remorque et réservée aux cycles à deux ou trois roues",
+  "file": "/signs/B22a.svg"
+ },
+ {
+  "code": "B22b",
+  "name": "Chemin obligatoire pour piétons et réservée aux piétons",
+  "file": "/signs/B22b.svg"
+ },
+ {
+  "code": "B22c",
+  "name": "Chemin obligatoire pour cavaliers et réservée aux cavaliers",
+  "file": "/signs/B22c.svg"
+ },
+ {
+  "code": "B25",
+  "name": "Vitesse minimale obligatoire",
+  "file": "/signs/B25.svg"
+ },
+ {
+  "code": "B26",
+  "name": "Chaînes à neige obligatoires sur au moins deux roues motrices",
+  "file": "/signs/B26.svg"
+ },
+ {
+  "code": "B27a",
+  "name": "Voie réservée aux véhicules de transports en commun des lignes régulières dûment autorisées par l'autorité détentrice du pouvoir de police de la circulation",
+  "file": "/signs/B27a.svg"
+ },
+ {
+  "code": "B27b",
+  "name": "Voie réservée aux tramways",
+  "file": "/signs/B27b.svg"
+ },
+ {
+  "code": "B31",
+  "name": "Fin de toutes les interdictions précédemment signalées, imposées aux véhicules en mouvement",
+  "file": "/signs/B31.svg"
+ },
+ {
+  "code": "B33",
+  "name": "Fin de limitation de vitesse",
+  "file": "/signs/B33.svg"
+ },
+ {
+  "code": "B34",
+  "name": "Fin d'interdiction de dépasser notifiée par le panneau B 3",
+  "file": "/signs/B34.svg"
+ },
+ {
+  "code": "B34a",
+  "name": "Fin d'interdiction de dépasser notifiée par le panneau B 3 a",
+  "file": "/signs/B34a.svg"
+ },
+ {
+  "code": "B35",
+  "name": "Fin d'interdiction de l'usage de l'avertisseur sonore",
+  "file": "/signs/B35.svg"
+ },
+ {
+  "code": "B40",
+  "name": "Fin de piste ou bande obligatoire pour cycle",
+  "file": "/signs/B40.svg"
+ },
+ {
+  "code": "B41",
+  "name": "Fin de chemin obligatoire pour piétons",
+  "file": "/signs/B41.svg"
+ },
+ {
+  "code": "B42",
+  "name": "Fin de chemin obligatoire pour cavaliers",
+  "file": "/signs/B42.svg"
+ },
+ {
+  "code": "B43",
+  "name": "Fin de vitesse minimale obligatoire",
+  "file": "/signs/B43.svg"
+ },
+ {
+  "code": "B44",
+  "name": "Fin d'obligation de l'usage des chaînes à neige",
+  "file": "/signs/B44.svg"
+ },
+ {
+  "code": "B30",
+  "name": "Entrée d'une zone à vitesse limitée à 30 km / h",
+  "file": "/signs/B30.svg"
+ },
+ {
+  "code": "B51",
+  "name": "Sortie d'une zone à vitesse limitée à 30 km / h",
+  "file": "/signs/B51.svg"
+ },
+ {
+  "code": "C1a",
+  "name": "Lieu aménagé pour le stationnement",
+  "file": "/signs/C1a.svg"
+ },
+ {
+  "code": "C1b",
+  "name": "Lieu aménagé pour le stationnement gratuit à durée limitée avec contrôle par disque",
+  "file": "/signs/C1b.svg"
+ },
+ {
+  "code": "C1c",
+  "name": "Lieu aménagé pour le stationnement payant",
+  "file": "/signs/C1c.svg"
+ },
+ {
+  "code": "C4a",
+  "name": "Vitesse conseillée. Ce panneau indique la vitesse à laquelle il est conseillé de circuler si les circonstances le permettent et si l'usager n'est pas tenu de respecter une vitesse inférieure spécifique à la catégorie de véhicule qu'il conduit. En toutes circonstances, l'usager doit rester maître de sa vitesse, conformément à l'article R. 413-17 du code de la route",
+  "file": "/signs/C4a.svg"
+ },
+ {
+  "code": "C5",
+  "name": "Station de taxis. L'arrêt et le stationnement y sont réservés aux taxis en service ; le marquage approprié signale l'étendue de cette réservation",
+  "file": "/signs/C5.svg"
+ },
+ {
+  "code": "C6",
+  "name": "Arrêt d'autobus. L'arrêt et le stationnement des autres véhicules sont interdits sur une étendue signalée par le marquage approprié",
+  "file": "/signs/C6.svg"
+ },
+ {
+  "code": "C12",
+  "name": "Circulation à sens unique",
+  "file": "/signs/C12.svg"
+ },
+ {
+  "code": "C13a",
+  "name": "Impasse",
+  "file": "/signs/C13a.svg"
+ },
+ {
+  "code": "C18",
+  "name": "Priorité par rapport à la circulation venant en sens inverse",
+  "file": "/signs/C18.svg"
+ },
+ {
+  "code": "C20a",
+  "name": "Passage pour piétons",
+  "file": "/signs/C20a.svg"
+ },
+ {
+  "code": "C20b",
+  "name": "Traversée de voie de véhicules des services réguliers de transport en commun",
+  "file": "/signs/C20b.svg"
+ },
+ {
+  "code": "C20c",
+  "name": "Traversée de voies de tramways",
+  "file": "/signs/C20c.svg"
+ },
+ {
+  "code": "C24a",
+  "name": "Conditions particulières de circulation par voie sur la route ou la chaussée suivie",
+  "file": "/signs/C24a.svg"
+ },
+ {
+  "code": "C107",
+  "name": "Route à accès réglementé",
+  "file": "/signs/C107.svg"
+ },
+ {
+  "code": "C108",
+  "name": "Fin de route à accès réglementé",
+  "file": "/signs/C108.svg"
+ },
+ {
+  "code": "C111",
+  "name": "Entrée d'un tunnel. Ce panneau indique l'entrée d'un tunnel où il est interdit de faire demi-tour, de s'arrêter et de stationner en dehors des emplacements d'arrêt d'urgence prévus à cet effet en application de l'article R. 417-10 du code de la route et où l'allumage des feux de croisement est obligatoire",
+  "file": "/signs/C111.svg"
+ },
+ {
+  "code": "C113",
+  "name": "Piste ou bande cyclable conseillée et réservée aux cycles à deux ou trois roues",
+  "file": "/signs/C113.svg"
+ },
+ {
+  "code": "C114",
+  "name": "Fin d'une piste ou d'une bande cyclable conseillée et réservée aux cycles à deux ou trois roues",
+  "file": "/signs/C114.svg"
+ },
+ {
+  "code": "G1",
+  "name": "Signalisation de position des passages à niveau (croix de Saint-André) : G1/G1b (une voie), G1a/G1c (plusieurs voies), variantes « bis » avec signalisation automatique lumineuse",
+  "file": "/signs/G1.svg"
+ },
+ {
+  "code": "M1",
+  "name": "Panonceau de distance",
+  "file": "/signs/M1.svg"
+ },
+ {
+  "code": "M2",
+  "name": "Panonceau d'étendue",
+  "file": "/signs/M2.svg"
+ },
+ {
+  "code": "M4b",
+  "name": "Catégorie : transport en commun",
+  "file": "/signs/M4b.svg"
+ },
+ {
+  "code": "M4c",
+  "name": "Catégorie : motocyclettes",
+  "file": "/signs/M4c.svg"
+ },
+ {
+  "code": "M4d1",
+  "name": "Catégorie : cycles",
+  "file": "/signs/M4d1.svg"
+ },
+ {
+  "code": "M4d2",
+  "name": "Catégorie : cyclomoteurs",
+  "file": "/signs/M4d2.svg"
+ },
+ {
+  "code": "M4g",
+  "name": "Catégorie : transport de marchandises",
+  "file": "/signs/M4g.svg"
+ },
+ {
+  "code": "M4p",
+  "name": "Catégorie : piétons",
+  "file": "/signs/M4p.svg"
+ },
+ {
+  "code": "M4y",
+  "name": "Catégorie : cavaliers",
+  "file": "/signs/M4y.svg"
+ },
+ {
+  "code": "M6c",
+  "name": "Stationnement avec disque",
+  "file": "/signs/M6c.svg"
+ },
+ {
+  "code": "M6h",
+  "name": "Stationnement réservé aux personnes handicapées",
+  "file": "/signs/M6h.svg"
+ },
+ {
+  "code": "R11",
+  "name": "Signal tricolore circulaire",
+  "file": "/signs/R11.svg"
+ },
+ {
+  "code": "R12",
+  "name": "Signal bicolore piéton",
+  "file": "/signs/R12.svg"
+ }
+]

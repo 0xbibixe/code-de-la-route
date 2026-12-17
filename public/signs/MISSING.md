@@ -1,0 +1,126 @@
+# Panneaux non générés
+
+Pictogramme trop complexe, ambigu ou impossible à rendre fidèlement en formes simples : omis volontairement plutôt que dessiné de façon trompeuse.
+
+- AB5 : Arrêt à l'intersection
+- B1j : panneau de répétition d'interdiction d'accès à contresens de bretelles de sortie sur les a
+- B4 : Arrêt au poste de douane
+- B5a : Arrêt au poste de gendarmerie
+- B5b : Arrêt au poste de police
+- B5c : Arrêt au poste de péage
+- B7a : Accès interdit aux véhicules à moteur à l'exception des cyclomoteurs
+- B7b : Accès interdit à tous les véhicules à moteur
+- B9c : Accès interdit aux véhicules à traction animale
+- B9e : Accès interdit aux voitures à bras à l'exclusion de celles visées à l'article R. 412-34 du
+- B18a : Accès interdit aux véhicules transportant des marchandises explosives ou facilement inflam
+- B18b : Accès interdit aux véhicules transportant des marchandises susceptibles de polluer les eau
+- B18c : Accès interdit aux véhicules transportant des marchandises dangereuses définies par l'arrê
+- B19 : Autres interdictions dont la nature est indiquée par une inscription sur le panneau
+- B29 : Autres obligations dont la nature est mentionnée par une inscription sur le panneau
+- B39 : Fin d'interdiction dont la nature est indiquée sur le panneau
+- B45 : Fin de voie réservée aux véhicules des services réguliers de transport en commun et fin de
+- B49 : Fin d'obligation dont la nature est mentionnée par une inscription sur le panneau
+- B6b2 : Entrée d'une zone à stationnement unilatéral à alternance semi-mensuelle
+- B6b3 : Entrée d'une zone à stationnement de durée limitée, avec contrôle par disque
+- B6b4 : Entrée d'une zone à stationnement payant
+- B6b5 : Entrée d'une zone à stationnement unilatéral à alternance semi-mensuelle et à durée limité
+- B50a : Sortie de zone à stationnement interdit
+- B50b : Sortie de zone à stationnement unilatéral à alternance semi-mensuelle
+- B50c : Sortie de zone à stationnement de durée limitée, avec contrôle par disque
+- B50d : Sortie de zone à stationnement payant
+- B50e : Sortie de zone à stationnement unilatéral à alternance semi-mensuelle et à durée limitée, 
+- B52 : Entrée d'une zone de rencontre
+- B53 : Sortie d'une zone de rencontre
+- B54 : Entrée d'aire piétonne
+- B55 : Sortie d'aire piétonne
+- B56 : Entrée de zone de circulation restreinte
+- B57 : Sortie de zone de circulation restreinte
+- C3 : Risque d'incendie
+- C4b : Fin de vitesse conseillée
+- C8 : Emplacement d'arrêt d'urgence
+- C9 : Station d'autopartage
+- C13b : Présignalisation d'une impasse
+- C13c : Impasse comportant une issue pour les piétons
+- C13d : Impasse comportant une issue pour les piétons et les cyclistes
+- C14 : Présignalisation de la praticabilité d'une section de route
+- C23 : Stationnement réglementé pour les caravanes et les autocaravanes
+- C24b : Voies affectées
+- C24c : Conditions particulières de circulation sur la route ou la voie embranchée
+- C25a : Indication aux frontières des limites de vitesse sur le territoire français
+- C25b : Rappel des limites de vitesse sur autoroute
+- C26a : Voie de détresse à droite
+- C26b : Voie de détresse à gauche
+- C27 : Surélévation de chaussée
+- C28 : Réduction du nombre de voies sur une route à chaussées séparées ou sur un créneau de dépas
+- C29a : Présignalisation d'un créneau de dépassement ou d'une section de route à chaussées séparée
+- C29b : Créneau de dépassement à trois voies affectées "deux voies dans un sens et une voie dans l
+- C29c : Section de route à trois voies affectées "une voie dans un sens et deux voies dans l'autre
+- C30 : Fin d'un créneau de dépassement à trois voies affectées
+- C50 : Indications diverses
+- C51a : Présignalisation du début d'une section à vitesse régulée
+- C51b : Fin de section à vitesse régulée
+- C62 : Présignalisation d'une borne de retrait de ticket de péage
+- C64a : Paiement auprès d'un péagiste
+- C64b : Paiement automatique par carte bancaire ou accréditive
+- C64c1 : Paiement automatique par pièces de monnaie
+- C64c2 : Paiement automatique par pièces et billets
+- C64d : Paiement automatique par abonnement "télépéage
+- C112 : Sortie de tunnel. Ce panneau indique également la fin des prescriptions édictées par le pa
+- C115 : Voie verte. Cette voie est réservée à la circulation des piétons et des véhicules non moto
+- C116 : Fin de voie verte
+- C207 : Début d'une section d'autoroute
+- C208 : Fin d'une section d'autoroute
+- G2 : Signalisation automatique, à un passage à niveau, constituée de deux feux rouges clignotan
+- R21 : Affectation de voies. Les signaux R21 d'affectation de voie sont implantés au-dessus de ch
+- B6a2 : Stationnement interdit du 1er au 15 du mois
+- B6a3 : Stationnement interdit du 16 à la fin du mois
+- C117 : Présignalisation d'une section de route comportant un tunnel interdit à certains véhicules
+- C118 : Voie réservée à certaines catégories de véhicules
+- C119 : Fin de voie réservée à certaines catégories de véhicules
+- M4aa : Panonceau : véhicules à très faibles émissions
+- M1a : Distance au prochain poste de carburant
+- M3a : Position de la voie concernée
+- M3b : Direction à suivre
+- M3d : Voie surplombée
+- M4a : Catégorie : véhicules < 3,5 t
+- M4f : Catégorie : PTAC > nombre indiqué
+- M4n : Catégorie : installations pour handicapés
+- M4z : Catégorie : autopartage
+- M5 : Panonceau STOP
+- M6a : Arrêt/stationnement gênant ou très gênant
+- M6d : Stationnement payant avec parcmètre
+- M6e : Stationnement payant sans parcmètre
+- M6i : Stationnement réservé aux véhicules électriques
+- M6k1 : Stationnement réservé au covoiturage
+- M6k2 : Arrêt/stationnement autorisé seulement au covoiturage
+- M7 : Panonceau schéma
+- M8a : Début de section
+- M8b : Fin de section
+- M8c : Rappel
+- M9b : Fils de contact < 6 m
+- M9c : Cédez le passage
+- M9d : Passage piéton surélevé
+- M9v1 : Ne s'applique pas aux cyclistes (1)
+- M9v2 : Ne s'applique pas aux cyclistes (2)
+- M9z : Indications diverses par inscription
+- M10a : Numéro de route/autoroute
+- M11a : Dérogations route à accès réglementé
+- M11b1 : Période d'application
+- M11b2 : Prescriptions particulières en zone apaisée
+- M11d : Précisions sur B56 (zone de circulation restreinte)
+- M12 : Autorisation conditionnelle de franchissement pour cycles
+- R12pps : Signal tricolore piéton
+- R13b : Signal tricolore modal BUS
+- R13c : Signal tricolore modal cyclistes
+- R14 : Signal tricolore directionnel
+- R15b : Signal d'anticipation modal BUS
+- R15c : Signal d'anticipation modal cyclistes
+- R16 : Signal d'anticipation directionnel
+- R17 : Signal pour véhicules de transport en commun
+- R18 : Signal directionnel pour transport en commun
+- R19 : Autorisation conditionnelle de franchissement pour cycles
+- R22 : Signal de contrôle de flot (tricolore)
+- R23 : Signal de contrôle individuel (bicolore)
+- R24 : Feu rouge clignotant d'arrêt
+- R25 : Signal d'arrêt piéton « STOP »
+- R1 : Feux de balisage et d'alerte (jaune clignotant)
