@@ -1,0 +1,93 @@
+[
+  {
+    "id": "reglementation-generale-panne-triangle-30m",
+    "kind": "scene",
+    "title": "Triangle posé à 30 m",
+    "brief": "Vue de dessus, route à 2 voies à double sens, deux voies de 3,5 m. Une berline grise (A) est immobilisée sur sa voie, feux de détresse orange clignotants, en pleine ligne droite. Un conducteur (silhouette avec gilet jaune) sort côté trottoir/accotement et marche vers l arrière le long du bord droit en tenant un triangle rouge. Une règle graduée apparaît derrière A : le triangle est posé au sol à une distance marquée 30 m. Une voiture bleue (B) arrive de l arrière à vitesse constante sur la même voie, aperçoit le triangle et se déporte à gauche pour contourner A. Durée 7 s. Légendes : « Feux de détresse », « Triangle à 30 m ou plus ».",
+    "correctAnswerSummary": "Le triangle de présignalisation se place à 30 mètres ou plus du véhicule, feux de détresse allumés (service-public F19459)."
+  },
+  {
+    "id": "reglementation-generale-panne-gestes",
+    "kind": "scene",
+    "title": "Panne sur la chaussée : les bons gestes",
+    "brief": "Vue de dessus, route à 2 voies à double sens avec accotement à droite. Une voiture grise (A) s arrête sur sa voie, ses feux de détresse se mettent à clignoter (t = 0-1 s). Le conducteur reste dans l habitacle ; une icône de gilet jaune s allume sur lui (t = 2 s), puis il descend côté accotement, gilet visible (t = 3 s). Il longe le bord de la route avec le triangle, le pose à l arrière puis rejoint l accotement derrière la glissière. Légendes numérotées : 1 Feux de détresse, 2 Gilet avant de descendre, 3 Sortir côté sécurité, 4 Triangle. Durée 8 s.",
+    "correctAnswerSummary": "Feux de détresse, gilet enfilé avant de quitter le véhicule, puis triangle posé à 30 m ou plus ; le conducteur ne descend pas côté circulation."
+  },
+  {
+    "id": "reglementation-generale-bouchon-detresse",
+    "kind": "scene",
+    "title": "Fin de file à allure fortement réduite",
+    "brief": "Vue de dessus, route à 2 voies même sens. Un ralentissement : une file de 4 voitures (C1 à C4, C1 en tête à droite de l écran) avance à environ 10 km/h puis s arrête sur la voie de droite. La voiture C4 (dernière, rouge) arrive de la gauche de l écran en ralentissant fortement : ses feux de détresse se mettent à clignoter (t = 3 s). Les voitures C1 à C3 n allument rien. Légende au-dessus de C4 : « Dernier véhicule de la file ». Durée 7 s. Une voiture D (bleue) apparaît ensuite derrière C4 et s arrête à distance.",
+    "correctAnswerSummary": "Seul le conducteur du dernier véhicule de la file ininterrompue doit allumer ses feux de détresse (R416-18)."
+  },
+  {
+    "id": "reglementation-generale-caravane-ptac-3000",
+    "kind": "scene",
+    "title": "Voiture et caravane : somme des PTAC",
+    "brief": "Vue de dessus, route droite, voie de droite. Une voiture familiale (étiquette « PTAC 1 700 kg ») tracte une caravane (étiquette « PTAC 1 300 kg ») qui avance de gauche à droite à vitesse constante. Au centre apparaît un panneau-légende « 1 700 + 1 300 = 3 000 kg ». Le conducteur est un titulaire du permis B (pastille « B »). Une balance indique le poids réel de la caravane « 900 kg » en gris barré pour signifier qu il ne compte pas. Durée 6 s.",
+    "correctAnswerSummary": "La somme des PTAC est de 3 000 kg, soit 3 500 kg ou moins : le permis B suffit. Le poids réellement chargé ne compte pas."
+  },
+  {
+    "id": "reglementation-generale-virage-stationnement-dangereux",
+    "kind": "scene",
+    "title": "Stationnement en sortie de virage",
+    "brief": "Vue de dessus, route de campagne à 2 voies avec un virage à gauche masqué par une haie. Une voiture verte (A) arrive du bas de l écran, se gare sur l accotement droit juste dans le virage où la visibilité est insuffisante (zone ombrée). Une voiture bleue (B) arrive derrière en sortie de virage, doit freiner brusquement et se déporter sur la voie opposée, croisant de justesse un camion (C). Légendes : « Visibilité insuffisante », « Stationnement dangereux ». Durée 7 s.",
+    "correctAnswerSummary": "Se garer dans un virage quand la visibilité est insuffisante est un stationnement dangereux : 135 € et retrait de 3 points (R417-9)."
+  },
+  {
+    "id": "reglementation-generale-passage-pieton-5m",
+    "kind": "scene",
+    "title": "Stationnement avant un passage piéton",
+    "brief": "Vue de dessus, rue de ville à double sens, passage piéton zébré à l avant de l écran. Une règle graduée matérialise la zone de 5 m en amont du passage dans le sens de circulation (voie de droite). Trois voitures sont garées côté droit : V1 collée au passage (0 m), V2 à 3 m, V3 à 8 m. Un piéton (enfant avec cartable) s apprête à traverser et le regard est masqué par V1 et V2 ; V3 est hors zone et n a aucun effet. V1 et V2 sont surlignées en rouge ; V3 en vert. Durée 5 s, légende « 5 m ».",
+    "correctAnswerSummary": "Le stationnement motorisé est très gênant jusqu à 5 mètres en amont d un passage piéton (R417-11), hors emplacements matérialisés."
+  },
+  {
+    "id": "reglementation-generale-planche-galerie-3m",
+    "kind": "scene",
+    "title": "Planche dépassant à l arrière",
+    "brief": "Vue de dessus, voiture compacte (longueur 4 m) roulant sur une route droite de gauche à droite. Une longue planche est fixée sur la galerie de toit et dépasse à l arrière. Une règle graduée part de l extrémité arrière du véhicule : la planche s arrête à 3,5 m au-delà du pare-chocs arrière (zone rouge après 3 m). Un gendarme au bord de la route lève la main pour l arrêter. Durée 6 s. Légendes : « 3 m maximum », « 3,5 m : trop long ».",
+    "correctAnswerSummary": "Le chargement ne doit pas dépasser de plus de 3 mètres l extrémité arrière du véhicule (R312-21) : ici 3,5 m, donc infraction."
+  },
+  {
+    "id": "reglementation-generale-enfant-siege-avant",
+    "kind": "scene",
+    "title": "Enfant de 8 ans et places arrière",
+    "brief": "Vue de dessus en coupe d une voiture 5 places. Le parent conduit. À l arrière, deux enfants de 6 et 7 ans sont attachés chacun dans un rehausseur homologué (sièges arrière occupés par des enfants de moins de 10 ans). Un troisième enfant de 8 ans attend à côté de la voiture ; une flèche le dirige vers la place avant passager où un rehausseur homologué est déjà installé, ceinture bouclée. Un bandeau vérifie : « Places arrière occupées par des enfants de moins de 10 ans, chacun retenu par un système homologué ». Durée 7 s.",
+    "correctAnswerSummary": "Exception prévue par R412-3 : les sièges arrière sont occupés par des enfants de moins de 10 ans et chacun est retenu par un système homologué, donc l enfant de 8 ans peut voyager à l avant dans un système adapté."
+  },
+  {
+    "id": "reglementation-generale-chaines-route-sechee",
+    "kind": "scene",
+    "title": "Chaînes sur route déneigée",
+    "brief": "Vue de dessus, route de montagne. Première moitié : route enneigée, une voiture avec chaînes sur les roues motrices avance (voyant vert « chaînes autorisées »). Deuxième moitié : la neige disparaît et le revêtement est sec ; la voiture continue avec ses chaînes qui laissent des étincelles et une marque sur l asphalte ; légende rouge « Route non enneigée : chaînes interdites ». Durée 6 s.",
+    "correctAnswerSummary": "Les chaînes ne sont autorisées que sur les routes enneigées (R314-3)."
+  },
+  {
+    "id": "reglementation-generale-chargement-tombe",
+    "kind": "scene",
+    "title": "Chargement tombé sur la chaussée",
+    "brief": "Vue de dessus, route à 2 voies à double sens, en ligne droite. Une camionnette blanche (A) roule vers la droite de l écran ; une caisse se détache et tombe sur sa voie, A s arrête 20 m plus loin sur l accotement. Le conducteur allume ses feux de détresse (t = 3 s). Une voiture bleue (B) arrive derrière et ralentit. Le conducteur de A enfile un gilet, sort côté accotement et pose le triangle sur la chaussée avant la caisse. Durée 8 s.",
+    "correctAnswerSummary": "Quand un chargement tombe sur la chaussée sans pouvoir être relevé immédiatement : feux de détresse et triangle de présignalisation (R416-19 I)."
+  },
+  {
+    "id": "reglementation-generale-caravane-ptac-3400",
+    "kind": "scene",
+    "title": "Caravane et voiture : PTAC 2 400 + 1 000",
+    "brief": "Vue de dessus, route droite. Une voiture (étiquette « PTAC 2 400 kg ») tracte une caravane (étiquette « PTAC 1 000 kg »). Légende « 2 400 + 1 000 = 3 400 kg ». Une balance affiche « poids réel de l ensemble 2 700 kg » grisé. Un panneau « permis B » valide l ensemble. Durée 6 s.",
+    "correctAnswerSummary": "La somme des PTAC est de 3 400 kg, inférieure ou égale à 3 500 kg : le permis B suffit (la remorque dépasse 750 kg)."
+  },
+  {
+    "id": "reglementation-generale-portiere-cycliste",
+    "kind": "scene",
+    "title": "Ouverture de portière",
+    "brief": "Vue de dessus, rue à double sens avec piste cyclable à droite. Une voiture est arrêtée le long de la bordure droite ; son passager arrière droit ouvre brusquement la portière côté piste (t = 3 s) pendant qu un cycliste arrive derrière sur la piste à vitesse constante. Le cycliste freine et dévie de justesse. Légende : « Regarder avant d ouvrir ». Durée 6 s.",
+    "correctAnswerSummary": "Il est interdit d ouvrir une portière à l arrêt quand cela constitue un danger pour soi ou pour les autres usagers (R417-7)."
+  },
+  {
+    "id": "reglementation-generale-stationnement-gene",
+    "kind": "scene",
+    "title": "Voitures arrêtées devant une entrée carrossable et en double file",
+    "brief": "Vue de dessus, rue à double sens bordée de bâtiments. V1 est arrêtée en double file à côté d une voiture garée ; V2 est garée devant l entrée carrossable d un garage dont le propriétaire (voiture rouge) ne peut pas sortir ; V3 est garée devant une borne de recharge électrique. Un agent circule et glisse un avis sur chaque pare-brise. Les trois V sont surlignées en orange. Durée 6 s.",
+    "correctAnswerSummary": "Double file, entrée carrossable et borne de recharge : stationnement gênant (R417-10), 35 €, sans retrait de point."
+  }
+]
