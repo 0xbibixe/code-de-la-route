@@ -1749,7 +1749,7 @@
         {
           "id": "signalisation.5.10",
           "type": "mcq",
-          "prompt": "Ce panneau (rectangle blanc bordé de rouge reprenant B0) est complété par un panonceau M11d. Il signale :",
+          "prompt": "Un panneau rectangulaire blanc bordé de rouge, reprenant le symbole B0, est complété par un panonceau M11d. Il signale :",
           "choices": [
             "Une aire piétonne réservée aux piétons et aux véhicules de desserte",
             "Une circulation interdite à tous les véhicules, sans aucune dérogation",
@@ -1763,11 +1763,6 @@
             "date": "2021-05-31",
             "ref": "Arrêté du 24 novembre 1967, article 4",
             "verified": "2026-12-17"
-          },
-          "media": {
-            "kind": "sign",
-            "ref": "B56",
-            "alt": "Panneau rectangulaire à fond blanc bordé de rouge reprenant le symbole B0 (rond blanc bordé de rouge) avec une inscription."
           }
         },
         {
@@ -2277,11 +2272,6 @@
             "date": "2024-03-23",
             "ref": "Arrêté du 15 mars 2024 (JO du 23 mars 2024), article 2 modifiant l’article 2-1 de l’arrêté du 24 novembre 1967",
             "verified": "2026-12-17"
-          },
-          "media": {
-            "kind": "sign",
-            "ref": "M12",
-            "alt": "Panonceau en triangle pointe vers le bas, fond blanc bordé de rouge, avec un cycle et une flèche jaunes bordés de noir."
           }
         },
         {
@@ -2917,7 +2907,7 @@
         {
           "id": "signalisation.9.10",
           "type": "multi",
-          "prompt": "Ce panneau C26a annonce une voie de détresse, dont le début est marqué au sol par des damiers rouge et blanc. Quelles affirmations sont exactes sur ces damiers ?",
+          "prompt": "Un panneau C26a annonce une voie de détresse, dont le début est marqué au sol par des damiers rouge et blanc. Quelles affirmations sont exactes sur ces damiers ?",
           "choices": [
             "Tout arrêt ou stationnement y est interdit",
             "Elle est réservée aux véhicules privés de freinage",
@@ -2935,11 +2925,6 @@
             "date": "2021-05-31",
             "ref": "Arrêté du 24 novembre 1967, article 8",
             "verified": "2026-12-17"
-          },
-          "media": {
-            "kind": "sign",
-            "ref": "C26a",
-            "alt": "Panneau carré à fond bleu, voie de détresse à droite, avec une rampe montante blanche et un élément rouge."
           }
         },
         {
