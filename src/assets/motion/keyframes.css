@@ -1,5 +1,5 @@
 /*
- * Pocket Academy motion keyframes (prefix pa-). Spec: docs/design/motion-spec.md.
+ * Permis Pocket motion keyframes (prefix pa-). Spec: docs/design/motion-spec.md.
  * Durations/easings mirror src/assets/motion/{durations,easings}.ts.
  * Usage: add a .pa-anim-* class to trigger; remove + re-add (or change `key` in React) to replay.
  * Every animation has a prefers-reduced-motion fallback at the bottom (static or opacity-only).

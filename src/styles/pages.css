@@ -26,7 +26,7 @@
 }
 
 .back-link:hover {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .empty {
@@ -446,7 +446,7 @@
   font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 48;
   font-weight: 680;
   font-size: 1.25rem;
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 :root[data-theme='dark'] .unit__title {
@@ -568,7 +568,7 @@ a.node__target:hover .node__disc {
 }
 
 .node--next .node__state {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
   font-weight: 700;
 }
 
@@ -619,7 +619,7 @@ a.node__target:hover .node__disc {
 }
 
 .stat svg {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .stat--streak svg {
@@ -702,7 +702,7 @@ a.node__target:hover .node__disc {
 }
 
 .link-row svg {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .link-row__text {

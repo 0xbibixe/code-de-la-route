@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Academy · Étincelle & motion (aperçu)</title>
+<title>Permis Pocket · Mascotte & motion (aperçu)</title>
 <!-- Standalone preview, no build step: open this file directly in a browser. -->
 <link rel="stylesheet" href="../src/assets/motion/keyframes.css">
 <style>
@@ -68,8 +68,8 @@
 </head>
 <body>
 <main>
-  <h1>Étincelle & motion</h1>
-  <p class="lead">Aperçu des assets de <code>src/assets/</code> et des keyframes <code>pa-*</code>. Figma : « Pocket Academy — Étincelle & Motion ».</p>
+  <h1>Mascotte & motion</h1>
+  <p class="lead">Aperçu des assets de <code>src/assets/</code> et des keyframes <code>pa-*</code>. Figma : « Permis Pocket — Mascotte & Motion ».</p>
   <div class="toolbar">
     <button class="primary" id="replay-all" type="button">Tout rejouer</button>
     <button id="theme" type="button" aria-pressed="false">Thème sombre</button>
@@ -77,12 +77,12 @@
 
   <h2>En-tête (24 px)</h2>
   <div class="appbar" aria-label="Exemple d'en-tête">
-    <img src="../src/assets/mascot/icon.svg" width="24" height="24" alt="Étincelle">
+    <img src="../src/assets/mascot/icon.svg" width="24" height="24" alt="Mascotte">
     <span class="stat streak"><img class="pa-anim-flame" src="../src/assets/motion/flame.svg" width="24" height="24" alt="">7</span>
     <span class="stat"><img src="../src/assets/motion/heart.svg" width="22" height="22" alt="">5</span>
     <span class="stat" style="color:var(--accent-ink)"><img src="../src/assets/motion/xp.svg" width="22" height="22" alt="">120</span>
     <span class="note">icône 24 px · comparer :</span>
-    <img src="../src/assets/mascot/idle.svg" width="24" height="24" alt="Étincelle (pleine silhouette)">
+    <img src="../src/assets/mascot/idle.svg" width="24" height="24" alt="Mascotte (pleine silhouette)">
   </div>
 
   <h2>Humeurs (160 px)</h2>
@@ -147,11 +147,11 @@
 <script>
   const A = '../src/assets/';
   const MOODS = [['idle', 'au repos', 'pa-anim-bob'], ['happy', 'bonne réponse', 'pa-anim-bob'], ['sad', 'encourageant', 'pa-anim-breathe'], ['celebrate', 'leçon terminée', 'pa-anim-jump-loop'], ['thinking', 'réflexion', 'pa-anim-sway'], ['sleepy', 'série en danger', 'pa-anim-breathe'], ['proud', 'cours réussi', 'pa-anim-bob']];
-  const TRACKS = ['fondamentaux', 'claude-code', 'api', 'agents-mcp', 'cloud', 'ai-fluency', 'entreprise'];
+  const TRACKS = ['regles', 'conducteur', 'route', 'usagers', 'vehicule', 'secours'];
   const ACHS = [['first-lesson', 'Première leçon'], ['perfect-lesson', 'Leçon parfaite'], ['streak-3', 'Série 3 jours'], ['streak-7', 'Série 7 jours'], ['streak-30', 'Série 30 jours'], ['first-course', 'Premier cours'], ['questions-100', '100 questions']];
   const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
   const moods = document.getElementById('moods');
-  for (const [m, label, anim] of MOODS) moods.append(el(`<div class="card"><img class="mascot-img ${anim}" src="${A}mascot/${m}.svg" width="160" height="160" alt="Étincelle ${label}"><b>${m}</b><small>${label}</small></div>`));
+  for (const [m, label, anim] of MOODS) moods.append(el(`<div class="card"><img class="mascot-img ${anim}" src="${A}mascot/${m}.svg" width="160" height="160" alt="Mascotte ${label}"><b>${m}</b><small>${label}</small></div>`));
   const emb = document.getElementById('emblems');
   for (const t of TRACKS) emb.append(el(`<div class="card"><img src="${A}tracks/${t}.svg" width="96" height="96" alt="${t}"><div class="row3"><img src="${A}tracks/${t}-locked.svg" width="40" height="40" alt="${t} verrouillé"><img src="${A}tracks/${t}-gold.svg" width="40" height="40" alt="${t} or"></div><small>${t}</small></div>`));
   const achs = document.getElementById('achs');

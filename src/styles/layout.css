@@ -80,7 +80,7 @@
 }
 
 .hud__item--xp svg {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 @media (max-width: 479px) {
@@ -144,7 +144,7 @@
 }
 
 .tabbar__link[aria-current='page'] {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .tabbar__link[aria-current='page'] .tabbar__icon {

@@ -1,11 +1,11 @@
-# Pocket Academy — Étincelle & motion spec
+# Permis Pocket — la mascotte & motion spec
 
-Figma: **Pocket Academy — Étincelle & Motion** — https://www.figma.com/design/hvMikPTlNAYnDtjiXV2PxL
+Figma: **Permis Pocket — la mascotte & Motion** — https://www.figma.com/design/hvMikPTlNAYnDtjiXV2PxL
 (draft in the "Gnags" team; private).
 
 | Page | Key node | What |
 | --- | --- | --- |
-| a · Étincelle | `1:127` sheet, `1:130` component set `Étincelle` (variant `mood`), `7:455` header icon | 7 moods + icon, previews at 160 px / 24 px, light and dark |
+| a · la mascotte | `1:127` sheet, `1:130` component set `la mascotte` (variant `mood`), `7:455` header icon | 7 moods + icon, previews at 160 px / 24 px, light and dark |
 | b · Emblèmes de parcours | `3:447` sheet, `3:683` component set `Track emblem` (`track` × `state`) | 7 tracks × unlocked / locked / gold, 96 px |
 | c · Succès | `3:826` sheet, `3:906` component set `Achievement` (`id`) | 7 medals, 64 px |
 | d · Motion | one top-level frame per animation (ids below) | keyframed in Figma Motion; each frame owns its timeline |
@@ -87,7 +87,7 @@ In framer-motion use `useReducedMotion()` and swap to `{ opacity: [0, 1] }, { du
 
 ## 5. Lesson-complete confetti burst + spark rain — `pa-confetti`, `pa-spark-fall`, `pa-jump`
 
-- **Purpose**: the big moment of the session (result screen, Étincelle `celebrate`).
+- **Purpose**: the big moment of the session (result screen, la mascotte `celebrate`).
 - **Trigger**: lesson complete (first frame of the result screen). Not on practice/review sessions.
 - **Duration / easing**: 16 confetti × 1000 ms `burst`, all start at 0; 8 sparks × 1000 ms `in`, delays `300 + ((i*3) % 8) * 80` ms; mascot jump 700 ms.
 - **Keyframes**: confetti `i`: angle `i * 22.5° ± 6–9°`, distance `95 + (i*37 % 50)` px, `dx = cos·d`, `dy = sin·d·0.8`; `translate(0,0) → (dx·0.95, dy) at 55 % → (dx, dy + 34px) at 100 %` (gravity), `rotate 0 → ±(200 + 23i)°`, `opacity 0 → 1 (4 %) … 1 (70 %) → 0`. Per particle set `--pa-dx`, `--pa-dy`, `--pa-rot`. Sparks: `translateY 0 → --pa-fall (300px)`, `rotate 0 → 180°`, fade in 10 %, out after 80 %. Mascot jump: `translateY 0 → -18px (36 %, out) → 0 (71 %, in)`, landing squash `scale(1.06, 0.92)` at 83 %, origin bottom centre.
@@ -133,7 +133,7 @@ In framer-motion use `useReducedMotion()` and swap to `{ opacity: [0, 1] }, { du
 - **Reduced motion**: ring shown full, check static, no sparks.
 - **Asset**: `motion/spark.svg`. **Figma**: frame `4:562` (`arc` vector inside `4:565` animates `PATH_TRIM_END 0.65 → 1`, `check 4:567`, sparks `b0..b7 4:569–4:583`).
 
-## 10. Étincelle loops — `pa-bob`, `pa-sway`, `pa-breathe`, `pa-jump`
+## 10. la mascotte loops — `pa-bob`, `pa-sway`, `pa-breathe`, `pa-jump`
 
 | Mood | Loop | Duration / easing | Keyframes |
 | --- | --- | --- | --- |

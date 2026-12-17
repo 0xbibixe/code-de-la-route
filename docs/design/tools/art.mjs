@@ -1,10 +1,10 @@
-// Pocket Academy art source of truth. Pure functions returning SVG strings.
+// Permis Pocket art source of truth. Pure functions returning SVG strings.
 // Used by build-assets.mjs (writes src/assets/**) and pasted into Figma (createNodeFromSvg).
 // No <text>, no raster, no external refs. Gradient ids are prefixed per asset so inlined SVGs never collide.
 
-export const INK = '#1E1A55';
+export const INK = '#3C3C3C';
 export const MOODS = ['idle', 'happy', 'sad', 'celebrate', 'thinking', 'sleepy', 'proud'];
-export const TRACKS = ['fondamentaux', 'claude-code', 'api', 'agents-mcp', 'cloud', 'ai-fluency', 'entreprise'];
+export const TRACKS = ['regles', 'conducteur', 'route', 'usagers', 'vehicule', 'secours'];
 export const EMBLEM_STATES = ['unlocked', 'locked', 'gold'];
 export const ACHIEVEMENTS = ['first-lesson', 'perfect-lesson', 'streak-3', 'streak-7', 'streak-30', 'first-course', 'questions-100'];
 
@@ -31,135 +31,120 @@ export const flameG = (x, y, s, outer, inner) =>
 const svg = (w, h, body, extra = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"${extra}>${body}</svg>`;
 
-/* ------------------------------------------------------------------ Étincelle */
+/* ------------------------------------------------------------------ Mascot (little car) */
 
-const RAYS = 'M60 2C64 30 72 40 98 44 72 48 64 58 60 86 56 58 48 48 22 44 48 40 56 30 60 2Z';
+// [light, deep, windshield] body colours per mood.
 const BODY = {
-  idle: ['#FFB547', '#F26B1D', '#FFE08A', '#E2560F'],
-  happy: ['#FFC65C', '#F5711F', '#FFE08A', '#E2560F'],
-  sad: ['#FBC27A', '#E57A35', '#FFE3A8', '#C9601F'],
-  celebrate: ['#FFC65C', '#F5711F', '#FFF0B0', '#E2560F'],
-  thinking: ['#FFB547', '#F26B1D', '#FFE08A', '#D9561A'],
-  sleepy: ['#EFB97E', '#C7743A', '#F3D7A6', '#AE5F2A'],
-  proud: ['#FFE27A', '#E39A0E', '#FFF6CF', '#C98400'],
+  idle: ['#89E219', '#58CC02', '#DDF4FF'],
+  happy: ['#A3EC3A', '#58CC02', '#DDF4FF'],
+  sad: ['#9AD94D', '#58A700', '#DDF4FF'],
+  celebrate: ['#A3EC3A', '#4FC000', '#DDF4FF'],
+  thinking: ['#89E219', '#58CC02', '#DDF4FF'],
+  sleepy: ['#B6D98A', '#8FB85C', '#E8F1F6'],
+  proud: ['#FFE066', '#FFC800', '#FFF6CF'],
 };
-const arm = (cx, cy, rot, c) => `<ellipse cx="${cx}" cy="${cy}" rx="5.5" ry="9" fill="${c}" transform="rotate(${rot} ${cx} ${cy})"/>`;
+const EYE_Y = 47;
 const eyesOpen = (dx = 0, dy = 0) =>
-  `<ellipse cx="${50 + dx}" cy="${71 + dy}" rx="3.8" ry="5" fill="${INK}"/><ellipse cx="${70 + dx}" cy="${71 + dy}" rx="3.8" ry="5" fill="${INK}"/>` +
-  `<circle cx="${51.4 + dx}" cy="${69.2 + dy}" r="1.3" fill="#fff"/><circle cx="${71.4 + dx}" cy="${69.2 + dy}" r="1.3" fill="#fff"/>`;
+  `<ellipse cx="${50 + dx}" cy="${EYE_Y + dy}" rx="3.8" ry="5" fill="${INK}"/><ellipse cx="${70 + dx}" cy="${EYE_Y + dy}" rx="3.8" ry="5" fill="${INK}"/>` +
+  `<circle cx="${51.4 + dx}" cy="${EYE_Y - 1.8 + dy}" r="1.3" fill="#fff"/><circle cx="${71.4 + dx}" cy="${EYE_Y - 1.8 + dy}" r="1.3" fill="#fff"/>`;
 const stroke = (d, w = 3.4, fill = 'none') =>
   `<path d="${d}" stroke="${INK}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="${fill}"/>`;
-const MOUTH_OPEN = 'M50 79Q60 92 70 79Z';
-const tongue = '<path d="M55 84.5Q60 87.5 65 84.5Q60 82.5 55 84.5Z" fill="#FF6B8B"/>';
+const MOUTH_OPEN = 'M50 81Q60 94 70 81Z';
+const tongue = '<path d="M55 86.5Q60 89.5 65 86.5Q60 84.5 55 86.5Z" fill="#FF6B8B"/>';
 
 const FACES = {
-  idle: () => eyesOpen() + stroke('M53 81Q60 86.5 67 81', 3.2),
-  happy: () => stroke('M45 72Q50 65.5 55 72M65 72Q70 65.5 75 72') + stroke(MOUTH_OPEN, 3, INK) + tongue,
+  idle: () => eyesOpen() + stroke('M53 83Q60 88.5 67 83', 3.2),
+  happy: () => stroke('M45 48Q50 41.5 55 48M65 48Q70 41.5 75 48') + stroke(MOUTH_OPEN, 3, INK) + tongue,
   // Encouraging, never mocking: soft raised inner brows, open kind eyes, small reassuring smile.
-  sad: () => stroke('M44 63.5L52.5 61M76 63.5L67.5 61', 2.8) + eyesOpen(0, 1) + stroke('M54 83Q60 86 66 83', 3),
-  celebrate: () => stroke('M44 71Q50 64 56 71M64 71Q70 64 76 71', 3.6) + stroke('M48 78Q60 95 72 78Z', 3, INK) + '<path d="M54 84Q60 88 66 84Q60 82 54 84Z" fill="#FF6B8B"/>',
-  thinking: () => eyesOpen(2.5, -2.5) + stroke('M44 61L53 62.5', 2.6) + stroke('M55 83Q59 81 66 83.5', 3),
-  sleepy: () => stroke('M45 72Q50 75.5 55 72M65 72Q70 75.5 75 72', 3.2) + `<ellipse cx="60" cy="84" rx="3.2" ry="3.6" fill="${INK}"/>`,
-  proud: () => stroke('M45 72Q50 67 55 72M65 72Q70 67 75 72', 3.4) + stroke('M50 80Q60 89 70 80', 3.4),
+  sad: () => stroke('M44 39L52.5 36.5M76 39L67.5 36.5', 2.8) + eyesOpen(0, 1) + stroke('M54 85Q60 88 66 85', 3),
+  celebrate: () => stroke('M44 47Q50 40 56 47M64 47Q70 40 76 47', 3.6) + stroke('M48 80Q60 97 72 80Z', 3, INK) + '<path d="M54 86Q60 90 66 86Q60 84 54 86Z" fill="#FF6B8B"/>',
+  thinking: () => eyesOpen(2.5, -2.5) + stroke('M44 37L53 38.5', 2.6) + stroke('M55 85Q59 83 66 85.5', 3),
+  sleepy: () => stroke('M45 48Q50 51.5 55 48M65 48Q70 51.5 75 48', 3.2) + `<ellipse cx="60" cy="85" rx="3.2" ry="3.6" fill="${INK}"/>`,
+  proud: () => stroke('M45 48Q50 43 55 48M65 48Q70 43 75 48', 3.4) + stroke('M50 82Q60 91 70 82', 3.4),
 };
 
+/** Wheels, grille and lights: the same car for every mood. */
+const carParts = (p, light, deep, glass) =>
+  `<rect x="22" y="92" width="18" height="14" rx="5" fill="#3C3C3C"/><rect x="80" y="92" width="18" height="14" rx="5" fill="#3C3C3C"/>` +
+  `<path d="M30 58L39 30Q40 28 43 28H77Q80 28 81 30L90 58Z" fill="${deep}"/>` +
+  `<path d="M38 56L44 34H76L82 56Z" fill="${glass}"/>` +
+  `<rect x="16" y="56" width="88" height="44" rx="16" fill="url(#${p}-b)"/>` +
+  `<ellipse cx="42" cy="62" rx="14" ry="4" fill="#fff" opacity=".35" transform="rotate(-8 42 62)"/>` +
+  `<circle cx="28" cy="76" r="6.5" fill="#FFC800" stroke="#FFF6CF" stroke-width="2"/><circle cx="92" cy="76" r="6.5" fill="#FFC800" stroke="#FFF6CF" stroke-width="2"/>` +
+  `<rect x="46" y="94" width="28" height="6" rx="3" fill="#FFFFFF" opacity=".8"/>`;
+
 export function mascotSvg(mood) {
-  const [light, deep, rayTop, armC] = BODY[mood];
+  const [light, deep, glass] = BODY[mood];
   const p = `pa-${mood}`;
-  const defs =
-    `<defs><radialGradient id="${p}-b" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="${light}"/><stop offset="1" stop-color="${deep}"/></radialGradient>` +
-    `<linearGradient id="${p}-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${rayTop}"/><stop offset="1" stop-color="${light}"/></linearGradient></defs>`;
+  const defs = `<defs><linearGradient id="${p}-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${light}"/><stop offset="1" stop-color="${deep}"/></linearGradient></defs>`;
   const jump = mood === 'celebrate' ? -8 : 0;
-  const crest =
-    mood === 'sleepy'
-      ? `<path d="${RAYS}" fill="url(#${p}-r)" transform="translate(60 46) scale(.72) translate(-60 -44)"/>`
-      : mood === 'sad'
-        ? `<path d="${RAYS}" fill="url(#${p}-r)" transform="translate(60 44) scale(.85) translate(-60 -44)"/>`
-        : `<path d="${RAYS}" fill="url(#${p}-r)"/>`;
-  const arms = {
-    idle: arm(30, 86, 25, armC) + arm(90, 86, -25, armC),
-    happy: arm(29, 80, 50, armC) + arm(91, 80, -50, armC),
-    sad: arm(30, 86, 25, armC) + arm(93, 64, -35, armC),
-    celebrate: arm(23, 60, -48, armC) + arm(97, 60, 48, armC),
-    thinking: arm(30, 86, 25, armC) + arm(76, 92, -65, armC),
-    sleepy: arm(31, 88, 15, armC) + arm(89, 88, -15, armC),
-    proud: arm(27, 78, -40, armC) + arm(93, 78, 40, armC),
-  }[mood];
-  const front = mood === 'thinking' || mood === 'sad';
   const shadow =
     mood === 'celebrate'
-      ? '<ellipse cx="60" cy="110" rx="17" ry="3" fill="currentColor" opacity=".1"/>'
-      : '<ellipse cx="60" cy="110" rx="24" ry="4" fill="currentColor" opacity=".12"/>';
-  const glow = mood === 'proud' ? '<circle cx="60" cy="66" r="46" fill="#F2B324" opacity=".18"/>' : '';
-  const tilt = mood === 'sleepy' ? ' transform="rotate(-6 60 80)"' : jump ? ` transform="translate(0 ${jump})"` : '';
-  const body =
-    `<g class="pa-mascot__body"${tilt}>${crest}${front ? '' : arms}` +
-    `<circle cx="60" cy="74" r="32" fill="url(#${p}-b)"/>` +
-    `<ellipse cx="48" cy="58" rx="9" ry="5" fill="#fff" opacity=".35" transform="rotate(-25 48 58)"/>` +
-    `<circle cx="42" cy="80" r="4.8" fill="#FF6B8B" opacity="${mood === 'sleepy' ? '.3' : '.5'}"/><circle cx="78" cy="80" r="4.8" fill="#FF6B8B" opacity="${mood === 'sleepy' ? '.3' : '.5'}"/>` +
-    FACES[mood]() +
-    (front ? arms : '') +
-    '</g>';
+      ? '<ellipse cx="60" cy="112" rx="26" ry="3" fill="currentColor" opacity=".1"/>'
+      : '<ellipse cx="60" cy="111" rx="40" ry="4" fill="currentColor" opacity=".12"/>';
+  const glow = mood === 'proud' ? '<circle cx="60" cy="66" r="50" fill="#FFC800" opacity=".18"/>' : '';
+  const tilt = mood === 'sleepy' ? ' transform="rotate(-4 60 100)"' : jump ? ` transform="translate(0 ${jump})"` : '';
+  const body = `<g class="pa-mascot__body"${tilt}>${carParts(p, light, deep, glass)}${FACES[mood]()}</g>`;
   const extras = {
-    happy: `<g fill="#FFB547"><path d="${star4(104, 28, 7)}"/><path d="${star4(15, 34, 5)}"/></g>`,
+    happy: `<g fill="#FFC800"><path d="${star4(104, 28, 7)}"/><path d="${star4(15, 34, 5)}"/></g>`,
     celebrate:
-      `<g class="pa-mascot__sparks"><path d="${star4(106, 22, 8)}" fill="#FFB547"/><path d="${star4(13, 26, 6)}" fill="#FF8A2B"/>` +
-      `<path d="${star4(100, 64, 4.5)}" fill="#FFD36B"/><path d="${star4(18, 66, 4)}" fill="#FFD36B"/>` +
-      `<circle cx="92" cy="12" r="2.2" fill="#7C73FF"/><circle cx="26" cy="10" r="2" fill="#7C73FF"/></g>`,
-    thinking: '<g fill="#FFB547"><circle cx="95" cy="44" r="2.6"/><circle cx="102" cy="34" r="3.6"/><circle cx="109" cy="22" r="4.8"/></g>',
-    sleepy: '<path d="M104 20a10 10 0 1 0 8 16 8 8 0 1 1-8-16Z" fill="#B9B5E6"/>',
-    proud: `<g fill="#F2B324"><path d="${star4(104, 26, 8)}"/><path d="${star4(16, 30, 6)}"/><path d="${star4(98, 92, 4)}"/></g>`,
-    sad: `<path d="${star4(104, 44, 5)}" fill="#FFB547" opacity=".8"/>`,
+      `<g class="pa-mascot__sparks"><path d="${star4(106, 22, 8)}" fill="#FFC800"/><path d="${star4(13, 26, 6)}" fill="#FF4B4B"/>` +
+      `<path d="${star4(100, 64, 4.5)}" fill="#FFD84D"/><path d="${star4(18, 66, 4)}" fill="#FFD84D"/>` +
+      `<circle cx="92" cy="12" r="2.2" fill="#1CB0F6"/><circle cx="26" cy="10" r="2" fill="#1CB0F6"/></g>`,
+    thinking: '<g fill="#AFAFAF"><circle cx="95" cy="40" r="2.6"/><circle cx="102" cy="30" r="3.6"/><circle cx="109" cy="18" r="4.8"/></g>',
+    sleepy: '<path d="M104 20a10 10 0 1 0 8 16 8 8 0 1 1-8-16Z" fill="#AFAFAF"/>',
+    proud: `<g fill="#FFC800"><path d="${star4(104, 26, 8)}"/><path d="${star4(16, 30, 6)}"/><path d="${star4(98, 92, 4)}"/></g>`,
+    sad: `<path d="${star4(104, 44, 5)}" fill="#1CB0F6" opacity=".8"/>`,
   }[mood] ?? '';
   return svg(120, 120, defs + glow + shadow + body + extras, ` class="pa-mascot pa-mascot--${mood}"`);
 }
 
-/** Compact head-only Étincelle for <= 32px (app header): shorter crest, no arms/shadow, tight square crop. */
+/** Compact front-of-car icon for <= 32px (app header): tight square crop. */
 export function mascotIconSvg() {
   const p = 'pa-icon';
-  const defs =
-    `<defs><radialGradient id="${p}-b" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#FFB547"/><stop offset="1" stop-color="#F26B1D"/></radialGradient>` +
-    `<linearGradient id="${p}-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#FFB547"/></linearGradient></defs>`;
+  const defs = `<defs><linearGradient id="${p}-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#58CC02"/></linearGradient></defs>`;
   const body =
-    `<path d="${RAYS}" fill="url(#${p}-r)" transform="translate(60 44) scale(.62) translate(-60 -44)"/>` +
-    `<circle cx="60" cy="74" r="32" fill="url(#${p}-b)"/>` +
-    `<circle cx="42" cy="81" r="5" fill="#FF6B8B" opacity=".55"/><circle cx="78" cy="81" r="5" fill="#FF6B8B" opacity=".55"/>` +
-    `<ellipse cx="49.5" cy="71" rx="4.6" ry="6" fill="${INK}"/><ellipse cx="70.5" cy="71" rx="4.6" ry="6" fill="${INK}"/>` +
-    stroke('M52 82Q60 88.5 68 82', 4.2);
-  return svg(92, 92, `<g transform="translate(-14 -16)">${defs}${body}</g>`, ' class="pa-mascot pa-mascot--icon"');
+    `<rect x="12" y="68" width="16" height="12" rx="4" fill="#3C3C3C"/><rect x="64" y="68" width="16" height="12" rx="4" fill="#3C3C3C"/>` +
+    `<path d="M20 36L28 12Q29 10 32 10H60Q63 10 64 12L72 36Z" fill="#58A700"/>` +
+    `<path d="M27 34L33 15H59L65 34Z" fill="#DDF4FF"/>` +
+    `<rect x="6" y="32" width="80" height="44" rx="16" fill="url(#${p}-b)"/>` +
+    `<circle cx="19" cy="52" r="6" fill="#FFC800"/><circle cx="73" cy="52" r="6" fill="#FFC800"/>` +
+    `<ellipse cx="39" cy="24" rx="3.6" ry="4.6" fill="${INK}"/><ellipse cx="53" cy="24" rx="3.6" ry="4.6" fill="${INK}"/>` +
+    stroke('M37 60Q46 68 55 60', 4);
+  return svg(92, 92, `<g transform="translate(0 4)">${defs}${body}</g>`, ' class="pa-mascot pa-mascot--icon"');
 }
 
 /* ------------------------------------------------------------- Track emblems */
 
 const EMBLEM = {
-  unlocked: { top: '#5145E0', bot: '#2B2392', depth: '#1B1670', glyph: '#FFFFFF', accent: '#FF9A45', hole: '#3B31C4' },
-  gold: { top: '#FFE07A', bot: '#EDA815', depth: '#A86F00', glyph: '#4A3100', accent: '#FFFFFF', hole: '#F7C43C' },
-  locked: { top: '#ECEAF7', bot: '#D6D3EC', depth: '#B3AFD2', glyph: '#9C98C2', accent: '#B9B5DA', hole: '#E1DEF2' },
+  unlocked: { top: '#6BD91A', bot: '#58CC02', depth: '#58A700', glyph: '#FFFFFF', accent: '#FFC800', hole: '#4DB300' },
+  gold: { top: '#FFE066', bot: '#FFC800', depth: '#E5A800', glyph: '#6B4A00', accent: '#FFFFFF', hole: '#F5BB00' },
+  locked: { top: '#EFEFEF', bot: '#E5E5E5', depth: '#AFAFAF', glyph: '#AFAFAF', accent: '#C9C9C9', hole: '#E5E5E5' },
 };
 const sw = (c, w = 4) => `stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"`;
 const GLYPHS = {
-  fondamentaux: (g, a) =>
-    `<path d="M26 36Q37 31 47 37V63Q37 57 26 62Z" fill="${g}"/><path d="M70 36Q59 31 49 37V63Q59 57 70 62Z" fill="${g}"/>` +
-    `<path d="${star4(48, 24, 7)}" fill="${a}"/>`,
-  'claude-code': (g, a) =>
-    `<rect x="24" y="28" width="48" height="36" rx="8" ${sw(g)}/><path d="M33 39L41 46 33 53" ${sw(a, 4.5)}/><path d="M46 54H60" ${sw(g, 4.5)}/>`,
-  api: (g, a) =>
-    `<path d="M39 26Q32 26 32 33V40Q32 46 26 46Q32 46 32 52V59Q32 66 39 66" ${sw(g, 4.5)}/>` +
-    `<path d="M57 26Q64 26 64 33V40Q64 46 70 46Q64 46 64 52V59Q64 66 57 66" ${sw(g, 4.5)}/><circle cx="48" cy="46" r="5" fill="${a}"/>`,
-  'agents-mcp': (g, a) =>
-    `<path d="M48 46L30 31M48 46L66 31M48 46V66" ${sw(g, 3.5)}/><circle cx="30" cy="31" r="6" fill="${g}"/><circle cx="66" cy="31" r="6" fill="${g}"/>` +
-    `<circle cx="48" cy="66" r="6" fill="${g}"/><circle cx="48" cy="46" r="8.5" fill="${a}"/>`,
-  cloud: (g, a) =>
-    `<g fill="${g}"><circle cx="36" cy="52" r="10"/><circle cx="49" cy="43" r="14"/><circle cx="62" cy="51" r="11"/><rect x="36" y="50" width="26" height="12"/></g>` +
-    `<path d="M49 66V54M44 58L49 53 54 58" ${sw(a, 4)}/>`,
-  'ai-fluency': (g, a) =>
-    `<path d="M34 26H62Q72 26 72 36V48Q72 58 62 58H44L33 67V58Q24 57 24 48V36Q24 26 34 26Z" fill="${g}"/><path d="${star4(48, 42, 10)}" fill="${a}"/>`,
-  entreprise: (g, a, h) =>
-    `<rect x="28" y="24" width="26" height="44" rx="4" fill="${g}"/><rect x="56" y="38" width="14" height="30" rx="3" fill="${g}" opacity=".75"/>` +
-    [0, 1, 2]
-      .flatMap((r) => [0, 1].map((c) => `<rect x="${33 + c * 10}" y="${30 + r * 10}" width="6" height="6" rx="1.5" fill="${h}"/>`))
-      .join('') +
-    `<rect x="37" y="58" width="8" height="10" rx="2" fill="${a}"/>`,
+  // Scales of justice.
+  regles: (g, a) =>
+    `<path d="M48 28V64M36 66H60" ${sw(g, 4)}/><path d="M28 34H68" ${sw(g, 4)}/><circle cx="48" cy="26" r="4.5" fill="${a}"/>` +
+    `<path d="M28 34L21 52M28 34L35 52M68 34L61 52M68 34L75 52" ${sw(g, 2.4)}/>` +
+    `<path d="M19 52H37Q37 60 28 60Q19 60 19 52Z" fill="${g}"/><path d="M59 52H77Q77 60 68 60Q59 60 59 52Z" fill="${g}"/>`,
+  // Steering wheel.
+  conducteur: (g, a) =>
+    `<circle cx="48" cy="46" r="20" ${sw(g, 5)}/><circle cx="48" cy="46" r="5.5" fill="${a}"/><path d="M28 46H42.5M53.5 46H68M48 51.5V66" ${sw(g, 4.5)}/>`,
+  // Road in perspective with a dashed centre line.
+  route: (g, a) =>
+    `<path d="M39 24H57L74 68H22Z" fill="${g}"/><path d="M48 28V36M48 43V52M48 59V66" ${sw(a, 4)}/>`,
+  // Pedestrian on a crossing.
+  usagers: (g, a) =>
+    `<circle cx="48" cy="26" r="6.5" fill="${g}"/><path d="M48 36V52M48 41L38 48M48 41L58 48M48 52L40 66M48 52L56 66" ${sw(g, 4.5)}/>` +
+    `<path d="M26 74H70" stroke="${a}" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 6"/>`,
+  // Wrench.
+  vehicule: (g, a, h) =>
+    `<g transform="rotate(-40 48 46)"><rect x="43" y="34" width="10" height="38" rx="5" fill="${g}"/><circle cx="48" cy="30" r="12.5" fill="${g}"/>` +
+    `<rect x="44" y="14" width="8" height="15" fill="${h}"/><circle cx="48" cy="66" r="2.8" fill="${a}"/></g>`,
+  // First-aid cross.
+  secours: (g, a) =>
+    `<path d="M41 24H55V39H70V53H55V68H41V53H26V39H41Z" fill="${g}"/><circle cx="48" cy="46" r="5" fill="${a}"/>`,
 };
 
 export function emblemSvg(track, state) {
@@ -173,7 +158,7 @@ export function emblemSvg(track, state) {
   const glyph = GLYPHS[track](c.glyph, c.accent, c.hole);
   const lock =
     state === 'locked'
-      ? `<circle cx="76" cy="76" r="15" fill="#514D78" stroke="#fff" stroke-width="3"/><path d="M71 75V71.5A5 5 0 0 1 81 71.5V75" ${sw('#fff', 2.6)}/><rect x="68.5" y="74.5" width="15" height="11" rx="2.5" fill="#fff"/>`
+      ? `<circle cx="76" cy="76" r="15" fill="#4B4B4B" stroke="#fff" stroke-width="3"/><path d="M71 75V71.5A5 5 0 0 1 81 71.5V75" ${sw('#fff', 2.6)}/><rect x="68.5" y="74.5" width="15" height="11" rx="2.5" fill="#fff"/>`
       : '';
   const shine = state === 'gold' ? `<path d="${star4(80, 14, 9)}" fill="#fff"/><path d="${star4(14, 80, 5)}" fill="#FFF3C4"/>` : '';
   return svg(96, 96, defs + base + glyph + lock + shine, ` class="pa-emblem pa-emblem--${state}"`);
@@ -181,28 +166,28 @@ export function emblemSvg(track, state) {
 
 /* --------------------------------------------------------- Achievement badges */
 
-const RIBBON = `<path d="M20 42L14 60 21 57 25 63 31 46Z" fill="#2B2392"/><path d="M44 42L50 60 43 57 39 63 33 46Z" fill="#FF8A2B"/>`;
+const RIBBON = `<path d="M20 42L14 60 21 57 25 63 31 46Z" fill="#1899D6"/><path d="M44 42L50 60 43 57 39 63 33 46Z" fill="#FF8A2B"/>`;
 const ACH = {
-  'first-lesson': ['#3B31C4', '#FF9A45', (i) => `<path d="M26 16V42" ${sw('#fff', 3.6)}/><path d="M27 17H42L38 23 42 29H27Z" fill="#FF9A45"/>`],
-  'perfect-lesson': ['#FF8A2B', '#FFD36B', () => `<path d="${star5(32, 29, 13, 5.6)}" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>`],
-  'streak-3': ['#2B2392', '#D9823B', () => flameG(21, 13, 0.95, '#FF8A2B', '#FFD36B')],
-  'streak-7': ['#2B2392', '#C9CCE0', () => flameG(20, 12, 1.05, '#FF8A2B', '#FFD36B') + `<path d="${star4(45, 17, 4.5)}" fill="#FFD36B"/><path d="${star4(18, 40, 3.5)}" fill="#FFD36B"/>`],
+  'first-lesson': ['#1CB0F6', '#FFC800', (i) => `<path d="M26 16V42" ${sw('#fff', 3.6)}/><path d="M27 17H42L38 23 42 29H27Z" fill="#FFC800"/>`],
+  'perfect-lesson': ['#FF8A2B', '#FFD84D', () => `<path d="${star5(32, 29, 13, 5.6)}" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>`],
+  'streak-3': ['#1899D6', '#D9823B', () => flameG(21, 13, 0.95, '#FF8A2B', '#FFD84D')],
+  'streak-7': ['#1899D6', '#E5E5E5', () => flameG(20, 12, 1.05, '#FF8A2B', '#FFD84D') + `<path d="${star4(45, 17, 4.5)}" fill="#FFD84D"/><path d="${star4(18, 40, 3.5)}" fill="#FFD84D"/>`],
   'streak-30': [
-    '#2B2392',
-    '#F2B324',
+    '#1899D6',
+    '#FFC800',
     () =>
-      flameG(13, 19, 0.7, '#E2560F', '#FF9A45') +
-      flameG(32, 19, 0.7, '#E2560F', '#FF9A45') +
-      flameG(20, 10, 1.05, '#FF8A2B', '#FFE08A') +
+      flameG(13, 19, 0.7, '#E2560F', '#FFC800') +
+      flameG(32, 19, 0.7, '#E2560F', '#FFC800') +
+      flameG(20, 10, 1.05, '#FF8A2B', '#FFE066') +
       `<path d="${star4(47, 12, 4.5)}" fill="#fff"/>`,
   ],
-  'first-course': ['#F2B324', '#FFE07A', () => `<path d="M32 15L52 24 32 33 12 24Z" fill="#2B2392"/><path d="M21 28V36Q32 43 43 36V28L32 33Z" fill="#2B2392"/><path d="M49 25V35" ${sw('#2B2392', 2.6)}/><circle cx="49" cy="37" r="2.6" fill="#FF8A2B"/>`],
+  'first-course': ['#FFC800', '#FFE066', () => `<path d="M24 13V45" ${sw('#4B4B4B', 3.4)}/><path d="M25 15H46V31H25Z" fill="#fff"/><g fill="#4B4B4B"><rect x="25" y="15" width="7" height="5.3"/><rect x="39" y="15" width="7" height="5.3"/><rect x="32" y="20.3" width="7" height="5.4"/><rect x="25" y="25.7" width="7" height="5.3"/><rect x="39" y="25.7" width="7" height="5.3"/></g>`],
   'questions-100': [
-    '#3B31C4',
-    '#4FD3A6',
+    '#1CB0F6',
+    '#58CC02',
     () =>
-      `<path d="M32 13A11 11 0 0 1 38.5 33V37H25.5V33A11 11 0 0 1 32 13Z" fill="#FFD36B"/><rect x="26" y="39" width="12" height="4" rx="2" fill="#fff"/>` +
-      `<path d="M28 26L31 29 37 22" ${sw('#2B2392', 2.8)}/>`,
+      `<path d="M32 13A11 11 0 0 1 38.5 33V37H25.5V33A11 11 0 0 1 32 13Z" fill="#FFD84D"/><rect x="26" y="39" width="12" height="4" rx="2" fill="#fff"/>` +
+      `<path d="M28 26L31 29 37 22" ${sw('#1899D6', 2.8)}/>`,
   ],
 };
 export function achievementSvg(id) {
@@ -220,9 +205,9 @@ export function achievementSvg(id) {
 /* --------------------------------------------------------------- Motion parts */
 
 export const motionSvgs = {
-  flame: () => svg(48, 48, `<g class="pa-flame__body">${flameG(4, 2, 1.67, '#FF8A2B', '#FFD36B')}</g>`, ' class="pa-flame"'),
-  'flame-off': () => svg(48, 48, flameG(4, 2, 1.67, '#C9C5E3', '#EAE8F7'), ' class="pa-flame pa-flame--off"'),
-  heart: () => svg(32, 32, '<path d="M16 28C6 21 2 16 2 10.5A6.5 6.5 0 0 1 16 7.5A6.5 6.5 0 0 1 30 10.5C30 16 26 21 16 28Z" fill="#FF5A7A"/><ellipse cx="9.5" cy="10" rx="3" ry="2" fill="#fff" opacity=".45" transform="rotate(-30 9.5 10)"/>', ' class="pa-heart"'),
-  spark: () => svg(24, 24, `<path d="${star4(12, 12, 11)}" fill="#FFB547"/>`, ' class="pa-spark"'),
-  xp: () => svg(32, 32, `<path d="M16 2L28 9V23L16 30 4 23V9Z" fill="#FF8A2B"/><path d="M16 6L24.5 11V21L16 26 7.5 21V11Z" fill="#FFB547"/><path d="${star4(16, 16, 7)}" fill="#fff"/>`, ' class="pa-xp"'),
+  flame: () => svg(48, 48, `<g class="pa-flame__body">${flameG(4, 2, 1.67, '#FF8A2B', '#FFD84D')}</g>`, ' class="pa-flame"'),
+  'flame-off': () => svg(48, 48, flameG(4, 2, 1.67, '#E5E5E5', '#F5F5F5'), ' class="pa-flame pa-flame--off"'),
+  heart: () => svg(32, 32, '<path d="M16 28C6 21 2 16 2 10.5A6.5 6.5 0 0 1 16 7.5A6.5 6.5 0 0 1 30 10.5C30 16 26 21 16 28Z" fill="#FF4B4B"/><ellipse cx="9.5" cy="10" rx="3" ry="2" fill="#fff" opacity=".45" transform="rotate(-30 9.5 10)"/>', ' class="pa-heart"'),
+  spark: () => svg(24, 24, `<path d="${star4(12, 12, 11)}" fill="#FFC800"/>`, ' class="pa-spark"'),
+  xp: () => svg(32, 32, `<path d="M16 2L28 9V23L16 30 4 23V9Z" fill="#FF8A2B"/><path d="M16 6L24.5 11V21L16 26 7.5 21V11Z" fill="#FFC800"/><path d="${star4(16, 16, 7)}" fill="#fff"/>`, ' class="pa-xp"'),
 };

@@ -23,10 +23,10 @@ out('mascot/icon.svg', mascotIconSvg());
 out(
   'mascot/index.ts',
   HEADER +
-    `/** Étincelle moods. 'sad' is drawn as encouraging (never mocking). */\nexport type Mood = ${union(MOODS)};\n\n` +
+    `/** Mascot moods. 'sad' is drawn as encouraging (never mocking). */\nexport type Mood = ${union(MOODS)};\n\n` +
     `export const MOODS: readonly Mood[] = [${MOODS.map((m) => `'${m}'`).join(', ')}];\n\n` +
     `export const MOOD_URLS: Record<Mood, string> = {\n${MOODS.map((m) => `  ${m}: ${url(m + '.svg')},`).join('\n')}\n};\n\n` +
-    `/** Head-only idle Étincelle, tight crop, for sizes <= 32px (app header). */\nexport const MASCOT_ICON_URL: string = ${url('icon.svg')};\n`,
+    `/** Head-only idle Mascot, tight crop, for sizes <= 32px (app header). */\nexport const MASCOT_ICON_URL: string = ${url('icon.svg')};\n`,
 );
 
 for (const t of TRACKS) for (const s of EMBLEM_STATES) out(`tracks/${s === 'unlocked' ? t : `${t}-${s}`}.svg`, emblemSvg(t, s));

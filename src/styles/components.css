@@ -10,20 +10,24 @@
   min-width: var(--tap-min);
   padding: 0 var(--space-4);
   border: 2px solid transparent;
-  border-radius: var(--radius-pill);
-  font-weight: 700;
-  font-size: 1.0625rem;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   line-height: 1.2;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
   transition:
-    transform 0.12s var(--ease-out),
+    transform 0.08s var(--ease-out),
+    box-shadow 0.08s var(--ease-out),
     background-color 0.2s var(--ease-out);
 }
 
 .btn:active {
-  transform: scale(0.98);
+  transform: translateY(4px);
+  box-shadow: none !important;
 }
 
 .btn--block {
@@ -33,35 +37,38 @@
 
 .btn--primary {
   background: var(--color-primary);
+  box-shadow: 0 4px 0 var(--color-primary-edge);
   color: var(--color-primary-contrast);
 }
 
 .btn--primary:hover {
-  background: color-mix(in srgb, var(--color-primary) 88%, var(--color-text));
+  background: color-mix(in srgb, var(--color-primary) 92%, #fff);
 }
 
 .btn--accent {
   background: var(--color-accent);
+  box-shadow: 0 4px 0 var(--color-accent-edge);
   color: var(--color-on-accent);
 }
 
 .btn--accent:hover {
-  background: color-mix(in srgb, var(--color-accent) 88%, #000);
+  background: color-mix(in srgb, var(--color-accent) 92%, #fff);
 }
 
 .btn--secondary {
   background: var(--color-surface);
   border-color: var(--color-border);
-  color: var(--color-text);
+  box-shadow: 0 4px 0 var(--color-border);
+  color: var(--color-accent-ink);
 }
 
 .btn--secondary:hover {
-  border-color: var(--color-primary);
+  background: var(--color-surface-2);
 }
 
 .btn--ghost {
   background: transparent;
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 .btn--danger {
@@ -81,7 +88,7 @@
   gap: var(--space-3);
   padding: var(--space-4);
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 2px solid var(--color-border);
   border-radius: var(--radius-md);
 }
 
@@ -99,7 +106,7 @@
   background:
     radial-gradient(120% 90% at 100% 0%, var(--color-sky-2) 0%, transparent 60%),
     var(--color-sky);
-  box-shadow: var(--shadow-2);
+  box-shadow: 0 4px 0 var(--color-accent-edge);
 }
 
 /* Chips */
@@ -627,7 +634,7 @@
 .install__share {
   display: inline-block;
   vertical-align: -4px;
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
 }
 
 /* Service-worker toast: above the mobile tab bar, bottom-right on desktop. */

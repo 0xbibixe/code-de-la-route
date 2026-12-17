@@ -1,48 +1,59 @@
 /*
- * Pocket Academy design tokens.
- * Contract (relied on by the lesson player branch): every --color-*, --radius-*, --space-*,
+ * Permis Pocket design tokens.
+ * Contract (relied on by the lesson player): every --color-*, --radius-*, --space-*,
  * --font-*, --shadow-* and --tap-min below exists in light and dark.
  * Dark applies via prefers-color-scheme unless [data-theme="light"] forces light;
  * [data-theme="dark"] forces dark.
  *
- * Palette: Claude-inspired. Warm ivory paper, slate ink, clay (terracotta) primary, kraft accents.
+ * Palette: Duolingo-style. Green #58cc02 (edge #58a700), blue #1cb0f6, red #ff4b4b, gold #ffc800,
+ * grey #e5e5e5 / #afafaf, text #4b4b4b, white background. Chunky 3D buttons (solid bottom edge),
+ * 2px bordered cards, 16px corners.
+ * Contrast (WCAG AA): --color-primary is a FILL (text on it uses --color-primary-contrast, dark green,
+ * since white on #58cc02 is only 2.1:1); green text on a light surface uses --color-primary-ink.
  */
 
 :root {
   color-scheme: light;
 
-  --color-bg: #faf9f5;
+  --color-bg: #ffffff;
   --color-surface: #ffffff;
-  --color-surface-2: #f0eee6;
-  --color-border: #ddd9cc;
-  --color-text: #141413;
-  --color-text-muted: #55524a;
-  --color-primary: #a64a28;
-  --color-primary-contrast: #ffffff;
-  --color-accent: #d97757;
-  --color-success: #2f6b3f;
-  --color-success-bg: #e3f0e1;
-  --color-danger: #a8321f;
-  --color-danger-bg: #fbe3dc;
+  --color-surface-2: #f7f7f7;
+  --color-border: #e5e5e5;
+  --color-text: #4b4b4b;
+  --color-text-muted: #666666;
+  --color-primary: #58cc02;
+  --color-primary-contrast: #173300;
+  --color-accent: #1cb0f6;
+  --color-success: #3b8500;
+  --color-success-bg: #d7ffb8;
+  --color-danger: #d42b2b;
+  --color-danger-bg: #ffdfe0;
+  --color-on-danger: #ffffff;
+  --color-on-success: #ffffff;
   --color-warning: #8f5300;
 
-  /* Extensions (not part of the shared contract, safe to use in this branch). */
-  --color-accent-ink: #8f3f1f;
-  --color-accent-soft: #f8e1d4;
-  --color-on-accent: #141413;
-  --color-primary-soft: #f6e3d8;
-  --color-gold: #e5a937;
-  --color-gold-ink: #5c3d00;
-  --color-gold-soft: #fff1c9;
-  --color-sky: #8a3b1d;
-  --color-sky-2: #a64a28;
+  /* Extensions (not part of the shared contract, safe to use in this app). */
+  --color-primary-ink: #3b8500;
+  --color-primary-edge: #58a700;
+  --color-primary-soft: #e5f8d0;
+  --color-accent-edge: #1899d6;
+  --color-accent-ink: #0b6fa4;
+  --color-accent-soft: #ddf4ff;
+  --color-on-accent: #0a2e45;
+  --color-border-edge: #cfcfcf;
+  --color-gold: #ffc800;
+  --color-gold-edge: #e5a800;
+  --color-gold-ink: #5c4000;
+  --color-gold-soft: #fff4c2;
+  --color-sky: #0b6fa4;
+  --color-sky-2: #1899d6;
   --color-sky-text: #ffffff;
-  --color-sky-muted: #fbe3d4;
-  --color-focus: #d97757;
+  --color-sky-muted: #d7f0ff;
+  --color-focus: #1cb0f6;
 
-  --radius-sm: 8px;
+  --radius-sm: 10px;
   --radius-md: 16px;
-  --radius-lg: 28px;
+  --radius-lg: 24px;
   --radius-pill: 999px;
 
   /* 8px grid; --space-1 is the half step. */
@@ -55,13 +66,14 @@
   --space-7: 48px;
   --space-8: 64px;
 
-  --font-sans: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
-  --font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  /* Rounded system fonts first (no download); Atkinson Hyperlegible is the bundled fallback. */
+  --font-sans: 'Nunito', ui-rounded, 'SF Pro Rounded', 'Varela Round', 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: var(--font-sans);
 
-  --shadow-1: 0 1px 2px rgb(20 20 19 / 0.06), 0 2px 8px -2px rgb(20 20 19 / 0.08);
-  --shadow-2: 0 18px 40px -16px rgb(180 83 47 / 0.35), 0 4px 12px -4px rgb(20 20 19 / 0.12);
+  --shadow-1: 0 2px 0 var(--color-border);
+  --shadow-2: 0 4px 0 rgb(0 0 0 / 0.18);
 
-  --tap-min: 44px;
+  --tap-min: 48px;
 
   --rail-width: 248px;
   --content-max: 680px;
@@ -72,70 +84,84 @@
   :root:not([data-theme='light']) {
     color-scheme: dark;
 
-    --color-bg: #141413;
-    --color-surface: #1f1e1d;
-    --color-surface-2: #2b2a28;
-    --color-border: #454340;
-    --color-text: #faf9f5;
-    --color-text-muted: #c2c0b6;
-    --color-primary: #e08a68;
-    --color-primary-contrast: #141413;
-    --color-accent: #d97757;
-    --color-success: #8fcf9a;
-    --color-success-bg: #1f3a27;
-    --color-danger: #f0907a;
-    --color-danger-bg: #4a2118;
+    --color-bg: #131f24;
+    --color-surface: #202f36;
+    --color-surface-2: #1a2a31;
+    --color-border: #37464f;
+    --color-text: #f1f7fb;
+    --color-text-muted: #b4c0c8;
+    --color-primary: #58cc02;
+    --color-primary-contrast: #0f2400;
+    --color-accent: #1cb0f6;
+    --color-success: #89e219;
+    --color-success-bg: #1f3a14;
+    --color-danger: #ff7b7b;
+    --color-danger-bg: #4a1f22;
+    --color-on-danger: #3a0a0a;
+    --color-on-success: #0f2400;
     --color-warning: #ffc46b;
 
-    --color-accent-ink: #f0a07a;
-    --color-accent-soft: #4a2d20;
-    --color-on-accent: #141413;
-    --color-primary-soft: #4a2d20;
-    --color-gold: #eab84f;
+    --color-primary-ink: #89e219;
+    --color-primary-edge: #58a700;
+    --color-primary-soft: #1f3a14;
+    --color-accent-edge: #1899d6;
+    --color-accent-ink: #7fd4ff;
+    --color-accent-soft: #123448;
+    --color-on-accent: #04202f;
+    --color-border-edge: #2a3840;
+    --color-gold: #ffc800;
+    --color-gold-edge: #e5a800;
     --color-gold-ink: #4a3100;
-    --color-gold-soft: #3f3214;
-    --color-sky: #3a2218;
-    --color-sky-2: #6b3a26;
+    --color-gold-soft: #3f3414;
+    --color-sky: #0b5f8d;
+    --color-sky-2: #1899d6;
     --color-sky-text: #ffffff;
-    --color-sky-muted: #f3cdb8;
-    --color-focus: #f0a07a;
+    --color-sky-muted: #d7f0ff;
+    --color-focus: #49c0f8;
 
-    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 2px 8px -2px rgb(0 0 0 / 0.35);
-    --shadow-2: 0 18px 40px -16px rgb(0 0 0 / 0.6), 0 4px 12px -4px rgb(0 0 0 / 0.4);
+    --shadow-1: 0 2px 0 var(--color-border);
+    --shadow-2: 0 4px 0 rgb(0 0 0 / 0.4);
   }
 }
 
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  --color-bg: #141413;
-  --color-surface: #1f1e1d;
-  --color-surface-2: #2b2a28;
-  --color-border: #454340;
-  --color-text: #faf9f5;
-  --color-text-muted: #c2c0b6;
-  --color-primary: #e08a68;
-  --color-primary-contrast: #141413;
-  --color-accent: #d97757;
-  --color-success: #8fcf9a;
-  --color-success-bg: #1f3a27;
-  --color-danger: #f0907a;
-  --color-danger-bg: #4a2118;
+  --color-bg: #131f24;
+  --color-surface: #202f36;
+  --color-surface-2: #1a2a31;
+  --color-border: #37464f;
+  --color-text: #f1f7fb;
+  --color-text-muted: #b4c0c8;
+  --color-primary: #58cc02;
+  --color-primary-contrast: #0f2400;
+  --color-accent: #1cb0f6;
+  --color-success: #89e219;
+  --color-success-bg: #1f3a14;
+  --color-danger: #ff7b7b;
+  --color-danger-bg: #4a1f22;
+    --color-on-danger: #3a0a0a;
+    --color-on-success: #0f2400;
   --color-warning: #ffc46b;
 
-  --color-accent-ink: #f0a07a;
-  --color-accent-soft: #4a2d20;
-  --color-on-accent: #141413;
-  --color-primary-soft: #4a2d20;
-  --color-gold: #eab84f;
+  --color-primary-ink: #89e219;
+  --color-primary-edge: #58a700;
+  --color-primary-soft: #1f3a14;
+  --color-accent-edge: #1899d6;
+  --color-accent-ink: #7fd4ff;
+  --color-accent-soft: #123448;
+  --color-on-accent: #04202f;
+  --color-border-edge: #2a3840;
+  --color-gold: #ffc800;
+  --color-gold-edge: #e5a800;
   --color-gold-ink: #4a3100;
-  --color-gold-soft: #3f3214;
-  --color-sky: #3a2218;
-  --color-sky-2: #6b3a26;
+  --color-gold-soft: #3f3414;
+  --color-sky: #0b5f8d;
+  --color-sky-2: #1899d6;
   --color-sky-text: #ffffff;
-  --color-sky-muted: #f3cdb8;
-  --color-focus: #f0a07a;
+  --color-sky-muted: #d7f0ff;
+  --color-focus: #49c0f8;
 
-  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.3), 0 2px 8px -2px rgb(0 0 0 / 0.35);
-  --shadow-2: 0 18px 40px -16px rgb(0 0 0 / 0.6), 0 4px 12px -4px rgb(0 0 0 / 0.4);
+  --shadow-1: 0 2px 0 var(--color-border);
+  --shadow-2: 0 4px 0 rgb(0 0 0 / 0.4);
 }

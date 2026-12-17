@@ -1,6 +1,6 @@
 /**
  * Motion durations in milliseconds. Mirrors docs/design/motion-spec.md and the Figma
- * "Pocket Academy — Étincelle & Motion" file (page "d · Motion"). Keep in sync with keyframes.css.
+ * "Permis Pocket — Étincelle & Motion" file (page "d · Motion"). Keep in sync with keyframes.css.
  */
 export const DURATIONS = {
   /** Streak flame idle flicker, one loop. */

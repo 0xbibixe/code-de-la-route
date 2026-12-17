@@ -1,13 +1,5 @@
 /* Fonts are bundled by Vite from ./fonts (SIL OFL, licences in public/licences): relative URLs work under any base path, no network request at runtime. */
 @font-face {
-  font-family: 'Fraunces';
-  src: url('./fonts/fraunces-latin-full.woff2') format('woff2');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'Atkinson Hyperlegible';
   src: url('./fonts/atkinson-hyperlegible-400.woff2') format('woff2');
   font-weight: 400;
@@ -82,15 +74,14 @@ select {
 }
 
 a {
-  color: var(--color-primary);
+  color: var(--color-primary-ink);
   text-underline-offset: 3px;
 }
 
 /* Typography: Fraunces (soft, chunky optical size) for display, Atkinson Hyperlegible for reading. */
 .display {
   font-family: var(--font-display);
-  font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 72;
-  font-weight: 680;
+  font-weight: 800;
   font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.5rem);
   line-height: 1.08;
   letter-spacing: -0.015em;
@@ -147,7 +138,7 @@ a {
   border: 0;
 }
 
-/* Focus: a thick spark-orange ring with an inner gap, visible on every surface. */
+/* Focus: a thick blue ring with an inner gap, visible on every surface. */
 :focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 3px;
