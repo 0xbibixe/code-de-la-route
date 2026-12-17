@@ -1,9 +1,10 @@
-export type Blip = 'correct' | 'wrong' | 'done';
+export type Blip = 'correct' | 'wrong' | 'done' | 'combo';
 
 const NOTES: Record<Blip, readonly number[]> = {
   correct: [660, 880],
   wrong: [220, 165],
   done: [523, 659, 784],
+  combo: [784, 988, 1175],
 };
 const NOTE_S = 0.11;
 
@@ -42,5 +43,26 @@ export function playBlip(kind: Blip, enabled: boolean): void {
     });
   } catch {
     // Audio is optional: never let it break a lesson.
+  }
+}
+
+export type Buzz = 'correct' | 'wrong' | 'combo';
+
+const PATTERNS: Record<Buzz, number | readonly number[]> = {
+  correct: 12,
+  wrong: [18, 40, 18],
+  combo: [10, 30, 10, 30, 16],
+};
+
+/**
+ * Light haptic tick. No-op when disabled (sound/feedback setting off, reduced motion) or when
+ * `navigator.vibrate` is missing (iOS Safari, desktop). Returns whether a pattern was requested.
+ */
+export function vibrate(kind: Buzz, enabled: boolean): boolean {
+  if (!enabled || typeof navigator === 'undefined' || typeof navigator.vibrate !== 'function') return false;
+  try {
+    return navigator.vibrate(PATTERNS[kind] as number | number[]);
+  } catch {
+    return false;
   }
 }

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { Blank } from '../../../content/schema';
 import styles from './exercises.module.css';
-import { Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
+import { arrowFocus, Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
 
 const GAP = '___';
 
@@ -30,7 +30,7 @@ export function BlankExercise({ question, onAnswer, disabled }: ExerciseProps<Bl
         {slotText ? null : <span className={styles.srOnly}>(espace à compléter)</span>}
         {after}
       </p>
-      <div className={`${styles.options} ${styles.chips}`}>
+      <div className={`${styles.options} ${styles.chips}`} role="radiogroup" aria-label="Mots proposés" onKeyDown={arrowFocus}>
         {question.options.map((option, i) => {
           const state = optionState(i, selected, question.answerIndex, disabled);
           return (
@@ -39,7 +39,8 @@ export function BlankExercise({ question, onAnswer, disabled }: ExerciseProps<Bl
               type="button"
               data-option
               data-state={state}
-              aria-pressed={selected === i}
+              role="radio"
+              aria-checked={selected === i}
               aria-disabled={disabled || undefined}
               className={`${styles.option} ${styles.chip}`}
               onClick={() => pick(i)}

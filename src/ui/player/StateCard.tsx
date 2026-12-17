@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { Mascot } from '../components/Mascot';
 import styles from './stateCard.module.css';
 
 export interface StateCardProps {
@@ -16,6 +17,7 @@ export function StateCard({ title, children, backTo, backLabel = 'Retour', onRet
   return (
     <main className={styles.wrap}>
       <div className={styles.card}>
+        <Mascot mood="thinking" size={72} className={styles.mascot} />
         <h1 className={styles.title}>{title}</h1>
         <p className={styles.body}>{children}</p>
         {onRetry ? (

@@ -1,14 +1,19 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
+import { Mascot, type MascotMood } from '../components/Mascot';
 import styles from './player.module.css';
 
 export interface SheetProps {
   title: string;
   children: ReactNode;
   actions: ReactNode;
+  /** Small decorative mascot above the title. */
+  mood?: MascotMood;
+  /** Tap on the dimmed backdrop (not the sheet) calls this. */
+  onDismiss?: () => void;
 }
 
 /** Non-blocking bottom sheet (modal dialog). First action button takes focus; Tab is kept inside. */
-export function Sheet({ title, children, actions }: SheetProps) {
+export function Sheet({ title, children, actions, mood, onDismiss }: SheetProps) {
   const id = useId();
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -33,7 +38,12 @@ export function Sheet({ title, children, actions }: SheetProps) {
   };
 
   return (
-    <div className={styles.scrim}>
+    <div
+      className={styles.scrim}
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onDismiss?.();
+      }}
+    >
       <div
         ref={ref}
         role="dialog"
@@ -42,6 +52,7 @@ export function Sheet({ title, children, actions }: SheetProps) {
         className={styles.sheet}
         onKeyDown={trapTab}
       >
+        {mood ? <Mascot mood={mood} size={72} className={styles.sheetMascot} /> : null}
         <h2 id={id} className={styles.sheetTitle}>{title}</h2>
         <div className={styles.sheetBody}>{children}</div>
         <div className={styles.sheetActions}>{actions}</div>

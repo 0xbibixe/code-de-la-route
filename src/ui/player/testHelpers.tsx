@@ -13,16 +13,16 @@ export function clickContinue(): void {
 export function answerRight(q: Question): void {
   switch (q.type) {
     case 'mcq':
-      fireEvent.click(screen.getByRole('button', { name: new RegExp(escape(q.choices[q.answerIndex]!)) }));
+      fireEvent.click(screen.getByRole('radio', { name: new RegExp(escape(q.choices[q.answerIndex]!)) }));
       break;
     case 'multi':
       for (const i of q.answerIndexes) fireEvent.click(screen.getByRole('checkbox', { name: new RegExp(escape(q.choices[i]!)) }));
       break;
     case 'blank':
-      fireEvent.click(screen.getByRole('button', { name: new RegExp(`^\\d?\\s*${escape(q.options[q.answerIndex]!)}$`) }));
+      fireEvent.click(screen.getByRole('radio', { name: new RegExp(`^\\d?\\s*${escape(q.options[q.answerIndex]!)}$`) }));
       break;
     case 'truefalse':
-      fireEvent.click(screen.getByRole('button', { name: q.answer ? /Vrai/ : /Faux/ }));
+      fireEvent.click(screen.getByRole('radio', { name: q.answer ? /Vrai/ : /Faux/ }));
       break;
     case 'order':
       for (const item of q.items) fireEvent.click(screen.getByRole('button', { name: `Ajouter : ${item}` }));
@@ -39,10 +39,10 @@ export function answerRight(q: Question): void {
 export function answerWrong(q: Question): void {
   switch (q.type) {
     case 'mcq':
-      fireEvent.click(screen.getByRole('button', { name: new RegExp(escape(q.choices[(q.answerIndex + 1) % q.choices.length]!)) }));
+      fireEvent.click(screen.getByRole('radio', { name: new RegExp(escape(q.choices[(q.answerIndex + 1) % q.choices.length]!)) }));
       break;
     case 'blank':
-      fireEvent.click(screen.getByRole('button', { name: new RegExp(`^\\d?\\s*${escape(q.options[(q.answerIndex + 1) % q.options.length]!)}$`) }));
+      fireEvent.click(screen.getByRole('radio', { name: new RegExp(`^\\d?\\s*${escape(q.options[(q.answerIndex + 1) % q.options.length]!)}$`) }));
       break;
     case 'multi': {
       // Ticking only the first right choice is a partial, therefore wrong, answer.
@@ -50,7 +50,7 @@ export function answerWrong(q: Question): void {
       break;
     }
     case 'truefalse':
-      fireEvent.click(screen.getByRole('button', { name: q.answer ? /Faux/ : /Vrai/ }));
+      fireEvent.click(screen.getByRole('radio', { name: q.answer ? /Faux/ : /Vrai/ }));
       break;
     default:
       throw new Error('answerWrong: type non pris en charge');

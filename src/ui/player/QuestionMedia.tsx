@@ -11,6 +11,12 @@ export function QuestionMedia({ media }: { media: Media }) {
       {media.kind === 'sign' ? <SignImage code={media.ref} alt={media.alt} /> : null}
       {media.kind === 'scene' ? <SceneView sceneRef={media.ref} alt={media.alt} /> : null}
       {media.kind === 'clip' ? <ClipView clipRef={media.ref} alt={media.alt} /> : null}
+      {/* Visible caption (the scene / clip is already named for assistive tech): never for signs, whose alt can give the answer away. */}
+      {media.kind !== 'sign' ? (
+        <figcaption className={styles.caption} aria-hidden="true" data-testid="media-caption">
+          {media.alt}
+        </figcaption>
+      ) : null}
     </figure>
   );
 }

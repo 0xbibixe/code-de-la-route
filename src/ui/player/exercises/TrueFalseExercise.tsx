@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { TrueFalse } from '../../../content/schema';
 import styles from './exercises.module.css';
-import { Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
+import { arrowFocus, Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
 
 const LABELS = ['Vrai', 'Faux'] as const;
 
@@ -19,7 +19,7 @@ export function TrueFalseExercise({ question, onAnswer, disabled }: ExerciseProp
   return (
     <div>
       <h2 className={styles.prompt}>{question.prompt}</h2>
-      <div className={styles.tfRow}>
+      <div className={styles.tfRow} role="radiogroup" aria-label="Vrai ou faux" onKeyDown={arrowFocus}>
         {LABELS.map((label, i) => {
           const state = optionState(i, selected, answerIndex, disabled);
           return (
@@ -28,7 +28,8 @@ export function TrueFalseExercise({ question, onAnswer, disabled }: ExerciseProp
               type="button"
               data-option
               data-state={state}
-              aria-pressed={selected === i}
+              role="radio"
+              aria-checked={selected === i}
               aria-disabled={disabled || undefined}
               className={`${styles.option} ${styles.tfOption}`}
               onClick={() => pick(i)}

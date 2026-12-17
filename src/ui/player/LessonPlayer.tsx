@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import type { Course, Lesson, Question } from '../../content/schema';
 import { HEARTS_MAX } from '../../engine/hearts';
@@ -6,6 +6,7 @@ import { currentStreak } from '../../engine/streak';
 import { localTz, useDisplayHearts } from '../hooks/learner';
 import { useLearner } from '../../store/useLearner';
 import { coursePath, HOME } from './routes';
+import { COMBO_MIN, isComboMilestone, nextCombo } from './combo';
 import { StateCard } from './StateCard';
 import { correctAnswerText, ExerciseFrame } from './ExerciseFrame';
 import { FeedbackBar } from './FeedbackBar';
@@ -14,6 +15,7 @@ import styles from './player.module.css';
 import { ResultScreen } from './ResultScreen';
 import { Sheet } from './Sheet';
 import { useLessonSession } from './useLessonSession';
+import { playBlip, vibrate } from './sound';
 import { useSessionKeys } from './useSessionKeys';
 
 export interface LessonPlayerProps {
@@ -34,6 +36,37 @@ function useLosses(count: number): number {
     prev.current = count;
   }, [count]);
   return losses;
+}
+
+/** Streak of right answers; each question counts once, when its verdict appears. */
+function useCombo(verdict: 'idle' | 'correct' | 'wrong', questionKey: string): number {
+  const [combo, setCombo] = useState(0);
+  const counted = useRef<string | null>(null);
+  useEffect(() => {
+    if (verdict === 'idle' || counted.current === questionKey) return;
+    counted.current = questionKey;
+    setCombo((c) => nextCombo(c, verdict));
+  }, [verdict, questionKey]);
+  return combo;
+}
+
+function ComboChip({ combo, burst, animate }: { combo: number; burst: boolean; animate: boolean }) {
+  return (
+    <span
+      className={styles.comboChip}
+      role="img"
+      aria-label={`${combo} bonnes réponses d’affilée`}
+      data-testid="combo-header"
+      data-burst={burst || undefined}
+    >
+      <span key={combo} className={animate ? 'pa-anim-pop' : undefined} aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" focusable="false">
+          <path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z" fill="currentColor" />
+        </svg>
+      </span>
+      <span aria-hidden="true">{combo}</span>
+    </span>
+  );
 }
 
 function Hearts({ count, animate }: { count: number; animate: boolean }) {
@@ -69,6 +102,18 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
   const hearts = useDisplayHearts();
   const [streakBefore] = useState(() => currentStreak(useLearner.getState().streak, Date.now(), localTz()));
   const s = useLessonSession({ course, lesson, questions: props.questions, practice: props.practice ?? false });
+  const soundOn = useLearner((st) => st.settings.sound);
+  const verdictNow = s.phase === 'checked' ? (s.correct ? 'correct' : 'wrong') : 'idle';
+  const combo = useCombo(verdictNow, s.item?.key ?? '');
+  const milestone = verdictNow === 'correct' && isComboMilestone(combo);
+  const cueKey = verdictNow === 'idle' ? null : s.item?.key ?? null;
+  useEffect(() => {
+    if (cueKey === null || verdictNow === 'idle') return;
+    vibrate(milestone ? 'combo' : verdictNow, soundOn && !reduced);
+    if (milestone) playBlip('combo', soundOn);
+    // One cue per question verdict (cueKey), not on every re-render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cueKey]);
   useSessionKeys({
     phase: s.phase,
     canCheck: s.pending !== null,
@@ -124,6 +169,7 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
           </div>
         </div>
         {s.practiceMode ? <span className={styles.practiceTag}>Entraînement</span> : null}
+        {combo >= COMBO_MIN ? <ComboChip combo={combo} burst={milestone} animate={!reduced} /> : null}
         <Hearts count={hearts} animate={!reduced} />
       </header>
       <main className={styles.stage}>
@@ -134,6 +180,9 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
         verdict={verdict}
         explanation={s.item.question.explanation}
         correctText={correctAnswerText(s.item.question)}
+        source={s.item.question.source}
+        combo={combo}
+        milestone={milestone}
         canCheck={s.pending !== null}
         animate={!reduced}
         onCheck={s.check}
@@ -142,19 +191,22 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
       {s.sheet === 'quit' ? (
         <Sheet
           title="Quitter la leçon ?"
+          mood="sad"
+          onDismiss={() => s.setSheet('none')}
           actions={
             <>
               <button type="button" className={styles.primary} onClick={() => s.setSheet('none')}>Rester</button>
-              <Link to={backTo} className={styles.secondary}>Quitter</Link>
+              <Link to={backTo} className={`${styles.secondary} ${styles.danger}`}>Quitter</Link>
             </>
           }
         >
-          <p>Votre progression sur cette leçon sera perdue.</p>
+          <p>Tu perds ta progression de cette leçon.</p>
         </Sheet>
       ) : null}
       {s.sheet === 'hearts' ? (
         <Sheet
-          title="Plus de cœurs : essayez le mode entraînement"
+          title="Plus de cœurs : passe en mode entraînement"
+          mood="thinking"
           actions={
             <>
               <button type="button" className={styles.primary} onClick={s.enablePractice}>Passer en mode entraînement</button>
@@ -162,7 +214,7 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
             </>
           }
         >
-          <p>Le mode entraînement ne rapporte pas d’XP, mais chaque série de 5 bonnes réponses rend un cœur. Vous pouvez aussi continuer la leçon normalement.</p>
+          <p>Tu peux t’entraîner sans cœurs : pas d’XP, mais chaque série de 5 bonnes réponses te rend un cœur.</p>
         </Sheet>
       ) : null}
     </div>

@@ -18,7 +18,7 @@ describe('McqExercise', () => {
     const onAnswer = vi.fn();
     render(<McqExercise question={mcq as Mcq} onAnswer={onAnswer} disabled={false} />);
     expect(screen.getByText(/traversez une commune/)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: /50 km\/h/ }));
+    fireEvent.click(screen.getByRole('radio', { name: /50 km\/h/ }));
     expect(onAnswer).toHaveBeenLastCalledWith(1);
   });
 
@@ -32,7 +32,7 @@ describe('McqExercise', () => {
   it('ignores clicks and keys once disabled and marks right/wrong', () => {
     const onAnswer = vi.fn();
     render(<McqExercise question={mcq as Mcq} onAnswer={onAnswer} disabled />);
-    fireEvent.click(screen.getByRole('button', { name: /30 km\/h/ }));
+    fireEvent.click(screen.getByRole('radio', { name: /30 km\/h/ }));
     fireEvent.keyDown(window, { key: '1' });
     expect(onAnswer).not.toHaveBeenCalled();
   });
@@ -94,7 +94,7 @@ describe('TrueFalseExercise', () => {
   it('answers with a boolean', () => {
     const onAnswer = vi.fn();
     render(<TrueFalseExercise question={truefalse as TrueFalse} onAnswer={onAnswer} disabled={false} />);
-    fireEvent.click(screen.getByRole('button', { name: /Faux/ }));
+    fireEvent.click(screen.getByRole('radio', { name: /Faux/ }));
     expect(onAnswer).toHaveBeenLastCalledWith(false);
     fireEvent.keyDown(window, { key: '1' });
     expect(onAnswer).toHaveBeenLastCalledWith(true);
@@ -106,7 +106,7 @@ describe('BlankExercise', () => {
     const onAnswer = vi.fn();
     render(<BlankExercise question={blank as Blank} onAnswer={onAnswer} disabled={false} />);
     expect(screen.getByTestId('blank-slot')).toHaveTextContent('');
-    fireEvent.click(screen.getByRole('button', { name: /ralentir/ }));
+    fireEvent.click(screen.getByRole('radio', { name: /ralentir/ }));
     expect(onAnswer).toHaveBeenLastCalledWith(1);
     expect(screen.getByTestId('blank-slot')).toHaveTextContent('ralentir');
   });
@@ -115,7 +115,7 @@ describe('BlankExercise', () => {
     const { container } = render(<BlankExercise question={blank as Blank} onAnswer={vi.fn()} disabled={false} />);
     expect(screen.getByTestId('blank-slot')).not.toHaveAttribute('aria-label');
     expect(container.querySelector('p')).toHaveTextContent(/espace à compléter/);
-    fireEvent.click(screen.getByRole('button', { name: /ralentir/ }));
+    fireEvent.click(screen.getByRole('radio', { name: /ralentir/ }));
     expect(container.querySelector('p')).not.toHaveTextContent(/espace à compléter/);
   });
 });

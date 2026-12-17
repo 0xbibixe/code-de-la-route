@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type KeyboardEvent as ReactKeyEvent } from 'react';
 import type { Answer } from '../../../engine/grade';
 import styles from './exercises.module.css';
 
@@ -38,6 +38,18 @@ export function optionState(
     return index === selected ? 'wrong' : 'idle';
   }
   return index === selected ? 'selected' : 'idle';
+}
+
+/** Arrow keys move focus between the options of a radio group (selection stays on Space / Enter / click). */
+export function arrowFocus(e: ReactKeyEvent<HTMLElement>): void {
+  const forward = e.key === 'ArrowDown' || e.key === 'ArrowRight';
+  const backward = e.key === 'ArrowUp' || e.key === 'ArrowLeft';
+  if (!forward && !backward) return;
+  const items = [...e.currentTarget.querySelectorAll<HTMLElement>('[role="radio"]')];
+  const at = items.indexOf(document.activeElement as HTMLElement);
+  if (at < 0) return;
+  e.preventDefault();
+  items[(at + (forward ? 1 : -1) + items.length) % items.length]?.focus();
 }
 
 export function Keycap({ n }: { n: number }) {

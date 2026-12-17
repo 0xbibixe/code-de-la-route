@@ -51,7 +51,7 @@ describe('exam run page', () => {
     renderApp('/examen/passage', [bigCourse()]);
     for (let i = 0; i < EXAM_QUESTION_COUNT; i++) {
       await screen.findByRole('button', { name: 'Valider' });
-      fireEvent.click(screen.getByRole('button', { name: /^\d?\s*b$/ }));
+      fireEvent.click(screen.getByRole('radio', { name: /^\d?\s*b$/ }));
       fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
     }
     expect(await screen.findByRole('heading', { name: 'Réussi' })).toBeInTheDocument();

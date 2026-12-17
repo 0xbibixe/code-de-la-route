@@ -15,8 +15,9 @@
   border: 2px solid var(--color-border, #d9d5cb);
   border-radius: var(--radius-lg, 18px);
   background: var(--color-surface, #fff);
-  box-shadow: 0 4px 0 var(--color-border, #d9d5cb);
+  box-shadow: 0 4px 0 var(--color-border-edge, var(--color-border, #d9d5cb));
 }
+.mascot { display: block; margin: 0 0 var(--space-3, 12px); }
 .title { margin: 0 0 var(--space-2, 8px); font-family: var(--font-display, inherit); font-size: 1.5rem; }
 .body { margin: 0 0 var(--space-5, 20px); line-height: 1.5; color: var(--color-text-muted, #5d5a66); }
 .back {
@@ -26,8 +27,11 @@
   padding: 0 var(--space-5, 20px);
   border-radius: var(--radius-md, 12px);
   background: var(--color-primary, #58cc02);
-  color: var(--color-primary-contrast, #fff);
+  color: var(--color-primary-contrast, #173300);
+  box-shadow: 0 4px 0 var(--color-primary-edge, #58a700);
   font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   text-decoration: none;
 }
 .retry { margin-right: var(--space-3, 12px); border: 0; font: inherit; font-weight: 800; cursor: pointer; }

@@ -18,7 +18,7 @@ function setup(questions: Question[] = shortSession, extra: Partial<Parameters<t
   );
 }
 
-const check = () => fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
 const next = clickContinue;
 
 beforeEach(() => {
@@ -33,14 +33,14 @@ afterEach(() => {
 describe('LessonPlayer', () => {
   it('mcq: select then check shows explanation and correct state', () => {
     setup();
-    expect(screen.getByRole('button', { name: 'Valider' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
     answerRight(mcq);
-    expect(screen.getByRole('button', { name: 'Valider' })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeEnabled();
     check();
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
     expect(screen.getByText(/limitée à 50/)).toBeInTheDocument();
     expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'correct');
-    expect(screen.getByRole('button', { name: /50 km\/h/ })).toHaveAttribute('data-state', 'correct');
+    expect(screen.getByRole('radio', { name: /50 km\/h/ })).toHaveAttribute('data-state', 'correct');
     expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Continuer' }));
   });
 
@@ -119,7 +119,7 @@ describe('LessonPlayer', () => {
     setup();
     fireEvent.keyDown(window, { key: '2' });
     fireEvent.keyDown(window, { key: 'Enter' });
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
     fireEvent.keyDown(window, { key: 'Enter' });
     expect(screen.getByText(truefalse.prompt)).toBeInTheDocument();
     fireEvent.keyDown(window, { key: 'Escape' });
@@ -132,7 +132,7 @@ describe('LessonPlayer', () => {
     setup([order]);
     answerRight(order);
     check();
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
   });
 
   it('order exercise: wrong order is graded wrong', () => {
@@ -149,7 +149,7 @@ describe('LessonPlayer', () => {
     answerRight(matchQ);
     expect(screen.getByRole('button', { name: 'Terme : STOP' })).toHaveAttribute('data-locked', 'true');
     check();
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
   });
 
   it('result screen shows xp and updates store', async () => {
@@ -217,7 +217,7 @@ describe('LessonPlayer', () => {
     setup([matchQ]);
     answerRight(matchQ);
     check();
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
     expect(useLearner.getState().hearts.count).toBe(5);
   });
 
@@ -243,24 +243,24 @@ describe('LessonPlayer', () => {
     setup();
     fireEvent.keyDown(window, { key: '2' });
     fireEvent.keyDown(window, { key: 'Enter', repeat: true });
-    expect(screen.queryByText('Correct !')).not.toBeInTheDocument();
+    expect(screen.queryByText('Bravo !')).not.toBeInTheDocument();
     fireEvent.keyDown(window, { key: 'Enter' });
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
   });
 
   it('Enter on a focused option that is not the selection does not grade the earlier selection', () => {
     setup();
     fireEvent.keyDown(window, { key: '2' }); // select the right answer
-    const other = screen.getByRole('button', { name: /30 km\/h/ });
+    const other = screen.getByRole('radio', { name: /30 km\/h/ });
     other.focus();
     fireEvent.keyDown(other, { key: 'Enter' });
-    expect(screen.queryByText('Correct !')).not.toBeInTheDocument();
+    expect(screen.queryByText('Bravo !')).not.toBeInTheDocument();
     expect(screen.queryByText('Pas tout à fait')).not.toBeInTheDocument();
     // Enter on the selected option itself still checks.
-    const selected = screen.getByRole('button', { name: /50 km\/h/ });
+    const selected = screen.getByRole('radio', { name: /50 km\/h/ });
     selected.focus();
     fireEvent.keyDown(selected, { key: 'Enter' });
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
   });
 
   it('ignores a Continuer tap that lands within 300 ms of the verdict (double tap)', () => {
@@ -272,7 +272,7 @@ describe('LessonPlayer', () => {
     expect(cont).toHaveAttribute('aria-disabled', 'true');
     vi.setSystemTime(1_000_000 + 299);
     fireEvent.click(cont);
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
     vi.setSystemTime(1_000_000 + 300);
     fireEvent.click(cont);
     expect(screen.getByText(truefalse.prompt)).toBeInTheDocument();
@@ -308,12 +308,12 @@ describe('LessonPlayer', () => {
 });
 
 describe('LessonPlayer: multi answers, media, theme completion', () => {
-  it('multi: Valider is disabled until a box is ticked, the exact set is correct, solution text lists every right choice', () => {
+  it('multi: Vérifier is disabled until a box is ticked, the exact set is correct, solution text lists every right choice', () => {
     setup([multi, truefalse]);
-    expect(screen.getByRole('button', { name: 'Valider' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
     answerRight(multi);
     check();
-    expect(screen.getByText('Correct !')).toBeInTheDocument();
+    expect(screen.getByText('Bravo !')).toBeInTheDocument();
     expect(screen.getByTestId('feedback-bar')).toHaveAttribute('data-state', 'correct');
   });
 

@@ -32,7 +32,7 @@ export function useSessionKeys(deps: KeyDeps): void {
       if (onPlainControl) return;
       // Enter on an option other than the current selection activates that option (native
       // button click) instead of grading the earlier selection.
-      if (option !== null && d.phase === 'answering' && option.getAttribute('aria-pressed') !== 'true') return;
+      if (option !== null && d.phase === 'answering' && (option.getAttribute('role') === 'radio' ? option.getAttribute('aria-checked') : option.getAttribute('aria-pressed')) !== 'true') return;
       if (d.phase === 'answering' && d.canCheck) d.check();
       else if (d.phase === 'checked') d.next();
       else return;

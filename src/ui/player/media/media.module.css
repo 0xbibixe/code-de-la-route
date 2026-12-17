@@ -4,6 +4,8 @@
 
 .sign {
   display: block;
+  /* Reserved box: the stage does not jump when the sign finishes loading. */
+  min-height: 120px;
   width: min(220px, 62%);
   max-height: 220px;
   object-fit: contain;
@@ -22,8 +24,18 @@
 .clip { object-fit: cover; }
 .loading { display: grid; place-items: center; height: 100%; color: var(--color-text-muted, #5d5a66); font-size: 0.9375rem; }
 
+.controls { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2, 8px); }
+.caption {
+  margin-top: var(--space-1, 4px);
+  max-width: 36ch;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--color-text-muted, #5d5a66);
+}
+.clip { cursor: pointer; }
 .control {
-  min-height: var(--tap-min, 44px);
+  min-height: max(48px, var(--tap-min, 48px));
   padding: 0 var(--space-4, 20px);
   border: 2px solid var(--color-border, #e5e5e5);
   border-radius: var(--radius-md, 16px);
