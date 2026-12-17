@@ -8,7 +8,7 @@ import { useLearner } from '../../store/useLearner';
 import type { Question } from '../../content/schema';
 import { coursePath } from './routes';
 import { LessonPlayer } from './LessonPlayer';
-import { answerRight, answerWrong, clickContinue } from './testHelpers';
+import { answerRight, answerWrong, clickContinue, pressResultCta, skipToResultEnd } from './testHelpers';
 
 function setup(questions: Question[] = shortSession, extra: Partial<Parameters<typeof LessonPlayer>[0]> = {}) {
   return render(
@@ -160,11 +160,13 @@ describe('LessonPlayer', () => {
       next();
     }
     const st = useLearner.getState();
-    expect(await screen.findByText('Leçon terminée')).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: 'Leçon terminée !' })).toBeInTheDocument();
     expect(st.xp).toBeGreaterThan(0);
-    expect(screen.getByTestId('result-xp')).toHaveTextContent(`+${st.xp}`);
+    pressResultCta();
     expect(screen.getByText('100 %')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Continuer' })).toHaveAttribute('href', coursePath('demo'));
+    pressResultCta();
+    expect(screen.getByTestId('result-xp')).toHaveTextContent(`+${st.xp}`);
+    expect(skipToResultEnd()).toHaveAttribute('href', coursePath('demo'));
   });
 
   it('completing lesson unlocks next node', async () => {
@@ -174,9 +176,10 @@ describe('LessonPlayer', () => {
       check();
       next();
     }
-    await screen.findByText('Leçon terminée');
+    await screen.findByRole('heading', { name: 'Leçon terminée !' });
     expect(useLearner.getState().lessonDone[demoLesson.id]?.score).toBe(1);
-    expect(screen.getByText(/Première leçon/)).toBeInTheDocument();
+    for (let i = 0; i < 8 && !screen.queryByText('Première leçon'); i += 1) pressResultCta();
+    expect(screen.getByText('Première leçon')).toBeInTheDocument();
   });
 
   it('shows confetti unless reduced motion', async () => {
@@ -184,7 +187,7 @@ describe('LessonPlayer', () => {
     answerRight(mcq);
     check();
     next();
-    await screen.findByText('Leçon terminée');
+    await screen.findByRole('heading', { name: 'Leçon terminée !' });
     expect(screen.queryByTestId('confetti')).not.toBeInTheDocument();
     cleanup();
     useLearner.setState({ settings: { dailyGoalXp: 30, sound: false, reducedMotion: false } });
@@ -297,8 +300,10 @@ describe('LessonPlayer', () => {
     answerRight(mcq);
     check();
     next();
-    const h = await screen.findByRole('heading', { name: 'Leçon terminée' });
+    const h = await screen.findByRole('heading', { name: 'Leçon terminée !' });
     expect(document.activeElement).toBe(h);
+    pressResultCta();
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Récapitulatif' }));
   });
 });
 

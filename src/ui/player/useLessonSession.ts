@@ -20,6 +20,10 @@ export interface SessionResult {
   hearts: number;
   streak: number;
   newAchievements: string[];
+  /** Time between opening the lesson and its last answer. */
+  elapsedMs: number;
+  /** This session finished its course (theme) for the first time: the end-of-unit chest. */
+  unitCompleted: boolean;
 }
 
 export interface SessionInput {
@@ -47,6 +51,7 @@ export function useLessonSession({ course, lesson, questions, practice }: Sessio
   const [result, setResult] = useState<SessionResult | null>(null);
   const started = useRef(false);
   const heartsAsked = useRef(startsEmpty.current);
+  const openedAt = useRef(Date.now());
 
   useEffect(() => {
     if (started.current) return;
@@ -75,12 +80,17 @@ export function useLessonSession({ course, lesson, questions, practice }: Sessio
     (q: QueueState) => {
       const before = new Set(store.getState().achievements);
       const now = Date.now();
+      const courseWasPassed = course ? store.getState().coursePassed[course.slug] !== undefined : false;
       const xp = store
         .getState()
         .completeLesson({ lessonId: lesson.id, correct: q.correct, total: q.total, practice: practiceMode }, now);
+      let unitCompleted = false;
       if (course && !practiceMode) {
         const doneNow = store.getState().lessonDone;
-        if (course.lessons.every((l) => doneNow[l.id] !== undefined)) markPassed(course.slug);
+        if (course.lessons.every((l) => doneNow[l.id] !== undefined)) {
+          markPassed(course.slug);
+          unitCompleted = !courseWasPassed;
+        }
       }
       const after = store.getState();
       playBlip('done', after.settings.sound);
@@ -91,6 +101,8 @@ export function useLessonSession({ course, lesson, questions, practice }: Sessio
         hearts: after.hearts.count,
         streak: currentStreak(after.streak, now, localTz()),
         newAchievements: after.achievements.filter((id) => !before.has(id)),
+        elapsedMs: now - openedAt.current,
+        unitCompleted,
       });
       setPhase('done');
     },

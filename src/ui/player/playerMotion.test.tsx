@@ -78,9 +78,13 @@ describe('lesson player motion', () => {
     answerRight(mcq);
     check();
     await act(async () => next());
-    await screen.findByText('Leçon terminée');
+    await screen.findByRole('heading', { name: 'Leçon terminée !' });
     expect(document.querySelector('[data-mood="celebrate"]')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Continuer' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Récupérer mes XP' }));
     await waitFor(() => expect(screen.getByTestId('result-xp')).toHaveClass('pa-anim-pulse'), { timeout: 2000 });
+    fireEvent.click(screen.getByRole('button', { name: 'Continuer' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Allumer ma série' }));
     expect(screen.getByTestId('streak-flame')).toHaveAttribute('data-rise', 'true');
   });
 

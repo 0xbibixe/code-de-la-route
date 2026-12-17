@@ -1,13 +1,18 @@
-import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { DURATIONS, MOTION_ASSET_URLS } from '../../assets/motion';
-import { HEARTS_MAX } from '../../engine/hearts';
-import { AchievementMedal } from '../components/AchievementMedal';
-import { Mascot } from '../components/Mascot';
-import { StreakFlame } from '../components/StreakFlame';
-import { achievementTitle } from '../lib/labels';
-import { Celebration } from './Celebration';
+import { useState } from 'react';
+import { useLearner } from '../../store/useLearner';
+import { useTodayXp } from '../hooks/dailyXp';
+import { AchievementStep } from './result/AchievementStep';
+import { ChestStep } from './result/ChestStep';
+import { CollectStep } from './result/CollectStep';
+import { CompleteStep } from './result/CompleteStep';
+import { FailedStep } from './result/FailedStep';
+import { GoalStep } from './result/GoalStep';
+import { buildSteps, UNIT_CHEST_BONUS_XP, type StepId } from './result/model';
+import { RecapStep } from './result/RecapStep';
+import { type Cta, type StepContext } from './result/StepLayout';
+import { StreakStep } from './result/StreakStep';
 import styles from './result.module.css';
+import { playBlip, type Blip } from './sound';
 
 export interface ResultScreenProps {
   practice: boolean;
@@ -16,106 +21,104 @@ export interface ResultScreenProps {
   total: number;
   hearts: number;
   streak: number;
-  /** Streak shown before the lesson: the flame pops when the lesson made it rise. */
+  /** Streak shown before the lesson: the streak screen is shown when the lesson made it rise. */
   streakBefore?: number;
   newAchievements: readonly string[];
   backTo: string;
   onRetry: () => void;
   reducedMotion: boolean;
+  /** Time spent on the lesson, shown in the recap. */
+  elapsedMs?: number;
+  /** This lesson finished its unit (theme): shows the end-of-unit chest. */
+  unitCompleted?: boolean;
+  /** Force the "out of hearts" screen; by default shown when no heart is left and the score is low. */
+  failed?: boolean;
 }
+
+/** Below this accuracy (%), finishing with no heart left counts as a failed lesson. */
+const FAIL_BELOW_PCT = 60;
 
 /**
- * Eased integer count from 0 to `target` (ease-out cubic, motion spec §3); jumps straight to the
- * target when motion is reduced. `landed` turns true when an animated count reaches the target.
+ * End-of-lesson sequence (one screen at a time, each with a bottom CTA): lesson complete, recap,
+ * XP collected, then streak / daily goal / achievements / unit chest when they apply.
  */
-function useCountUp(target: number, reduced: boolean): { value: number; landed: boolean } {
-  const [value, setValue] = useState(reduced ? target : 0);
-  const [landed, setLanded] = useState(false);
-  useEffect(() => {
-    if (reduced || target === 0) {
-      setValue(target);
-      return undefined;
-    }
-    let raf = 0;
-    // Start on the first frame's own timestamp: rAF and performance.now() clocks may differ.
-    let t0: number | null = null;
-    const tick = (now: number) => {
-      t0 ??= now;
-      const p = Math.min(1, Math.max(0, (now - t0) / DURATIONS.xpCountUp));
-      setValue(Math.round(target * (1 - (1 - p) ** 3)));
-      if (p < 1) raf = requestAnimationFrame(tick);
-      else setLanded(true);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [target, reduced]);
-  return { value, landed };
-}
-
 export function ResultScreen(p: ResultScreenProps) {
-  const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => heading.current?.focus(), []);
-  const { value: shown, landed } = useCountUp(p.xp, p.reducedMotion);
-  const celebrate = !p.practice;
-  const streakRose = p.streakBefore !== undefined && p.streak > p.streakBefore;
-  const pct = p.total > 0 ? Math.round((p.correct / p.total) * 100) : 0;
-  const retryLabel = p.practice ? 'Encore un entraînement' : 'Refaire la leçon';
+  const goal = useLearner((s) => s.settings.dailyGoalXp);
+  const sound = useLearner((s) => s.settings.sound);
+  const todayXp = useTodayXp();
+  // Frozen at mount: later store changes (chest bonus) must not reshuffle the sequence.
+  const [plan] = useState(() => {
+    const pct = p.total > 0 ? Math.round((p.correct / p.total) * 100) : 0;
+    const after = Math.max(todayXp, p.xp);
+    const before = Math.max(0, after - p.xp);
+    const failed = p.failed ?? (!p.practice && p.hearts === 0 && pct < FAIL_BELOW_PCT);
+    const goalReached = !p.practice && before < goal && after >= goal;
+    const streakRose = p.streakBefore !== undefined && p.streak > p.streakBefore;
+    const steps = buildSteps({
+      practice: p.practice,
+      failed,
+      streakRose,
+      goalReached,
+      achievements: p.newAchievements,
+      unitCompleted: p.unitCompleted === true && !p.practice,
+    });
+    return { pct, before, after, steps };
+  });
+  const [index, setIndex] = useState(0);
+  const [live, setLive] = useState('');
+  const [bonusPaid, setBonusPaid] = useState(false);
+
+  const ctx: StepContext = {
+    reduced: p.reducedMotion,
+    announce: setLive,
+    sfx: (kind: Blip) => playBlip(kind, sound),
+  };
+  const step: StepId = plan.steps[index] ?? 'complete';
+  const last = index >= plan.steps.length - 1;
+  const next = () => setIndex((i) => Math.min(i + 1, plan.steps.length - 1));
+  const retry = { label: p.practice ? 'Encore un entraînement' : 'Refaire la leçon', onClick: p.onRetry };
+  // The last screen leaves the sequence; it also offers to play again.
+  const cta: Cta = last ? { label: 'Continuer', to: p.backTo, retry } : { label: 'Continuer', onClick: next };
+  const payBonus = () => {
+    if (bonusPaid) return;
+    setBonusPaid(true);
+    useLearner.setState((s) => ({ xp: s.xp + UNIT_CHEST_BONUS_XP }));
+  };
+
+  let body;
+  if (step === 'failed') {
+    body = <FailedStep ctx={ctx} correct={p.correct} total={p.total} backTo={p.backTo} onRetry={p.onRetry} />;
+  } else if (step === 'complete') {
+    body = (
+      <CompleteStep
+        ctx={ctx}
+        practice={p.practice}
+        pct={plan.pct}
+        hearts={p.hearts}
+        cta={cta}
+      />
+    );
+  } else if (step === 'recap') {
+    body = <RecapStep ctx={ctx} xp={p.xp} pct={plan.pct} elapsedMs={p.elapsedMs ?? null} cta={{ label: 'Récupérer mes XP', onClick: next, tone: 'blue' }} />;
+  } else if (step === 'collect') {
+    body = <CollectStep ctx={ctx} xp={p.xp} before={plan.before} after={plan.after} goal={goal} cta={cta} />;
+  } else if (step === 'streak') {
+    body = <StreakStep ctx={ctx} streak={p.streak} cta={cta} />;
+  } else if (step === 'goal') {
+    body = <GoalStep ctx={ctx} goal={goal} before={plan.before} cta={cta} />;
+  } else if (step === 'chest') {
+    body = <ChestStep ctx={ctx} onOpen={payBonus} cta={cta} />;
+  } else {
+    body = <AchievementStep ctx={ctx} id={step.slice('achievement:'.length)} cta={cta} />;
+  }
 
   return (
-    <main className={styles.result} aria-labelledby="result-title">
-      <div className={styles.hero}>
-        {celebrate && !p.reducedMotion ? <Celebration /> : null}
-        <Mascot mood={celebrate ? 'celebrate' : 'happy'} size={128} animated={!p.reducedMotion} />
+    <main className={styles.result} data-step={step.split(':')[0]} data-reduced={p.reducedMotion || undefined}>
+      {/* key: each screen is a fresh mount (slide-in, focus on its heading). */}
+      <div key={step} className={styles.stage}>
+        {body}
       </div>
-      <h1 id="result-title" ref={heading} tabIndex={-1} className={styles.title}>
-        {p.practice ? 'Entraînement terminé' : 'Leçon terminée'}
-      </h1>
-      <p
-        className={landed ? `${styles.xp} pa-anim-pulse` : styles.xp}
-        data-testid="result-xp"
-        data-landed={landed || undefined}
-      >
-        <img src={MOTION_ASSET_URLS.xp} width={40} height={40} alt="" aria-hidden="true" className={styles.xpIcon} />
-        <span aria-hidden="true">+{shown}</span>
-        <span className={styles.srOnly}>+{p.xp}</span> XP
-      </p>
-      {p.practice ? (
-        <p className={styles.note}>L’entraînement ne rapporte pas d’XP, mais 5 bonnes réponses rendent un cœur.</p>
-      ) : null}
-      <dl className={styles.stats}>
-        <div className={styles.stat}>
-          <dt>Précision</dt>
-          <dd>{`${pct} %`}</dd>
-        </div>
-        <div className={styles.stat}>
-          <dt>Cœurs</dt>
-          <dd>{`${p.hearts}/${HEARTS_MAX}`}</dd>
-        </div>
-        <div className={styles.stat}>
-          <dt className={styles.streakLabel}>
-            <StreakFlame streak={p.streak} size={16} riseKey="result-streak" rose={streakRose} />
-            Série
-          </dt>
-          <dd>{p.streak} {p.streak > 1 ? 'jours' : 'jour'}</dd>
-        </div>
-      </dl>
-      {p.newAchievements.length > 0 ? (
-        <section className={styles.badges} aria-label="Nouveaux succès">
-          <h2 className={styles.badgesTitle}>Nouveau succès</h2>
-          <ul>
-            {p.newAchievements.map((id) => (
-              <li key={id}>
-                <AchievementMedal id={id} size={36} />
-                <span>{achievementTitle(id)}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
-      <div className={styles.actions}>
-        <Link to={p.backTo} className={styles.cta}>Continuer</Link>
-        <button type="button" className={styles.ghost} onClick={p.onRetry}>{retryLabel}</button>
-      </div>
+      <p className={styles.srOnly} role="status" aria-live="polite" data-testid="result-live">{live}</p>
     </main>
   );
 }

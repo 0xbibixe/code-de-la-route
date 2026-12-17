@@ -60,3 +60,26 @@ export function answerWrong(q: Question): void {
 function escape(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
+
+/** Presses the primary button of the current end-of-lesson screen (Continuer, Récupérer mes XP, Allumer ma série...). */
+export function pressResultCta(): void {
+  const names = ['Récupérer mes XP', 'Allumer ma série', 'Ouvrir le coffre', 'Continuer'];
+  for (const name of names) {
+    const button = screen.queryByRole('button', { name });
+    if (button) {
+      fireEvent.click(button);
+      return;
+    }
+  }
+  throw new Error('pressResultCta: aucun bouton d’écran de fin');
+}
+
+/** Walks the end-of-lesson sequence to its last screen and returns its "Continuer" link. */
+export function skipToResultEnd(): HTMLElement {
+  for (let i = 0; i < 12; i += 1) {
+    const link = screen.queryByRole('link', { name: 'Continuer' });
+    if (link) return link;
+    pressResultCta();
+  }
+  throw new Error('skipToResultEnd: la séquence ne se termine pas');
+}
