@@ -410,6 +410,61 @@ def('R12', frame(100, 100,
     `<circle cx="50" cy="15" r="4" fill="#e01e1e"/><path d="M50 21V36M50 36L45 46M50 36L55 46M43 26H57" stroke="#e01e1e" stroke-width="4" stroke-linecap="round" fill="none"/>` +
     tg(ped('#1fa84f', 9), 34, 55, 0.32)))
 
+// ---------------------------------------------------------------- ajouts (lot 2)
+// B52 / B54 : zones (carré bleu, silhouettes blanches)
+const child = (fg, w = 8) =>
+  `<circle cx="50" cy="38" r="8" fill="${fg}"/>` +
+  `<path d="M50 50L49 72M49 72L40 96M49 72L58 96M50 54L38 66M50 54L62 66" stroke="${fg}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`
+def('B52', squareBlue(
+  tg(ped(WHITE, 10), -2, 0, 0.5) + tg(child(WHITE, 10), 24, 8, 0.5) +
+    tg(car(WHITE, BLUE), 52, 6, 0.44) + tg(bicycle(WHITE), 6, 52, 0.4) +
+    `<circle cx="74" cy="74" r="22" fill="${WHITE}" stroke="${RED}" stroke-width="5"/>` + txt('20', 74, 83, 26, BLACK), 0.9))
+def('B54', squareBlue(tg(ped(WHITE, 10), 8, 8, 0.84) + tg(child(WHITE, 10), 44, 22, 0.7), 0.9))
+
+// EB10 : entrée d'agglomération (rectangle blanc, bordure rouge, listel blanc, lettres noires)
+def('EB10', frame(100, 60,
+  `<rect x="1" y="1" width="98" height="58" rx="5" fill="${RED}"/><rect x="7" y="7" width="86" height="46" rx="2" fill="${WHITE}"/>` +
+    txt('VILLE', 50, 40, 26, BLACK, 'textLength="72" lengthAdjust="spacingAndGlyphs"')))
+
+// D21a : direction avec distance (rectangle en pointe de flèche ; fond vert ici, bleu ou blanc selon la voirie)
+def('D21a', frame(100, 50,
+  `<path d="M2 2H78L98 25L78 48H2Z" fill="#00794f" stroke="${WHITE}" stroke-width="2"/>` +
+    txt('Ville', 12, 32, 18, WHITE, 'text-anchor="start"').replace('text-anchor="middle" ', '') + txt('12', 64, 32, 18, WHITE)))
+
+// J10 : balise de présignalisation de passage à niveau (3 bandes rouges obliques)
+def('J10', frame(40, 100,
+  `<defs><clipPath id="jc"><rect x="2" y="2" width="36" height="96"/></clipPath></defs>` +
+    `<rect x="2" y="2" width="36" height="96" fill="${WHITE}"/><g clip-path="url(#jc)" fill="${RED}">` +
+    [0, 1, 2].map((i) => `<path d="M2 ${84 - i * 28}L38 ${58 - i * 28}V${72 - i * 28}L2 ${98 - i * 28}Z"/>`).join('') +
+    `</g><rect x="2" y="2" width="36" height="96" fill="none" stroke="${GREY}" stroke-width="1.5"/>`))
+
+// J7 : manche à air (bandes rouges et blanches sur un mât)
+def('J7', frame(100, 100,
+  `<defs><clipPath id="jm"><path d="M20 22L96 36V58L20 72Z"/></clipPath></defs>` +
+    `<path d="M14 98V8" stroke="${BLACK}" stroke-width="6" stroke-linecap="round"/>` +
+    `<g clip-path="url(#jm)"><rect x="20" y="20" width="80" height="54" fill="${WHITE}"/>` +
+    [0, 1, 2].map((i) => `<rect x="${20 + i * 30}" y="20" width="15" height="54" fill="${RED}"/>`).join('') + `</g>` +
+    `<path d="M20 22L96 36V58L20 72Z" fill="none" stroke="${GREY}" stroke-width="1.5"/>`))
+
+// M : panonceaux (lot 2)
+def('M7', pano(100,
+  `<path d="M50 8V92" stroke="${BLACK}" stroke-width="16"/><path d="M12 50H88" stroke="${BLACK}" stroke-width="4"/>`))
+def('M9b', pano(70, `<path d="M58 8L26 40H46L38 62L74 28H54Z" fill="${RED}"/>`))
+def('M9c', pano(60,
+  txt('Cédez', 50, 28, 20, BLACK, 'textLength="60" lengthAdjust="spacingAndGlyphs"') +
+    txt('le passage', 50, 50, 17, BLACK, 'textLength="76" lengthAdjust="spacingAndGlyphs"')))
+def('M9d', pano(50, `<path d="M10 40L28 14H72L90 40Z" fill="${BLACK}"/>`))
+def('M6a', pano(60,
+  tg(truck(BLACK, WHITE), 4, 14, 0.5) +
+    `<path d="M40 40L66 22" stroke="${BLACK}" stroke-width="3.5" stroke-linecap="round"/>` +
+    rot(tg(car(BLACK, WHITE), 54, 8, 0.4), -18, 70, 22)))
+
+// R17 : signal pour véhicules de transport en commun (trois feux blancs)
+def('R17', frame(100, 100,
+  `<rect x="26" y="4" width="48" height="92" rx="10" fill="${BLACK}"/>` +
+    `<rect x="36" y="16" width="28" height="8" rx="2" fill="${WHITE}"/><circle cx="50" cy="50" r="10" fill="${WHITE}"/>` +
+    `<rect x="46" y="68" width="8" height="20" rx="2" fill="${WHITE}"/>`))
+
 // ---------------------------------------------------------------- sortie
 const catalogEntry = (code) => byCode.get(code.replace(/-\d+$/, '')) ?? byCode.get(code)
 

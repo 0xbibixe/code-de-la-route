@@ -678,5 +678,65 @@
   "code": "R12",
   "name": "Signal bicolore piéton",
   "file": "/signs/R12.svg"
+ },
+ {
+  "code": "B52",
+  "name": "Entrée d'une zone de rencontre",
+  "file": "/signs/B52.svg"
+ },
+ {
+  "code": "B54",
+  "name": "Entrée d'aire piétonne",
+  "file": "/signs/B54.svg"
+ },
+ {
+  "code": "EB10",
+  "name": "Entrée d'agglomération : il est de forme rectangulaire, à fond blanc avec une bordure rouge et un listel blanc ; les inscriptions sont de couleur noire",
+  "file": "/signs/EB10.svg"
+ },
+ {
+  "code": "D21a",
+  "name": "Indication d'une direction comportant une indication de distance",
+  "file": "/signs/D21a.svg"
+ },
+ {
+  "code": "J10",
+  "name": "Présignalisation d'un passage à niveau",
+  "file": "/signs/J10.svg"
+ },
+ {
+  "code": "J7",
+  "name": "Manche à air indiquant l'endroit où souffle fréquemment un vent latéral violent ainsi que l'intensité et la direction de celui-ci",
+  "file": "/signs/J7.svg"
+ },
+ {
+  "code": "M7",
+  "name": "Panonceau schéma",
+  "file": "/signs/M7.svg"
+ },
+ {
+  "code": "M9b",
+  "name": "Fils de contact < 6 m",
+  "file": "/signs/M9b.svg"
+ },
+ {
+  "code": "M9c",
+  "name": "Cédez le passage",
+  "file": "/signs/M9c.svg"
+ },
+ {
+  "code": "M9d",
+  "name": "Passage piéton surélevé",
+  "file": "/signs/M9d.svg"
+ },
+ {
+  "code": "M6a",
+  "name": "Arrêt/stationnement gênant ou très gênant",
+  "file": "/signs/M6a.svg"
+ },
+ {
+  "code": "R17",
+  "name": "Signal pour véhicules de transport en commun",
+  "file": "/signs/R17.svg"
  }
 ]
