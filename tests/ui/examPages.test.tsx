@@ -74,9 +74,9 @@ describe('exam run page', () => {
 });
 
 describe('entry points', () => {
-  it('home path end node links to the exam, settings change the timer', () => {
+  it('tab bar links to the exam, settings change the timer', () => {
     renderApp('/');
-    expect(screen.getByRole('link', { name: /Examen blanc/ })).toHaveAttribute('href', '/examen');
+    expect(screen.getAllByRole('link', { name: /Examen/ }).some((a) => a.getAttribute('href') === '/examen')).toBe(true);
   });
 
   it('settings: picking a timer is saved', () => {
