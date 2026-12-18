@@ -93,7 +93,7 @@ export const DEMO_QUESTIONS: readonly DemoQuestion[] = [
       "type": "truefalse",
       "prompt": "Au panneau cédez-le-passage, vous devez toujours vous arrêter complètement, même si aucun véhicule n'arrive.",
       "answer": false,
-      "explanation": "Faux. Au cédez-le-passage, on cède le passage aux véhicules des autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger. L'arrêt n'est obligatoire que si la circulation l'impose (R415-7). L'arrêt systématique est propre au STOP.",
+      "explanation": "Faux. Au cédez-le-passage, on cède le passage aux véhicules des autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger (R415-7). L'arrêt n'est pas imposé en soi : on ne s'arrête que si c'est nécessaire pour céder le passage. L'arrêt systématique est propre au STOP.",
       "source": {
         "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
         "date": "2001-03-25",

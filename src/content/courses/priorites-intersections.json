@@ -339,7 +339,7 @@
           "type": "truefalse",
           "prompt": "Au panneau cédez-le-passage, vous devez toujours vous arrêter complètement, même si aucun véhicule n'arrive.",
           "answer": false,
-          "explanation": "Faux. Au cédez-le-passage, on cède le passage aux véhicules des autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger. L'arrêt n'est obligatoire que si la circulation l'impose (R415-7). L'arrêt systématique est propre au STOP.",
+          "explanation": "Faux. Au cédez-le-passage, on cède le passage aux véhicules des autres routes et on ne s'engage qu'après s'être assuré qu'on peut le faire sans danger (R415-7). L'arrêt n'est pas imposé en soi : on ne s'arrête que si c'est nécessaire pour céder le passage. L'arrêt systématique est propre au STOP.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842246",
             "date": "2001-03-25",
@@ -1526,10 +1526,10 @@
         {
           "id": "priorites-intersections.4.12",
           "type": "split",
-          "prompt": "Une ambulance annonce son approche avec sa sirène et son gyrophare.",
+          "prompt": "Vous observez une ambulance du SAMU en intervention, avertisseurs spéciaux en marche.",
           "parts": [
             {
-              "text": "Je lui cède le passage en toutes circonstances.",
+              "text": "L'obligation de lui céder le passage vaut dès qu'elle annonce son approche par ses avertisseurs spéciaux.",
               "answer": true
             },
             {
@@ -2739,16 +2739,23 @@
       "questions": [
         {
           "id": "priorites-intersections.8.1",
-          "type": "mcq",
-          "prompt": "Vous venez de passer un panneau de fin de route prioritaire (AB7). Vous arrivez à un carrefour sans panneau ; une voiture arrive de la droite en même temps que vous. Que faites-vous ?",
-          "choices": [
-            "Je passe si je suis plus rapide",
-            "Je cède le passage à la voiture venant de ma droite",
-            "Je passe : je roulais sur une route prioritaire",
-            "Je m'arrête et j'attends un signe de l'autre conducteur"
+          "type": "split",
+          "prompt": "Vous venez de passer un panneau de fin de route prioritaire (AB7) et vous arrivez à un carrefour sans panneau.",
+          "parts": [
+            {
+              "text": "Ma route n'est plus prioritaire : la règle générale de la priorité à droite s'applique.",
+              "answer": true
+            },
+            {
+              "text": "Je garde ma priorité jusqu'au prochain carrefour muni d'un panneau.",
+              "answer": false
+            },
+            {
+              "text": "Je cède le passage à un véhicule qui arrive de ma droite.",
+              "answer": true
+            }
           ],
-          "answerIndex": 1,
-          "explanation": "Une fois la route prioritaire terminée, la règle générale s'applique : on cède le passage à celui qui vient de sa droite (R415-5).",
+          "explanation": "Une fois la route prioritaire terminée (AB7), la règle générale s'applique : on cède le passage à celui qui vient de sa droite (R415-5). La priorité ne se conserve pas au-delà du panneau de fin.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842244",
             "date": "2001-03-25",
