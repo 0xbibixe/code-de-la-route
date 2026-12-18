@@ -948,6 +948,68 @@
             "Aucune, car je roule prudemment"
           ],
           "answerIndex": 1
+        },
+        {
+          "id": "la-route.2.14",
+          "type": "split",
+          "prompt": "Il pleut fort hors agglomération et la visibilité est réduite.",
+          "parts": [
+            {
+              "text": "Je dois rouler avec mes feux de croisement.",
+              "answer": true
+            },
+            {
+              "text": "Je dois rouler en feux de route pour mieux voir.",
+              "answer": false
+            },
+            {
+              "text": "Le Code me demande de réduire ma vitesse quand la visibilité est insuffisante.",
+              "answer": true
+            }
+          ],
+          "explanation": "R416-6 II 3° impose les feux de croisement, à l'exclusion des feux de route, quand la visibilité est réduite par les circonstances atmosphériques. R413-17 impose aussi de réduire la vitesse.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-pluie-distance",
+            "alt": "Vue de dessus en deux bandes : par temps sec, deux voitures se suivent à 2 secondes ; sous la pluie, l'écart entre les deux voitures est doublé."
+          }
+        },
+        {
+          "id": "la-route.2.15",
+          "type": "split",
+          "prompt": "Je roule dans un brouillard dense.",
+          "parts": [
+            {
+              "text": "Si la visibilité est inférieure à 50 mètres, ma vitesse est limitée à 50 km/h, même sur autoroute.",
+              "answer": true
+            },
+            {
+              "text": "Je dois réduire ma vitesse dès que la visibilité est insuffisante, même au-dessus de 50 mètres.",
+              "answer": true
+            },
+            {
+              "text": "Mes feux arrière de brouillard sont autorisés dès la nuit tombée, sans brouillard.",
+              "answer": false
+            }
+          ],
+          "explanation": "R413-4 fixe 50 km/h sous 50 m de visibilité sur tous les réseaux ; R413-17 impose de réduire sa vitesse quand la visibilité est insuffisante. Le feu arrière de brouillard n'est permis qu'en brouillard ou en chute de neige (R416-7).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-brouillard-feux",
+            "alt": "Vue de dessus : dans le brouillard dense, la visibilité est limitée à environ 50 mètres autour de la voiture bleue ; elle allume ses feux antibrouillard et réduit sa vitesse, et on ne distingue plus du véhicule qui la précède que ses feux arrière."
+          }
         }
       ]
     },
@@ -1229,6 +1291,37 @@
               "answer": false
             }
           ]
+        },
+        {
+          "id": "la-route.3.13",
+          "type": "split",
+          "prompt": "Je suis en voiture derrière un autre véhicule.",
+          "parts": [
+            {
+              "text": "Ma distance de sécurité correspond à la distance parcourue pendant au moins deux secondes.",
+              "answer": true
+            },
+            {
+              "text": "Elle est d'autant plus grande que ma vitesse est élevée.",
+              "answer": true
+            },
+            {
+              "text": "Elle reste la même en mètres, que je roule à 50 ou à 130 km/h.",
+              "answer": false
+            }
+          ],
+          "explanation": "R412-12 I : la distance de sécurité correspond à au moins deux secondes de trajet et grandit avec la vitesse. En mètres, elle n'est donc jamais fixe ; je l'allonge encore quand la chaussée est mouillée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-pluie-distance",
+            "alt": "Vue de dessus en deux bandes : par temps sec, deux voitures se suivent à 2 secondes ; sous la pluie, l'écart entre les deux voitures est doublé."
+          }
         }
       ]
     },
@@ -2065,6 +2158,37 @@
             "ref": "Code de la route R416-11",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.6.10",
+          "type": "split",
+          "prompt": "Je roule de nuit en agglomération, dans une rue suffisamment éclairée.",
+          "parts": [
+            {
+              "text": "Je circule avec mes feux de croisement, à l'exclusion des feux de route.",
+              "answer": true
+            },
+            {
+              "text": "Je peux garder les feux de route car la rue est éclairée.",
+              "answer": false
+            },
+            {
+              "text": "Rouler en feux de route là où les feux de croisement s'imposent est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R416-6 II : en agglomération sur une route suffisamment éclairée, je roule en feux de croisement, pas en feux de route. L'infraction est de 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842262",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-passage-pieton-nuit",
+            "alt": "Vue de dessus, de nuit : une voiture aux feux de croisement ralentit et s'arrête avant un passage piétons tandis qu'un piéton en vêtement clair, éclairé par les phares, traverse."
+          }
         }
       ]
     },
@@ -2262,6 +2386,68 @@
             "date": "2003-06-13",
             "ref": "Code de la route L412-2",
             "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "la-route.7.10",
+          "type": "split",
+          "prompt": "Je suis en voiture derrière un camion à l'entrée d'un tunnel.",
+          "parts": [
+            {
+              "text": "Je garde une distance de sécurité suffisante, d'au moins deux secondes.",
+              "answer": true
+            },
+            {
+              "text": "Dans un tunnel, un poids lourd de plus de 3,5 tonnes doit laisser 50 mètres.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas respecter cette distance est un délit dès la première infraction.",
+              "answer": false
+            }
+          ],
+          "explanation": "Dans un tunnel, la distance de sécurité (R412-12) et les 50 m des véhicules de plus de 3,5 t sont protégées par L412-2. Le délit suppose une récidive dans l'année ; la première fois, c'est une contravention.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841236",
+            "date": "2003-06-13",
+            "ref": "Code de la route L412-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-tunnel-entree",
+            "alt": "Vue de dessus : une voiture suit un camion vers l'entrée d'un tunnel ; elle allume ses feux de croisement et ne tente pas de dépasser, le dépassement étant interdit."
+          }
+        },
+        {
+          "id": "la-route.7.11",
+          "type": "split",
+          "prompt": "La route risque d'être glissante.",
+          "parts": [
+            {
+              "text": "Je dois réduire ma vitesse.",
+              "answer": true
+            },
+            {
+              "text": "Rouler à la vitesse maximale autorisée me dispense de l'adapter.",
+              "answer": false
+            },
+            {
+              "text": "Ne pas réduire ma vitesse dans ce cas est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R413-17 : les vitesses maximales ne valent que dans des conditions optimales ; je dois rester maître de ma vitesse et la réduire quand la route risque d'être glissante. L'infraction est de 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794480",
+            "date": "2023-07-07",
+            "ref": "Code de la route R413-17",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-verglas-freinage-doux",
+            "alt": "Vue de dessus : une voiture réduit sa vitesse avant une plaque de verglas brillante, puis la traverse en ligne droite en freinant très légèrement ; un pictogramme montre une pédale à peine enfoncée et l'ABS qui veille."
           }
         }
       ]
@@ -2793,6 +2979,58 @@
               "answer": false
             }
           ]
+        },
+        {
+          "id": "la-route.9.10",
+          "type": "mcq",
+          "prompt": "Vous suivez un camion vers l'entrée d'un tunnel, sous un panneau B3. Pouvez-vous le dépasser ?",
+          "choices": [
+            "Non : B3 interdit de dépasser les véhicules à moteur autres que les deux-roues sans side-car",
+            "Oui, si j'allume mes feux de croisement",
+            "Oui, si la ligne médiane est discontinue",
+            "Oui, mais seulement hors agglomération"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le panneau B3 interdit de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car, camion compris. Les feux de croisement ou la ligne ne l'annulent pas.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-tunnel-entree",
+            "alt": "Vue de dessus : une voiture suit un camion vers l'entrée d'un tunnel ; elle allume ses feux de croisement et ne tente pas de dépasser, le dépassement étant interdit."
+          }
+        },
+        {
+          "id": "la-route.9.11",
+          "type": "multi",
+          "prompt": "Quelles conditions doivent être réunies pour entreprendre le dépassement d'un tracteur lent ?",
+          "choices": [
+            "Pouvoir reprendre sa place dans le courant normal de la circulation sans gêner celle-ci",
+            "Une vitesse relative permettant de dépasser dans un temps suffisamment bref",
+            "Ne pas être soi-même sur le point d'être dépassé",
+            "Avoir klaxonné au préalable pour être prioritaire"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "R414-4 II impose ces trois conditions ; le klaxon ne donne aucune priorité. Je dois aussi m'assurer que je peux dépasser sans danger et avertir de mon intention.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-tracteur-ligne-discontinue",
+            "alt": "Vue de dessus : une voiture suit un tracteur lent sur une route à ligne médiane discontinue ; elle patiente tant qu'un véhicule arrive en face, puis double le tracteur quand la voie est libre."
+          }
         }
       ]
     }

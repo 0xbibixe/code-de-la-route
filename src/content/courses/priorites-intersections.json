@@ -645,6 +645,37 @@
             "ref": "Code de la route R415-8",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "priorites-intersections.1.14",
+          "type": "split",
+          "prompt": "Vous arrivez à la ligne d'un STOP ; une voiture roule sur la route principale.",
+          "parts": [
+            {
+              "text": "Je marque un temps d'arrêt à la limite de la chaussée abordée, puis je cède le passage.",
+              "answer": true
+            },
+            {
+              "text": "Si je ne respecte pas le STOP, je peux aussi être suspendu du permis jusqu'à trois ans.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas marquer l'arrêt au STOP est puni de la 3e classe, sans retrait de point.",
+              "answer": false
+            }
+          ],
+          "explanation": "R415-6 : arrêt à la limite de la chaussée abordée, puis passage cédé. L'infraction est de 4e classe, avec 4 points en moins et une suspension possible jusqu'à trois ans. Je ne joue pas mon permis sur un coup d'œil.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-stop-gros-plan",
+            "alt": "Vue de dessus : une voiture bleue arrive par une route secondaire, s'immobilise complètement à la ligne d'un grand panneau STOP, puis regarde passer une voiture sur la route principale."
+          }
         }
       ]
     },
@@ -1491,6 +1522,37 @@
             "ref": "Code de la route R415-13",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "priorites-intersections.4.12",
+          "type": "split",
+          "prompt": "Une ambulance annonce son approche avec sa sirène et son gyrophare.",
+          "parts": [
+            {
+              "text": "Je lui cède le passage en toutes circonstances.",
+              "answer": true
+            },
+            {
+              "text": "Son conducteur ne doit pas pour autant mettre en danger les autres usagers.",
+              "answer": true
+            },
+            {
+              "text": "Son conducteur est tenu de respecter toutes les règles de circulation, sans exception.",
+              "answer": false
+            }
+          ],
+          "explanation": "R415-12 : je cède le passage en toutes circonstances aux véhicules prioritaires qui annoncent leur approche. R432-1 les dispense de certaines règles, dans les cas justifiés par l'urgence et sans mettre autrui en danger.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842252",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-ambulance-chemin",
+            "alt": "Vue de dessus : sur une route à deux voies de même sens, les voitures de gauche et de droite se serrent chacune vers leur bord, libérant un couloir central où passe une ambulance gyrophare allumé."
+          }
         }
       ]
     },
@@ -1910,6 +1972,68 @@
             "ref": "Code de la route R414-15",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "priorites-intersections.5.19",
+          "type": "split",
+          "prompt": "Près d'un parc relais, un tramway roule sur la chaussée devant vous et l'intervalle entre lui et le bord de la chaussée est suffisant.",
+          "parts": [
+            {
+              "text": "Je dois le dépasser par la droite.",
+              "answer": true
+            },
+            {
+              "text": "Je le dépasse toujours à gauche, comme n'importe quel véhicule.",
+              "answer": false
+            },
+            {
+              "text": "Ne pas respecter cette règle de dépassement fait perdre 3 points.",
+              "answer": true
+            }
+          ],
+          "explanation": "R414-6 : un véhicule qui circule sur une voie ferrée empruntant la chaussée se dépasse par la droite quand l'intervalle avec le bord est suffisant. L'infraction est de 4e classe, avec 3 points en moins.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842219",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-parc-relais",
+            "alt": "Vue de dessus : une voiture entre dans un parking à l'entrée signalée par un panneau bleu P+R et se gare près d'une ligne de tramway ; un tram quitte la station."
+          }
+        },
+        {
+          "id": "priorites-intersections.5.20",
+          "type": "split",
+          "prompt": "Je viens de dépasser un tracteur par la gauche.",
+          "parts": [
+            {
+              "text": "Je reviens sur ma droite sans provoquer le ralentissement du tracteur.",
+              "answer": true
+            },
+            {
+              "text": "Le conducteur sur le point d'être dépassé doit serrer à droite sans accélérer.",
+              "answer": true
+            },
+            {
+              "text": "Me rabattre en le faisant freiner n'entraîne aucun retrait de point.",
+              "answer": false
+            }
+          ],
+          "explanation": "R414-10 : je reviens sur ma droite sans ralentir le véhicule dépassé ; la faute fait perdre 3 points. R414-16 demande au conducteur dépassé de serrer à droite sans accélérer.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842227",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-tracteur-ligne-discontinue",
+            "alt": "Vue de dessus : une voiture suit un tracteur lent sur une route à ligne médiane discontinue ; elle patiente tant qu'un véhicule arrive en face, puis double le tracteur quand la voie est libre."
+          }
         }
       ]
     },
@@ -2210,6 +2334,55 @@
             "date": "2001-03-25",
             "ref": "Code de la route R412-11",
             "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "priorites-intersections.6.13",
+          "type": "split",
+          "prompt": "J'arrive par la bretelle de raccordement et je m'insère sur l'autoroute.",
+          "parts": [
+            {
+              "text": "Je dois céder le passage aux véhicules qui circulent sur l'autoroute.",
+              "answer": true
+            },
+            {
+              "text": "Si je ne cède pas, je risque une suspension du permis jusqu'à trois ans.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas céder est puni de la 2e classe, sans retrait de point.",
+              "answer": false
+            }
+          ],
+          "explanation": "R421-3 : je cède aux véhicules de l'autoroute. L'infraction est de 4e classe, avec 4 points en moins et une suspension possible jusqu'à trois ans.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-autoroute-acceleration",
+            "alt": "Vue de dessus : une voiture quitte une bretelle, accélère sur la voie d'accélération jusqu'à la vitesse de la file de droite de l'autoroute, puis s'insère derrière un fourgon."
+          }
+        },
+        {
+          "id": "priorites-intersections.6.14",
+          "type": "truefalse",
+          "prompt": "Sur l'autoroute, un conducteur de la file de droite doit se déporter pour me laisser m'insérer depuis la bretelle.",
+          "answer": false,
+          "explanation": "R421-3 met l'obligation de céder sur celui qui emprunte la bretelle. J'adapte ma vitesse sur la voie d'accélération et je m'insère quand l'espace est libre.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-autoroute-acceleration",
+            "alt": "Vue de dessus : une voiture quitte une bretelle, accélère sur la voie d'accélération jusqu'à la vitesse de la file de droite de l'autoroute, puis s'insère derrière un fourgon."
           }
         }
       ]

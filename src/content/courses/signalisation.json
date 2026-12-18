@@ -642,6 +642,54 @@
             "ref": "A17",
             "alt": "Triangle à fond blanc bordé de rouge avec un feu tricolore (rouge, jaune, vert) au centre."
           }
+        },
+        {
+          "id": "signalisation.1.14",
+          "type": "mcq",
+          "prompt": "Que signale le panneau de danger A13a ?",
+          "choices": [
+            "Un endroit fréquenté par les enfants",
+            "Un passage pour piétons",
+            "Une école interdite aux véhicules",
+            "Un arrêt de car scolaire obligatoire"
+          ],
+          "answerIndex": 0,
+          "explanation": "A13a annonce un endroit fréquenté par les enfants ; A13b signale un passage pour piétons (arrêté du 24 novembre 1967, article 3).",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-ecole-arret-bus",
+            "alt": "Vue de dessus : un car scolaire est arrêté, feux de détresse allumés, des enfants marchent sur le trottoir vers sa porte ; la voiture qui le suit ralentit nettement à environ 30 km/h et reste derrière."
+          }
+        },
+        {
+          "id": "signalisation.1.15",
+          "type": "mcq",
+          "prompt": "Que signale le panneau de danger A4 ?",
+          "choices": [
+            "Une chaussée particulièrement glissante",
+            "Un ralentisseur",
+            "Une chaussée rétrécie",
+            "Un passage à niveau"
+          ],
+          "answerIndex": 0,
+          "explanation": "A4 annonce une chaussée particulièrement glissante (arrêté du 24 novembre 1967, article 3). Je réduis ma vitesse avant la zone.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-verglas-freinage-doux",
+            "alt": "Vue de dessus : une voiture réduit sa vitesse avant une plaque de verglas brillante, puis la traverse en ligne droite en freinant très légèrement ; un pictogramme montre une pédale à peine enfoncée et l'ABS qui veille."
+          }
         }
       ]
     },
@@ -1067,6 +1115,30 @@
             "kind": "sign",
             "ref": "AB7",
             "alt": "Losange bordé de noir, centre jaune, barré d’une bande noire oblique."
+          }
+        },
+        {
+          "id": "signalisation.2.17",
+          "type": "mcq",
+          "prompt": "Vous tournez à droite à une intersection signalée par un STOP. Que devez-vous faire ?",
+          "choices": [
+            "Marquer un temps d'arrêt à la limite de la chaussée abordée, puis céder le passage",
+            "Ralentir seulement, car je tourne à droite",
+            "M'arrêter uniquement si un véhicule arrive de gauche",
+            "Passer sans m'arrêter si la route principale est dégagée"
+          ],
+          "answerIndex": 0,
+          "explanation": "R415-6 vise « tout conducteur » : l'arrêt est exigé quelle que soit la direction suivie. Je m'arrête, puis je cède le passage aux véhicules de l'autre route.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
+            "date": "2001-03-25",
+            "ref": "Code de la route R415-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-stop-gros-plan",
+            "alt": "Vue de dessus : une voiture bleue arrive par une route secondaire, s'immobilise complètement à la ligne d'un grand panneau STOP, puis regarde passer une voiture sur la route principale."
           }
         }
       ]
@@ -2569,6 +2641,37 @@
             "ref": "J10",
             "alt": "Balise rectangulaire blanche portant trois bandes rouges obliques."
           }
+        },
+        {
+          "id": "signalisation.6.12",
+          "type": "split",
+          "prompt": "Sur une signalisation de direction, vous voyez l'idéogramme P+R devant une destination.",
+          "parts": [
+            {
+              "text": "Il désigne un parc relais.",
+              "answer": true
+            },
+            {
+              "text": "Un parc relais est un parc de stationnement assurant la liaison vers différents réseaux de transport en commun.",
+              "answer": true
+            },
+            {
+              "text": "Il indique un parking réservé aux riverains de la zone.",
+              "answer": false
+            }
+          ],
+          "explanation": "L'arrêté du 24 novembre 1967 (idéogramme ID1b) définit le parc relais comme un parc de stationnement assurant la liaison vers différents réseaux de transport en commun. Je m'y gare, puis je continue en tram ou en bus.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 5-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-parc-relais",
+            "alt": "Vue de dessus : une voiture entre dans un parking à l'entrée signalée par un panneau bleu P+R et se gare près d'une ligne de tramway ; un tram quitte la station."
+          }
         }
       ]
     },
@@ -3338,6 +3441,37 @@
             "date": "2019-12-11",
             "ref": "Code de la route R412-30",
             "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.8.20",
+          "type": "split",
+          "prompt": "Le feu est rouge et une ligne d'arrêt est matérialisée.",
+          "parts": [
+            {
+              "text": "Je m'arrête en respectant la limite de cette ligne.",
+              "answer": true
+            },
+            {
+              "text": "Sans ligne d'arrêt, je m'arrête avant le passage piétons s'il précède le feu.",
+              "answer": true
+            },
+            {
+              "text": "Au feu rouge clignotant, je peux passer si la route est libre.",
+              "answer": false
+            }
+          ],
+          "explanation": "R412-30 : arrêt absolu devant un feu rouge, fixe ou clignotant, à la ligne d'arrêt, sinon avant le passage piétons s'il précède le feu, sinon à l'aplomb du feu. L'infraction est de 4e classe, avec 4 points en moins.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039478725",
+            "date": "2019-12-11",
+            "ref": "Code de la route R412-30",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-feu-sas-cyclistes",
+            "alt": "Vue de dessus : au feu rouge, une voiture s'arrête derrière la ligne ; deux cyclistes arrivent par la bande cyclable et se placent dans le sas vert devant elle ; au feu vert ils repartent les premiers."
           }
         }
       ]

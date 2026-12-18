@@ -1885,6 +1885,37 @@
             "ref": "Code de la route R312-20",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "reglementation-generale.5.17",
+          "type": "split",
+          "prompt": "Vous vous garez sur une voie réservée aux bus, sans nécessité absolue.",
+          "parts": [
+            {
+              "text": "Ce stationnement est très gênant pour la circulation.",
+              "answer": true
+            },
+            {
+              "text": "Si je suis absent, mon véhicule peut être immobilisé et mis en fourrière.",
+              "answer": true
+            },
+            {
+              "text": "Mes feux de détresse suffisent à rendre ce stationnement toléré.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-11 : le stationnement sur une voie réservée à certaines catégories de véhicules est très gênant (4e classe) et la fourrière peut être prescrite si le conducteur est absent. Les feux de détresse n'y changent rien.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-stationnement-voie-bus",
+            "alt": "Vue de dessus : une voiture se gare sur la voie réservée aux bus, dans les 5 mètres qui précèdent un passage piéton ; un bus arrive derrière elle et ne peut plus avancer."
+          }
         }
       ]
     },

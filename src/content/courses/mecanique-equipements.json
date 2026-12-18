@@ -1404,6 +1404,30 @@
             "Aucune, c'est une recommandation"
           ],
           "answerIndex": 1
+        },
+        {
+          "id": "mecanique-equipements.4.15",
+          "type": "mcq",
+          "prompt": "Vous utilisez votre feu arrière de brouillard alors qu'il fait nuit mais sans brouillard ni neige. Quelle amende encourez-vous ?",
+          "choices": [
+            "Amende de 4e classe",
+            "Amende de 1re classe",
+            "Amende de 2e classe",
+            "Aucune sanction"
+          ],
+          "answerIndex": 0,
+          "explanation": "R416-7 réserve le feu arrière de brouillard au brouillard et à la chute de neige ; y contrevenir est puni de la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "exemples-brouillard-feux",
+            "alt": "Vue de dessus : dans le brouillard dense, la visibilité est limitée à environ 50 mètres autour de la voiture bleue ; elle allume ses feux antibrouillard et réduit sa vitesse, et on ne distingue plus du véhicule qui la précède que ses feux arrière."
+          }
         }
       ]
     },
