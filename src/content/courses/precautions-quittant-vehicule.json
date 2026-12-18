@@ -20,23 +20,27 @@
       "questions": [
         {
           "id": "precautions-quittant-vehicule.0.1",
-          "type": "multi",
-          "prompt": "Quelles affirmations sont conformes au Code de la route ?",
-          "choices": [
-            "Ouvrir une portière est autorisé dès que le clignotant est allumé",
-            "Il est interdit d’ouvrir une portière quand cette manœuvre constitue un danger pour les autres usagers",
-            "Un conducteur ne doit s’éloigner de son véhicule qu’après avoir pris les précautions utiles pour prévenir tout risque d’accident",
-            "Ces règles ne concernent que les conducteurs de voitures"
+          "type": "split",
+          "prompt": "Vous venez de garer votre voiture et vous allez en descendre.",
+          "parts": [
+            {
+              "text": "Je n’ouvre pas ma portière si cette manœuvre constitue un danger pour les autres usagers.",
+              "answer": true
+            },
+            {
+              "text": "Je ne m’éloigne de mon véhicule qu’après avoir pris les précautions utiles pour prévenir tout risque d’accident.",
+              "answer": true
+            },
+            {
+              "text": "Ces règles ne concernent que les conducteurs de voitures.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            1,
-            2
-          ],
-          "explanation": "R417-7 interdit l’ouverture d’une portière dangereuse pour soi-même ou les autres usagers ; R417-8 impose les précautions utiles avant de s’éloigner. Elles visent tout occupant ou conducteur, et aucun clignotant n’autorise l’ouverture.",
+          "explanation": "R417-7 interdit d’ouvrir une portière dangereuse et R417-8 impose les précautions utiles avant de s’éloigner. Elles visent tout occupant ou conducteur de n’importe quel véhicule : si je les oublie, je risque une amende de 1re classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
             "date": "2001-03-25",
-            "ref": "Code de la route R417-7 et R417-8",
+            "ref": "Code de la route R417-7, R417-8",
             "verified": "2026-12-17"
           }
         },
@@ -55,19 +59,19 @@
         },
         {
           "id": "precautions-quittant-vehicule.0.3",
-          "type": "multi",
-          "prompt": "Vous êtes garé le long de la chaussée et vous allez descendre. Un cycliste arrive derrière vous, le long de votre portière. Que devez-vous faire ?",
-          "choices": [
-            "Attendre que le cycliste soit passé avant d’ouvrir",
-            "Ouvrir rapidement avant qu’il n’arrive à votre hauteur",
-            "Klaxonner pour qu’il s’écarte",
-            "Vous assurer qu’aucun usager n’arrive avant d’ouvrir la portière"
+          "type": "split",
+          "prompt": "Vous êtes garé le long de la chaussée et vous allez descendre. Un cycliste arrive derrière vous, le long de votre portière.",
+          "parts": [
+            {
+              "text": "Je m’assure qu’aucun usager n’arrive, puis j’ouvre ma portière.",
+              "answer": true
+            },
+            {
+              "text": "J’ouvre vite avant qu’il n’arrive à ma hauteur : il saura m’éviter.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            3
-          ],
-          "explanation": "Ouvrir une portière alors qu’un usager arrive crée un danger : c’est interdit (R417-7). Il faut regarder derrière soi et attendre que la voie soit libre.",
+          "explanation": "Ouvrir une portière alors qu’un usager arrive crée un danger : c’est interdit (R417-7). Si j’ouvre sans regarder, je risque de le faire chuter ; je regarde derrière moi et j’attends qu’il soit passé.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
             "date": "2001-03-25",
@@ -82,16 +86,19 @@
         },
         {
           "id": "precautions-quittant-vehicule.0.4",
-          "type": "mcq",
-          "prompt": "Ouvrir une portière en créant un danger pour un autre usager est puni :",
-          "choices": [
-            "de l’amende des contraventions de 4e classe, avec retrait de 3 points",
-            "de l’amende des contraventions de 1re classe",
-            "de l’amende des contraventions de 2e classe",
-            "d’aucune amende, seulement d’un avertissement"
+          "type": "split",
+          "prompt": "Vous ouvrez votre portière et vous mettez un autre usager en danger.",
+          "parts": [
+            {
+              "text": "Cette infraction est punie de l’amende des contraventions de 1re classe.",
+              "answer": true
+            },
+            {
+              "text": "Elle entraîne un retrait de 3 points du permis.",
+              "answer": false
+            }
           ],
-          "answerIndex": 1,
-          "explanation": "R417-7 : amende prévue pour les contraventions de la 1re classe. L’article ne prévoit pas de retrait de points.",
+          "explanation": "R417-7 prévoit l’amende de 1re classe et aucun retrait de points. Si j’ouvre ma portière sans regarder, je risque l’amende, et surtout un accident grave pour l’autre usager.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
             "date": "2001-03-25",
@@ -142,19 +149,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.0.7",
-          "type": "multi",
-          "prompt": "Un jour où il fait 15 à 20 °C dehors, une voiture est immobilisée au soleil. Quelles affirmations sont exactes ?",
-          "choices": [
-            "La température dans l’habitacle peut dépasser 45 °C",
-            "Elle peut monter d’environ 10 °C en 10 minutes",
-            "Il n’y a aucun danger tant qu’il fait moins de 20 °C dehors",
-            "Le danger n’apparaît qu’après plusieurs heures"
+          "type": "split",
+          "prompt": "Il fait 15 à 20 °C dehors et votre voiture est immobilisée au soleil.",
+          "parts": [
+            {
+              "text": "La température dans l’habitacle peut dépasser 45 °C.",
+              "answer": true
+            },
+            {
+              "text": "Elle peut monter d’environ 10 °C en 10 minutes.",
+              "answer": true
+            },
+            {
+              "text": "Il n’y a aucun danger pour un enfant tant qu’il fait moins de 20 °C dehors.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "Selon sante.fr, l’habitacle d’une voiture immobilisée au soleil peut dépasser 45 °C même quand il fait 15 à 20 °C dehors, et gagner environ 10 °C en 10 minutes.",
+          "explanation": "Selon sante.fr, l’habitacle peut dépasser 45 °C même par 15 à 20 °C dehors et gagner environ 10 °C en 10 minutes. Si je laisse un enfant seul, même quelques minutes, je le mets en danger.",
           "source": {
             "url": "https://www.sante.fr/node/1029165",
             "date": "2026-08-03",
@@ -215,6 +226,121 @@
             "url": "https://www.maif.fr/vehicule-mobilite/guide-assurance-auto/frein-a-main-qui-lache",
             "date": "2025-08-12",
             "ref": "MAIF, « Frein à main qui lâche » (recommandation de prévention, hors Code de la route)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.11",
+          "type": "split",
+          "prompt": "Vous garez votre voiture puis vous vous éloignez.",
+          "parts": [
+            {
+              "text": "Ne pas prendre les précautions utiles avant de m’éloigner est puni d’une amende de 1re classe.",
+              "answer": true
+            },
+            {
+              "text": "Cette infraction fait perdre 3 points du permis.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-8 : amende de 1re classe, sans retrait de points. Si je m’éloigne en laissant la voiture sans précaution, je risque l’amende, mais aussi qu’elle roule ou soit volée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842291",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.12",
+          "type": "split",
+          "prompt": "Vous allez poster une lettre à quelques mètres de votre voiture garée.",
+          "parts": [
+            {
+              "text": "Je peux laisser le moteur tourner et la clé sur le contact : je reste tout près.",
+              "answer": false
+            },
+            {
+              "text": "Je coupe le moteur, je serre le frein à main et je retire la clé avant de m’éloigner.",
+              "answer": true
+            }
+          ],
+          "explanation": "R417-8 impose les précautions utiles même pour une courte absence ; couper le moteur, serrer le frein à main et retirer la clé en font partie. Si je laisse la clé sur le contact, je risque que la voiture soit volée ou qu’elle roule.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842291",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.13",
+          "type": "split",
+          "prompt": "Vous êtes garé en bordure de rue et vous voulez descendre côté chaussée.",
+          "parts": [
+            {
+              "text": "Si aucun usager n’arrive, je peux ouvrir ma portière.",
+              "answer": true
+            },
+            {
+              "text": "Ouvrir une portière d’un véhicule à l’arrêt est interdit dans tous les cas.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-7 n’interdit l’ouverture que si elle constitue un danger. Si la voie est libre, j’ouvre ; je regarde d’abord dans le rétroviseur et par-dessus l’épaule, car sinon je risque de le faire chuter.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.14",
+          "type": "split",
+          "prompt": "Un passager assis à l’arrière ouvre brusquement sa portière côté piste cyclable, alors qu’un cycliste arrive.",
+          "parts": [
+            {
+              "text": "Le passager enfreint l’interdiction d’ouvrir une portière dangereuse.",
+              "answer": true
+            },
+            {
+              "text": "Seul le conducteur est concerné par cette interdiction.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-7 vise « tout occupant » d’un véhicule à l’arrêt ou en stationnement. Je préviens mes passagers avant qu’ils descendent : une portière ouverte sans regarder peut faire tomber un cycliste.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-portiere-cycliste",
+            "alt": "Vue de dessus : un passager ouvre brusquement sa portière côté piste cyclable ; un cycliste arrivant par l'arrière dévie de justesse."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.0.15",
+          "type": "split",
+          "prompt": "À propos de l’ouverture d’une portière d’un véhicule à l’arrêt.",
+          "parts": [
+            {
+              "text": "L’interdiction vise aussi l’ouverture qui met en danger l’occupant lui-même.",
+              "answer": true
+            },
+            {
+              "text": "Elle ne protège que les piétons.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-7 parle d’un danger « pour lui-même ou les autres usagers » : cyclistes, deux-roues, piétons et occupant. Si je n’ouvre pas avec prudence, je peux me blesser aussi.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842289",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-7",
             "verified": "2026-12-17"
           }
         }
@@ -319,20 +445,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.1.5",
-          "type": "multi",
-          "prompt": "Hors agglomération, quelles règles s’appliquent à un véhicule à l’arrêt ou en stationnement ?",
-          "choices": [
-            "Il doit être placé autant que possible hors de la chaussée",
-            "Il se place toujours du côté gauche pour voir arriver les véhicules",
-            "S’il ne peut être que sur une chaussée à double sens, il se place sur le côté droit",
-            "S’il ne peut être que sur une chaussée à sens unique, il peut se placer à droite ou à gauche"
+          "type": "split",
+          "prompt": "Hors agglomération, vous devez vous arrêter ou stationner.",
+          "parts": [
+            {
+              "text": "Je me place autant que possible hors de la chaussée.",
+              "answer": true
+            },
+            {
+              "text": "Si je ne peux me placer que sur une chaussée à sens unique, je peux me mettre à droite ou à gauche.",
+              "answer": true
+            },
+            {
+              "text": "Sur une chaussée à double sens, je me place toujours à gauche pour voir arriver les véhicules.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            2,
-            3
-          ],
-          "explanation": "R417-4 : hors de la chaussée autant que possible ; sinon côté droit pour une chaussée à double sens, côté droit ou gauche pour un sens unique (sauf dispositions différentes de l’autorité de police).",
+          "explanation": "R417-4 : hors de la chaussée autant que possible ; sinon à droite sur une chaussée à double sens, à droite ou à gauche sur un sens unique. Si je me mets à gauche en double sens, je risque l’amende de 2e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851519",
             "date": "2015-07-04",
@@ -355,23 +484,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.1.7",
-          "type": "multi",
-          "prompt": "Un panneau de stationnement interdit (B6a1, une barre rouge) est installé. Que pouvez-vous faire devant ce panneau ?",
-          "choices": [
-            "Garer le véhicule et vous absenter une heure",
-            "Vous arrêter pour faire descendre un passager en restant au volant",
-            "Stationner la nuit",
-            "Vous arrêter le temps de décharger des sacs en restant à proximité de la voiture"
+          "type": "split",
+          "prompt": "Vous voulez vous arrêter devant ce panneau.",
+          "parts": [
+            {
+              "text": "Je peux m’arrêter pour faire descendre un passager en restant au volant.",
+              "answer": true
+            },
+            {
+              "text": "Je peux garer mon véhicule et m’absenter une heure.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            1,
-            3
-          ],
-          "explanation": "Le panneau B6a1 interdit le stationnement, pas l’arrêt : on peut s’arrêter le temps de la montée ou descente de personnes ou du chargement, en restant aux commandes ou à proximité (R110-2).",
+          "explanation": "Ce panneau interdit le stationnement, pas l’arrêt : je peux m’arrêter le temps de faire monter ou descendre quelqu’un ou de charger, en restant aux commandes ou à proximité (R110-2). Si je m’absente, c’est un stationnement et je risque l’amende.",
           "source": {
-            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
-            "date": "2021-05-31",
-            "ref": "Arrêté du 24 novembre 1967, article 4 (panneau B6a1) ; Code de la route R110-2",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
             "verified": "2026-12-17"
           },
           "media": {
@@ -444,6 +573,155 @@
             "ref": "Code de la route R417-12",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.11",
+          "type": "split",
+          "prompt": "Vous vous immobilisez devant un commerce.",
+          "parts": [
+            {
+              "text": "Si je m’éloigne au point de ne plus pouvoir déplacer ma voiture, ce n’est plus un arrêt mais un stationnement.",
+              "answer": true
+            },
+            {
+              "text": "Le Code de la route limite un arrêt à 5 minutes.",
+              "answer": false
+            }
+          ],
+          "explanation": "R110-2 : on parle d’arrêt tant que le conducteur reste aux commandes ou à proximité pour pouvoir déplacer le véhicule ; aucune durée n’est fixée. Si je pars faire mes courses, je stationne.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "precautions-quittant-vehicule-arret-ou-stationnement",
+            "alt": "Vue de dessus : voiture A arrêtée devant une école, conducteur au volant, un enfant descend ; voiture B garée plus loin, son conducteur s’éloigne à pied."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.12",
+          "type": "split",
+          "prompt": "En agglomération, sur une chaussée à double sens, vous cherchez à vous garer.",
+          "parts": [
+            {
+              "text": "Je me place sur l’accotement s’il n’est pas réservé à d’autres usagers et si l’état du sol s’y prête.",
+              "answer": true
+            },
+            {
+              "text": "Sinon, je me gare indifféremment à droite ou à gauche de la chaussée.",
+              "answer": false
+            },
+            {
+              "text": "Se garer sans respecter ces règles est puni de l’amende de 2e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R417-1 : accotement si possible, sinon côté droit de la chaussée (sauf décision différente de l’autorité de police). Si je me gare à gauche en double sens, je risque l’amende de 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851510",
+            "date": "2015-07-04",
+            "ref": "Code de la route R417-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.13",
+          "type": "split",
+          "prompt": "La commune limite la durée du stationnement avec un dispositif de contrôle (disque).",
+          "parts": [
+            {
+              "text": "Je place ce dispositif à l’avant de mon véhicule, sur la face interne du pare-brise ou à proximité immédiate.",
+              "answer": true
+            },
+            {
+              "text": "Je peux le laisser sur la plage arrière.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-3 : le dispositif se place à l’avant, contre le pare-brise ou tout près, pour que l’agent le consulte sans s’engager sur la chaussée. Si je le range ailleurs, je risque l’amende de 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851507",
+            "date": "2015-07-04",
+            "ref": "Code de la route R417-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "M6c",
+            "alt": "Panonceau M6c : stationnement avec disque."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.14",
+          "type": "split",
+          "prompt": "Votre voiture est restée 9 jours au même point de la voie publique sans bouger.",
+          "parts": [
+            {
+              "text": "C’est un stationnement abusif.",
+              "answer": true
+            },
+            {
+              "text": "Il est puni de l’amende de 4e classe.",
+              "answer": false
+            },
+            {
+              "text": "Si je suis absent, l’immobilisation et la mise en fourrière peuvent être prescrites.",
+              "answer": true
+            }
+          ],
+          "explanation": "R417-12 : au-delà de 7 jours ininterrompus au même point (ou moins si un arrêté le fixe), le stationnement est abusif ; amende de 2e classe, fourrière possible. Si je laisse ma voiture 9 jours, je ne risque pas la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842300",
+            "date": "2001-03-25",
+            "ref": "Code de la route R417-12",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.15",
+          "type": "mcq",
+          "prompt": "Vous stationnez malgré ce panneau d’interdiction de stationner. Quelle contravention encourez-vous ?",
+          "choices": [
+            "La 1re classe",
+            "La 2e classe",
+            "La 4e classe",
+            "Aucune, si vous restez à proximité"
+          ],
+          "answerIndex": 1,
+          "explanation": "R417-6 : tout arrêt ou stationnement gratuit contraire à une disposition réglementaire autre que celles prévues au chapitre est puni de la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851662",
+            "date": "2015-07-04",
+            "ref": "Code de la route R417-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B6a1",
+            "alt": "Panneau rond à fond bleu et bordure rouge barré d’une seule oblique rouge : stationnement interdit."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.1.16",
+          "type": "mcq",
+          "prompt": "En agglomération, vous vous garez du mauvais côté d’une chaussée à double sens, en dehors des règles de position de R417-1. Quelle contravention encourez-vous ?",
+          "choices": [
+            "La 1re classe",
+            "La 2e classe",
+            "La 3e classe",
+            "La 4e classe"
+          ],
+          "answerIndex": 1,
+          "explanation": "R417-1 II : tout arrêt ou stationnement contraire aux règles de position en agglomération est puni de la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030851510",
+            "date": "2015-07-04",
+            "ref": "Code de la route R417-1",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -485,20 +763,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.2.2",
-          "type": "multi",
-          "prompt": "Quelles sont les conséquences possibles d’un stationnement dangereux ?",
-          "choices": [
-            "Retrait de 3 points de plein droit",
-            "Mise en fourrière si le conducteur est absent ou refuse de faire cesser l’infraction",
-            "Simple avertissement sans amende",
-            "Suspension du permis pendant 3 ans au plus, à titre de peine complémentaire"
+          "type": "split",
+          "prompt": "Votre voiture est en stationnement dangereux.",
+          "parts": [
+            {
+              "text": "Elle entraîne un retrait de 3 points de plein droit.",
+              "answer": true
+            },
+            {
+              "text": "Le conducteur absent peut voir son véhicule immobilisé et mis en fourrière.",
+              "answer": true
+            },
+            {
+              "text": "Il s’agit seulement d’un avertissement, sans amende.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            1,
-            3
-          ],
-          "explanation": "R417-9 : contravention de 4e classe, réduction de 3 points de plein droit, immobilisation et fourrière possibles, suspension du permis jusqu’à 3 ans possible.",
+          "explanation": "R417-9 : amende de 4e classe, réduction de 3 points de plein droit, fourrière possible, et suspension du permis jusqu’à 3 ans à titre de peine complémentaire. Si je me gare dans un danger, je ne risque donc pas qu’un avertissement.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842293",
             "date": "2003-04-01",
@@ -527,24 +808,27 @@
         },
         {
           "id": "precautions-quittant-vehicule.2.4",
-          "type": "multi",
-          "prompt": "Lesquels de ces stationnements sont très gênants (4e classe) pour une voiture ?",
-          "choices": [
-            "Sur un passage pour piétons",
-            "Devant une bouche d’incendie",
-            "Devant l’entrée carrossable d’un immeuble",
-            "Sur un emplacement réservé aux personnes handicapées, sans carte"
+          "type": "split",
+          "prompt": "Vous conduisez une voiture et vous cherchez une place.",
+          "parts": [
+            {
+              "text": "Me garer sur un passage pour piétons est un stationnement très gênant.",
+              "answer": true
+            },
+            {
+              "text": "Me garer devant l’entrée carrossable d’un immeuble est aussi très gênant (4e classe).",
+              "answer": false
+            },
+            {
+              "text": "Me garer devant une bouche d’incendie est un stationnement très gênant.",
+              "answer": true
+            }
           ],
-          "answerIndexes": [
-            0,
-            1,
-            3
-          ],
-          "explanation": "R417-11 : passage piéton (5°), bouche d’incendie (8° d) et place handicapé sans carte (3°) sont très gênants. Devant une entrée carrossable, c’est gênant (R417-10 III 1°, 2e classe).",
+          "explanation": "R417-11 : passage piéton (5°) et bouche d’incendie (8° d) sont très gênants, en 4e classe. Devant une entrée carrossable, c’est seulement gênant (R417-10 III 1°, 2e classe).",
           "source": {
-            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
-            "date": "2023-07-07",
-            "ref": "Code de la route R417-11",
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10, R417-11",
             "verified": "2026-12-17"
           }
         },
@@ -669,6 +953,260 @@
             "ref": "Code de la route R417-9, R417-10, R417-11 et R417-12",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.11",
+          "type": "split",
+          "prompt": "Votre voiture est garée juste avant un virage.",
+          "parts": [
+            {
+              "text": "Si la visibilité est insuffisante, ce stationnement est considéré comme dangereux.",
+              "answer": true
+            },
+            {
+              "text": "Un stationnement dangereux est puni de l’amende de 2e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-9 : à proximité d’un virage, avec une visibilité insuffisante, le stationnement est dangereux ; il est puni de la 4e classe et de 3 points. Je ne me gare pas là où les autres me voient trop tard.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842293",
+            "date": "2003-04-01",
+            "ref": "Code de la route R417-9",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "precautions-quittant-vehicule-virage-visibilite",
+            "alt": "Vue de dessus : une route en virage sans visibilité ; une voiture est garée sur la chaussée dans la courbe, et un autre véhicule arrive en surgissant du virage."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.12",
+          "type": "split",
+          "prompt": "Vous garez votre voiture sur une piste cyclable.",
+          "parts": [
+            {
+              "text": "C’est un stationnement très gênant.",
+              "answer": true
+            },
+            {
+              "text": "Il est puni de l’amende de 2e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-11 I 8° b : le stationnement d’un véhicule motorisé sur une bande ou une piste cyclable est très gênant, puni de la 4e classe. Si je m’y gare, je risque la 4e classe et la fourrière.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.13",
+          "type": "split",
+          "prompt": "Vous vous garez près d’un feu tricolore ou d’un panneau de signalisation.",
+          "parts": [
+            {
+              "text": "Si mon véhicule masque la signalisation aux autres usagers, c’est un stationnement très gênant.",
+              "answer": true
+            },
+            {
+              "text": "Si je suis absent, le véhicule peut être immobilisé et mis en fourrière.",
+              "answer": true
+            },
+            {
+              "text": "Il est puni de l’amende de 2e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-11 I 7° : stationner à proximité d’un signal ou d’un panneau que mon gabarit peut masquer est très gênant : 4e classe, fourrière possible. Un camion garé devant un feu empêche les autres de le voir.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.14",
+          "type": "split",
+          "prompt": "Vous voulez vous arrêter ou vous garer dans un tunnel.",
+          "parts": [
+            {
+              "text": "Sauf dispositions différentes de l’autorité de police, c’est un arrêt ou stationnement gênant (2e classe).",
+              "answer": true
+            },
+            {
+              "text": "C’est permis si je laisse mes feux de détresse allumés.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-10 II 6° : sur les ponts, dans les passages souterrains et tunnels, l’arrêt ou le stationnement est gênant, puni de la 2e classe. Les feux de détresse ne le rendent pas permis.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C111",
+            "alt": "Panneau carré à fond bleu avec l’entrée blanche d’un tunnel."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.15",
+          "type": "split",
+          "prompt": "Vous cherchez à vous garer sur un emplacement réservé.",
+          "parts": [
+            {
+              "text": "Me garer sur un emplacement réservé aux taxis est un stationnement gênant.",
+              "answer": true
+            },
+            {
+              "text": "Me garer sur un emplacement réservé aux véhicules de livraison est un stationnement gênant.",
+              "answer": true
+            },
+            {
+              "text": "Me garer sans carte sur une place pour personnes handicapées est seulement gênant.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-10 : taxis (II 2°) et livraisons (III 4°) sont gênants, en 2e classe. Une place handicapé sans carte est très gênante (R417-11 3°, 4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10, R417-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "C5",
+            "alt": "Panneau carré bleu indiquant une station de taxis."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.16",
+          "type": "split",
+          "prompt": "Vous stationnez en double file.",
+          "parts": [
+            {
+              "text": "Une voiture en double file est en stationnement gênant.",
+              "answer": true
+            },
+            {
+              "text": "Une motocyclette sans side-car en double file est aussi en stationnement gênant.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-10 III 2° : le double file est gênant, sauf pour les engins de déplacement personnel, cycles, cyclomoteurs à deux roues et motocyclettes sans side-car. Si je gare ma voiture ainsi, je risque la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.17",
+          "type": "split",
+          "prompt": "Vous êtes garé entre le bord de la chaussée et une ligne continue.",
+          "parts": [
+            {
+              "text": "Si la largeur libre ne permet pas à un autre véhicule de passer sans franchir la ligne, c’est un stationnement gênant.",
+              "answer": true
+            },
+            {
+              "text": "Il est alors puni de l’amende de 4e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R417-10 II 3° : gênant (2e classe) quand le véhicule oblige les autres à franchir ou chevaucher la ligne continue. Si je me gare là, je risque la 2e classe et pas la 4e.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.18",
+          "type": "truefalse",
+          "prompt": "Un véhicule garé de façon à masquer un feu tricolore aux autres usagers est en stationnement très gênant.",
+          "answer": true,
+          "explanation": "R417-11 I 7° : stationner à proximité des signaux lumineux ou des panneaux quand le gabarit du véhicule est susceptible de les masquer est très gênant (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.19",
+          "type": "mcq",
+          "prompt": "Vous garez votre voiture sur une voie verte. De quel type de stationnement s’agit-il ?",
+          "choices": [
+            "Gênant, puni de la 2e classe",
+            "Très gênant, puni de la 4e classe",
+            "Dangereux, puni de la 4e classe avec retrait de 3 points",
+            "Autorisé si je laisse la voie praticable"
+          ],
+          "answerIndex": 1,
+          "explanation": "R417-11 I 8° b : le stationnement d’un véhicule motorisé sur une voie verte, une bande ou une piste cyclable est très gênant, puni de la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.20",
+          "type": "truefalse",
+          "prompt": "Se garer au droit des bandes d’éveil de vigilance qui signalent le quai d’un arrêt de transport public est un stationnement très gênant.",
+          "answer": false,
+          "explanation": "R417-11 I 6° : le stationnement au droit des bandes d’éveil de vigilance est très gênant, à l’exception de celles qui signalent le quai d’un arrêt de transport public.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.21",
+          "type": "truefalse",
+          "prompt": "Un véhicule garé au-dessus d’un accès signalé à une installation souterraine est en stationnement gênant.",
+          "answer": true,
+          "explanation": "R417-10 III 7° : le stationnement au-dessus des accès signalés à des installations souterraines est gênant (2e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
+            "date": "2022-01-15",
+            "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.2.22",
+          "type": "mcq",
+          "prompt": "Vous vous arrêtez sur une voie réservée à certaines catégories de véhicules (voie de bus), sans nécessité absolue. Votre arrêt est :",
+          "choices": [
+            "Gênant (2e classe)",
+            "Très gênant (4e classe)",
+            "Abusif (2e classe)",
+            "Autorisé moins de 5 minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "R417-11 I 1° : l’arrêt ou le stationnement sur les chaussées et voies réservées à certaines catégories de véhicules est très gênant, sauf nécessité absolue (4e classe).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794500",
+            "date": "2023-07-07",
+            "ref": "Code de la route R417-11",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -751,19 +1289,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.3.4",
-          "type": "multi",
-          "prompt": "Quelles affirmations sur les amendes sont exactes ?",
-          "choices": [
-            "Ne pas revêtir le gilet pour quitter son véhicule après un arrêt d’urgence : 4e classe",
-            "Ne pas disposer du gilet à portée de main en circulation : 1re classe",
-            "Ne pas assurer la présignalisation d’un véhicule immobilisé dangereux : 1re classe",
-            "Ne pas revêtir le gilet : simple rappel sans amende"
+          "type": "split",
+          "prompt": "Vous êtes en panne sur le bord de la route avec un véhicule immobilisé sur la chaussée.",
+          "parts": [
+            {
+              "text": "Ne pas revêtir le gilet pour quitter mon véhicule après un arrêt d’urgence est puni de la 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas avoir le gilet à portée de main en circulation est puni de la 1re classe.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas assurer la présignalisation d’un véhicule immobilisé dangereux est puni de la 1re classe.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "R416-19 V : 4e classe pour le premier alinéa du I (présignalisation) et du II (revêtir le gilet) ; 1re classe pour le deuxième alinéa du II (disposer du gilet à portée de main).",
+          "explanation": "R416-19 V : 4e classe pour la présignalisation et pour le gilet non revêtu ; 1re classe seulement pour le gilet pas à portée de main. Si je néglige le triangle, je risque donc la 4e classe, pas la 1re.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
             "date": "2015-05-10",
@@ -792,20 +1334,23 @@
         },
         {
           "id": "precautions-quittant-vehicule.3.6",
-          "type": "multi",
-          "prompt": "Un conducteur est contraint, par nécessité absolue, d’immobiliser son véhicule sur autoroute. Que doit-il faire ?",
-          "choices": [
-            "L’immobiliser hors des voies de circulation ou, sinon, au plus près du bord droit de la chaussée",
-            "Le placer au milieu de la voie pour être bien vu",
-            "Assurer la présignalisation du véhicule",
-            "S’il ne peut pas le remettre en marche, faire le nécessaire pour assurer d’urgence le dégagement de l’autoroute"
+          "type": "split",
+          "prompt": "Par nécessité absolue, vous devez immobiliser votre véhicule sur autoroute.",
+          "parts": [
+            {
+              "text": "Je l’immobilise hors des voies de circulation ou, sinon, au plus près du bord droit de la chaussée.",
+              "answer": true
+            },
+            {
+              "text": "Je le place au milieu de la voie pour être bien vu.",
+              "answer": false
+            },
+            {
+              "text": "Si je ne peux pas le remettre en marche, je fais le nécessaire pour assurer d’urgence le dégagement de l’autoroute.",
+              "answer": true
+            }
           ],
-          "answerIndexes": [
-            0,
-            2,
-            3
-          ],
-          "explanation": "R421-7 : immobilisation hors des voies ou au plus près du bord droit, présignalisation dans tous les cas, et dégagement d’urgence si le véhicule ne peut repartir.",
+          "explanation": "R421-7 : hors des voies de circulation ou au plus près du bord droit, présignalisation dans tous les cas, et dégagement d’urgence si le véhicule ne repart pas. Au milieu de la voie, je serais percuté.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
             "date": "2023-07-07",
@@ -865,6 +1410,141 @@
           "prompt": "En circulation, le conducteur d’une voiture doit disposer d’un triangle de présignalisation.",
           "answer": true,
           "explanation": "R416-19 I : en circulation, le conducteur doit disposer de ce triangle (sauf deux ou trois roues à moteur).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.10",
+          "type": "split",
+          "prompt": "Votre voiture tombe en panne sur le bord d’une route et vous devez en descendre.",
+          "parts": [
+            {
+              "text": "Je revêts mon gilet de haute visibilité avant de quitter le véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Le laisser dans le coffre convient : je ne m’en sers qu’en cas de panne.",
+              "answer": false
+            }
+          ],
+          "explanation": "R416-19 II : je revêts le gilet en quittant un véhicule immobilisé après un arrêt d’urgence, et en circulation je l’ai à portée de main, pas dans le coffre. Sinon, je risque la 4e classe (gilet non revêtu) ou la 1re classe (gilet hors de portée), et surtout d’être percuté.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-panne-gestes",
+            "alt": "Vue de dessus : une voiture grise s'arrête sur la chaussée, feux de détresse allumés ; le conducteur enfile son gilet, descend côté accotement et pose un triangle derrière son véhicule."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.11",
+          "type": "split",
+          "prompt": "Une partie du chargement de votre véhicule tombe sur la chaussée et vous ne pouvez pas la relever tout de suite.",
+          "parts": [
+            {
+              "text": "Je dois assurer la présignalisation de l’obstacle avec mes feux de détresse et le triangle.",
+              "answer": true
+            },
+            {
+              "text": "La présignalisation est obligatoire seulement la nuit.",
+              "answer": false
+            }
+          ],
+          "explanation": "R416-19 I : en cas de chute de chargement non relevé immédiatement, je présignale l’obstacle avec les feux de détresse et le triangle, de jour comme de nuit. Sinon, je risque la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-chargement-tombe",
+            "alt": "Vue de dessus : une caisse tombe d'une camionnette sur la chaussée ; le conducteur allume ses feux de détresse, enfile son gilet et pose le triangle."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.12",
+          "type": "split",
+          "prompt": "Sur autoroute, vous vous arrêtez sur la bande d’arrêt d’urgence sans nécessité absolue.",
+          "parts": [
+            {
+              "text": "Cet arrêt est interdit.",
+              "answer": true
+            },
+            {
+              "text": "Il est puni de l’amende de 4e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R421-7 : sauf nécessité absolue, l’arrêt et le stationnement sont interdits, bande d’arrêt d’urgence comprise ; amende de 2e classe. Si je m’arrête pour téléphoner, je risque donc la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
+            "date": "2023-07-07",
+            "ref": "Code de la route R421-7",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "precautions-quittant-vehicule-panne-bau",
+            "alt": "Vue de dessus : une voiture en panne s’est arrêtée sur la bande d’arrêt d’urgence d’une autoroute, feux de détresse allumés, un triangle posé derrière elle ; les voitures passent sur la voie de droite."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.13",
+          "type": "split",
+          "prompt": "Vous conduisez une motocyclette.",
+          "parts": [
+            {
+              "text": "Je dois avoir le gilet de haute visibilité sur moi ou dans un rangement du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Je dois, comme en voiture, disposer d’un triangle de présignalisation.",
+              "answer": false
+            }
+          ],
+          "explanation": "R416-19 II et III : à moto, le gilet est sur moi ou dans un rangement ; le triangle ne concerne pas les deux ou trois roues à moteur. Je me renseigne donc sur ce que mon véhicule doit emporter.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.14",
+          "type": "mcq",
+          "prompt": "Sur autoroute, vous vous arrêtez sur la bande d’arrêt d’urgence sans nécessité absolue. Quelle contravention encourez-vous ?",
+          "choices": [
+            "La 1re classe",
+            "La 2e classe",
+            "La 3e classe",
+            "La 4e classe"
+          ],
+          "answerIndex": 1,
+          "explanation": "R421-7 : l’arrêt ou le stationnement sans nécessité absolue sur les chaussées et accotements, bande d’arrêt d’urgence comprise, est puni de la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
+            "date": "2023-07-07",
+            "ref": "Code de la route R421-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.3.15",
+          "type": "truefalse",
+          "prompt": "Le conducteur d’un véhicule agricole doit, comme tout conducteur, revêtir un gilet de haute visibilité en quittant son véhicule après un arrêt d’urgence.",
+          "answer": false,
+          "explanation": "R416-19 III : l’obligation de revêtir le gilet (II) ne s’applique pas aux conducteurs de véhicules agricoles.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
             "date": "2015-05-10",
@@ -1078,6 +1758,59 @@
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
             "date": "2022-01-15",
             "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.4.11",
+          "type": "split",
+          "prompt": "Vous faites descendre votre enfant devant l’école.",
+          "parts": [
+            {
+              "text": "Si je reste aux commandes de la voiture, c’est un arrêt.",
+              "answer": true
+            },
+            {
+              "text": "Si je me gare et m’éloigne pour l’accompagner jusqu’au portail, c’est encore un arrêt.",
+              "answer": false
+            }
+          ],
+          "explanation": "R110-2 : l’arrêt suppose que le conducteur reste aux commandes ou à proximité pour pouvoir déplacer le véhicule. Si je m’éloigne, c’est un stationnement, avec les règles et sanctions qui vont avec.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "precautions-quittant-vehicule-arret-ou-stationnement",
+            "alt": "Vue de dessus : voiture A arrêtée devant une école, conducteur au volant, un enfant descend ; voiture B garée plus loin, son conducteur s’éloigne à pied."
+          }
+        },
+        {
+          "id": "precautions-quittant-vehicule.4.12",
+          "type": "split",
+          "prompt": "Retrait de points et stationnement.",
+          "parts": [
+            {
+              "text": "Un stationnement dangereux fait perdre 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Un stationnement très gênant fait perdre 3 points.",
+              "answer": false
+            },
+            {
+              "text": "Un stationnement gênant ne fait perdre aucun point.",
+              "answer": true
+            }
+          ],
+          "explanation": "R417-9 : stationnement dangereux, 3 points. R417-10 et R417-11 prévoient seulement l’amende (2e ou 4e classe), sans retrait de points. Si je me gare dangereusement, je perds des points, pas si je me gare de façon gênante.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842293",
+            "date": "2003-04-01",
+            "ref": "Code de la route R417-9, R417-10, R417-11",
             "verified": "2026-12-17"
           }
         }
