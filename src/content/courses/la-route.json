@@ -73,48 +73,51 @@
         },
         {
           "id": "la-route.0.4",
-          "type": "multi",
-          "prompt": "À propos de la bande d'arrêt d'urgence (BAU), quelles affirmations sont exactes ?",
-          "choices": [
-            "Y circuler est interdit",
-            "On ne peut s'y arrêter qu'en cas de nécessité absolue",
-            "On peut y rouler pour éviter un bouchon",
-            "On peut s'y arrêter pour téléphoner"
-          ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "La circulation sur la BAU est interdite (R412-8) et l'arrêt n'y est admis qu'en cas de nécessité absolue (R110-2, R421-7).",
+          "type": "split",
+          "prompt": "À propos de la bande d'arrêt d'urgence d'une autoroute :",
+          "explanation": "La circulation sur la bande d'arrêt d'urgence est interdite (R412-8) et l'arrêt n'y est toléré qu'en cas de nécessité absolue (R421-7) : elle sert aux secours et aux pannes.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111522",
             "date": "2012-01-04",
             "ref": "Code de la route R412-8",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "J'ai le droit d'y rouler pour éviter un bouchon.",
+              "answer": false
+            },
+            {
+              "text": "Je ne peux m'y arrêter qu'en cas de nécessité absolue.",
+              "answer": true
+            }
+          ]
         },
         {
           "id": "la-route.0.5",
-          "type": "multi",
-          "prompt": "Lesquels de ces usagers n'ont pas accès à l'autoroute ?",
-          "choices": [
-            "Un piéton",
-            "Un cyclomoteur",
-            "Une motocyclette immatriculée",
-            "Un quadricycle à moteur"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
-          ],
-          "explanation": "R421-2 interdit l'accès aux piétons, cyclomoteurs et quadricycles à moteur, entre autres. Une motocyclette immatriculée y est admise.",
+          "type": "split",
+          "prompt": "Je veux entrer sur une autoroute. Puis-je y accéder avec :",
+          "explanation": "L'accès est interdit aux cyclomoteurs, aux quadricycles à moteur, aux véhicules sans moteur et aux piétons (R421-2). Une motocyclette immatriculée y est admise.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842313",
             "date": "2001-03-25",
             "ref": "Code de la route R421-2",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "un cyclomoteur ?",
+              "answer": false
+            },
+            {
+              "text": "une motocyclette immatriculée ?",
+              "answer": true
+            },
+            {
+              "text": "un quadricycle à moteur ?",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.0.6",
@@ -201,6 +204,68 @@
             "ref": "Code de la route R110-2",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.0.10",
+          "type": "split",
+          "prompt": "J'aperçois ce panneau à l'entrée d'une zone.",
+          "explanation": "Dans une zone de rencontre, la vitesse est limitée à 20 km/h et les piétons peuvent marcher sur la chaussée en y étant prioritaires : je dois donc être prêt à m'arrêter (R110-2).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045650507",
+            "date": "2022-04-24",
+            "ref": "Code de la route R110-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B52",
+            "alt": "Panneau B52 : entrée d'une zone de rencontre."
+          },
+          "parts": [
+            {
+              "text": "La vitesse maximale y est de 20 km/h.",
+              "answer": true
+            },
+            {
+              "text": "Les piétons ne peuvent circuler que sur les trottoirs.",
+              "answer": false
+            },
+            {
+              "text": "Les piétons y bénéficient de la priorité sur les véhicules.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.0.11",
+          "type": "split",
+          "prompt": "J'entre sur l'autoroute par la bretelle et je ne cède pas le passage aux véhicules déjà sur l'autoroute.",
+          "explanation": "Celui qui emprunte la bretelle doit céder le passage aux véhicules de l'autoroute : sinon 4e classe, 4 points et suspension possible jusqu'à 3 ans (R421-3). Ma vitesse ne me donne aucun droit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842314",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-bretelle",
+            "alt": "Vue de dessus : une voiture bleue s'engage sur la bretelle d'accès pendant que deux voitures roulent sur la voie de droite de l'autoroute."
+          },
+          "parts": [
+            {
+              "text": "J'encours une amende de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 4 points sur mon permis.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque rien si je roule plus vite qu'eux.",
+              "answer": false
+            }
+          ]
         }
       ]
     },
@@ -274,25 +339,29 @@
         },
         {
           "id": "la-route.1.4",
-          "type": "multi",
-          "prompt": "Hors agglomération, sur une route à 80 km/h, quelles affirmations sur le relèvement à 90 km/h sont exactes ?",
-          "choices": [
-            "Il concerne les sections comportant au moins deux voies dans un même sens",
-            "Il s'applique aussi à toutes les routes à double sens non signalées",
-            "Il ne vaut que sur ces voies et fait l'objet d'une signalisation",
-            "Il est automatique, même sans panneau"
-          ],
-          "answerIndexes": [
-            0,
-            2
-          ],
-          "explanation": "R413-2 I 3° : la vitesse est relevée à 90 km/h « sur ces seules voies », et ces sections sont signalées (R411-25).",
+          "type": "split",
+          "prompt": "Hors agglomération, je roule sur une route à 80 km/h qui comporte deux voies dans mon sens.",
+          "explanation": "Le relèvement à 90 km/h ne concerne que les sections à au moins deux voies dans le même sens, et elles doivent être signalées (R413-2). Sans signalisation, je reste à 80 km/h.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
             "date": "2020-08-15",
             "ref": "Code de la route R413-2",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "La limite peut être relevée à 90 km/h sur ces voies, à condition que ce soit signalé.",
+              "answer": true
+            },
+            {
+              "text": "Toutes les routes à double sens non signalées sont à 90 km/h.",
+              "answer": false
+            },
+            {
+              "text": "Le relèvement à 90 km/h est automatique, même sans panneau.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.1.5",
@@ -315,26 +384,29 @@
         },
         {
           "id": "la-route.1.6",
-          "type": "multi",
-          "prompt": "Un conducteur en période probatoire roule par temps sec. Quelles limites doit-il respecter ?",
-          "choices": [
-            "110 km/h sur une autoroute limitée à 130",
-            "100 km/h sur une route à deux chaussées séparées par un terre-plein",
-            "80 km/h sur les autres routes hors agglomération",
-            "130 km/h sur autoroute"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "R413-5 I : 110 km/h, 100 km/h et 80 km/h selon le cas. Il doit aussi apposer le signe distinctif « A » à l'arrière.",
+          "type": "split",
+          "prompt": "Je suis en période probatoire. Par temps sec, je dois respecter :",
+          "explanation": "Pendant la période probatoire, les limites sont de 110 km/h sur autoroute à 130, 100 km/h sur chaussées séparées et 80 km/h sur les autres routes, pas 90 (R413-5).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842183",
             "date": "2003-07-12",
             "ref": "Code de la route R413-5",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "110 km/h sur une autoroute limitée à 130 km/h.",
+              "answer": true
+            },
+            {
+              "text": "100 km/h sur une route à deux chaussées séparées par un terre-plein central.",
+              "answer": true
+            },
+            {
+              "text": "90 km/h sur les autres routes hors agglomération.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.1.7",
@@ -419,6 +491,170 @@
             "ref": "Code de la route R413-14",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.1.11",
+          "type": "split",
+          "prompt": "Sur cette route, un radar retient contre moi une vitesse supérieure de 25 km/h à la limite.",
+          "explanation": "Un excès de 20 à moins de 30 km/h coûte 2 points et relève de la 4e classe (la 3e ne vaut que sous 20 km/h). La suspension judiciaire n'est possible qu'à partir de 30 km/h (R413-14).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B14-80",
+            "alt": "Panneau B14-80 : limitation de vitesse à 80 km/h."
+          },
+          "parts": [
+            {
+              "text": "Je perds 2 points.",
+              "answer": true
+            },
+            {
+              "text": "Mon amende est de 3e classe.",
+              "answer": false
+            },
+            {
+              "text": "Le juge peut suspendre mon permis pour cet excès.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.1.12",
+          "type": "split",
+          "prompt": "En agglomération, la vitesse est limitée à 50 km/h sauf signalisation contraire.",
+          "explanation": "Le Code fixe 50 km/h en agglomération et ne prévoit un relèvement qu'à 70 km/h, sur des sections protégées et par arrêté (R413-3). L'agglomération commence au panneau d'entrée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028436430",
+            "date": "2014-01-05",
+            "ref": "Code de la route R413-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "EB10",
+            "alt": "Panneau EB10 : entrée d'agglomération."
+          },
+          "parts": [
+            {
+              "text": "La limite peut être relevée à 70 km/h sur certaines sections où les accès des riverains et les traversées de piétons sont limités et protégés.",
+              "answer": true
+            },
+            {
+              "text": "Le maire peut relever la limite à 90 km/h sur n'importe quelle rue.",
+              "answer": false
+            },
+            {
+              "text": "Cette limite de 50 km/h commence au panneau d'entrée d'agglomération.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.1.13",
+          "type": "split",
+          "prompt": "Je roule avec des pneus à crampons sur une voiture dont le poids total autorisé en charge ne dépasse pas 3,5 tonnes.",
+          "explanation": "Des pneus à crampons imposent 90 km/h maximum et un disque visible à l'arrière : ils abîment la chaussée et adhèrent moins bien à grande vitesse (R413-7).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842185",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-7",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Ma vitesse est limitée à 90 km/h.",
+              "answer": true
+            },
+            {
+              "text": "Je dois apposer un disque de limitation à l'arrière du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Je peux rouler à 130 km/h sur autoroute par temps sec.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.1.14",
+          "type": "mcq",
+          "prompt": "Je dépasse de 50 km/h ou plus la vitesse maximale autorisée. De quoi s'agit-il ?",
+          "explanation": "À partir de 50 km/h de dépassement, c'est un délit : trois mois d'emprisonnement, 3 750 euros d'amende, retrait de la moitié du nombre maximal de points et confiscation possible du véhicule (L413-1).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877176",
+            "date": "2025-07-10",
+            "ref": "Code de la route L413-1",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "D'une contravention de 4e classe",
+            "D'un simple retrait de 4 points",
+            "D'un délit puni de trois mois d'emprisonnement et de 3 750 euros d'amende",
+            "D'un excès de vitesse sans conséquence pénale"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "la-route.1.15",
+          "type": "mcq",
+          "prompt": "Je dépasse de 45 km/h la vitesse maximale autorisée. Combien de points est-ce que je perds ?",
+          "explanation": "De 40 km/h à moins de 50 km/h de dépassement, je perds 4 points ; le délit commence à 50 km/h (R413-14).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "2 points",
+            "3 points",
+            "6 points",
+            "4 points"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "la-route.1.16",
+          "type": "mcq",
+          "prompt": "Je roule 15 km/h au-dessus de la limite sur une route limitée à 80 km/h. De quelle classe est l'amende ?",
+          "explanation": "Sous 20 km/h d'excès, quand la limite dépasse 50 km/h, l'amende est de 3e classe ; à partir de 20 km/h, elle passe à la 4e classe (R413-14).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "1re classe",
+            "3e classe",
+            "4e classe",
+            "5e classe"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "la-route.1.17",
+          "type": "mcq",
+          "prompt": "À partir de quel excès de vitesse le juge peut-il suspendre le permis, à titre de peine complémentaire ?",
+          "explanation": "La suspension jusqu'à trois ans, le stage et l'interdiction de conduire certains véhicules sont possibles dès 30 km/h de dépassement (R413-14 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048533039",
+            "date": "2023-12-08",
+            "ref": "Code de la route R413-14",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "5 km/h",
+            "20 km/h",
+            "30 km/h",
+            "40 km/h"
+          ],
+          "answerIndex": 2
         }
       ]
     },
@@ -640,6 +876,78 @@
             "ref": "Code de la route R413-17",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.2.11",
+          "type": "split",
+          "prompt": "Je conduis dans un brouillard qui réduit la visibilité à moins de 50 mètres.",
+          "explanation": "Quand la visibilité est inférieure à 50 m, la limite tombe à 50 km/h sur tous les réseaux routier et autoroutier (R413-4). Sinon je ne pourrais pas m'arrêter à temps.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-4",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Ma vitesse maximale est abaissée à 50 km/h, y compris sur autoroute.",
+              "answer": true
+            },
+            {
+              "text": "Sur autoroute, la limite de 110 km/h sous la pluie s'applique aussi par brouillard.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.2.12",
+          "type": "split",
+          "prompt": "Je conduis sous la pluie.",
+          "explanation": "La pluie abaisse l'autoroute à 130 vers 110 km/h, les autoroutes plus lentes et les chaussées séparées à 100 km/h, tandis que les routes à 80 km/h restent à 80 (R413-2 II).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042240048",
+            "date": "2020-08-15",
+            "ref": "Code de la route R413-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-pluie-autoroute",
+            "alt": "Vue de dessus : trois voitures et un camion roulent sous une forte pluie sur une autoroute à deux voies, la vôtre est surlignée en jaune."
+          },
+          "parts": [
+            {
+              "text": "Sur une route à deux chaussées séparées par un terre-plein central, ma limite est de 100 km/h.",
+              "answer": true
+            },
+            {
+              "text": "Sur une autoroute normalement limitée à 110 km/h, ma limite est de 100 km/h.",
+              "answer": true
+            },
+            {
+              "text": "Sur une route normalement limitée à 80 km/h, ma limite est abaissée à 70 km/h.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.2.13",
+          "type": "mcq",
+          "prompt": "Je roule sans raison valable à une vitesse anormalement réduite et je gêne les autres véhicules. Quelle amende est prévue ?",
+          "explanation": "Gêner la marche normale des autres en roulant sans raison valable à vitesse anormalement réduite est puni de la 2e classe (R413-19). Rouler lentement n'est pas toujours prudent.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842210",
+            "date": "2001-03-25",
+            "ref": "Code de la route R413-19",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Une amende de 1re classe",
+            "Une amende de 2e classe",
+            "Une amende de 4e classe",
+            "Aucune, car je roule prudemment"
+          ],
+          "answerIndex": 1
         }
       ]
     },
@@ -781,26 +1089,29 @@
         },
         {
           "id": "la-route.3.7",
-          "type": "multi",
-          "prompt": "Le non-respect de la distance de sécurité entraîne :",
-          "choices": [
-            "Une contravention de 4e classe",
-            "Un retrait de 3 points",
-            "Une suspension du permis possible jusqu'à 3 ans",
-            "Un retrait de 6 points"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "R412-12 V à VII : 4e classe, peine complémentaire de suspension (3 ans au plus), retrait de 3 points.",
+          "type": "split",
+          "prompt": "Je ne respecte pas la distance de sécurité.",
+          "explanation": "Rouler trop près est puni de l'amende de 4e classe, d'un retrait de 3 points et d'une suspension possible jusqu'à 3 ans (R412-12).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
             "date": "2025-06-03",
             "ref": "Code de la route R412-12",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "J'encours une amende de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 3 points sur mon permis.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 6 points sur mon permis.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.3.8",
@@ -866,6 +1177,58 @@
             "ref": "la-route-distance-2s",
             "alt": "Vue conducteur : sur une route, vous suivez une voiture à 90 km/h ; le véhicule qui précède passe devant un poteau, vous comptez deux secondes avant de l'atteindre."
           }
+        },
+        {
+          "id": "la-route.3.11",
+          "type": "split",
+          "prompt": "Hors agglomération, deux camions de plus de 3,5 tonnes se suivent à la même vitesse.",
+          "explanation": "Hors agglomération, les poids lourds et ensembles de plus de 7 m gardent au moins 50 m entre eux (R412-12 II). Cette règle ne vaut pas en ville.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051682619",
+            "date": "2025-06-03",
+            "ref": "Code de la route R412-12",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "La distance de sécurité entre eux doit être d'au moins 50 mètres.",
+              "answer": true
+            },
+            {
+              "text": "Cette règle des 50 mètres vaut aussi en agglomération.",
+              "answer": false
+            },
+            {
+              "text": "Elle s'applique aussi à un ensemble de véhicules de plus de 7 mètres de long.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.3.12",
+          "type": "split",
+          "prompt": "Je circule en marche normale sur la partie gauche d'une chaussée à double sens.",
+          "explanation": "Ne pas serrer à droite est une 2e classe, mais rouler en marche normale sur la partie gauche d'une chaussée à double sens est puni de la 4e classe et de 3 points (R412-9) : je risque la collision frontale.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050965688",
+            "date": "2025-01-10",
+            "ref": "Code de la route R412-9",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je commets une infraction de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Il s'agit seulement d'une infraction de 2e classe.",
+              "answer": false
+            }
+          ]
         }
       ]
     },
@@ -901,42 +1264,35 @@
         },
         {
           "id": "la-route.4.2",
-          "type": "multi",
-          "prompt": "Franchir ou chevaucher une ligne continue entraîne :",
-          "choices": [
-            "Un retrait de 3 points pour un franchissement",
-            "Un retrait de 1 point pour un chevauchement",
-            "Une contravention de 4e classe",
-            "Une contravention de 1re classe"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "R412-19 : 4e classe ; 3 points pour le franchissement, 1 point pour le chevauchement.",
+          "type": "split",
+          "prompt": "Je franchis une ligne continue.",
+          "explanation": "Franchir une ligne continue coûte 3 points, la chevaucher 1 point, avec une amende de 4e classe (R412-19). Le danger vient de la voie d'en face.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
             "date": "2022-01-15",
             "ref": "Code de la route R412-19",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "Je perds 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Si je me contente de la chevaucher, je perds 1 point.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque qu'une amende de 1re classe.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.4.3",
-          "type": "multi",
-          "prompt": "Une ligne continue est accolée à une ligne discontinue. Dans quelles conditions pouvez-vous la franchir ?",
-          "choices": [
-            "La ligne discontinue doit être la plus proche de votre véhicule au début de la manoeuvre",
-            "La manoeuvre doit être terminée avant la fin de la ligne discontinue",
-            "La ligne continue est toujours infranchissable",
-            "Il suffit de klaxonner"
-          ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "R412-20 : franchissement possible si la discontinue est la plus proche au début de la manoeuvre et si la manoeuvre s'achève avant la fin de la discontinue.",
+          "type": "split",
+          "prompt": "Une ligne continue est accolée à une ligne discontinue. Je peux la franchir à condition que :",
+          "explanation": "Seule la ligne la plus proche de mon véhicule compte au départ, et je dois avoir fini avant que la ligne discontinue s'arrête (R412-20). Le klaxon ne change rien.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842140",
             "date": "2001-03-25",
@@ -947,7 +1303,21 @@
             "kind": "scene",
             "ref": "la-route-ligne-accolee",
             "alt": "Vue de dessus : une route à double sens, ligne continue accolée à une discontinue ; la voiture bleue est du côté de la ligne discontinue et dépasse un cycliste."
-          }
+          },
+          "parts": [
+            {
+              "text": "La ligne discontinue soit la plus proche de mon véhicule au début de la manoeuvre.",
+              "answer": true
+            },
+            {
+              "text": "Ma manoeuvre soit terminée avant la fin de la ligne discontinue.",
+              "answer": true
+            },
+            {
+              "text": "J'aie simplement klaxonné avant de commencer.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.4.4",
@@ -1085,6 +1455,77 @@
             "ref": "Code de la route R412-23",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.4.11",
+          "type": "split",
+          "prompt": "Je suis en voiture derrière un cycliste, sur une route où une ligne continue sépare les deux sens.",
+          "explanation": "Le chevauchement d'une ligne continue est permis uniquement pour dépasser un cycle, un engin de déplacement personnel ou un cyclomobile léger, dans les conditions de R414-4 (R412-19). Le franchissement et les autres véhicules restent interdits.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025516",
+            "date": "2022-01-15",
+            "ref": "Code de la route R412-19",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je peux chevaucher la ligne continue pour la dépasser, si je respecte les conditions du dépassement.",
+              "answer": true
+            },
+            {
+              "text": "Je peux franchir complètement la ligne continue pour la dépasser.",
+              "answer": false
+            },
+            {
+              "text": "Je peux chevaucher la ligne continue pour dépasser une voiture.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.4.12",
+          "type": "split",
+          "prompt": "Je franchis la ligne qui délimite la bande d'arrêt d'urgence d'une autoroute sans nécessité absolue.",
+          "explanation": "Les lignes de la bande d'arrêt d'urgence ne peuvent être franchies ou chevauchées qu'en cas de nécessité absolue : sinon 4e classe et 1 point (R412-22).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111525",
+            "date": "2012-01-04",
+            "ref": "Code de la route R412-22",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je commets une infraction de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 1 point.",
+              "answer": true
+            },
+            {
+              "text": "Cette ligne peut se franchir librement comme une ligne discontinue.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.4.13",
+          "type": "mcq",
+          "prompt": "Sur une route à trois voies dans mon sens, une voie est enneigée et un camion de plus de 3,5 tonnes circule sur la voie de gauche. De quelle classe est l'amende ?",
+          "explanation": "Interdit aux poids lourds hors des deux voies de droite ; avec une voie couverte de neige ou de verglas, l'infraction passe de la 2e à la 5e classe (R412-25).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794472",
+            "date": "2023-07-07",
+            "ref": "Code de la route R412-25",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "2e classe",
+            "3e classe",
+            "4e classe",
+            "5e classe"
+          ],
+          "answerIndex": 3
         }
       ]
     },
@@ -1185,26 +1626,29 @@
         },
         {
           "id": "la-route.5.5",
-          "type": "multi",
-          "prompt": "Votre véhicule tombe en panne sur autoroute. Quelles obligations sont exactes ?",
-          "choices": [
-            "L'immobiliser hors des voies de circulation ou, sinon, au plus près du bord droit",
-            "Assurer la présignalisation du véhicule",
-            "Revêtir le gilet de haute visibilité avant de quitter le véhicule",
-            "Faire demi-tour pour retourner à la dernière sortie"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "R421-7 (immobilisation et présignalisation) et R416-19 (gilet avant de quitter le véhicule immobilisé).",
+          "type": "split",
+          "prompt": "Mon véhicule tombe en panne sur l'autoroute.",
+          "explanation": "Je m'immobilise hors des voies ou au plus près du bord droit, je présignale et je mets mon gilet pour ma sécurité (R421-7). Le demi-tour est interdit sur autoroute (R421-6).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
             "date": "2023-07-07",
             "ref": "Code de la route R421-7",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "Je dois assurer sa présignalisation.",
+              "answer": true
+            },
+            {
+              "text": "Je dois revêtir mon gilet de haute visibilité avant de quitter le véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Je peux faire demi-tour pour rejoindre la dernière sortie.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.5.6",
@@ -1316,6 +1760,113 @@
             "ref": "Sécurité routière, Le guide du bon conducteur en voiture (DSR, septembre 2026)",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.5.11",
+          "type": "split",
+          "prompt": "Je viens de dépasser la sortie que je voulais prendre.",
+          "explanation": "Demi-tour et marche arrière sont interdits sur autoroute, même par une interruption de la bande centrale : 4e classe et 4 points (R421-6). Je continue jusqu'à la sortie suivante.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842318",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-6",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-sortie-manquee",
+            "alt": "Vue de dessus : une voiture bleue dépasse la sortie, le conducteur continue tout droit."
+          },
+          "parts": [
+            {
+              "text": "Je peux faire demi-tour par une interruption de la bande centrale.",
+              "answer": false
+            },
+            {
+              "text": "Je peux reculer sur la bande d'arrêt d'urgence.",
+              "answer": false
+            },
+            {
+              "text": "Le demi-tour et la marche arrière sont punis de 4 points.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.5.12",
+          "type": "split",
+          "prompt": "Une sortie d'autoroute est annoncée.",
+          "explanation": "Dès que la sortie est annoncée, je rejoins la voie utile, et la manoeuvre doit être terminée aux signaux du début de la bretelle (R421-4). Une sortie prise en catastrophe met en danger les autres.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842315",
+            "date": "2001-03-25",
+            "ref": "Code de la route R421-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "la-route-sortie-annoncee",
+            "alt": "Vue de dessus : autoroute, la voiture bleue quitte la voie de gauche pour rejoindre la voie de droite avant la sortie annoncée."
+          },
+          "parts": [
+            {
+              "text": "Je dois gagner la voie de sortie dès l'annonce.",
+              "answer": true
+            },
+            {
+              "text": "Je peux me rabattre en dernière seconde, sur la bretelle elle-même.",
+              "answer": false
+            },
+            {
+              "text": "Ma manoeuvre doit être achevée au plus tard aux signaux placés au début de la bretelle.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.5.13",
+          "type": "split",
+          "prompt": "Je roule sur la bande centrale séparative d'une autoroute.",
+          "explanation": "Circuler, s'arrêter ou stationner sur la bande centrale séparative est interdit en toutes circonstances : 4e classe et 2 points (R421-5).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842317",
+            "date": "2003-04-01",
+            "ref": "Code de la route R421-5",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je perds 2 points.",
+              "answer": true
+            },
+            {
+              "text": "Cette infraction est de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je peux m'y arrêter si ma voiture tombe en panne.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.5.14",
+          "type": "mcq",
+          "prompt": "Je m'arrête sur la bande d'arrêt d'urgence sans nécessité absolue. De quelle classe est l'amende ?",
+          "explanation": "S'arrêter ou stationner sur les accotements et la bande d'arrêt d'urgence hors nécessité absolue est puni de la 2e classe (R421-7) ; y rouler relève de la 4e (R412-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794509",
+            "date": "2023-07-07",
+            "ref": "Code de la route R421-7",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "4e classe"
+          ],
+          "answerIndex": 1
         }
       ]
     },
@@ -1625,25 +2176,29 @@
         },
         {
           "id": "la-route.7.6",
-          "type": "multi",
-          "prompt": "Une voie au moins est couverte de neige ou de verglas. Qu'est-il interdit de faire ?",
-          "choices": [
-            "Dépasser un engin de service hivernal en action, pour tout véhicule",
-            "Dépasser ou changer de file, pour un véhicule de plus de 3,5 t",
-            "Dépasser une voiture pour une voiture de tourisme",
-            "Circuler sur la voie de droite"
-          ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "R414-17 I : dépassement ou changement de file interdit aux véhicules > 3,5 t ou ensembles > 7 m, et dépassement des engins de service hivernal en action interdit à tous.",
+          "type": "split",
+          "prompt": "Une voie au moins de la route est couverte de neige ou de verglas.",
+          "explanation": "Dépasser un engin de service hivernal en action est interdit à tous ; dépasser ou changer de file est interdit aux véhicules de plus de 3,5 t (R414-17). Une voiture reste soumise aux règles habituelles.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842238",
             "date": "2002-04-18",
             "ref": "Code de la route R414-17",
             "verified": "2026-12-17"
-          }
+          },
+          "parts": [
+            {
+              "text": "Je ne dois dépasser aucun engin de service hivernal en action.",
+              "answer": true
+            },
+            {
+              "text": "Un poids lourd de plus de 3,5 tonnes ne peut ni dépasser ni changer de file.",
+              "answer": true
+            },
+            {
+              "text": "Une voiture de tourisme n'a plus le droit de dépasser du tout.",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "la-route.7.7",
@@ -1766,20 +2321,9 @@
         },
         {
           "id": "la-route.8.3",
-          "type": "multi",
-          "prompt": "Brouillard dense, visibilité de 40 m, route à chaussées séparées. Quelles affirmations sont exactes ?",
-          "choices": [
-            "La vitesse est limitée à 50 km/h",
-            "Les feux de croisement sont obligatoires",
-            "Les feux arrière de brouillard sont autorisés",
-            "On peut rouler à 80 km/h"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
-          "explanation": "R413-4 : 50 km/h sous 50 m de visibilité ; R416-6 II 3° : croisement ; R416-7 II : feux arrière de brouillard admis en brouillard.",
+          "type": "split",
+          "prompt": "Je roule par brouillard dense, avec 40 m de visibilité, sur une route à chaussées séparées.",
+          "explanation": "Sous 50 m de visibilité, la vitesse maximale est de 50 km/h sur tous les réseaux (R413-4), et les feux arrière de brouillard sont alors utilisables.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842181",
             "date": "2001-03-25",
@@ -1790,7 +2334,21 @@
             "kind": "scene",
             "ref": "la-route-brouillard-chaussees-separees",
             "alt": "Vue de dessus : route à deux chaussées séparées, brouillard dense, la voiture bleue roule feux allumés à 50 km/h."
-          }
+          },
+          "parts": [
+            {
+              "text": "Ma vitesse est limitée à 50 km/h.",
+              "answer": true
+            },
+            {
+              "text": "Je peux rouler à 80 km/h car la route est large.",
+              "answer": false
+            },
+            {
+              "text": "Mes feux arrière de brouillard peuvent être allumés.",
+              "answer": true
+            }
+          ]
         },
         {
           "id": "la-route.8.4",
@@ -1936,6 +2494,305 @@
             "ref": "Code de la route R413-8",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "la-route.8.11",
+          "type": "mcq",
+          "prompt": "Je change de direction sans avertir les autres usagers. Que risque-je ?",
+          "explanation": "Avertir de son intention avant de changer de direction est obligatoire ; l'oublier coûte une amende de 2e classe et 3 points (R412-10).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842127",
+            "date": "2003-04-01",
+            "ref": "Code de la route R412-10",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Une amende de 2e classe et 3 points",
+            "Une amende de 4e classe et 1 point",
+            "Une amende de 1re classe seule",
+            "Aucune sanction"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "la-route.8.12",
+          "type": "truefalse",
+          "prompt": "Dépasser est interdit aux traversées de voies ferrées non munies de barrières ni de demi-barrières.",
+          "explanation": "Le Code interdit tout dépassement à ces passages à niveau sans barrière, sous peine de la 4e classe (R414-12) : on n'y voit pas toujours le train arriver.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842230",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-12",
+            "verified": "2026-12-17"
+          },
+          "answer": true
+        },
+        {
+          "id": "la-route.8.13",
+          "type": "truefalse",
+          "prompt": "En agglomération, je dois ralentir et au besoin m'arrêter pour laisser un bus quitter son arrêt signalé.",
+          "explanation": "En agglomération, les conducteurs laissent les transports en commun quitter leurs arrêts signalés ; sinon, amende de 2e classe (R412-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842128",
+            "date": "2001-03-25",
+            "ref": "Code de la route R412-11",
+            "verified": "2026-12-17"
+          },
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "la-route.9",
+      "title": "Le dépassement",
+      "summary": "Quand, comment et de quel côté dépasser, les endroits où c'est interdit et ce que je dois faire quand c'est moi qu'on dépasse.",
+      "keyPoints": [
+        "Avertir, vérifier que je peux me rabattre sans gêner et ne pas être dépassé moi-même (R414-4)",
+        "Dépassement par la gauche, sauf devant un véhicule qui tourne à gauche (R414-6)",
+        "Interdit sans visibilité, à une intersection ordinaire et à un passage à niveau sans barrière",
+        "Dépassé : serrer à droite sans accélérer (R414-16)",
+        "Écart latéral d'au moins 1 m en agglomération, 1,5 m hors agglomération, pour cycles et piétons"
+      ],
+      "questions": [
+        {
+          "id": "la-route.9.1",
+          "type": "split",
+          "prompt": "Avant de dépasser un véhicule, je dois m'assurer que :",
+          "explanation": "Je dois pouvoir me rabattre sans gêner, ne pas être déjà en train d'être dépassé et avertir le conducteur de mon intention (R414-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "je pourrai reprendre ma place dans le courant normal sans gêner la circulation.",
+              "answer": true
+            },
+            {
+              "text": "je ne suis pas moi-même sur le point d'être dépassé.",
+              "answer": true
+            },
+            {
+              "text": "je n'ai pas besoin d'avertir le conducteur que je veux le dépasser.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.2",
+          "type": "split",
+          "prompt": "Je dépasse sans respecter les conditions du Code (reprise de ma place, vitesse relative, avertissement).",
+          "explanation": "Un dépassement dangereux est puni de la 4e classe, de 3 points et d'une suspension possible jusqu'à 3 ans (R414-4).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "J'encours une amende de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je perds 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque qu'un avertissement.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.3",
+          "type": "split",
+          "prompt": "À propos du côté du dépassement :",
+          "explanation": "Le dépassement se fait à gauche, sauf devant un véhicule qui s'apprête à tourner à gauche (R414-6). Dépasser du mauvais côté coûte 3 points.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842219",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-6",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "En principe, je dépasse par la gauche.",
+              "answer": true
+            },
+            {
+              "text": "Je dois dépasser par la droite un véhicule dont le conducteur a signalé qu'il va tourner à gauche.",
+              "answer": true
+            },
+            {
+              "text": "Sur une route à double sens, je peux dépasser par la droite chaque fois que cela m'arrange.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.4",
+          "type": "split",
+          "prompt": "En ville, je dépasse un cycliste.",
+          "explanation": "Je ne dois pas approcher un cycliste à moins d'un mètre en agglomération et d'un mètre et demi hors agglomération (R414-4 IV) : un écart trop faible le met en danger.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842216",
+            "date": "2003-06-22",
+            "ref": "Code de la route R414-4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "clip",
+            "ref": "autres-usagers-depasser-cycliste-ville",
+            "alt": "Vue conducteur : en ville, vous rattrapez un cycliste qui roule près du bord droit ; l’écart latéral nécessaire est indiqué."
+          },
+          "parts": [
+            {
+              "text": "Je dois m'en écarter latéralement d'au moins un mètre.",
+              "answer": true
+            },
+            {
+              "text": "Hors agglomération, un mètre d'écart suffit aussi.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.5",
+          "type": "split",
+          "prompt": "Sur une route à double sens, la visibilité vers l'avant n'est pas suffisante.",
+          "explanation": "Sans visibilité suffisante, par exemple en virage ou au sommet d'une côte, le dépassement est interdit (R414-11) : un véhicule peut surgir en face. Le klaxon ne lève pas l'interdiction.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-11",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B3",
+            "alt": "Panneau B3 : interdiction de dépasser."
+          },
+          "parts": [
+            {
+              "text": "Il m'est interdit de dépasser dans un virage sans visibilité.",
+              "answer": true
+            },
+            {
+              "text": "Il m'est interdit de dépasser au sommet d'une côte sans visibilité.",
+              "answer": true
+            },
+            {
+              "text": "Je peux dépasser si je klaxonne avant de me déporter.",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.6",
+          "type": "split",
+          "prompt": "J'aborde une intersection et je veux dépasser une voiture.",
+          "explanation": "Dépasser à une intersection est interdit, sauf si les autres routes doivent me céder la priorité ou si des feux ou un agent règlent le passage (R414-11).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842229",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-11",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je peux la dépasser à une intersection ordinaire, réglée par la priorité à droite.",
+              "answer": false
+            },
+            {
+              "text": "Je peux la dépasser si l'intersection est réglée par des feux de signalisation.",
+              "answer": true
+            },
+            {
+              "text": "Je peux la dépasser si les usagers des autres routes doivent me céder le passage.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.7",
+          "type": "split",
+          "prompt": "Je suis sur le point d'être dépassé.",
+          "explanation": "Je dois serrer à droite sans accélérer ; accélérer alors qu'on me dépasse coûte 2 points et expose à la 4e classe (R414-16). Je laisse l'autre se rabattre.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842236",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-16",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je serre immédiatement sur ma droite.",
+              "answer": true
+            },
+            {
+              "text": "J'accélère pour garder ma place.",
+              "answer": false
+            },
+            {
+              "text": "Si j'accélère, je perds 2 points.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.8",
+          "type": "split",
+          "prompt": "Je viens de dépasser un véhicule par la gauche.",
+          "explanation": "Je dois me rabattre sans provoquer le ralentissement du véhicule dépassé (R414-10). Sur une route à double sens de plus de deux voies, la voie la plus à gauche pour moi est interdite au dépassement (R414-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842227",
+            "date": "2003-04-01",
+            "ref": "Code de la route R414-10",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je reviens sur ma droite sans ralentir le véhicule dépassé.",
+              "answer": true
+            },
+            {
+              "text": "Sur une route à double sens à trois voies, je peux dépasser en empruntant la voie la plus à gauche pour moi.",
+              "answer": false
+            },
+            {
+              "text": "Me rabattre en le forçant à freiner coûte 3 points.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "la-route.9.9",
+          "type": "split",
+          "prompt": "Un tramway est arrêté pour la montée ou la descente des voyageurs.",
+          "explanation": "Dépasser un tramway à l'arrêt, du côté des voyageurs, est interdit : 4e classe (R414-13). Un piéton peut surgir à tout moment.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842232",
+            "date": "2001-03-25",
+            "ref": "Code de la route R414-13",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Il m'est interdit de le dépasser du côté où les voyageurs montent ou descendent.",
+              "answer": true
+            },
+            {
+              "text": "Cette interdiction est punie de la 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je peux le dépasser si je ne vois aucun voyageur.",
+              "answer": false
+            }
+          ]
         }
       ]
     }
