@@ -1156,32 +1156,6 @@
             "ref": "Code de la route R412-8",
             "verified": "2026-12-17"
           }
-        },
-        {
-          "id": "accidents-secours.3.15",
-          "type": "split",
-          "prompt": "Après un accident matériel entre deux voitures, nous remplissons un constat amiable papier.",
-          "parts": [
-            {
-              "text": "Pour être valable, il doit être signé par les deux conducteurs.",
-              "answer": true
-            },
-            {
-              "text": "Je transmets en général mon constat à mon assureur sous 5 jours ouvrés.",
-              "answer": true
-            },
-            {
-              "text": "Un seul des conducteurs peut signer pour les deux.",
-              "answer": false
-            }
-          ],
-          "explanation": "Le constat papier doit porter les deux signatures. Je préviens rapidement mon assureur, en général sous 5 jours ouvrés.",
-          "source": {
-            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
-            "date": "2025-04-22",
-            "ref": "Service-public F2683, Constat amiable d'accident automobile",
-            "verified": "2026-12-17"
-          }
         }
       ]
     },
@@ -1563,12 +1537,12 @@
           "type": "mcq",
           "prompt": "Quelle est la profondeur des compressions thoraciques chez le nourrisson ?",
           "choices": [
-            "Environ 1 cm",
             "Environ 4 cm, soit un tiers de l'épaisseur du thorax",
-            "Environ 6 cm",
-            "Environ 8 cm"
+            "Environ 1 cm, en appuyant du bout des doigts",
+            "Environ 6 cm, comme pour l'adulte",
+            "Environ 8 cm, pour être efficace"
           ],
-          "answerIndex": 1,
+          "answerIndex": 0,
           "explanation": "Chez le nourrisson, on comprime d'un tiers de l'épaisseur du thorax, soit environ 4 cm, avec deux pouces sur la moitié inférieure du sternum.",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
@@ -2047,10 +2021,10 @@
           "type": "mcq",
           "prompt": "Un doigt a été arraché lors d'un accident. Que fait-on de la partie amputée ?",
           "choices": [
-            "On la place directement dans de la glace",
-            "On la jette si elle est abîmée",
-            "On l'enveloppe dans un tissu propre humide, dans un contenant étanche placé dans un second contenant avec de la glace ou de l'eau glacée",
-            "On la garde dans la poche de la victime"
+            "On la place directement au contact de la glace pour la congeler vite",
+            "On la jette si elle est abîmée et que la victime est consciente",
+            "On l'enveloppe dans un tissu propre humide, puis on la met dans un contenant étanche gardé au frais",
+            "On la garde dans la poche de la victime en attendant les secours"
           ],
           "answerIndex": 2,
           "explanation": "Il faut arrêter l'hémorragie, poser un pansement compressif et conditionner la partie amputée au frais, sans contact direct avec la glace, avec nom et heure inscrits.",
@@ -2416,12 +2390,12 @@
           "type": "mcq",
           "prompt": "Quelle manœuvre physique est la plus efficace pour éviter un malaise vagal ?",
           "choices": [
-            "Le croisement des membres inférieurs",
-            "L'accroupissement",
-            "Le crochetage des doigts",
-            "Rester debout immobile"
+            "L'accroupissement, la tête entre les genoux",
+            "Le crochetage des doigts et la tension des bras",
+            "Rester debout, immobile et les bras le long du corps",
+            "Le croisement des jambes avec contraction musculaire"
           ],
-          "answerIndex": 0,
+          "answerIndex": 3,
           "explanation": "Le croisement des membres inférieurs, jambes contractées, est plus efficace que les deux autres manœuvres, mais il ne remplace pas la position allongée.",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
