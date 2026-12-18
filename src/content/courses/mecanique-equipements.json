@@ -2387,11 +2387,11 @@
           "id": "mecanique-equipements.7.11",
           "type": "split",
           "prompt": "Un panneau B26 m'impose les chaînes à neige :",
-          "explanation": "Le panneau impose le port des chaînes. En dehors de routes enneigées, leur usage est interdit : elles abîment la route et le pneu, et l'infraction est de 4e classe.",
+          "explanation": "Le panneau impose le port effectif des chaînes (QE n° 3489, R314-3), et pas seulement leur détention. En dehors de routes enneigées, leur usage est interdit : elles abîment la route et le pneu, et l'infraction est de 4e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266104",
             "date": "2020-08-26",
-            "ref": "Code de la route R314-3",
+            "ref": "Code de la route R314-3 ; Assemblée nationale, QE n° 3489 (JO du 21 mars 2023)",
             "verified": "2026-12-17"
           },
           "media": {
@@ -2401,7 +2401,7 @@
           },
           "parts": [
             {
-              "text": "Je dois alors porter des chaînes sur au moins deux roues motrices",
+              "text": "Je dois alors porter les chaînes, et pas seulement les avoir dans le coffre",
               "answer": true
             },
             {
