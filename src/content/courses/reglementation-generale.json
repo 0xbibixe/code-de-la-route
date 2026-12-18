@@ -652,6 +652,32 @@
             "ref": "Code de la route R416-8",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "reglementation-generale.1.18",
+          "type": "split",
+          "prompt": "Vous installez sur votre smartphone une application qui signale en direct l’emplacement des radars.",
+          "parts": [
+            {
+              "text": "C’est interdit : R413-15 vise aussi les dispositifs qui informent de la localisation des radars.",
+              "answer": true
+            },
+            {
+              "text": "Je risque un retrait de 6 points.",
+              "answer": true
+            },
+            {
+              "text": "L’infraction n’existe que si je consulte l’écran en roulant.",
+              "answer": false
+            }
+          ],
+          "explanation": "R413-15 puni de la 5e classe détenir ou utiliser un dispositif qui avertit de la localisation des appareils de contrôle, avec 6 points en moins et saisie possible. Peu importe que je regarde l’écran ou non.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111528",
+            "date": "2012-01-04",
+            "ref": "Code de la route R413-15",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1193,6 +1219,32 @@
             "ref": "Code de la route R317-8, R233-1",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "reglementation-generale.3.13",
+          "type": "split",
+          "prompt": "Vous êtes titulaire du seul permis B.",
+          "parts": [
+            {
+              "text": "Je peux conduire un véhicule de PTAC 3,5 t conçu pour huit passagers plus le conducteur.",
+              "answer": true
+            },
+            {
+              "text": "Je peux conduire un minibus de 11 places si je suis seul à bord.",
+              "answer": false
+            },
+            {
+              "text": "C’est la conception du véhicule qui compte, pas le nombre de personnes réellement transportées.",
+              "answer": true
+            }
+          ],
+          "explanation": "R221-4 : le permis B couvre les véhicules de PTAC 3,5 t au plus, conçus et construits pour huit passagers maximum, conducteur non compris. Au-delà, il faut la catégorie D, même sans passager.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032468236",
+            "date": "2016-04-28",
+            "ref": "Code de la route R221-4",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1500,6 +1552,45 @@
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740232",
             "date": "2025-06-15",
             "ref": "Code de la route R322-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.4.15",
+          "type": "split",
+          "prompt": "Lors d’un contrôle, vous n’avez pas votre permis de conduire sous la main.",
+          "parts": [
+            {
+              "text": "Ne pas le présenter immédiatement est puni de la 1re classe.",
+              "answer": true
+            },
+            {
+              "text": "Invité à le présenter sous cinq jours, je risque la 4e classe si je ne le fais pas.",
+              "answer": true
+            },
+            {
+              "text": "Mon attestation d’assurance papier figure dans la liste des pièces exigées par R233-1.",
+              "answer": false
+            }
+          ],
+          "explanation": "R233-1 : le défaut de présentation immédiate est de 1re classe ; à l’issue du délai de cinq jours, le défaut de présentation est de 4e classe. La liste ne comprend pas d’attestation d’assurance papier.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.4.16",
+          "type": "truefalse",
+          "prompt": "Depuis le 1er avril 2024, les forces de l’ordre vérifient l’assurance d’une voiture dans un fichier, sans qu’une vignette ou une carte verte soit exigée sur le véhicule.",
+          "answer": true,
+          "explanation": "Vignette et carte verte ont disparu : la preuve de l’assurance se fait par la consultation du fichier des véhicules assurés (FVA). L’obligation d’être assuré, elle, demeure.",
+          "source": {
+            "url": "https://economie.gouv.fr/actualites/assurance-automobile-suppression-carte-verte-avril-2024",
+            "date": "2024-03-29",
+            "ref": "Ministère de l’Économie, suppression de la carte verte au 1er avril 2024",
             "verified": "2026-12-17"
           }
         }

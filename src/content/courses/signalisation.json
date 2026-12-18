@@ -690,6 +690,87 @@
             "ref": "exemples-verglas-freinage-doux",
             "alt": "Vue de dessus : une voiture réduit sa vitesse avant une plaque de verglas brillante, puis la traverse en ligne droite en freinant très légèrement ; un pictogramme montre une pédale à peine enfoncée et l'ABS qui veille."
           }
+        },
+        {
+          "id": "signalisation.1.16",
+          "type": "split",
+          "prompt": "Vous voyez le panneau de danger A24.",
+          "parts": [
+            {
+              "text": "Il m’annonce un risque de vent latéral sur la section qui suit.",
+              "answer": true
+            },
+            {
+              "text": "Il m’indique que le vent souffle fort au moment où je passe.",
+              "answer": false
+            },
+            {
+              "text": "Un signal XA24 sur panneau à messages variables annonce, lui, la présence de vent particulièrement fort.",
+              "answer": true
+            }
+          ],
+          "explanation": "A24 est le panneau de danger « vent latéral », posé à distance de la zone exposée. Seul le signal dynamique XA24, affiché sur un panneau à messages variables, signale du vent particulièrement fort : dans les deux cas je reste vigilant.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3 et 10-2",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A24",
+            "alt": "Panneau triangulaire de danger représentant une manche à air : vent latéral."
+          }
+        },
+        {
+          "id": "signalisation.1.17",
+          "type": "mcq",
+          "prompt": "Le panneau de danger A18 annonce une circulation dans les deux sens. Où est-il placé ?",
+          "choices": [
+            "Au début même de la zone signalée",
+            "À distance, avant la zone, comme les autres panneaux de danger",
+            "À la fin de la zone signalée",
+            "Uniquement au-dessus de la chaussée"
+          ],
+          "answerIndex": 0,
+          "explanation": "Les panneaux de danger sont placés à distance du danger, sauf A18, qui marque le début de la zone où la circulation devient bidirectionnelle.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "A18",
+            "alt": "Panneau triangulaire de danger à deux flèches opposées : circulation dans les deux sens."
+          }
+        },
+        {
+          "id": "signalisation.1.18",
+          "type": "split",
+          "prompt": "Un panneau de danger temporaire « gravillons » (AK22) est posé sur une route limitée à 70 km/h, sans nouvelle limitation.",
+          "parts": [
+            {
+              "text": "Ce panneau signale un danger qui est lui-même temporaire.",
+              "answer": true
+            },
+            {
+              "text": "Je peux continuer à 70 km/h, car la limitation n’a pas changé.",
+              "answer": false
+            },
+            {
+              "text": "Sa présence me demande d’être prêt à adapter ma vitesse.",
+              "answer": true
+            }
+          ],
+          "explanation": "Les panneaux de signalisation temporaire servent à signaler un obstacle ou un danger temporaire. Leur présence impose en général une règle élémentaire de prudence : prévoir d’adapter mon allure, même si la limitation affichée ne change pas.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 9",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1613,6 +1694,89 @@
             "ref": "Code de la route R413-14",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "signalisation.3.20",
+          "type": "split",
+          "prompt": "Un panneau B13 interdit l’accès aux véhicules dont le poids total autorisé en charge excède 3,5 t.",
+          "parts": [
+            {
+              "text": "Mon fourgon de PTAC 4,2 t, chargé de 1 t seulement, ne peut pas passer.",
+              "answer": true
+            },
+            {
+              "text": "Mon fourgon de PTAC 3,5 t, chargé au maximum, peut passer.",
+              "answer": true
+            },
+            {
+              "text": "Seul le poids réel de mon véhicule, pesé ce jour, compte.",
+              "answer": false
+            }
+          ],
+          "explanation": "B13 vise le poids total autorisé en charge (ou roulant autorisé pour un ensemble), pas la pesée du jour : un véhicule à PTAC supérieur au nombre indiqué est exclu même peu chargé. L’interdiction porte sur ce qui excède le nombre : 3,5 t pile passe.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.3.21",
+          "type": "split",
+          "prompt": "Vous abordez ce panneau d’interdiction de dépasser (B3).",
+          "parts": [
+            {
+              "text": "Je peux dépasser un cyclomoteur.",
+              "answer": true
+            },
+            {
+              "text": "Je peux dépasser un tracteur agricole.",
+              "answer": false
+            },
+            {
+              "text": "Je peux dépasser une moto avec side-car.",
+              "answer": false
+            }
+          ],
+          "explanation": "B3 interdit de dépasser tous les véhicules à moteur autres que les deux-roues sans side-car. Un cyclomoteur ou une moto seule peuvent être dépassés ; un tracteur, une voiture ou une moto avec side-car, non.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B3",
+            "alt": "Panneau rond à bordure rouge montrant deux voitures côte à côte, l’une rouge : interdiction de dépasser."
+          }
+        },
+        {
+          "id": "signalisation.3.22",
+          "type": "split",
+          "prompt": "Un panneau de limitation à 50 km/h est fixé sur le même support qu’un panneau de virages dangereux, avant la courbe.",
+          "parts": [
+            {
+              "text": "Je dois rouler à 50 km/h au plus dès l’emplacement du panneau.",
+              "answer": true
+            },
+            {
+              "text": "La limitation ne commence qu’à l’entrée du premier virage.",
+              "answer": false
+            },
+            {
+              "text": "Le panneau de virages m’annonce le danger à distance, avant qu’il ne commence.",
+              "answer": true
+            }
+          ],
+          "explanation": "Un panneau d’interdiction marque la limite à partir de laquelle la prescription s’applique, alors qu’un panneau de danger signale à distance. Je ralentis donc avant d’aborder le virage.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 3 et 4",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1987,6 +2151,37 @@
             "kind": "sign",
             "ref": "B27a",
             "alt": "Panneau rond à fond bleu avec un autobus blanc."
+          }
+        },
+        {
+          "id": "signalisation.4.15",
+          "type": "split",
+          "prompt": "Vous abordez ce panneau rond bleu à flèche courbée vers la gauche (B21-2), placé au bord d’un carrefour.",
+          "parts": [
+            {
+              "text": "Je dois tourner à gauche avant de dépasser le panneau.",
+              "answer": true
+            },
+            {
+              "text": "Je dois continuer tout droit et tourner à la prochaine intersection.",
+              "answer": false
+            },
+            {
+              "text": "B21-2 n’a pas le même effet qu’un B21c2, qui vaut pour la prochaine intersection.",
+              "answer": true
+            }
+          ],
+          "explanation": "B21-1 et B21-2 imposent de tourner avant le panneau, alors que les panneaux B21c valent pour la prochaine intersection. Les panneaux de type B21 font exception à la règle générale selon laquelle l’obligation commence à l’emplacement du panneau.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 4",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "sign",
+            "ref": "B21-2",
+            "alt": "Panneau rond bleu à flèche blanche courbée vers la gauche : obligation de tourner à gauche avant le panneau."
           }
         }
       ]
@@ -3868,6 +4063,51 @@
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025551",
             "date": "2022-01-15",
             "ref": "Code de la route R417-10",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.17",
+          "type": "split",
+          "prompt": "Sur une chaussée à sens unique à trois voies, une flèche de rabattement incurvée vers la droite est peinte dans la voie de gauche. Vous roulez dans la voie de droite.",
+          "parts": [
+            {
+              "text": "Cette flèche s’adresse aux usagers de la voie de gauche.",
+              "answer": true
+            },
+            {
+              "text": "Elle m’oblige à quitter ma voie.",
+              "answer": false
+            },
+            {
+              "text": "Les usagers de la voie de gauche doivent emprunter les voies situées du côté qu’elle indique.",
+              "answer": true
+            }
+          ],
+          "explanation": "Une flèche de rabattement signale aux usagers qui circulent dans le sens de la flèche qu’ils doivent emprunter la ou les voies situées du côté qu’elle indique. Elle ne concerne pas la voie de droite dans laquelle je me trouve.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "signalisation.9.18",
+          "type": "mcq",
+          "prompt": "Des traits longs, séparés par de courts intervalles (environ trois fois moins longs), précèdent une ligne continue. Que signale ce marquage ?",
+          "choices": [
+            "Une ligne continue va suivre pour les conducteurs concernés",
+            "La fin de toutes les interdictions",
+            "Une zone où le dépassement est obligatoire",
+            "Un passage pour piétons"
+          ],
+          "answerIndex": 0,
+          "explanation": "Une ligne continue est annoncée, à ceux à qui il est interdit de la franchir, par une ligne discontinue d’avertissement dont les traits sont environ triples des intervalles. Elle peut être complétée par des flèches de rabattement.",
+          "source": {
+            "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arr%C3%AAt%C3%A9%20du%2024%20novembre%201967%20relatif%20%C3%A0%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20L%C3%A9gifrance.pdf",
+            "date": "2021-05-31",
+            "ref": "Arrêté du 24 novembre 1967, article 8",
             "verified": "2026-12-17"
           }
         }
