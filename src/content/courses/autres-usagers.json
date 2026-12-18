@@ -2072,6 +2072,58 @@
             "ref": "exemples-ambulance-chemin",
             "alt": "Vue de dessus : sur une route à deux voies de même sens, les voitures de gauche et de droite se serrent chacune vers leur bord, libérant un couloir central où passe une ambulance gyrophare allumé."
           }
+        },
+        {
+          "id": "autres-usagers.5.14",
+          "type": "split",
+          "prompt": "Une voie marquée « BUS » longe une file de voitures à l'arrêt. Je conduis une voiture particulière.",
+          "parts": [
+            {
+              "text": "Je peux m'y engager pour doubler la file : elle est vide.",
+              "answer": false
+            },
+            {
+              "text": "Quand une voie est réservée à certaines catégories de véhicules, les autres conducteurs ne doivent pas y circuler.",
+              "answer": true
+            },
+            {
+              "text": "Y circuler sans y avoir droit est une contravention de 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R412-7 II interdit aux conducteurs des autres catégories de circuler sur une voie réservée ; l'infraction est une contravention de 4e classe. Une voie libre n'est pas une voie autorisée.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047794459",
+            "date": "2023-07-07",
+            "ref": "Code de la route R412-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "autres-usagers.5.15",
+          "type": "split",
+          "prompt": "Derrière moi, une ambulance de pompiers annonce son approche avec sirène et feux spéciaux ; mon feu est rouge.",
+          "parts": [
+            {
+              "text": "Je lui cède le passage, par exemple en me rangeant à droite.",
+              "answer": true
+            },
+            {
+              "text": "Je peux franchir le feu rouge pour lui dégager la voie.",
+              "answer": false
+            },
+            {
+              "text": "Seul le véhicule prioritaire qui utilise ses avertisseurs spéciaux est dispensé des règles de circulation.",
+              "answer": true
+            }
+          ],
+          "explanation": "Je cède le passage (R415-12), mais l'exemption des règles de circulation ne vaut que pour le véhicule prioritaire en urgence (R432-1) : moi, je n'ai pas le droit de brûler un feu rouge pour lui faire de la place.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842345",
+            "date": "2001-03-25",
+            "ref": "Code de la route R432-1, R415-12",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -2407,6 +2459,32 @@
             "kind": "scene",
             "ref": "exemples-ecole-arret-bus",
             "alt": "Vue de dessus : un car scolaire est arrêté, feux de détresse allumés, des enfants marchent sur le trottoir vers sa porte ; la voiture qui le suit ralentit nettement à environ 30 km/h et reste derrière."
+          }
+        },
+        {
+          "id": "autres-usagers.6.15",
+          "type": "split",
+          "prompt": "Entre deux voitures arrêtées, un piéton débouche en courant sur la chaussée, à 30 mètres d'un passage pour piétons.",
+          "parts": [
+            {
+              "text": "Il aurait dû utiliser le passage, puisqu'il en existe un à moins de 50 mètres.",
+              "answer": true
+            },
+            {
+              "text": "Son imprudence me dispense de rester prudent à son égard.",
+              "answer": false
+            },
+            {
+              "text": "Je dois faire preuve d'une prudence accrue envers les usagers les plus vulnérables.",
+              "answer": true
+            }
+          ],
+          "explanation": "Le piéton enfreint la règle du passage à moins de 50 m (R412-37), mais je dois en tout temps rester prudent et redoubler d'attention envers les usagers vulnérables (R412-6 I) : je ralentis, je suis prêt à freiner.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019277061",
+            "date": "2008-08-01",
+            "ref": "Code de la route R412-6, R412-37",
+            "verified": "2026-12-17"
           }
         }
       ]

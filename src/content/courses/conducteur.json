@@ -610,6 +610,32 @@
             "ref": "Code de la route L234-3",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "conducteur.1.16",
+          "type": "split",
+          "prompt": "Je prépare une soirée entre amis où je devrai reprendre le volant ensuite.",
+          "parts": [
+            {
+              "text": "Chez des amis, les doses servies ont tendance à être plus généreuses que dans un bar.",
+              "answer": true
+            },
+            {
+              "text": "En moyenne, un verre standard fait monter l'alcoolémie d'environ 0,25 g/L.",
+              "answer": true
+            },
+            {
+              "text": "Compter « un verre » à la maison suffit à connaître mon taux avec précision.",
+              "answer": false
+            }
+          ],
+          "explanation": "À domicile les verres sont souvent plus remplis qu'un verre de bar (10 g d'alcool), et le taux varie selon le sexe, l'âge et la corpulence : je ne peux pas estimer mon alcoolémie au jugé.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "DSR, « Le guide du bon conducteur en voiture » (2026), rubrique Alcool",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -928,6 +954,32 @@
             "ref": "Code de la route L235-1",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "conducteur.2.15",
+          "type": "split",
+          "prompt": "Je provoque un accident après avoir consommé un produit stupéfiant.",
+          "parts": [
+            {
+              "text": "Les réparations de mon propre véhicule ne sont pas prises en charge par mon assurance.",
+              "answer": true
+            },
+            {
+              "text": "Mon assureur peut résilier mon contrat.",
+              "answer": true
+            },
+            {
+              "text": "Mes garanties complémentaires me restent acquises : l'assurance est une obligation.",
+              "answer": false
+            }
+          ],
+          "explanation": "Après usage de stupéfiants, l'assurance ne rembourse pas les réparations de mon véhicule, je perds mes garanties complémentaires et l'assureur peut résilier : la facture m'incombe.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "DSR, « Le guide du bon conducteur en voiture » (2026), rubrique Stupéfiants",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1198,6 +1250,32 @@
             "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-04/depliant_vue.pdf",
             "date": "2026-01-28",
             "ref": "Sécurité routière, Au volant, bien voir, c'est la vie (2026)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "conducteur.3.13",
+          "type": "split",
+          "prompt": "Je fais tous les jours le même trajet domicile-travail, que je connais par cœur.",
+          "parts": [
+            {
+              "text": "Je maintiens ma vigilance, comme sur un trajet inconnu.",
+              "answer": true
+            },
+            {
+              "text": "Connaître le trajet me dispense de contrôler régulièrement mes rétroviseurs.",
+              "answer": false
+            },
+            {
+              "text": "Mes soucis et mon stress ne doivent pas « prendre le volant » avec moi.",
+              "answer": true
+            }
+          ],
+          "explanation": "Sur un trajet quotidien, l'habitude endort l'attention : la Sécurité routière demande de rester vigilant, concentré et attentif aux autres usagers, sans emporter ses préoccupations au volant.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2026-07/nv_guide_bon_conducteur-exe_bd.pdf",
+            "date": "2026-07-01",
+            "ref": "DSR, « Le guide du bon conducteur en voiture » (2026), rubrique Attention/vigilance",
             "verified": "2026-12-17"
           }
         }

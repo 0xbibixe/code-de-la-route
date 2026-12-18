@@ -845,6 +845,32 @@
             "ref": "accidents-secours-virage-panne",
             "alt": "Vue de dessus : une route à deux voies décrit un virage ; une voiture en panne est immobilisée sur sa voie juste après la courbe, feux de détresse allumés, et un véhicule arrive en sens inverse."
           }
+        },
+        {
+          "id": "accidents-secours.2.14",
+          "type": "split",
+          "prompt": "Ma voiture tombe en panne sur l'autoroute ; je me range tout à droite, feux de détresse allumés, en attendant la dépanneuse.",
+          "parts": [
+            {
+              "text": "Je mets mon gilet avant de sortir, puis nous sortons tous du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Nous attendons derrière la glissière, loin des voies.",
+              "answer": true
+            },
+            {
+              "text": "Je préfère rester à bord avec mes passagers, ceinture attachée : c'est plus sûr.",
+              "answer": false
+            }
+          ],
+          "explanation": "Un véhicule arrêté au bord d'une voie rapide peut être percuté : je mets mon gilet, tout le monde sort côté droit et attend à l'abri derrière la glissière, jamais dans la voiture ni sur la bande d'arrêt d'urgence.",
+          "source": {
+            "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vehicules-que-faire-en-cas-de-panne-sur-autoroute",
+            "date": "2026-01-16",
+            "ref": "DGCCRF, fiche pratique « Que faire en cas de panne sur autoroute »",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
