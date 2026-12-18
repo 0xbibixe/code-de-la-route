@@ -200,6 +200,12 @@
   align-items: center;
 }
 
+/* The current node carries a bubble above it: give it room so it never touches the block above. */
+.node--next {
+  height: 164px;
+  padding-top: 40px;
+}
+
 .node__target {
   display: flex;
   align-items: center;
@@ -365,10 +371,9 @@ button.node__target[aria-disabled='false']:active .node__disc {
 .node__bubble {
   position: absolute;
   z-index: 2;
-  left: 50%;
-  bottom: calc(100% + 12px);
-  translate: -50% 0;
-  padding: 5px 10px;
+  left: 0;
+  bottom: calc(100% + 14px);
+  padding: 6px 12px;
   border: 2px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -385,7 +390,7 @@ button.node__target[aria-disabled='false']:active .node__disc {
 .node__bubble::after {
   content: '';
   position: absolute;
-  left: 50%;
+  left: 32px;
   bottom: -7px;
   width: 10px;
   height: 10px;

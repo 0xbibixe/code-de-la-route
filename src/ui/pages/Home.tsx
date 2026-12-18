@@ -59,7 +59,8 @@ function GoalPanel() {
           max={goal}
           label="Objectif du jour"
           valueText={`${today} XP sur ${goal}`}
-          size={96}
+          size={112}
+          stroke={11}
           burst={burst}
         >
           <span className="ring__value">{today}</span>

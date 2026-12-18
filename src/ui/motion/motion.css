@@ -198,3 +198,62 @@
 .achievement--on .achievement__icon {
   background: transparent;
 }
+
+/* Touch feedback: every tappable surface answers the finger (press, release, page change). */
+.page-enter {
+  animation: page-enter 0.28s var(--ease-out) both;
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+:is(.card, .choice, .node__target, .tabbar__link, .chip, .badge-link, a.card, button.card) {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+a.card, button.card, .choice, .path-exam a, .unit-banner a {
+  transition: transform 0.14s var(--ease-out), box-shadow 0.14s var(--ease-out), background-color 0.2s;
+}
+
+a.card:active, button.card:active, .choice:active, .path-exam a:active, .unit-banner a:active {
+  transform: scale(0.97);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(3px) scale(0.985);
+}
+
+.tabbar__icon {
+  transition: background-color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+}
+
+.tabbar__link:active .tabicon {
+  transform: scale(0.82);
+}
+
+.tabbar__link .tabicon {
+  transition: transform 0.18s var(--ease-out);
+}
+
+.tabbar__link[aria-current='page'] .tabbar__icon {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 0 var(--color-accent);
+}
+
+@media (min-width: 768px) {
+  .tabbar__link[aria-current='page'] .tabbar__icon {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter { animation: none; }
+  a.card:active, button.card:active, .choice:active, .btn:active:not(:disabled) { transform: none; }
+}
+
+:root[data-motion='reduced'] .page-enter { animation: none; }
+:root[data-motion='reduced'] :is(a.card, button.card, .choice, .btn):active { transform: none; }

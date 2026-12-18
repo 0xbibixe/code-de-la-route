@@ -69,6 +69,7 @@ export function ProgressRing(props: ProgressRingProps) {
           strokeDasharray={1}
           strokeDashoffset={1 - ratio}
           strokeLinecap="round"
+          opacity={ratio > 0 || burst ? 1 : 0}
           transform={`rotate(-90 ${size / 2} ${size / 2})`}
         />
         {ratio > 0 && <circle className="ring__spark" cx={cx} cy={cy} r={stroke / 2 + 2} />}

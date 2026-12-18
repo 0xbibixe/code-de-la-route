@@ -197,13 +197,17 @@
   font-family: var(--font-display);
   font-variation-settings: 'SOFT' 100, 'opsz' 72;
   font-weight: 700;
-  font-size: 2.5rem;
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
 
 .ring__unit {
-  font-size: 0.875rem;
+  max-width: 78%;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.1;
   color: var(--color-sky-muted);
 }
 
@@ -243,18 +247,24 @@
 .gauge__fill {
   display: block;
   height: 100%;
-  min-width: 12px;
   border-radius: inherit;
   background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  transition: width 0.7s var(--ease-out);
+}
+
+.gauge__fill[style*='width: 0%'] {
+  display: none;
 }
 
 .gauge__mark {
   position: absolute;
-  top: -3px;
-  bottom: -3px;
+  top: 2px;
+  bottom: 2px;
   width: 2px;
+  margin-left: -1px;
   border-radius: 1px;
   background: var(--color-text-muted);
+  opacity: 0.55;
 }
 
 .gauge__verdict {

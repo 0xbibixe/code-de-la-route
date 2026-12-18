@@ -39,7 +39,9 @@ export function AppLayout() {
       <div className="app__column">
         <TopBar />
         <main id="contenu" className="app__main" tabIndex={-1}>
-          <Outlet />
+          <div key={pathname} className="page-enter">
+            <Outlet />
+          </div>
         </main>
       </div>
     </div>
