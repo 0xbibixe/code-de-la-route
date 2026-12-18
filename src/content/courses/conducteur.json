@@ -2398,7 +2398,7 @@
               "answer": true
             }
           ],
-          "explanation": "0,60 g/L dépasse 0,50 g/L (R234-1) ; le téléphone tenu en main est interdit (R412-6-1) ; les feux arrière de brouillard ne s'utilisent que par brouillard ou neige (R416-7). Le kit mains libres intégré n'est pas interdit.",
+          "explanation": "0,60 g/L dépasse le seuil de 0,50 g/L (R234-1) et le téléphone tenu en main est interdit (R412-6-1). Le kit mains libres intégré au véhicule n'est pas interdit.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038954545",
             "date": "2019-08-23",

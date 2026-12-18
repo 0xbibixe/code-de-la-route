@@ -99,7 +99,7 @@
         {
           "id": "accidents-secours.0.5",
           "type": "split",
-          "prompt": "De nuit, sur une route de campagne, vous êtes le premier témoin d'un accident : deux véhicules sont immobilisés sur la chaussée et un blessé est assis au bord de la route. Quelles actions relèvent de « protéger » ?",
+          "prompt": "De nuit, sur une route de campagne, vous êtes le premier témoin d'un accident : deux véhicules sont immobilisés, l’un en travers de la chaussée et l’autre dans le fossé, et un blessé est assis au bord de la route. Quelles actions relèvent de « protéger » ?",
           "parts": [
             {
               "text": "Je délimite la zone de danger de façon visible.",
