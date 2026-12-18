@@ -58,31 +58,30 @@ export const DEMO_QUESTIONS: readonly DemoQuestion[] = [
     "label": "Réponses multiples",
     "slug": "priorites-intersections",
     "question": {
-      "id": "priorites-intersections.1.1",
+      "id": "priorites-intersections.1.6",
       "type": "multi",
-      "prompt": "Au panneau STOP, quelles affirmations sont exactes ?",
+      "prompt": "Vous roulez sur une route portant ce panneau. Quelles affirmations sont exactes ?",
       "choices": [
-        "Il faut ensuite céder le passage aux véhicules des autres routes",
-        "Le temps d'arrêt se marque à la limite de la chaussée abordée",
-        "On peut passer sans s'arrêter si l'on voit que la voie est libre",
-        "Ne pas marquer l'arrêt est puni d'un retrait de 4 points"
+        "Cette priorité vaut aux intersections jusqu'au panneau de fin de route prioritaire",
+        "Vous êtes sur une route à caractère prioritaire",
+        "Le panneau limite la vitesse à 50 km/h",
+        "Vous devez céder le passage à droite à chaque intersection"
       ],
       "answerIndexes": [
         0,
-        1,
-        3
+        1
       ],
-      "explanation": "À une intersection signalée par un STOP, le conducteur marque un temps d'arrêt à la limite de la chaussée abordée, puis cède le passage et ne s'engage qu'après s'être assuré qu'il peut le faire sans danger. L'infraction coûte 4 points (R415-6).",
+      "explanation": "Le panneau AB6 (losange jaune) indique le caractère prioritaire de la route : on est prioritaire aux intersections jusqu'au panneau AB7 de fin de priorité. Il ne limite pas la vitesse.",
       "source": {
-        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842245",
-        "date": "2001-03-25",
-        "ref": "Code de la route R415-6",
+        "url": "https://www.haute-saone.gouv.fr/contenu/telechargement/33792/239965/file/Arrêté%20du%2024%20novembre%201967%20relatif%20à%20la%20signalisation%20des%20routes%20et%20des%20autoroutes%20-%20Légifrance.pdf",
+        "date": "2021-05-31",
+        "ref": "Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes, art. 3-1 (version en vigueur au 31 mai 2021) ; Code de la route R415-5",
         "verified": "2026-12-17"
       },
       "media": {
         "kind": "sign",
-        "ref": "AB4",
-        "alt": "Panneau AB4 : octogone rouge portant l'inscription STOP."
+        "ref": "AB6",
+        "alt": "Panneau AB6 : losange jaune, route à caractère prioritaire."
       }
     }
   },
@@ -248,7 +247,7 @@ export const SCENE_ITEMS: readonly SceneItem[] = [
     "title": "Dépassement d’un cycliste",
     "slug": "priorites-intersections",
     "questionId": "priorites-intersections.5.2",
-    "prompt": "Vous dépassez un cycliste en agglomération, sur une route droite à double sens, la visibilité est excellente. Que devez-vous faire ?",
+    "prompt": "Vous dépassez un cycliste en agglomération, sur une route droite à double sens, avec une excellente visibilité.",
     "alt": "Vue de dessus : votre voiture bleue dépasse un cycliste sur une route droite en agglomération, ligne discontinue, avec une cote de 1,2 m d'écart latéral."
   },
   {
@@ -272,7 +271,7 @@ export const SCENE_ITEMS: readonly SceneItem[] = [
     "title": "Brouillard",
     "slug": "la-route",
     "questionId": "la-route.8.3",
-    "prompt": "Brouillard dense, visibilité de 40 m, route à chaussées séparées. Quelles affirmations sont exactes ?",
+    "prompt": "Je roule par brouillard dense, avec 40 m de visibilité, sur une route à chaussées séparées.",
     "alt": "Vue de dessus : route à deux chaussées séparées, brouillard dense, la voiture bleue roule feux allumés à 50 km/h."
   },
   {
@@ -362,7 +361,7 @@ export const CLIP_ITEMS: readonly ClipItem[] = [
   },
   {
     "ref": "mecanique-equipements-brouillard-dense",
-    "caption": "Vous roulez hors agglomération dans un brouillard très dense. Quels feux pouvez-vous utiliser ?",
+    "caption": "Je roule hors agglomération dans un brouillard très dense :",
     "alt": "Vue conducteur sur route de campagne dans un brouillard très dense : on distingue à peine les feux arrière d'un véhicule à 40 m",
     "questionId": "mecanique-equipements.4.10"
   },
@@ -374,7 +373,7 @@ export const CLIP_ITEMS: readonly ClipItem[] = [
   },
   {
     "ref": "priorites-clip-ambulance",
-    "caption": "Une ambulance du SAMU annonce son approche avec sa sirène et son gyrophare. Que devez-vous faire ?",
+    "caption": "Une ambulance du SAMU annonce son approche avec sa sirène et son gyrophare.",
     "alt": "Vue conducteur : dans le rétroviseur, une ambulance gyrophare allumé arrive par l'arrière ; la voiture se range à droite pour la laisser passer.",
     "questionId": "priorites-intersections.4.1"
   },
@@ -392,7 +391,7 @@ export const CLIP_ITEMS: readonly ClipItem[] = [
   },
   {
     "ref": "priorites-clip-distance-securite",
-    "caption": "Vous suivez une voiture sur autoroute. Elle passe devant un poteau fixe, et vous passez devant le même poteau une seconde plus tard. Que dire de votre distance de sécurité ?",
+    "caption": "Vous suivez une voiture sur autoroute. Elle passe devant un poteau fixe, et vous passez devant le même poteau une seconde plus tard.",
     "alt": "Vue conducteur sur autoroute : un chronomètre en surimpression mesure 1,0 s entre le passage de la voiture de devant et celui du capot devant un poteau fixe.",
     "questionId": "priorites-intersections.7.1"
   },

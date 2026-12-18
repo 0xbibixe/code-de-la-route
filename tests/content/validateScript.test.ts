@@ -90,7 +90,7 @@ describe('validate-content report', () => {
   it('a valid set has no errors and a coverage row per theme (types, media)', () => {
     const d = setup({ 'ok.json': JSON.stringify(course('ok')) });
     expect(collectReport(d, [entry('ok')], null)).toEqual({
-      rows: [{ slug: 'ok', theme: 1, lessons: 1, questions: 5, media: 0, mcq: 5, multi: 0, truefalse: 0, blank: 0, order: 0, match: 0 }],
+      rows: [{ slug: 'ok', theme: 1, lessons: 1, questions: 5, media: 0, mcq: 5, multi: 0, truefalse: 0, blank: 0, order: 0, match: 0, split: 0 }],
       errors: [],
     });
   });

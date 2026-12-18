@@ -26,7 +26,9 @@ function sceneMedia(node: unknown, found: Map<string, string> = new Map()): Map<
   }
   return found;
 }
-const courseScenes = sceneMedia(course);
+// The course also reuses scenes of other themes (shared illustrations): only this theme's own scenes are checked here.
+const ownRefs = new Set(scenes.map((s) => s.ref));
+const courseScenes = new Map([...sceneMedia(course)].filter(([ref]) => ownRefs.has(ref)));
 
 beforeEach(() => {
   reduced.value = false;
