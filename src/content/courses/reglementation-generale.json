@@ -32,25 +32,29 @@
         },
         {
           "id": "reglementation-generale.0.2",
-          "prompt": "Quels équipements doivent être à bord d'une voiture en circulation ?",
-          "explanation": "Le code de la route impose le triangle et le gilet (R416-19), à présenter lors d'un contrôle (R233-1). La roue de secours est seulement recommandée et l'éthylotest n'est pas obligatoire.",
+          "type": "split",
+          "prompt": "À bord d'une voiture particulière en circulation.",
+          "parts": [
+            {
+              "text": "Je dois disposer d'un triangle de présignalisation.",
+              "answer": true
+            },
+            {
+              "text": "Je dois avoir une roue de secours.",
+              "answer": false
+            },
+            {
+              "text": "Je dois avoir un éthylotest.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le Code impose le triangle et le gilet (R416-19), à présenter lors d'un contrôle (R233-1). La roue de secours est seulement recommandée et l'éthylotest n'est pas obligatoire : je n'ai pas à m'équiper de ce qui n'est pas exigé.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
             "ref": "Service-public F19459 ; Code de la route R416-19",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Un gilet de haute visibilité",
-            "Une roue de secours",
-            "Un triangle de présignalisation",
-            "Un éthylotest"
-          ],
-          "answerIndexes": [
-            0,
-            2
-          ]
+          }
         },
         {
           "id": "reglementation-generale.0.3",
@@ -126,27 +130,29 @@
         },
         {
           "id": "reglementation-generale.0.6",
-          "prompt": "Quelles affirmations sur le gilet et le triangle sont exactes ?",
-          "explanation": "R416-19 : gilet revêtu avant de quitter le véhicule ; triangle homologué à 30 m ou plus, sauf si la pose met la vie en danger (service-public F19459).",
+          "type": "split",
+          "prompt": "Votre voiture est immobilisée sur la chaussée et vous devez la quitter.",
+          "parts": [
+            {
+              "text": "Je peux me contenter d'un triangle à 10 m du véhicule.",
+              "answer": false
+            },
+            {
+              "text": "J'enfile mon gilet avant de descendre.",
+              "answer": true
+            },
+            {
+              "text": "Je peux ne pas poser le triangle si cela met ma vie en danger.",
+              "answer": true
+            }
+          ],
+          "explanation": "R416-19 : le gilet est revêtu avant de quitter le véhicule ; le triangle se pose à 30 m ou plus, sauf si sa pose met ma vie en danger (service-public F19459). À 10 m, un conducteur qui arrive n'a pas le temps de réagir.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
-            "ref": "Service-public F19459 ; Code de la route R416-19",
+            "ref": "Service-public F19459",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Un triangle à 10 mètres du véhicule suffit",
-            "Le gilet peut être enfilé une fois le triangle posé",
-            "Le gilet doit être enfilé avant de descendre du véhicule immobilisé sur la chaussée",
-            "Le triangle doit être homologué",
-            "Le triangle peut ne pas être posé si cela met la vie du conducteur en danger"
-          ],
-          "answerIndexes": [
-            2,
-            3,
-            4
-          ]
+          }
         },
         {
           "id": "reglementation-generale.0.7",
@@ -188,6 +194,77 @@
             2,
             3
           ]
+        },
+        {
+          "id": "reglementation-generale.0.9",
+          "type": "split",
+          "prompt": "Lors d'un contrôle routier, un agent vous demande de présenter votre gilet et votre triangle.",
+          "parts": [
+            {
+              "text": "Je dois les présenter immédiatement.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas les présenter est puni de la 4e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R233-1 : triangle (8°) et gilet (9°) se présentent à toute réquisition ; ne pas les présenter immédiatement est puni de la 1re classe. La 4e classe punit ne pas poser le triangle quand il faut présignaler (R416-19).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1, R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.0.10",
+          "type": "split",
+          "prompt": "Vous posez le triangle de présignalisation derrière votre véhicule immobilisé.",
+          "parts": [
+            {
+              "text": "Je le place à 30 m ou plus du véhicule, feux de détresse allumés.",
+              "answer": true
+            },
+            {
+              "text": "Je peux le poser contre le coffre pour ne pas m'éloigner.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le triangle se place à 30 m ou plus du véhicule, avec les feux de détresse allumés (service-public F19459). Collé au coffre, il laisserait trop peu de temps à celui qui arrive pour freiner.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+            "date": "2026-11-02",
+            "ref": "Service-public F19459",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-panne-triangle-30m",
+            "alt": "Vue de dessus : une berline est immobilisée sur sa voie avec ses feux de détresse ; le conducteur en gilet pose un triangle rouge à 30 m derrière elle pendant qu'une voiture bleue arrive par l'arrière."
+          }
+        },
+        {
+          "id": "reglementation-generale.0.11",
+          "type": "split",
+          "prompt": "Votre voiture est immobilisée juste après un virage sans visibilité.",
+          "parts": [
+            {
+              "text": "Je dois allumer mes feux de détresse et poser le triangle de présignalisation.",
+              "answer": true
+            },
+            {
+              "text": "Si je ne pose pas le triangle alors qu'il le faut, je risque seulement la 1re classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "R416-19 I : un véhicule immobilisé dangereux, notamment près d'un virage, est présignalé par les feux de détresse et le triangle ; sinon, 4e classe (135 € forfaitaire). Sans triangle, un véhicule qui sort du virage me percute.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -204,51 +281,55 @@
       "questions": [
         {
           "id": "reglementation-generale.1.1",
-          "prompt": "Quelles règles sur l'avertisseur sonore sont exactes ?",
-          "explanation": "R416-1 : agglomération = danger immédiat seulement ; hors agglomération, avertissements nécessaires aux autres usagers. R416-3 interdit les trompes à sons multiples et sirènes ; R313-33 impose un avertisseur homologué.",
+          "type": "split",
+          "prompt": "À propos de l'avertisseur sonore.",
+          "parts": [
+            {
+              "text": "En agglomération, je ne l'utilise qu'en cas de danger immédiat.",
+              "answer": true
+            },
+            {
+              "text": "Hors agglomération, je peux m'en servir pour presser le véhicule devant moi.",
+              "answer": false
+            },
+            {
+              "text": "Les trompes à sons multiples et les sirènes sont interdites.",
+              "answer": true
+            }
+          ],
+          "explanation": "R416-1 : en agglomération, danger immédiat seulement ; hors agglomération, uniquement les avertissements nécessaires aux autres usagers (2e classe sinon). R416-3 interdit les trompes à sons multiples et les sirènes.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
             "date": "2001-03-25",
-            "ref": "Code de la route R416-1",
+            "ref": "Code de la route R416-1, R416-3",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "En agglomération, il n'est autorisé qu'en cas de danger immédiat",
-            "Hors agglomération, il peut servir à presser le véhicule devant",
-            "Il doit être d'un type homologué",
-            "Les trompes à sons multiples et les sirènes sont interdites",
-            "En agglomération, il peut servir à saluer un autre conducteur"
-          ],
-          "answerIndexes": [
-            0,
-            2,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.1.2",
-          "prompt": "Détenir un détecteur de radar dans sa voiture entraîne :",
-          "explanation": "Détenir, transporter ou utiliser un tel dispositif est puni d'une contravention de 5e classe ; 6 points en moins, saisie de l'appareil, suspension possible jusqu'à 3 ans, confiscation du véhicule si l'appareil y est fixé (R413-15).",
+          "type": "split",
+          "prompt": "Vous détenez un détecteur de radar dans votre voiture.",
+          "parts": [
+            {
+              "text": "Je risque un retrait de 6 points.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque rien s'il n'est pas fixé au pare-brise.",
+              "answer": false
+            },
+            {
+              "text": "L'appareil peut être saisi.",
+              "answer": true
+            }
+          ],
+          "explanation": "R413-15 : détenir, transporter ou utiliser un tel dispositif est puni de la 5e classe, avec 6 points en moins, saisie de l'appareil et suspension possible jusqu'à 3 ans. Éteint ou rangé, il reste interdit.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111528",
             "date": "2012-01-04",
             "ref": "Code de la route R413-15",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Un retrait de 6 points",
-            "Aucune sanction s'il n'est pas fixé au pare-brise",
-            "La saisie de l'appareil",
-            "Une possible suspension du permis jusqu'à 3 ans",
-            "Un simple avertissement s'il est éteint"
-          ],
-          "answerIndexes": [
-            0,
-            2,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.1.3",
@@ -398,6 +479,179 @@
             "Le conducteur du premier véhicule de la file"
           ],
           "answerIndex": 2
+        },
+        {
+          "id": "reglementation-generale.1.10",
+          "type": "split",
+          "prompt": "À propos de l'éclairage d'une voiture.",
+          "parts": [
+            {
+              "text": "Les feux de croisement doivent éclairer efficacement la route sur au moins 30 m.",
+              "answer": true
+            },
+            {
+              "text": "Les feux de route doivent l'éclairer sur au moins 100 m.",
+              "answer": true
+            },
+            {
+              "text": "Les feux de position avant doivent être visibles à 50 m.",
+              "answer": false
+            }
+          ],
+          "explanation": "R313-3 : croisement 30 m ; R313-2 : route 100 m ; R313-4 : feux de position avant visibles à 150 m. Si mes feux sont trop faibles, je risque la 3e classe, et surtout de ne pas voir ou d'être vu trop tard.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266177",
+            "date": "2020-08-26",
+            "ref": "Code de la route R313-3, R313-2, R313-4",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.11",
+          "type": "split",
+          "prompt": "Vous voulez teinter les vitres de votre voiture.",
+          "parts": [
+            {
+              "text": "Le pare-brise et les vitres latérales avant doivent laisser passer au moins 70 % de la lumière.",
+              "answer": true
+            },
+            {
+              "text": "Je peux poser un film qui ramène la transmission de la lumière à 50 %.",
+              "answer": false
+            }
+          ],
+          "explanation": "R316-3 et l'arrêté pris pour son application : au moins 70 % de transmission pour le pare-brise et les vitres latérales avant. Un film plus sombre rend ma voiture non conforme et réduit ma vision, surtout la nuit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032401379",
+            "date": "2016-04-14",
+            "ref": "Code de la route R316-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.12",
+          "type": "split",
+          "prompt": "À propos des plaques d'immatriculation.",
+          "parts": [
+            {
+              "text": "Circuler sans l'une des plaques exigées est puni de la 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Laisser une plaque sale ou illisible n'est pas une infraction.",
+              "answer": false
+            }
+          ],
+          "explanation": "R317-8 : les plaques doivent être présentes et maintenues lisibles ; l'absence de plaque comme les manquements à l'entretien ou à la pose sont punis de la 4e classe. Je nettoie ma plaque, car une plaque illisible est une infraction.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740218",
+            "date": "2025-06-15",
+            "ref": "Code de la route R317-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.13",
+          "type": "split",
+          "prompt": "Il pleut très fort, sans brouillard, et vous voulez mieux voir et être vu.",
+          "parts": [
+            {
+              "text": "Je peux allumer le feu arrière de brouillard, puisqu'il pleut fort.",
+              "answer": false
+            },
+            {
+              "text": "Le feu arrière de brouillard ne peut servir qu'en cas de brouillard ou de chute de neige.",
+              "answer": true
+            },
+            {
+              "text": "Les feux avant de brouillard peuvent compléter les feux de croisement en cas de forte pluie.",
+              "answer": true
+            }
+          ],
+          "explanation": "R416-7 : le feu arrière de brouillard n'est permis que par brouillard ou chute de neige (4e classe sinon) ; les feux avant de brouillard peuvent remplacer ou compléter les feux de croisement par brouillard, neige ou forte pluie. Allumé à tort, le feu arrière éblouit celui qui me suit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842263",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-7",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.14",
+          "type": "split",
+          "prompt": "Vous modifiez l'échappement de votre voiture.",
+          "parts": [
+            {
+              "text": "Un dispositif d'échappement silencieux en bon état est exigé.",
+              "answer": true
+            },
+            {
+              "text": "Je peux retirer le silencieux si je roule seulement hors agglomération.",
+              "answer": false
+            },
+            {
+              "text": "Réduire l'efficacité du silencieux est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R318-3 : le moteur doit être muni d'un échappement silencieux en bon état, sans possibilité d'interruption ; supprimer ou réduire son efficacité est interdit, 4e classe, immobilisation possible. Je ne modifie pas mon échappement pour faire du bruit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
+            "date": "2022-01-04",
+            "ref": "Code de la route R318-3",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.15",
+          "type": "mcq",
+          "prompt": "En agglomération, vous utilisez l'avertisseur sonore sans danger immédiat. Quelle contravention encourez-vous ?",
+          "choices": [
+            "Aucune : l'usage est libre",
+            "La 1re classe",
+            "La 2e classe",
+            "La 4e classe avec retrait de points"
+          ],
+          "answerIndex": 2,
+          "explanation": "R416-1 : en agglomération l'avertisseur n'est autorisé qu'en cas de danger immédiat ; l'infraction est punie de la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.16",
+          "type": "mcq",
+          "prompt": "Vous circulez avec une voiture sans l'une des plaques d'immatriculation exigées. Quelle contravention encourez-vous ?",
+          "choices": [
+            "La 1re classe",
+            "La 2e classe",
+            "La 3e classe",
+            "La 4e classe"
+          ],
+          "answerIndex": 3,
+          "explanation": "R317-8 V : faire circuler un véhicule à moteur ou une remorque sans les plaques exigées est puni de la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740218",
+            "date": "2025-06-15",
+            "ref": "Code de la route R317-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.1.17",
+          "type": "truefalse",
+          "prompt": "Les feux de position doivent être allumés en même temps que les feux de brouillard.",
+          "answer": true,
+          "explanation": "R416-8 II 2° : les feux de position sont allumés, dans tous les cas, en même temps que les feux de brouillard (4e classe sinon).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842265",
+            "date": "2003-06-22",
+            "ref": "Code de la route R416-8",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -470,26 +724,29 @@
         },
         {
           "id": "reglementation-generale.2.4",
-          "prompt": "Quelles affirmations sur les défaillances sont exactes ?",
-          "explanation": "Service-public F33354 : critique = danger direct et immédiat, résultat limité au jour du contrôle ; majeure = résultat valable 2 mois ; mineure = pas de contre-visite.",
+          "type": "split",
+          "prompt": "Après un contrôle technique, vous apprenez le niveau de gravité des défaillances relevées.",
+          "parts": [
+            {
+              "text": "Une défaillance critique constitue un danger direct et immédiat pour la sécurité routière.",
+              "answer": true
+            },
+            {
+              "text": "Après une défaillance majeure, le résultat défavorable est valable 2 mois, avec contre-visite.",
+              "answer": true
+            },
+            {
+              "text": "Une défaillance critique me laisse 2 mois pour circuler.",
+              "answer": false
+            }
+          ],
+          "explanation": "Service-public F33354 : critique = danger direct et immédiat, résultat limité au jour du contrôle ; majeure = résultat valable 2 mois pour la contre-visite. Si je roule après une défaillance critique, je risque l'immobilisation.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
             "date": "2026-01-01",
             "ref": "Service-public F33354 ; Code de la route R323-22",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Une défaillance critique autorise 2 mois de circulation",
-            "Une défaillance mineure seule laisse un résultat favorable",
-            "Une défaillance critique constitue un danger direct et immédiat pour la sécurité routière",
-            "Après une défaillance majeure, le résultat défavorable est valable 2 mois, avec contre-visite"
-          ],
-          "answerIndexes": [
-            1,
-            2,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.2.5",
@@ -592,6 +849,80 @@
             "1 mois"
           ],
           "answerIndex": 2
+        },
+        {
+          "id": "reglementation-generale.2.10",
+          "type": "split",
+          "prompt": "Votre voiture neuve a été mise en circulation il y a 3 ans et 8 mois.",
+          "parts": [
+            {
+              "text": "Je peux passer le premier contrôle technique dans les 6 mois qui précèdent son 4e anniversaire.",
+              "answer": true
+            },
+            {
+              "text": "Le contrôle est ensuite à renouveler tous les 3 ans.",
+              "answer": false
+            },
+            {
+              "text": "Je recevrai une convocation officielle pour le passer.",
+              "answer": false
+            }
+          ],
+          "explanation": "R323-22 : premier contrôle dans les six mois qui précèdent les 4 ans de la voiture, puis tous les 2 ans, à mon initiative et à mes frais (R323-1). Sans convocation, je dois y penser moi-même, sinon je risque la 4e classe.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
+            "date": "2026-01-01",
+            "ref": "Service-public F33354 ; Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.2.11",
+          "type": "split",
+          "prompt": "Vous mettez ou maintenez en circulation une voiture sans contrôle technique valide.",
+          "parts": [
+            {
+              "text": "Je risque la contravention de 4e classe (135 € forfaitaire en général).",
+              "answer": true
+            },
+            {
+              "text": "Je perds des points sur mon permis.",
+              "answer": false
+            },
+            {
+              "text": "Mon véhicule peut être immobilisé.",
+              "answer": true
+            }
+          ],
+          "explanation": "R323-1 : amende de 4e classe, immobilisation possible, mise en fourrière à défaut de présentation aux contrôles obligatoires. Aucun retrait de points n'est prévu.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053003281",
+            "date": "2025-12-09",
+            "ref": "Code de la route R323-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.2.12",
+          "type": "split",
+          "prompt": "Vous vendez votre voiture, qui a plus de 4 ans.",
+          "parts": [
+            {
+              "text": "Un contrôle technique de moins de 6 mois est exigé pour la vente.",
+              "answer": true
+            },
+            {
+              "text": "Le contrôle technique est payé par l'État.",
+              "answer": false
+            }
+          ],
+          "explanation": "R323-22 : avant la vente d'un véhicule de plus de 4 ans, un contrôle de moins de six mois est exigé. Il est réalisé aux frais du propriétaire (R323-1) : sans lui, je ne peux pas vendre.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
+            "date": "2026-01-01",
+            "ref": "Service-public F33354 ; Code de la route R323-22",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -622,27 +953,29 @@
         },
         {
           "id": "reglementation-generale.3.2",
-          "prompt": "Quels ensembles (PTAC de la voiture + PTAC de la remorque) se conduisent avec le seul permis B ?",
-          "explanation": "Remorque ≤ 750 kg : B. Au-delà, B si l'ensemble est ≤ 3 500 kg : 3 000 et 3 300 kg. 3 800 kg exige la mention 96 ; 4 600 kg exige le permis BE.",
+          "type": "split",
+          "prompt": "Avec le seul permis B, vous voulez conduire un ensemble voiture + remorque.",
+          "parts": [
+            {
+              "text": "Voiture de 1 500 kg de PTAC + remorque de 700 kg : le permis B suffit.",
+              "answer": true
+            },
+            {
+              "text": "Voiture de 2 000 kg + remorque de 1 800 kg : le permis B suffit.",
+              "answer": false
+            },
+            {
+              "text": "Voiture de 1 700 kg + remorque de 1 300 kg : le permis B suffit.",
+              "answer": true
+            }
+          ],
+          "explanation": "Remorque de 750 kg ou moins : B. Au-delà, B si l'ensemble fait 3 500 kg au plus (2 200 et 3 000 kg ici). À 3 800 kg, il faut la mention 96 : sans elle, je roule sans le titre exigé.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12096",
             "date": "2025-06-10",
             "ref": "Service-public F12096",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Voiture 2 000 kg + remorque 1 800 kg",
-            "Voiture 2 300 kg + remorque 2 300 kg",
-            "Voiture 1 500 kg + remorque 700 kg",
-            "Voiture 1 700 kg + remorque 1 300 kg",
-            "Voiture 1 900 kg + remorque 1 400 kg"
-          ],
-          "answerIndexes": [
-            2,
-            3,
-            4
-          ]
+          }
         },
         {
           "id": "reglementation-generale.3.3",
@@ -786,6 +1119,80 @@
             1,
             3
           ]
+        },
+        {
+          "id": "reglementation-generale.3.10",
+          "type": "split",
+          "prompt": "À propos de la mention 96 du permis B.",
+          "parts": [
+            {
+              "text": "Elle s'obtient après une formation de 7 heures.",
+              "answer": true
+            },
+            {
+              "text": "Elle permet de conduire un ensemble dont le PTAC est supérieur à 3 500 kg et au plus de 4 250 kg.",
+              "answer": true
+            },
+            {
+              "text": "Elle est nécessaire dès que le PTAC de l'ensemble dépasse 4 250 kg.",
+              "answer": false
+            }
+          ],
+          "explanation": "Mention 96 : formation de 7 h pour un ensemble entre 3 500 et 4 250 kg. Au-delà de 4 250 kg avec une remorque de 3 500 kg au plus, il faut le permis BE.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12096",
+            "date": "2025-06-10",
+            "ref": "Service-public F12096",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.3.11",
+          "type": "split",
+          "prompt": "Vous avez une voiture de 1 600 kg de PTAC et une remorque de 3 000 kg de PTAC (ensemble de 4 600 kg).",
+          "parts": [
+            {
+              "text": "Le permis BE est nécessaire.",
+              "answer": true
+            },
+            {
+              "text": "La mention 96 du permis B suffit.",
+              "answer": false
+            }
+          ],
+          "explanation": "Remorque de 3 500 kg au plus avec un ensemble de plus de 4 250 kg : permis BE (service-public F12096). La mention 96 s'arrête à 4 250 kg.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12096",
+            "date": "2025-06-10",
+            "ref": "Service-public F12096",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.3.12",
+          "type": "split",
+          "prompt": "À propos des remorques et de leurs plaques.",
+          "parts": [
+            {
+              "text": "Une remorque de plus de 500 kg de PTAC porte sa propre plaque d'immatriculation.",
+              "answer": true
+            },
+            {
+              "text": "Une remorque de 500 kg ou moins reproduit la plaque arrière du véhicule tracteur.",
+              "answer": true
+            },
+            {
+              "text": "Pour une remorque de 600 kg de PTAC, le certificat d'immatriculation n'est pas à présenter en cas de contrôle.",
+              "answer": false
+            }
+          ],
+          "explanation": "R317-8 II : plaque propre au-dessus de 500 kg de PTAC ; en dessous, plaque reproduisant celle du tracteur. R233-1 : le certificat d'immatriculation de la remorque est à présenter si son PTAC dépasse 500 kg.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740218",
+            "date": "2025-06-15",
+            "ref": "Code de la route R317-8, R233-1",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -897,27 +1304,29 @@
         },
         {
           "id": "reglementation-generale.4.6",
-          "prompt": "Dans quels cas peut-on utiliser l'e-constat auto ?",
-          "explanation": "L'e-constat ne s'utilise que sans blessé, avec 2 véhicules au plus immatriculés et assurés en France et si les conducteurs sont d'accord (service-public F2683).",
+          "type": "split",
+          "prompt": "Vous êtes impliqué dans un accident de la route.",
+          "parts": [
+            {
+              "text": "Je peux utiliser l'e-constat s'il n'y a aucun blessé, même léger.",
+              "answer": true
+            },
+            {
+              "text": "Je peux l'utiliser si l'un des véhicules est immatriculé à l'étranger.",
+              "answer": false
+            },
+            {
+              "text": "Les deux conducteurs doivent être d'accord pour l'utiliser.",
+              "answer": true
+            }
+          ],
+          "explanation": "Service-public F2683 : l'e-constat suppose aucun blessé, deux véhicules au plus immatriculés et assurés en France, et l'accord des deux conducteurs. Sinon, je remplis un constat papier ou j'appelle les secours.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
             "date": "2025-04-22",
             "ref": "Service-public F2683",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Aucun blessé, même léger",
-            "Un des véhicules est immatriculé à l'étranger",
-            "Deux véhicules au maximum, immatriculés et assurés en France",
-            "Les deux conducteurs sont d'accord",
-            "Un des conducteurs est blessé légèrement"
-          ],
-          "answerIndexes": [
-            0,
-            2,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.4.7",
@@ -1002,6 +1411,97 @@
             2,
             3
           ]
+        },
+        {
+          "id": "reglementation-generale.4.11",
+          "type": "split",
+          "prompt": "Vous circulez sans assurance de responsabilité civile.",
+          "parts": [
+            {
+              "text": "Je risque jusqu'à 3 750 € d'amende en cas de condamnation.",
+              "answer": true
+            },
+            {
+              "text": "L'amende forfaitaire est de 500 €.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque aucune peine complémentaire.",
+              "answer": false
+            }
+          ],
+          "explanation": "L324-2 : 3 750 € d'amende, forfaitaire de 500 € (400 € minorée, 1 000 € majorée), avec des peines complémentaires possibles (suspension, annulation, TIG, confiscation du véhicule). Rouler sans assurance, c'est aussi ne pas pouvoir indemniser ses victimes.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054724558",
+            "date": "2026-08-19",
+            "ref": "Code de la route L324-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.4.12",
+          "type": "split",
+          "prompt": "Vous vendez votre voiture à un particulier.",
+          "parts": [
+            {
+              "text": "Je déclare la cession dans les 15 jours.",
+              "answer": true
+            },
+            {
+              "text": "L'acheteur doit faire établir le certificat d'immatriculation à son nom dans les 6 mois.",
+              "answer": false
+            },
+            {
+              "text": "Ne pas respecter ces délais est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R322-4 : le vendeur déclare la cession dans les 15 jours ; R322-5 : l'acheteur fait établir son certificat dans le mois. Le manquement est puni de la 4e classe (R322-4 VII).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740232",
+            "date": "2025-06-15",
+            "ref": "Code de la route R322-4, R322-5",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.4.13",
+          "type": "split",
+          "prompt": "Après un accrochage, vous remplissez un constat amiable papier.",
+          "parts": [
+            {
+              "text": "Il est valable s'il est signé par les deux conducteurs.",
+              "answer": true
+            },
+            {
+              "text": "Si l'autre conducteur refuse de signer, je n'ai pas à prévenir mon assureur.",
+              "answer": false
+            },
+            {
+              "text": "Je l'envoie à mon assureur en général sous 5 jours ouvrés.",
+              "answer": true
+            }
+          ],
+          "explanation": "Service-public F2683 : le constat doit être signé par les deux conducteurs ; même si l'autre refuse, j'informe quand même mon assureur, en général sous 5 jours ouvrés.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
+            "date": "2025-04-22",
+            "ref": "Service-public F2683",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.4.14",
+          "type": "truefalse",
+          "prompt": "Le vendeur d'une voiture qui ne déclare pas la cession dans le délai prévu encourt une contravention de 4e classe.",
+          "answer": true,
+          "explanation": "R322-4 VII : ne pas effectuer les déclarations ou ne pas respecter les délais prévus est puni de la 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051740232",
+            "date": "2025-06-15",
+            "ref": "Code de la route R322-4",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1221,6 +1721,170 @@
           },
           "type": "truefalse",
           "answer": true
+        },
+        {
+          "id": "reglementation-generale.5.10",
+          "type": "split",
+          "prompt": "Vous transportez une longue planche sur la galerie de votre voiture.",
+          "parts": [
+            {
+              "text": "À l'arrière, elle ne doit pas dépasser de plus de 3 m l'extrémité du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "À l'avant, elle peut dépasser de 50 cm l'aplomb antérieur du véhicule.",
+              "answer": false
+            },
+            {
+              "text": "La largeur du chargement ne doit pas dépasser 2,55 m.",
+              "answer": true
+            }
+          ],
+          "explanation": "R312-21 : 3 m maximum à l'arrière ; R312-22 : à l'avant, jamais au-delà de l'aplomb antérieur ; R312-20 : 2,55 m de large. Un dépassement m'expose à la 4e classe (3e classe à l'avant).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841607",
+            "date": "2001-03-25",
+            "ref": "Code de la route R312-20, R312-21, R312-22",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-planche-galerie-3m",
+            "alt": "Vue de dessus : une voiture compacte porte une longue planche sur sa galerie qui dépasse de 3,5 m à l'arrière ; une règle graduée marque la limite de 3 m."
+          }
+        },
+        {
+          "id": "reglementation-generale.5.11",
+          "type": "split",
+          "prompt": "Vous transportez un chargement qui peut déborder du contour de votre véhicule.",
+          "parts": [
+            {
+              "text": "Je dois le fixer solidement.",
+              "answer": true
+            },
+            {
+              "text": "Une bâche peut flotter ou traîner sur le sol si je roule lentement.",
+              "answer": false
+            },
+            {
+              "text": "Ne pas respecter ces règles d'amarrage est puni de la 3e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R312-19 : le chargement qui peut déborder est solidement amarré ; chaînes et bâches sont fixées sans sortir du contour ni traîner. Sinon, 3e classe, et un objet qui se détache met les autres en danger.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266036",
+            "date": "2020-08-26",
+            "ref": "Code de la route R312-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.5.12",
+          "type": "split",
+          "prompt": "À propos du coût des stationnements irréguliers.",
+          "parts": [
+            {
+              "text": "Le stationnement gênant est puni d'une amende forfaitaire de 35 €.",
+              "answer": true
+            },
+            {
+              "text": "Le stationnement très gênant est puni d'une amende forfaitaire de 135 €.",
+              "answer": true
+            },
+            {
+              "text": "Le stationnement dangereux est puni de 135 € sans retrait de points.",
+              "answer": false
+            }
+          ],
+          "explanation": "Gênant : 2e classe, 35 € ; très gênant : 4e classe, 135 € ; dangereux : 135 € et 3 points (R417-9 à R417-12, justice.fr). Si je me gare dangereusement, j'y perds donc aussi des points.",
+          "source": {
+            "url": "https://www.justice.fr/fiche/amende-stationnement-interdit-abusif-genant-genant-dangereux",
+            "date": "2025-05-20",
+            "ref": "Code de la route R417-9 à R417-12",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-virage-stationnement-dangereux",
+            "alt": "Vue de dessus : une voiture verte se gare dans un virage sans visibilité ; une voiture bleue qui sort du virage doit freiner et se déporter pour l'éviter."
+          }
+        },
+        {
+          "id": "reglementation-generale.5.13",
+          "type": "mcq",
+          "prompt": "Quelle est la longueur maximale d'un véhicule à moteur (hors autobus ou autocars et cas particuliers) ?",
+          "choices": [
+            "10 mètres",
+            "12 mètres",
+            "15 mètres",
+            "18 mètres"
+          ],
+          "answerIndex": 1,
+          "explanation": "R312-11 : un véhicule à moteur ne dépasse pas 12 m (les autobus et autocars à deux essieux peuvent atteindre 13,50 m).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025481",
+            "date": "2022-01-15",
+            "ref": "Code de la route R312-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.5.14",
+          "type": "mcq",
+          "prompt": "Quelle est la longueur maximale d'un ensemble formé d'une voiture et de sa remorque (hors cas particuliers) ?",
+          "choices": [
+            "12 mètres",
+            "15 mètres",
+            "18 mètres",
+            "22 mètres"
+          ],
+          "answerIndex": 2,
+          "explanation": "R312-11 I 11° : les autres ensembles de véhicules ne dépassent pas 18 m.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045025481",
+            "date": "2022-01-15",
+            "ref": "Code de la route R312-11",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.5.15",
+          "type": "mcq",
+          "prompt": "À l'arrière de votre voiture, un chargement traîne sur le sol. De quelle contravention s'agit-il ?",
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "4e classe"
+          ],
+          "answerIndex": 2,
+          "explanation": "R312-22 : à l'arrière le chargement ne doit pas traîner sur le sol, à l'avant il ne dépasse jamais l'aplomb antérieur ; infraction punie de la 3e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841609",
+            "date": "2001-03-25",
+            "ref": "Code de la route R312-22",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.5.16",
+          "type": "mcq",
+          "prompt": "La largeur de votre chargement dépasse de plus de 20 % la limite réglementaire. Quelle contravention encourez-vous ?",
+          "choices": [
+            "La 2e classe",
+            "La 3e classe",
+            "La 4e classe",
+            "La 5e classe"
+          ],
+          "answerIndex": 3,
+          "explanation": "R312-20 : dépasser la largeur du chargement est puni de la 4e classe, mais de la 5e classe lorsque le dépassement excède les limites de plus de 20 %.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006841607",
+            "date": "2001-03-25",
+            "ref": "Code de la route R312-20",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1237,31 +1901,49 @@
       "questions": [
         {
           "id": "reglementation-generale.6.1",
-          "prompt": "Quelles règles sur le transport d'un enfant de moins de 10 ans sont exactes ?",
-          "explanation": "R412-2 II et III : système homologué adapté ; exceptions : morphologie adaptée à la ceinture, certificat médical, taxi ou transport en commun.",
+          "type": "split",
+          "prompt": "Vous transportez un enfant de moins de 10 ans.",
+          "parts": [
+            {
+              "text": "Il doit être retenu par un système homologué adapté à sa morphologie et à son poids.",
+              "answer": true
+            },
+            {
+              "text": "La ceinture adulte seule suffit toujours.",
+              "answer": false
+            },
+            {
+              "text": "Le système n'est pas obligatoire s'il est transporté en taxi.",
+              "answer": true
+            }
+          ],
+          "explanation": "R412-2 II et III : système homologué adapté ; exceptions : morphologie adaptée à la ceinture, certificat médical, taxi ou transport en commun. Sinon, le conducteur risque la 4e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
             "date": "2006-12-01",
             "ref": "Code de la route R412-2",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Il doit être retenu par un système homologué adapté à sa morphologie et à son poids",
-            "Le système n'est pas obligatoire s'il est transporté en taxi",
-            "La ceinture adulte seule suffit toujours",
-            "Le système n'est pas obligatoire si sa morphologie est adaptée à la ceinture"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.6.2",
-          "prompt": "Dans quels cas un enfant de moins de 10 ans peut-il voyager à l'avant ?",
-          "explanation": "R412-3 : le transport à l'avant d'un enfant de moins de 10 ans est interdit sauf dans les cas qu'il énumère ; aucune exception de distance ou d'accord parental.",
+          "type": "split",
+          "prompt": "Un enfant de moins de 10 ans voyage dans votre voiture.",
+          "parts": [
+            {
+              "text": "Il peut s'asseoir à l'avant si les sièges arrière sont occupés par des enfants de moins de 10 ans, chacun retenu par un système homologué.",
+              "answer": true
+            },
+            {
+              "text": "Il peut s'asseoir à l'avant pour un trajet de moins de 5 km.",
+              "answer": false
+            },
+            {
+              "text": "Il peut s'asseoir à l'avant si ses parents sont d'accord.",
+              "answer": false
+            }
+          ],
+          "explanation": "R412-3 : l'avant est interdit sauf quelques cas énumérés (dos à la route avec airbag désactivé, pas de siège arrière, sièges arrière inutilisables ou occupés par d'autres enfants). Ni la distance ni l'accord des parents n'y changent rien : sinon, 4e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842114",
             "date": "2006-12-01",
@@ -1272,20 +1954,7 @@
             "kind": "scene",
             "ref": "reglementation-generale-enfant-siege-avant",
             "alt": "Vue en coupe d'une voiture : deux enfants de 6 et 7 ans sont attachés dans des rehausseurs à l'arrière ; un enfant de 8 ans s'installe à l'avant dans un rehausseur homologué."
-          },
-          "type": "multi",
-          "choices": [
-            "Les sièges arrière sont occupés par des enfants de moins de 10 ans, chacun retenu par un système homologué",
-            "Dos à la route, dans un système homologué, avec l'airbag frontal désactivé",
-            "Pour un trajet de moins de 5 km",
-            "Si les parents donnent leur accord",
-            "Le véhicule n'a pas de siège arrière"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            4
-          ]
+          }
         },
         {
           "id": "reglementation-generale.6.3",
@@ -1302,26 +1971,29 @@
         },
         {
           "id": "reglementation-generale.6.4",
-          "prompt": "Quelles affirmations sur la ceinture de sécurité sont exactes ?",
-          "explanation": "R412-1 : ceinture obligatoire pour conducteur et passagers ; contravention de 4e classe et réduction de 3 points pour le conducteur. Exceptions : taxi en service, certificat médical, etc.",
+          "type": "split",
+          "prompt": "À propos de la ceinture de sécurité.",
+          "parts": [
+            {
+              "text": "Un conducteur de taxi en service est dispensé de ceinture.",
+              "answer": true
+            },
+            {
+              "text": "Le conducteur qui ne la porte pas perd 3 points.",
+              "answer": true
+            },
+            {
+              "text": "En agglomération, un conducteur ordinaire n'a aucune obligation de la porter.",
+              "answer": false
+            }
+          ],
+          "explanation": "R412-1 : ceinture obligatoire pour conducteur et passagers dès que le siège en est équipé ; 4e classe et 3 points pour le conducteur. Parmi les exceptions : taxi en service, certificat médical, livraisons en agglomération.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
             "date": "2018-09-18",
             "ref": "Code de la route R412-1",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "Un conducteur de taxi en service est dispensé de ceinture",
-            "Le conducteur perd 3 points",
-            "Aucune obligation en agglomération pour un conducteur ordinaire",
-            "Ne pas la porter est puni d'une amende de 4e classe"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
-          ]
+          }
         },
         {
           "id": "reglementation-generale.6.5",
@@ -1419,6 +2091,143 @@
             "nordique"
           ],
           "answerIndex": 2
+        },
+        {
+          "id": "reglementation-generale.6.10",
+          "type": "split",
+          "prompt": "Un passager adulte de votre voiture ne boucle pas sa ceinture, alors que sa place en est équipée.",
+          "parts": [
+            {
+              "text": "Ce passager est puni de la 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Vous perdez 3 points, car c'est vous le conducteur.",
+              "answer": false
+            }
+          ],
+          "explanation": "R412-1 : conducteur et passagers doivent porter la ceinture ; le passager encourt la 4e classe, et la réduction de 3 points ne s'applique que si la contravention est commise par le conducteur.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.6.11",
+          "type": "split",
+          "prompt": "À propos des pneumatiques d'une voiture.",
+          "parts": [
+            {
+              "text": "Les sculptures doivent dépasser 1,6 mm de profondeur.",
+              "answer": true
+            },
+            {
+              "text": "Une toile apparente est tolérée tant que les sculptures sont profondes.",
+              "answer": false
+            },
+            {
+              "text": "Un pneu qui ne respecte pas l'état exigé est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "Sculptures supérieures à 1,6 mm (sécurité routière) et aucune toile apparente en surface ni à fond de sculpture (R314-1) ; 4e classe et immobilisation possible. Un pneu usé ou abîmé allonge le freinage et peut éclater.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2022-05/checklist-voiture-2022_pdf_planche.pdf",
+            "date": "2022-03-24",
+            "ref": "Sécurité routière, checklist voiture 2022 (1,6 mm) ; Code de la route R314-1 (toile apparente)",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.6.12",
+          "type": "split",
+          "prompt": "Vous roulez en montagne en hiver, dans une commune soumise à l'obligation d'équipement.",
+          "parts": [
+            {
+              "text": "La période hivernale s'étend du 1er novembre au 31 mars.",
+              "answer": true
+            },
+            {
+              "text": "Les équipements ne sont obligatoires que la nuit.",
+              "answer": false
+            },
+            {
+              "text": "Une voiture peut détenir des chaînes ou des pneus « hiver » sur au moins deux roues de chaque essieu.",
+              "answer": true
+            }
+          ],
+          "explanation": "D314-8 : période du 1er novembre au 31 mars ; pour une voiture (M1), dispositifs antidérapants amovibles détenus ou pneus « hiver » sur au moins deux roues de chaque essieu. L'obligation vaut jour et nuit.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042436965",
+            "date": "2020-10-18",
+            "ref": "Code de la route D314-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.6.13",
+          "type": "split",
+          "prompt": "Vous roulez avec des chaînes à neige montées sur vos roues.",
+          "parts": [
+            {
+              "text": "Je peux les garder sur une route déneigée et sèche.",
+              "answer": false
+            },
+            {
+              "text": "L'usage des chaînes n'est autorisé que sur les routes enneigées.",
+              "answer": true
+            },
+            {
+              "text": "Les utiliser sur une route sèche est puni de la 4e classe.",
+              "answer": true
+            }
+          ],
+          "explanation": "R314-3 : l'usage des chaînes n'est autorisé que sur routes enneigées ; sinon, 4e classe et immobilisation possible. Sur le sec, elles abîment la route comme le véhicule : je les retire dès que la neige disparaît.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042266104",
+            "date": "2020-08-26",
+            "ref": "Code de la route R314-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "reglementation-generale-chaines-route-sechee",
+            "alt": "Vue de dessus : une voiture avec chaînes roule sur une route enneigée puis sur une route sèche, où elles sont interdites."
+          }
+        },
+        {
+          "id": "reglementation-generale.6.14",
+          "type": "truefalse",
+          "prompt": "Une personne munie d'un certificat médical d'exemption valable n'est pas tenue de porter la ceinture de sécurité.",
+          "answer": true,
+          "explanation": "R412-1 II 2° : le port de la ceinture n'est pas obligatoire pour toute personne munie d'un certificat médical d'exemption, qui doit mentionner sa durée de validité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037411287",
+            "date": "2018-09-18",
+            "ref": "Code de la route R412-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "reglementation-generale.6.15",
+          "type": "mcq",
+          "prompt": "Dans une voiture de neuf places au plus, jusqu'à quel âge le conducteur doit-il s'assurer que ses passagers sont retenus par une ceinture ou un système homologué pour enfant ?",
+          "choices": [
+            "10 ans",
+            "12 ans",
+            "14 ans",
+            "18 ans"
+          ],
+          "answerIndex": 3,
+          "explanation": "R412-2 I : le conducteur s'assure que tout passager de moins de dix-huit ans est maintenu par un système de retenue homologué ou une ceinture de sécurité.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842111",
+            "date": "2006-12-01",
+            "ref": "Code de la route R412-2",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1645,27 +2454,55 @@
         },
         {
           "id": "reglementation-generale.7.10",
-          "prompt": "Quelles infractions entraînent un retrait de points ?",
-          "explanation": "R417-9 : 3 points ; R413-15 : 6 points ; R412-1 : 3 points pour le conducteur. Stationnement gênant et absence de contrôle technique n'entraînent aucun retrait de points (R417-10, R323-1).",
+          "type": "split",
+          "prompt": "À propos du retrait de points du permis.",
+          "parts": [
+            {
+              "text": "La détention d'un détecteur de radar fait perdre 6 points.",
+              "answer": true
+            },
+            {
+              "text": "Ne pas porter sa ceinture, pour un conducteur, fait perdre 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Le stationnement gênant fait perdre des points.",
+              "answer": false
+            }
+          ],
+          "explanation": "R413-15 : 6 points ; R412-1 : 3 points pour le conducteur. Le stationnement gênant (R417-10) et l'absence de contrôle technique (R323-1) sont punis d'une amende sans retrait de points.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111528",
             "date": "2012-01-04",
-            "ref": "Code de la route R413-15",
+            "ref": "Code de la route R413-15, R412-1, R417-10",
             "verified": "2026-12-17"
-          },
-          "type": "multi",
-          "choices": [
-            "La détention d'un détecteur de radar (6 points)",
-            "L'absence de contrôle technique",
-            "Le non-port de la ceinture par le conducteur (3 points)",
-            "Le stationnement gênant",
-            "Le stationnement dangereux (3 points)"
+          }
+        },
+        {
+          "id": "reglementation-generale.7.11",
+          "type": "split",
+          "prompt": "Lors d'un contrôle routier, vous conduisez une voiture avec une remorque de 600 kg de PTAC.",
+          "parts": [
+            {
+              "text": "Je dois présenter mon titre de conduite et le certificat d'immatriculation de la voiture.",
+              "answer": true
+            },
+            {
+              "text": "Je dois aussi présenter le certificat d'immatriculation de la remorque.",
+              "answer": true
+            },
+            {
+              "text": "Un éthylotest fait partie des éléments à présenter.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            2,
-            4
-          ]
+          "explanation": "R233-1 I : titre de conduite, certificat d'immatriculation du véhicule et de la remorque si son PTAC dépasse 500 kg, triangle et gilet. L'éthylotest ne figure pas dans la liste.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053304279",
+            "date": "2026-01-01",
+            "ref": "Code de la route R233-1",
+            "verified": "2026-12-17"
+          }
         }
       ]
     }
