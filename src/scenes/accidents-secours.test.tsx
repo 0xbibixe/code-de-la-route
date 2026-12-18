@@ -40,7 +40,7 @@ afterEach(() => {
 
 describe('accidents-secours scenes', () => {
   it('delivers one scene file per scene used by the course', () => {
-    const refs = sceneMedia(courses).map((m) => m.ref).sort();
+    const refs = [...new Set(sceneMedia(courses).map((m) => m.ref))].sort();
     expect(refs.length).toBe(14);
     expect(scenes.map(([name]) => name).sort()).toEqual(refs);
   });

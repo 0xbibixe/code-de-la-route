@@ -98,19 +98,23 @@
         },
         {
           "id": "accidents-secours.0.5",
-          "type": "multi",
+          "type": "split",
           "prompt": "De nuit, sur une route de campagne, vous êtes le premier témoin d'un accident : deux véhicules sont immobilisés sur la chaussée et un blessé est assis au bord de la route. Quelles actions relèvent de « protéger » ?",
-          "choices": [
-            "Délimiter la zone de danger de façon visible",
-            "Écarter le danger lorsque vous pouvez le faire sans risque",
-            "Placer le blessé en position latérale de sécurité",
-            "Donner l'alerte aux secours"
+          "parts": [
+            {
+              "text": "Je délimite la zone de danger de façon visible.",
+              "answer": true
+            },
+            {
+              "text": "J'écarte le danger lorsque je peux le faire sans risque.",
+              "answer": true
+            },
+            {
+              "text": "Je place le blessé en position latérale de sécurité.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            1
-          ],
-          "explanation": "Protéger consiste à écarter le danger et à délimiter la zone. Donner l'alerte relève d'« alerter », la position latérale de sécurité de « secourir ».",
+          "explanation": "Protéger, c'est écarter le danger et délimiter la zone. Donner l'alerte relève d'« alerter », la position latérale de sécurité de « secourir ».",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
             "date": "2023-12-01",
@@ -138,17 +142,21 @@
         },
         {
           "id": "accidents-secours.0.7",
-          "type": "multi",
-          "prompt": "Que dit la loi du citoyen qui vient en aide à autrui ?",
-          "choices": [
-            "Celui qui porte assistance bénévolement à une personne en péril grave et imminent est collaborateur occasionnel du service public",
-            "Il doit être titulaire d'une attestation de secourisme pour intervenir",
-            "Il est responsable de plein droit de toutes les suites de ses gestes",
-            "Toute personne concourt par son comportement à la sécurité civile"
-          ],
-          "answerIndexes": [
-            0,
-            3
+          "type": "split",
+          "prompt": "Le citoyen qui vient en aide à autrui :",
+          "parts": [
+            {
+              "text": "Celui qui porte assistance bénévolement à une personne en péril grave et imminent est collaborateur occasionnel du service public.",
+              "answer": true
+            },
+            {
+              "text": "Il doit être titulaire d'une attestation de secourisme pour intervenir.",
+              "answer": false
+            },
+            {
+              "text": "Toute personne concourt par son comportement à la sécurité civile.",
+              "answer": true
+            }
           ],
           "explanation": "Le citoyen sauveteur bénévole bénéficie de la qualité de collaborateur occasionnel du service public (loi du 3 juillet 2020). Aucune attestation n'est exigée pour porter assistance.",
           "source": {
@@ -175,6 +183,64 @@
             "date": "2023-12-01",
             "ref": "Références techniques nationales PSC (juillet 2026), fiche Protection",
             "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.0.9",
+          "type": "split",
+          "prompt": "Je suis le premier témoin d'un accident.",
+          "parts": [
+            {
+              "text": "J'écarte le danger ou je délimite la zone si je peux le faire sans risque grave pour moi.",
+              "answer": true
+            },
+            {
+              "text": "Je déplace systématiquement la victime pour la mettre à l'abri, même sans danger immédiat.",
+              "answer": false
+            }
+          ],
+          "explanation": "Si je peux agir sans risque, je supprime ou j'écarte le danger pour protéger du suraccident. Je ne dégage une victime d'urgence que si un danger réel, immédiat et non contrôlable la menace.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2023-12-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Protection",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-nuit-campagne",
+            "alt": "Vue de dessus, de nuit : deux véhicules immobilisés sur une route de campagne, l'un en travers, l'autre dans le fossé ; un blessé est assis sur l'accotement et un témoin arrive à pied."
+          }
+        },
+        {
+          "id": "accidents-secours.0.10",
+          "type": "split",
+          "prompt": "Une victime ne peut pas se soustraire seule à un danger réel, immédiat et que je ne peux pas contrôler.",
+          "parts": [
+            {
+              "text": "Je peux la dégager d'urgence, mais cette manœuvre doit rester exceptionnelle.",
+              "answer": true
+            },
+            {
+              "text": "Aucune technique de dégagement n'est imposée : je choisis le cheminement le plus sûr et le plus rapide.",
+              "answer": true
+            },
+            {
+              "text": "Je la dégage même si elle est difficile à atteindre ou si quelque chose gêne l'extraction.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le dégagement d'urgence est dangereux pour la victime comme pour moi. Je ne m'y engage que si elle est visible, facile à atteindre et que rien ne gêne.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2023-12-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Protection",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-feu-degagement",
+            "alt": "Vue de dessus : une voiture arrêtée en bord de route dont le capot émet des flammes ; le conducteur, inconscient, est au volant et un témoin se tient à trois mètres."
           }
         }
       ]
@@ -301,19 +367,23 @@
         },
         {
           "id": "accidents-secours.1.6",
-          "type": "multi",
+          "type": "split",
           "prompt": "Vous demandez à un témoin de donner l'alerte. Que faites-vous ?",
-          "choices": [
-            "Avant, vous assurer qu'il possède tous les éléments utiles (lieu, nature de l'accident...)",
-            "Le laisser alerter sans aucun contrôle",
-            "Lui demander de raccrocher dès que le numéro est composé",
-            "Après, vérifier qu'il a correctement donné l'alerte"
+          "parts": [
+            {
+              "text": "Avant de lui confier l'alerte, je m'assure qu'il possède tous les éléments utiles (lieu, nature de l'accident...).",
+              "answer": true
+            },
+            {
+              "text": "Après, je vérifie qu'il a correctement donné l'alerte.",
+              "answer": true
+            },
+            {
+              "text": "Je lui demande de raccrocher dès que le numéro est composé.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            0,
-            3
-          ],
-          "explanation": "Quand le secouriste demande à une autre personne d'alerter, il s'assure avant qu'elle possède tous les éléments et vérifie après qu'elle a bien exécuté l'action.",
+          "explanation": "Quand je demande à un témoin d'alerter, je m'assure avant qu'il a tous les éléments et je vérifie après qu'il a bien exécuté l'action.",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
             "date": "2026-07-01",
@@ -388,6 +458,84 @@
           "prompt": "Les secours peuvent garder l'appelant en ligne pour le guider dans l'exécution des gestes, jusqu'à leur arrivée.",
           "answer": true,
           "explanation": "Les secours peuvent conserver l'appelant au téléphone pour le conseiller ou le guider jusqu'à leur arrivée : on applique leurs consignes.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Alerte",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.1.11",
+          "type": "split",
+          "prompt": "J'arrive sur un accident et je dois donner l'alerte.",
+          "parts": [
+            {
+              "text": "Je la donne après une évaluation rapide de la situation et une éventuelle mise en sécurité des personnes.",
+              "answer": true
+            },
+            {
+              "text": "Le 18, le 15 et le 112 sont des numéros d'urgence gratuits.",
+              "answer": true
+            },
+            {
+              "text": "Le 112 ne fonctionne que si je téléphone depuis l'étranger.",
+              "answer": false
+            }
+          ],
+          "explanation": "J'évalue d'abord rapidement les risques, puis j'alerte un numéro gratuit. Le 112 est valable dans toute l'Union européenne, y compris en France.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Alerte",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.1.12",
+          "type": "split",
+          "prompt": "Je suis témoin d'un accident sur autoroute et je n'ai pas de téléphone portable.",
+          "parts": [
+            {
+              "text": "Je peux utiliser une borne d'appel orange.",
+              "answer": true
+            },
+            {
+              "text": "La borne d'appel est géolocalisée : les secours savent d'où j'appelle.",
+              "answer": true
+            },
+            {
+              "text": "Je dois obligatoirement rejoindre la prochaine sortie à pied pour alerter.",
+              "answer": false
+            }
+          ],
+          "explanation": "Sur autoroute, les bornes orange sont géolocalisées. Si je n'ai ni téléphone ni réseau, je quitte la victime pour alerter puis je reviens auprès d'elle.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Alerte",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.1.13",
+          "type": "split",
+          "prompt": "À propos du 114 :",
+          "parts": [
+            {
+              "text": "Il est gratuit et accessible en visio, tchat, images et SMS.",
+              "answer": true
+            },
+            {
+              "text": "Il peut servir à une personne victime de violences intrafamiliales qui ne peut pas parler à voix haute.",
+              "answer": true
+            },
+            {
+              "text": "Il est réservé aux appels passés depuis un pays étranger.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le 114 est un numéro d'urgence national pour les personnes sourdes, sourdaveugles, malentendantes ou aphasiques. Il n'a rien à voir avec l'étranger.",
           "source": {
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
             "date": "2026-07-01",
@@ -550,17 +698,21 @@
         },
         {
           "id": "accidents-secours.2.8",
-          "type": "multi",
+          "type": "split",
           "prompt": "Le conducteur d'une moto immobilise son véhicule sur la chaussée. Quelles affirmations sont exactes ?",
-          "choices": [
-            "Il doit avoir un gilet sur lui ou dans un rangement du véhicule",
-            "Il n'a pas à poser de triangle au titre de l'article R416-19 I",
-            "Il doit poser un triangle à 30 mètres",
-            "Il est dispensé de tout gilet"
-          ],
-          "answerIndexes": [
-            0,
-            1
+          "parts": [
+            {
+              "text": "Il doit avoir un gilet sur lui ou dans un rangement du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Il n'a pas à poser de triangle au titre de l'article R416-19 I.",
+              "answer": true
+            },
+            {
+              "text": "Il doit poser un triangle à 30 mètres.",
+              "answer": false
+            }
           ],
           "explanation": "R416-19 III : le I (feux de détresse et triangle) ne s'applique pas aux deux ou trois roues à moteur. Le II impose en revanche un gilet sur lui ou dans un rangement du véhicule.",
           "source": {
@@ -572,20 +724,23 @@
         },
         {
           "id": "accidents-secours.2.9",
-          "type": "multi",
-          "prompt": "Votre voiture tombe en panne juste après un virage et reste sur la chaussée : la visibilité est insuffisante. Quelles actions sont correctes ?",
-          "choices": [
-            "Poser le triangle juste derrière le véhicule",
-            "Allumer les feux de détresse",
-            "Revêtir le gilet avant de quitter le véhicule",
-            "Poser le triangle à 30 mètres ou plus du véhicule"
+          "type": "split",
+          "prompt": "Ma voiture tombe en panne juste après un virage et reste sur la chaussée : la visibilité est insuffisante.",
+          "parts": [
+            {
+              "text": "Je dois allumer mes feux de détresse.",
+              "answer": true
+            },
+            {
+              "text": "Je pose le triangle à 30 mètres ou plus du véhicule.",
+              "answer": true
+            },
+            {
+              "text": "Je pose le triangle juste derrière mon véhicule.",
+              "answer": false
+            }
           ],
-          "answerIndexes": [
-            1,
-            2,
-            3
-          ],
-          "explanation": "Un véhicule immobilisé près d'un virage constitue un danger : feux de détresse, gilet avant de sortir et triangle à 30 mètres ou plus.",
+          "explanation": "Un véhicule immobilisé près d'un virage constitue un danger : feux de détresse, gilet avant de sortir et triangle à 30 mètres ou plus, jamais collé au véhicule.",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
             "date": "2026-11-02",
@@ -609,6 +764,86 @@
             "date": "2012-01-04",
             "ref": "Code de la route R412-8",
             "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.2.11",
+          "type": "split",
+          "prompt": "Mon véhicule est immobilisé sur la chaussée et constitue un danger pour la circulation.",
+          "parts": [
+            {
+              "text": "Si je ne le signale ni par mes feux de détresse ni par un triangle, je commets une contravention de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Si mon gilet n'est pas à portée de main lors d'un contrôle, j'encours aussi une amende de 4e classe.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le défaut de présignalisation est puni de la 4e classe. L'absence de gilet à portée de main n'est punie que de la 1re classe (R416-19 V).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-panne-gilet",
+            "alt": "Vue de dessus : une voiture en panne, feux de détresse allumés, arrêtée sur l'accotement d'une route à deux voies ; le conducteur est au volant, gilet jaune posé sur le siège passager."
+          }
+        },
+        {
+          "id": "accidents-secours.2.12",
+          "type": "split",
+          "prompt": "Une partie de mon chargement est tombée sur la chaussée et je ne peux pas la relever tout de suite.",
+          "parts": [
+            {
+              "text": "Je dois présignaler cet obstacle avec mes feux de détresse et un triangle.",
+              "answer": true
+            },
+            {
+              "text": "Je n'ai rien à signaler puisque mon véhicule n'est pas immobilisé.",
+              "answer": false
+            }
+          ],
+          "explanation": "R416-19 I vise aussi le chargement tombé sur la chaussée sans pouvoir être immédiatement relevé : je le présignale comme un véhicule immobilisé dangereux.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.2.13",
+          "type": "split",
+          "prompt": "Mon véhicule en panne reste sur la chaussée.",
+          "parts": [
+            {
+              "text": "Près d'un passage à niveau ou d'un virage, il constitue un danger que je dois présignaler.",
+              "answer": true
+            },
+            {
+              "text": "En plein jour, un véhicule immobilisé sur la chaussée ne constitue jamais un danger.",
+              "answer": false
+            },
+            {
+              "text": "Avant de sortir de la voiture, je revêts mon gilet de haute visibilité.",
+              "answer": true
+            }
+          ],
+          "explanation": "Le Code cite notamment les intersections, virages, sommets de côte, passages à niveau et la visibilité insuffisante. Le gilet se met avant de quitter le véhicule immobilisé.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030582704",
+            "date": "2015-05-10",
+            "ref": "Code de la route R416-19",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-virage-panne",
+            "alt": "Vue de dessus : une route à deux voies décrit un virage ; une voiture en panne est immobilisée sur sa voie juste après la courbe, feux de détresse allumés, et un véhicule arrive en sens inverse."
           }
         }
       ]
@@ -646,18 +881,21 @@
         },
         {
           "id": "accidents-secours.3.2",
-          "type": "multi",
-          "prompt": "Quelles conditions doivent être réunies pour qu'il y ait non-assistance à personne en danger ?",
-          "choices": [
-            "Le témoin a conscience du danger",
-            "Porter assistance n'expose ni le témoin ni un tiers à un péril",
-            "Le témoin est titulaire d'une attestation de secourisme",
-            "Le témoin s'abstient volontairement d'agir"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
+          "type": "split",
+          "prompt": "Pour qu'il y ait non-assistance à personne en danger :",
+          "parts": [
+            {
+              "text": "Le témoin a conscience du danger.",
+              "answer": true
+            },
+            {
+              "text": "Porter assistance n'expose ni le témoin ni un tiers à un péril.",
+              "answer": true
+            },
+            {
+              "text": "Le témoin doit être titulaire d'une attestation de secourisme.",
+              "answer": false
+            }
           ],
           "explanation": "Le témoin doit connaître le danger, pouvoir intervenir sans péril pour lui ni pour un tiers et s'abstenir volontairement. Aucune formation n'est exigée.",
           "source": {
@@ -838,6 +1076,110 @@
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051877424",
             "date": "2025-07-10",
             "ref": "Code de la route L231-1",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.3.12",
+          "type": "split",
+          "prompt": "Je vois une personne en danger, je peux l'aider sans me mettre en péril, et je m'abstiens volontairement d'agir.",
+          "parts": [
+            {
+              "text": "Je commets une non-assistance à personne en danger.",
+              "answer": true
+            },
+            {
+              "text": "Je risque 5 ans d'emprisonnement et 75 000 € d'amende.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque rien parce que je n'ai aucune formation au secourisme.",
+              "answer": false
+            }
+          ],
+          "explanation": "Il suffit que je sache le danger, que je puisse intervenir sans péril pour moi ni pour un tiers et que je m'abstienne volontairement. Aucune formation n'est exigée (article 223-6 du Code pénal).",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34551",
+            "date": "2026-06-05",
+            "ref": "Code pénal 223-6",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.3.13",
+          "type": "split",
+          "prompt": "Un conducteur est impliqué dans un accident de la circulation qui a fait des blessés.",
+          "parts": [
+            {
+              "text": "Les forces de l'ordre le soumettent à un dépistage d'alcool.",
+              "answer": true
+            },
+            {
+              "text": "Elles le soumettent aussi à un dépistage de stupéfiants.",
+              "answer": true
+            },
+            {
+              "text": "Ces épreuves ne concernent que le conducteur déclaré responsable.",
+              "answer": false
+            }
+          ],
+          "explanation": "Après un accident corporel, le conducteur impliqué est dépisté pour l'alcool (L234-3) et les stupéfiants (L235-2), qu'il soit responsable ou non.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043541041",
+            "date": "2021-05-26",
+            "ref": "Code de la route L234-3, L235-2",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.3.14",
+          "type": "split",
+          "prompt": "Je roule sur la bande d'arrêt d'urgence d'une autoroute pour éviter un bouchon.",
+          "parts": [
+            {
+              "text": "Je commets une contravention de 4e classe.",
+              "answer": true
+            },
+            {
+              "text": "Je risque le retrait de 3 points.",
+              "answer": true
+            },
+            {
+              "text": "Je ne risque jamais de suspension de mon permis pour ce motif.",
+              "answer": false
+            }
+          ],
+          "explanation": "La circulation sur la bande d'arrêt d'urgence est interdite : 4e classe, 3 points et suspension possible jusqu'à 3 ans comme peine complémentaire (R412-8).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025111522",
+            "date": "2012-01-04",
+            "ref": "Code de la route R412-8",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.3.15",
+          "type": "split",
+          "prompt": "Après un accident matériel entre deux voitures, nous remplissons un constat amiable papier.",
+          "parts": [
+            {
+              "text": "Pour être valable, il doit être signé par les deux conducteurs.",
+              "answer": true
+            },
+            {
+              "text": "Je transmets en général mon constat à mon assureur sous 5 jours ouvrés.",
+              "answer": true
+            },
+            {
+              "text": "Un seul des conducteurs peut signer pour les deux.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le constat papier doit porter les deux signatures. Je préviens rapidement mon assureur, en général sous 5 jours ouvrés.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2683",
+            "date": "2025-04-22",
+            "ref": "Service-public F2683, Constat amiable d'accident automobile",
             "verified": "2026-12-17"
           }
         }
@@ -1101,6 +1443,171 @@
             "ref": "Références techniques nationales PSC (juillet 2026), fiche Arrêt cardiaque",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "accidents-secours.4.13",
+          "type": "split",
+          "prompt": "Une victime ne répond pas et ne réagit pas.",
+          "parts": [
+            {
+              "text": "Je libère ses voies aériennes avant de rechercher sa respiration.",
+              "answer": true
+            },
+            {
+              "text": "Je recherche sa respiration pendant 10 secondes au plus.",
+              "answer": true
+            },
+            {
+              "text": "Une respiration lente, bruyante et inefficace est un signe de bonne santé.",
+              "answer": false
+            }
+          ],
+          "explanation": "Une respiration anormale (agonique) est considérée comme un arrêt cardiaque. Je commence alors la RCP sans attendre.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Arrêt cardiaque",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.4.14",
+          "type": "split",
+          "prompt": "Je pratique la réanimation cardio-pulmonaire (RCP).",
+          "parts": [
+            {
+              "text": "Chez l'adulte : 30 compressions pour 2 insufflations.",
+              "answer": true
+            },
+            {
+              "text": "Chez l'enfant : 15 compressions pour 2 insufflations.",
+              "answer": true
+            },
+            {
+              "text": "Chez le nourrisson : 30 compressions pour 2 insufflations.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le cycle est de 30/2 chez l'adulte, et de 15/2 chez l'enfant et le nourrisson (Références techniques PSC).",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Arrêt cardiaque",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-seul-haut-parleur",
+            "alt": "Vue de dessus : au bord d'une route, une victime allongée sur le dos ; un témoin à genoux a posé son téléphone en haut-parleur à côté d'elle, ses mains au centre de la poitrine."
+          }
+        },
+        {
+          "id": "accidents-secours.4.15",
+          "type": "split",
+          "prompt": "Un défibrillateur automatisé externe (DAE) est à ma portée.",
+          "parts": [
+            {
+              "text": "Je place les électrodes comme le montre le schéma de leur emballage.",
+              "answer": true
+            },
+            {
+              "text": "Une personne peu ou pas formée peut l'utiliser sans danger.",
+              "answer": true
+            },
+            {
+              "text": "Si le thorax de la victime est humide, je pose les électrodes sans le sécher.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le DAE est sûr même pour un utilisateur peu formé. Je suis ses indications et je sèche d'abord le thorax s'il est humide.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2023-12-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Défibrillation",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-temoins-dae",
+            "alt": "Vue de dessus : une victime allongée sur le dos sur un trottoir ; le secouriste est à genoux et comprime sa poitrine, un deuxième témoin téléphone, un troisième court vers une armoire murale portant un logo de défibrillateur."
+          }
+        },
+        {
+          "id": "accidents-secours.4.16",
+          "type": "split",
+          "prompt": "Une victime inconsciente respire normalement.",
+          "parts": [
+            {
+              "text": "Après un malaise sans traumatisme, je la mets en position latérale de sécurité.",
+              "answer": true
+            },
+            {
+              "text": "Après un traumatisme, je la laisse sur le dos et je surveille sa respiration.",
+              "answer": true
+            },
+            {
+              "text": "En PLS, je garde sa bouche fermée pour mieux protéger ses voies aériennes.",
+              "answer": false
+            }
+          ],
+          "explanation": "La PLS convient à un évènement non traumatique ; elle laisse la bouche ouverte pour l'écoulement des liquides. Après un traumatisme, je la laisse sur le dos et j'alerte.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Perte de connaissance",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.4.17",
+          "type": "mcq",
+          "prompt": "Quelle est la profondeur des compressions thoraciques chez le nourrisson ?",
+          "choices": [
+            "Environ 1 cm",
+            "Environ 4 cm, soit un tiers de l'épaisseur du thorax",
+            "Environ 6 cm",
+            "Environ 8 cm"
+          ],
+          "answerIndex": 1,
+          "explanation": "Chez le nourrisson, on comprime d'un tiers de l'épaisseur du thorax, soit environ 4 cm, avec deux pouces sur la moitié inférieure du sternum.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Compressions thoraciques",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.4.18",
+          "type": "truefalse",
+          "prompt": "Après un traumatisme, une victime inconsciente qui respire est systématiquement mise en position latérale de sécurité.",
+          "answer": false,
+          "explanation": "Après un traumatisme ou un évènement d'origine inconnue, je la laisse sur le dos, j'alerte et je surveille sa respiration, sauf si elle vomit.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Perte de connaissance",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.4.19",
+          "type": "mcq",
+          "prompt": "Les deux insufflations d'un cycle de RCP ne doivent pas durer plus de :",
+          "choices": [
+            "2 secondes",
+            "5 secondes",
+            "10 secondes",
+            "15 secondes"
+          ],
+          "answerIndex": 1,
+          "explanation": "Les deux insufflations sont lentes, cessent dès que la poitrine commence à se soulever et durent 5 secondes au plus, pour reprendre vite les compressions.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Insufflations",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1118,18 +1625,21 @@
       "questions": [
         {
           "id": "accidents-secours.5.1",
-          "type": "multi",
-          "prompt": "Une victime saigne abondamment à la jambe après un accident. Quels gestes sont corrects ?",
-          "choices": [
-            "Faire alerter ou alerter les secours",
-            "Appuyer fortement sur l'endroit qui saigne",
-            "Poser immédiatement un garrot, sans essayer la compression",
-            "Allonger confortablement la victime"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
+          "type": "split",
+          "prompt": "Une victime saigne abondamment à la jambe après un accident.",
+          "parts": [
+            {
+              "text": "J'appuie fortement sur l'endroit qui saigne.",
+              "answer": true
+            },
+            {
+              "text": "Je fais alerter ou j'alerte les secours.",
+              "answer": true
+            },
+            {
+              "text": "Je pose immédiatement un garrot, sans essayer la compression.",
+              "answer": false
+            }
           ],
           "explanation": "On arrête l'hémorragie par compression directe, on allonge la victime et on alerte. Le garrot n'est posé que si la compression est inefficace ou impossible.",
           "source": {
@@ -1168,17 +1678,21 @@
         },
         {
           "id": "accidents-secours.5.3",
-          "type": "multi",
-          "prompt": "Où et comment place-t-on un garrot ?",
-          "choices": [
-            "Sur l'articulation la plus proche, pour qu'il tienne mieux",
-            "À quelques centimètres de la plaie (idéalement 5 à 7 cm)",
-            "Entre la plaie et la racine du membre",
-            "Sous la plaie, du côté de l'extrémité du membre"
-          ],
-          "answerIndexes": [
-            1,
-            2
+          "type": "split",
+          "prompt": "Je pose un garrot :",
+          "parts": [
+            {
+              "text": "À quelques centimètres de la plaie, idéalement 5 à 7 cm.",
+              "answer": true
+            },
+            {
+              "text": "Entre la plaie et la racine du membre.",
+              "answer": true
+            },
+            {
+              "text": "Sur l'articulation la plus proche, pour qu'il tienne mieux.",
+              "answer": false
+            }
           ],
           "explanation": "Le garrot se place à quelques centimètres de la plaie (idéalement 5 à 7 cm), entre la plaie et la racine du membre, jamais sur une articulation.",
           "source": {
@@ -1387,6 +1901,237 @@
             "ref": "Références techniques nationales PSC (juillet 2026), fiche Plaies",
             "verified": "2026-12-17"
           }
+        },
+        {
+          "id": "accidents-secours.5.13",
+          "type": "split",
+          "prompt": "Je porte secours à une victime qui saigne abondamment.",
+          "parts": [
+            {
+              "text": "Je peux me protéger avec des gants ou, à défaut, un sac plastique sur la main.",
+              "answer": true
+            },
+            {
+              "text": "Je ne porte rien à la bouche, au nez ou aux yeux avec des mains souillées de sang.",
+              "answer": true
+            },
+            {
+              "text": "Je relâche la compression dès que je crois que le saignement s'arrête.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le secouriste se protège du sang sans retarder son geste. La compression doit rester suffisante et permanente.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Hémorragies",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-hemorragie-jambe",
+            "alt": "Vue de dessus : une victime allongée au bord de la chaussée, jambe gauche ensanglantée ; un témoin à genoux appuie dessus avec un tissu et un second téléphone aux secours."
+          }
+        },
+        {
+          "id": "accidents-secours.5.14",
+          "type": "split",
+          "prompt": "Une victime saigne beaucoup à l'avant-bras et la compression directe ne suffit pas.",
+          "parts": [
+            {
+              "text": "Je peux poser un garrot entre la plaie et la racine du membre.",
+              "answer": true
+            },
+            {
+              "text": "Je note lisiblement l'heure de pose du garrot.",
+              "answer": true
+            },
+            {
+              "text": "Je peux utiliser un garrot élastique de prise de sang.",
+              "answer": false
+            }
+          ],
+          "explanation": "Le garrot est réservé aux membres, serré jusqu'à l'arrêt du saignement, avec l'heure notée. Les garrots élastiques de prise de sang ne conviennent pas.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Garrot",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.15",
+          "type": "split",
+          "prompt": "Une personne s'étouffe avec un aliment.",
+          "parts": [
+            {
+              "text": "Si elle peut encore tousser, je l'encourage à tousser.",
+              "answer": true
+            },
+            {
+              "text": "Dans tous les cas, je lui donne tout de suite des claques dans le dos.",
+              "answer": false
+            },
+            {
+              "text": "Si elle ne peut plus parler, crier ni tousser, je donne de 1 à 5 claques entre les omoplates.",
+              "answer": true
+            }
+          ],
+          "explanation": "Tant que la toux est efficace, la meilleure action est de l'encourager. Les claques sont indiquées en cas d'obstruction totale.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Obstruction des voies aériennes",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "accidents-secours-etouffement-passager",
+            "alt": "Vue de dessus : une voiture à l'arrêt, portière passager ouverte ; le passager, penché en avant, se tient la gorge et un témoin placé sur son côté, derrière lui, lève la main."
+          }
+        },
+        {
+          "id": "accidents-secours.5.16",
+          "type": "split",
+          "prompt": "Une victime a une brûlure grave.",
+          "parts": [
+            {
+              "text": "Je refroidis la brûlure à l'eau courante tempérée, au moins 10 minutes.",
+              "answer": true
+            },
+            {
+              "text": "J'applique un produit sur la brûlure avant l'arrivée des secours.",
+              "answer": false
+            },
+            {
+              "text": "Je fais alerter ou j'alerte les secours dès le début de l'arrosage.",
+              "answer": true
+            }
+          ],
+          "explanation": "Je refroidis tout de suite et j'alerte. Aucun produit ne doit être appliqué sur une brûlure grave sans avis médical.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Brûlures",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.17",
+          "type": "split",
+          "prompt": "Un nourrisson s'étouffe et ne peut plus crier.",
+          "parts": [
+            {
+              "text": "Je le couche à califourchon sur mon avant-bras, la tête plus basse que le thorax, pour lui donner de 1 à 5 claques dans le dos.",
+              "answer": true
+            },
+            {
+              "text": "Si les claques échouent, je lui fais des compressions abdominales.",
+              "answer": false
+            },
+            {
+              "text": "Je pratique alors des compressions thoraciques avec deux pouces sur la moitié inférieure du sternum.",
+              "answer": true
+            }
+          ],
+          "explanation": "Chez le nourrisson, après les claques, on pratique des compressions thoraciques et non abdominales.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Obstruction des voies aériennes",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.18",
+          "type": "mcq",
+          "prompt": "Un doigt a été arraché lors d'un accident. Que fait-on de la partie amputée ?",
+          "choices": [
+            "On la place directement dans de la glace",
+            "On la jette si elle est abîmée",
+            "On l'enveloppe dans un tissu propre humide, dans un contenant étanche placé dans un second contenant avec de la glace ou de l'eau glacée",
+            "On la garde dans la poche de la victime"
+          ],
+          "answerIndex": 2,
+          "explanation": "Il faut arrêter l'hémorragie, poser un pansement compressif et conditionner la partie amputée au frais, sans contact direct avec la glace, avec nom et heure inscrits.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Plaies",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.19",
+          "type": "truefalse",
+          "prompt": "Une désobstruction qui a réussi dispense d'alerter les secours.",
+          "answer": false,
+          "explanation": "Même si les manœuvres réussissent, de petits corps peuvent passer dans les poumons et les compressions peuvent provoquer des lésions : je fais alerter les secours.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Obstruction des voies aériennes",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.20",
+          "type": "multi",
+          "prompt": "Quels signes montrent une obstruction totale des voies aériennes ?",
+          "choices": [
+            "La victime ne peut plus parler, crier ni tousser",
+            "La victime garde la bouche ouverte et s'agite",
+            "La victime tousse fortement et respire avec un bruit",
+            "La victime devient rapidement bleue"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Si la victime peut parler, crier ou tousser, l'obstruction n'est pas totale. Une victime qui ne peut plus émettre un son et devient bleue doit être secourue tout de suite.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Obstruction des voies aériennes",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.21",
+          "type": "multi",
+          "prompt": "Quelles brûlures sont des brûlures graves ?",
+          "choices": [
+            "Une cloque plus grande que la moitié de la paume de la main de la victime",
+            "Une brûlure au visage ou au cou",
+            "Une simple rougeur de la peau chez un adulte",
+            "Une brûlure d'origine chimique"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Une rougeur chez l'adulte ou une petite cloque est une brûlure simple. Taille, localisation (visage, cou, mains...) ou origine chimique la rendent grave.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Brûlures",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.5.22",
+          "type": "truefalse",
+          "prompt": "Face à une plaie simple, je peux la nettoyer à l'eau courante et conseiller de consulter si la vaccination antitétanique n'est pas à jour.",
+          "answer": true,
+          "explanation": "On lave la plaie à l'eau courante, on la protège par un pansement, et on conseille de voir un médecin si la vaccination antitétanique n'est pas à jour.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Plaies",
+            "verified": "2026-12-17"
+          }
         }
       ]
     },
@@ -1404,17 +2149,21 @@
       "questions": [
         {
           "id": "accidents-secours.6.1",
-          "type": "multi",
-          "prompt": "Plusieurs témoins entourent une victime qui ne répond pas et ne respire pas. Que demandez-vous à l'un d'eux ?",
-          "choices": [
-            "De lui donner à boire",
-            "D'alerter les secours",
-            "De ramener et d'installer un défibrillateur",
-            "De la mettre en position latérale de sécurité"
-          ],
-          "answerIndexes": [
-            1,
-            2
+          "type": "split",
+          "prompt": "Plusieurs témoins entourent une victime qui ne répond pas et ne respire pas.",
+          "parts": [
+            {
+              "text": "Je demande à l'un d'eux d'alerter les secours.",
+              "answer": true
+            },
+            {
+              "text": "Je lui demande de ramener et d'installer un défibrillateur.",
+              "answer": true
+            },
+            {
+              "text": "Je lui demande de donner à boire à la victime.",
+              "answer": false
+            }
           ],
           "explanation": "Si un tiers est présent, on lui demande d'alerter les secours et de ramener et installer un DAE, pendant que l'on débute immédiatement la RCP.",
           "source": {
@@ -1482,17 +2231,21 @@
         },
         {
           "id": "accidents-secours.6.5",
-          "type": "multi",
-          "prompt": "Une victime consciente présente une plaie grave au thorax avec un morceau de métal planté. Que faites-vous ?",
-          "choices": [
-            "Ne pas retirer le corps étranger",
-            "L'installer assise, en laissant la plaie à l'air libre",
-            "L'allonger à plat sur le dos en couvrant hermétiquement la plaie",
-            "Retirer le morceau de métal pour mieux voir"
-          ],
-          "answerIndexes": [
-            0,
-            1
+          "type": "split",
+          "prompt": "Une victime consciente présente une plaie grave au thorax avec un morceau de métal planté.",
+          "parts": [
+            {
+              "text": "Je ne retire pas le corps étranger.",
+              "answer": true
+            },
+            {
+              "text": "Je l'installe assise, en laissant la plaie à l'air libre.",
+              "answer": true
+            },
+            {
+              "text": "Je l'allonge à plat sur le dos en couvrant hermétiquement la plaie.",
+              "answer": false
+            }
           ],
           "explanation": "On ne retire jamais un corps étranger pénétrant ; en cas de plaie du thorax, la position assise, plaie à l'air libre, facilite la respiration. On fait alerter les secours.",
           "source": {
@@ -1607,6 +2360,73 @@
             "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
             "date": "2026-07-01",
             "ref": "Références techniques nationales PSC (juillet 2026), fiche Malaises",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.6.11",
+          "type": "split",
+          "prompt": "Une victime consciente se plaint d'une douleur dans la poitrine et a du mal à respirer.",
+          "parts": [
+            {
+              "text": "Je l'installe assise si elle a des difficultés à respirer.",
+              "answer": true
+            },
+            {
+              "text": "J'attends que la douleur passe avant de demander un avis médical.",
+              "answer": false
+            }
+          ],
+          "explanation": "En cas de malaise avec signes qui doivent m'alerter, j'installe la victime confortablement, assise si elle respire mal, et je demande un avis médical sans attendre.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Malaises",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.6.12",
+          "type": "split",
+          "prompt": "Un conducteur impliqué dans un accident grave est resté conscient.",
+          "parts": [
+            {
+              "text": "Je dois quand même faire alerter les secours.",
+              "answer": true
+            },
+            {
+              "text": "Je lui demande de ne pas bouger la partie du corps douloureuse en cas de traumatisme.",
+              "answer": true
+            },
+            {
+              "text": "Comme il est conscient, je peux le laisser seul sans le surveiller.",
+              "answer": false
+            }
+          ],
+          "explanation": "En cas de traumatisme, je conseille de ne pas mobiliser la partie atteinte, je fais alerter les secours et je surveille la victime.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2026-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Traumatismes",
+            "verified": "2026-12-17"
+          }
+        },
+        {
+          "id": "accidents-secours.6.13",
+          "type": "mcq",
+          "prompt": "Quelle manœuvre physique est la plus efficace pour éviter un malaise vagal ?",
+          "choices": [
+            "Le croisement des membres inférieurs",
+            "L'accroupissement",
+            "Le crochetage des doigts",
+            "Rester debout immobile"
+          ],
+          "answerIndex": 0,
+          "explanation": "Le croisement des membres inférieurs, jambes contractées, est plus efficace que les deux autres manœuvres, mais il ne remplace pas la position allongée.",
+          "source": {
+            "url": "https://www.securite-civile.interieur.gouv.fr/sites/securitecivile/files/medias/documents/2026-07/References-techniques-nationales-PSC_juillet-2026.pdf",
+            "date": "2023-07-01",
+            "ref": "Références techniques nationales PSC (juillet 2026), fiche Manœuvres physiques",
             "verified": "2026-12-17"
           }
         }
