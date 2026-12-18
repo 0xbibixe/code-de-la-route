@@ -281,6 +281,32 @@
             "4e classe"
           ],
           "answerIndex": 3
+        },
+        {
+          "id": "mecanique-equipements.0.13",
+          "type": "split",
+          "prompt": "Je compare plusieurs modèles de pneus neufs grâce à leur étiquette européenne :",
+          "explanation": "L'étiquette classe le pneu pour la consommation (résistance au roulement), l'adhérence sur sol mouillé et le bruit de roulement. La pression, elle, dépend de mon véhicule : je la lis sur la voiture ou dans son manuel.",
+          "source": {
+            "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32020R0740",
+            "date": "2020-05-25",
+            "ref": "Règlement (UE) 2020/740 sur l'étiquetage des pneumatiques, art. 3 et annexe",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Elle me renseigne sur l'adhérence sur sol mouillé",
+              "answer": true
+            },
+            {
+              "text": "Elle indique le niveau de bruit de roulement extérieur",
+              "answer": true
+            },
+            {
+              "text": "Elle précise la pression de gonflage à utiliser sur ma voiture",
+              "answer": false
+            }
+          ]
         }
       ]
     },
@@ -2409,6 +2435,32 @@
               "answer": true
             }
           ]
+        },
+        {
+          "id": "mecanique-equipements.7.13",
+          "type": "split",
+          "prompt": "En novembre, la température moyenne ne dépasse plus 7 °C. À propos des pneus hiver :",
+          "explanation": "Le ministère recommande très fortement les pneus hiver dès 7 °C de moyenne, neige ou non : leur gomme plus tendre et leurs sculptures plus profondes améliorent l'adhérence et le freinage. Je les monte sur les quatre roues pour ne pas déséquilibrer la voiture.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Pneus_hiver_et_equipements_speciaux.pdf",
+            "date": "2015-11-12",
+            "ref": "Ministère de la Transition écologique, Pneus hiver et équipements spéciaux (pneumatiques : art. R314-1 du Code de la route)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Ils sont très fortement recommandés dès que la température moyenne ne dépasse pas 7 °C",
+              "answer": true
+            },
+            {
+              "text": "Ils ne servent que lorsqu'il neige",
+              "answer": false
+            },
+            {
+              "text": "Pour garder la même adhérence à l'avant et à l'arrière, il est indispensable d'équiper les quatre roues",
+              "answer": true
+            }
+          ]
         }
       ]
     },
@@ -2661,6 +2713,32 @@
             },
             {
               "text": "Un éclairage de plaque arrière défectueux n'est pas sanctionné",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "mecanique-equipements.8.12",
+          "type": "split",
+          "prompt": "Avant de partir en week-end, je fais le tour de ma voiture avec la liste d'autocontrôle de la Sécurité routière :",
+          "explanation": "La liste couvre le moteur (huile, liquide de refroidissement), le freinage (niveau et témoin du liquide de frein) et la visibilité (balais non usés, niveau du lave-glace). Je peux avoir besoin des essuie-glaces à tout moment, pas seulement sous la pluie.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2022-05/checklist-voiture-2022_pdf_planche.pdf",
+            "date": "2022-03-24",
+            "ref": "Sécurité routière, Roulez bien équipé : autocontrôle du véhicule (2022)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je vérifie le niveau d'huile moteur",
+              "answer": true
+            },
+            {
+              "text": "Je regarde le niveau du liquide de frein et son témoin",
+              "answer": true
+            },
+            {
+              "text": "Je peux ignorer les balais d'essuie-glace tant qu'il ne pleut pas",
               "answer": false
             }
           ]

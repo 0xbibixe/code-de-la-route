@@ -278,6 +278,32 @@
             "verified": "2026-12-17"
           },
           "answer": true
+        },
+        {
+          "id": "equipements-securite.0.14",
+          "type": "split",
+          "prompt": "Je roule à 50 km/h avec ma famille. À propos de la ceinture de sécurité en cas de choc :",
+          "explanation": "Sans ceinture, le corps n'est plus retenu : un passager arrière devient un projectile pour ceux de devant. À 50 km/h, un enfant de 20 kg pèse plus d'une tonne en projection, aucun bras ne le retient : il doit être attaché dans un siège adapté.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-03/depliant3v-ceinture-maj_2023-hd.pdf",
+            "date": "2021-10-27",
+            "ref": "Sécurité routière, Attachez votre ceinture (dépliant DSR, juin 2023) ; art. R412-1 du Code de la route",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Un passager arrière non attaché peut être projeté contre le siège avant et blesser gravement les occupants de devant",
+              "answer": true
+            },
+            {
+              "text": "Je peux retenir à bout de bras un enfant de 20 kg assis sur mes genoux",
+              "answer": false
+            },
+            {
+              "text": "Dès 20 km/h, un choc subi sans ceinture peut déjà être mortel",
+              "answer": true
+            }
+          ]
         }
       ]
     },
@@ -1497,6 +1523,32 @@
             "Une amende de 4e classe"
           ],
           "answerIndex": 1
+        },
+        {
+          "id": "equipements-securite.4.18",
+          "type": "split",
+          "prompt": "Je m'installe au volant et je règle mon appui-tête :",
+          "explanation": "L'appui-tête est un équipement de sécurité, pas de confort : mal réglé (trop bas ou trop loin), la nuque peut être blessée par le mouvement de recul lors d'un choc. Je le règle aussi vertical que possible, contre l'arrière de la tête.",
+          "source": {
+            "url": "https://www.ameli.fr/assure/sante/themes/cervicalgie/prevention",
+            "date": "2025-10-09",
+            "ref": "Assurance Maladie (ameli), Cervicalgie : comment prévenir les douleurs au cou",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Son bord supérieur se place au niveau du sommet de mon crâne",
+              "answer": true
+            },
+            {
+              "text": "Je l'éloigne de ma tête pour être plus à l'aise",
+              "answer": false
+            },
+            {
+              "text": "Il doit toucher l'arrière de ma tête",
+              "answer": true
+            }
+          ]
         }
       ]
     },

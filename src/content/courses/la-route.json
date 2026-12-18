@@ -1010,6 +1010,32 @@
             "ref": "exemples-brouillard-feux",
             "alt": "Vue de dessus : dans le brouillard dense, la visibilité est limitée à environ 50 mètres autour de la voiture bleue ; elle allume ses feux antibrouillard et réduit sa vitesse, et on ne distingue plus du véhicule qui la précède que ses feux arrière."
           }
+        },
+        {
+          "id": "la-route.2.16",
+          "type": "split",
+          "prompt": "Je roule vite sur une route dégagée. Quels effets la vitesse a-t-elle sur moi ?",
+          "explanation": "À grande vitesse, la vision se limite à une vision centrale de la route : je repère moins bien ce qui arrive sur les côtés. De plus, rouler vite fatigue et stresse, ce qui fait baisser ma vigilance.",
+          "source": {
+            "url": "https://www.securite-routiere.gouv.fr/sites/default/files/2024-01/sr_vitesse_depliant_2023_bd.pdf",
+            "date": "2023-03-01",
+            "ref": "Sécurité routière, La vitesse : connaissez-vous ses effets et ses risques ? (mars 2023)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Plus ma vitesse augmente, plus mon champ visuel se réduit",
+              "answer": true
+            },
+            {
+              "text": "À grande vitesse, je vois aussi bien sur les côtés qu'à l'arrêt",
+              "answer": false
+            },
+            {
+              "text": "Rouler vite me fatigue davantage, car mon cerveau doit traiter beaucoup d'informations en très peu de temps",
+              "answer": true
+            }
+          ]
         }
       ]
     },

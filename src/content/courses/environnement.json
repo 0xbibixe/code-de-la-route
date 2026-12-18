@@ -1593,6 +1593,58 @@
             1,
             2
           ]
+        },
+        {
+          "id": "environnement.4.19",
+          "type": "split",
+          "prompt": "Ma ville propose un service d'autopartage. À ce sujet :",
+          "explanation": "L'autopartage met une flotte de véhicules à disposition d'abonnés, sans conducteur, le temps d'un trajet : c'est une alternative à la voiture personnelle. Voyager à plusieurs dans un même véhicule, c'est du covoiturage.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039787287",
+            "date": "2019-12-27",
+            "ref": "Code des transports L1231-14",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Des véhicules sont mis à disposition d'abonnés, qui conduisent sans chauffeur pour un trajet de leur choix et une durée limitée",
+              "answer": true
+            },
+            {
+              "text": "C'est le fait de voyager à plusieurs dans la voiture d'un particulier sur un même trajet",
+              "answer": false
+            },
+            {
+              "text": "Une collectivité peut attribuer un label « autopartage » à des véhicules répondant à des critères techniques",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.20",
+          "type": "split",
+          "prompt": "Pour un trajet de quelques kilomètres en ville, je pense à la pollution et à ma santé :",
+          "explanation": "Le trafic routier pèse sur la qualité de l'air, et à vélo je suis 2 à 3 fois moins exposé aux polluants qu'en voiture dans les bouchons. Marcher ou pédaler un peu chaque jour protège en plus ma santé.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Les émissions de dioxyde d'azote, liées principalement au trafic routier, sont responsables d'environ 7 000 décès par an",
+              "answer": true
+            },
+            {
+              "text": "Dans les embouteillages, un cycliste est plus exposé aux polluants qu'un automobiliste",
+              "answer": false
+            },
+            {
+              "text": "30 minutes de marche ou de vélo par jour réduisent d'environ 30 % le risque de maladies cardiovasculaires ou de diabète",
+              "answer": true
+            }
+          ]
         }
       ]
     },
