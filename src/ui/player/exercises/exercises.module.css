@@ -141,6 +141,18 @@
 .tfOption { min-height: 88px; justify-content: center; flex-direction: column; text-align: center; font-weight: 700; font-size: 1.25rem; gap: var(--space-2, 8px); }
 .tfOption .optionText { flex: none; }
 
+/* Split (exam layout): one statement per row, Oui / Non under it */
+.splitPart {
+  margin: 0 0 var(--space-4, 16px);
+  padding: var(--space-3, 12px);
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: var(--radius-md, 16px);
+  background: var(--color-surface, #fff);
+}
+.splitText { margin: 0 0 var(--space-3, 12px); font-weight: 700; font-size: 1.0625rem; line-height: 1.35; color: var(--color-text, #1c1b22); }
+.splitPart .tfOption { min-height: 56px; flex-direction: row; justify-content: flex-start; gap: var(--space-3, 12px); font-size: 1.0625rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.splitPart .tfOption[data-state='selected'] { border-width: 3px; font-weight: 800; }
+
 /* Fill in the blank */
 .slot {
   display: inline-block;

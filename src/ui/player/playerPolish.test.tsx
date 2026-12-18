@@ -13,7 +13,7 @@ import { Sheet } from './Sheet';
 import { QuestionMedia } from './QuestionMedia';
 import { answerRight, answerWrong, clickContinue } from './testHelpers';
 
-const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
 const setup = (questions: Question[]) =>
   render(
     <MemoryRouter>
@@ -68,9 +68,9 @@ describe('FeedbackBar polish', () => {
     expect(screen.getByTestId('verdict-icon').className).not.toMatch(/verdictBounce/);
   });
 
-  it('check button reads Vérifier and is disabled until something is selected', () => {
+  it('check button reads Valider and is disabled until something is selected', () => {
     render(<FeedbackBar {...base} verdict="idle" canCheck={false} />);
-    expect(screen.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Valider' })).toBeDisabled();
   });
 });
 

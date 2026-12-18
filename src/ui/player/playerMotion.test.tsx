@@ -15,7 +15,7 @@ const setup = (questions: Question[] = shortSession) =>
       <LessonPlayer course={demoCourse} lesson={demoLesson} questions={questions} />
     </MemoryRouter>,
   );
-const check = () => fireEvent.click(screen.getByRole('button', { name: 'Vérifier' }));
+const check = () => fireEvent.click(screen.getByRole('button', { name: 'Valider' }));
 const next = clickContinue;
 const reduce = (reducedMotion: boolean) =>
   useLearner.setState((s) => ({ settings: { ...s.settings, sound: false, reducedMotion } }));

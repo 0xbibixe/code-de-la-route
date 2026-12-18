@@ -1,7 +1,10 @@
 import type { Question } from '../content/schema';
 
-/** multi answers are the ticked choice indexes (any order); order answers are item texts. */
-export type Answer = number | boolean | number[] | string[] | Record<string, string>;
+/**
+ * multi answers are the ticked choice indexes (any order); order answers are item texts;
+ * split answers are one Oui (true) / Non (false) per statement, in order.
+ */
+export type Answer = number | boolean | number[] | string[] | boolean[] | Record<string, string>;
 
 const isPlainRecord = (a: Answer): a is Record<string, string> =>
   typeof a === 'object' && a !== null && !Array.isArray(a);
@@ -26,6 +29,12 @@ export function gradeAnswer(q: Question, a: Answer): boolean {
     case 'order':
       return (
         Array.isArray(a) && a.length === q.items.length && a.every((item, i) => item === q.items[i])
+      );
+    case 'split':
+      return (
+        Array.isArray(a) &&
+        a.length === q.parts.length &&
+        a.every((v, i) => typeof v === 'boolean' && v === q.parts[i]?.answer)
       );
     case 'match': {
       if (!isPlainRecord(a)) return false;

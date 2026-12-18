@@ -19,7 +19,10 @@ export type IconName =
   | 'clock'
   | 'book'
   | 'medal'
-  | 'play';
+  | 'play'
+  | 'speaker'
+  | 'stop'
+  | 'close';
 
 /** Stroke icons drawn on a 24px grid; decorative by default (aria-hidden). */
 const PATHS: Record<IconName, string> = {
@@ -43,9 +46,12 @@ const PATHS: Record<IconName, string> = {
   book: 'M5 4.5h9a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3zM17 7.5h2V20M8 17h9',
   medal: 'M8 3h8l-2 6h-4zM12 21a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 13.5l.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z',
   play: 'M8 5v14l11-7z',
+  speaker: 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
+  stop: 'M7 7h10v10H7z',
+  close: 'M6 6l12 12M18 6L6 18',
 };
 
-const FILLED: ReadonlySet<IconName> = new Set(['flame', 'heart', 'bolt', 'star', 'play']);
+const FILLED: ReadonlySet<IconName> = new Set(['flame', 'heart', 'bolt', 'star', 'play', 'stop']);
 
 interface IconProps extends SVGProps<SVGSVGElement> {
   name: IconName;

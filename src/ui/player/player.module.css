@@ -128,6 +128,23 @@
   color: var(--color-text-muted, #5d5a66);
 }
 
+.kindRow { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2, 8px); }
+.kindRow .kind { margin-bottom: var(--space-2, 8px); }
+.listen {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 var(--space-2, 8px);
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: 999px;
+  background: var(--color-surface, #fff);
+  color: var(--color-text, #1c1b22);
+  cursor: pointer;
+}
+.listen:focus-visible { outline: 3px solid var(--color-focus, #2563eb); outline-offset: 2px; }
+
 /* Feedback bar */
 .bar {
   position: sticky;
@@ -321,3 +338,13 @@
   .bar .verdictMascot { display: none; }
   .verdict { max-height: 32dvh; }
 }
+
+/* Correction recap: "Tes réponses : A, C" and the wrong lines of a split question */
+.recap { margin: var(--space-1, 4px) 0 0; font-size: 0.9375rem; color: var(--color-text, #1c1b22); }
+.wrongLines { margin: var(--space-1, 4px) 0 0; padding-left: 1.1em; font-size: 0.9375rem; line-height: 1.45; color: var(--color-text, #1c1b22); }
+.wrongLines li { overflow-wrap: anywhere; margin-top: 2px; }
+
+/* Speaker button: disabled look when the device has no speech engine, strong look while reading */
+.listen[aria-disabled='true'] { opacity: 0.45; cursor: not-allowed; }
+.listen[data-speaking] { background: var(--color-primary, #1cb0f6); border-color: var(--color-primary, #1cb0f6); color: var(--color-on-primary, #fff); }
+.listen { width: 48px; height: 48px; }

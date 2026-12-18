@@ -19,7 +19,7 @@ export interface ExamRun {
 
 const isAnswer = (v: unknown): boolean => {
   if (v === null || typeof v === 'number' || typeof v === 'boolean') return true;
-  if (Array.isArray(v)) return v.every((x) => typeof x === 'number') || v.every((x) => typeof x === 'string');
+  if (Array.isArray(v)) return v.every((x) => typeof x === 'number') || v.every((x) => typeof x === 'string') || v.every((x) => typeof x === 'boolean');
   return typeof v === 'object' && Object.values(v as Record<string, unknown>).every((x) => typeof x === 'string');
 };
 

@@ -19,7 +19,7 @@ export const MAX_SOURCE_AGE_YEARS = 5;
  */
 export const LAW_ARTICLE = /\b(articles?|art\.?)\s*[LRD]?\.?\s*\d|\b[LRD]\.?\s?\d{2,4}(-\d+)+/i;
 
-const QUESTION_TYPES = ['mcq', 'multi', 'truefalse', 'blank', 'order', 'match'] as const;
+const QUESTION_TYPES = ['mcq', 'multi', 'truefalse', 'blank', 'order', 'match', 'split'] as const;
 
 function parseOnly(argv: string[]): string[] | null {
   const i = argv.indexOf('--only');
@@ -44,6 +44,7 @@ export interface Row {
   blank: number | string;
   order: number | string;
   match: number | string;
+  split: number | string;
 }
 
 export interface Report {
@@ -52,7 +53,7 @@ export interface Report {
 }
 
 const dash = (slug: string, theme: number, status: string): Row => ({
-  slug, theme, lessons: status, questions: '-', media: '-', mcq: '-', multi: '-', truefalse: '-', blank: '-', order: '-', match: '-',
+  slug, theme, lessons: status, questions: '-', media: '-', mcq: '-', multi: '-', truefalse: '-', blank: '-', order: '-', match: '-', split: '-',
 });
 
 const subtractYears = (isoDate: string, years: number): string =>
@@ -85,6 +86,7 @@ function rowOf(course: Course): Row {
     blank: count('blank'),
     order: count('order'),
     match: count('match'),
+    split: count('split'),
   };
 }
 

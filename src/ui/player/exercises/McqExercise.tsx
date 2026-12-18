@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { Mcq } from '../../../content/schema';
 import styles from './exercises.module.css';
-import { arrowFocus, Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
+import { HINT_SINGLE } from '../questionToSpeech';
+import { arrowFocus, Hint, Keycap, OptionMark, optionState, useDigitKeys, type ExerciseProps } from './shared';
 
 export function McqExercise({ question, onAnswer, disabled }: ExerciseProps<Mcq>) {
   const [selected, setSelected] = useState<number | null>(null);
@@ -22,6 +23,7 @@ export function McqExercise({ question, onAnswer, disabled }: ExerciseProps<Mcq>
         </aside>
       ) : null}
       <h2 className={styles.prompt}>{question.prompt}</h2>
+      <Hint text={HINT_SINGLE} />
       <div className={styles.options} role="radiogroup" aria-label="Réponses possibles" onKeyDown={arrowFocus}>
         {question.choices.map((choice, i) => {
           const state = optionState(i, selected, question.answerIndex, disabled);

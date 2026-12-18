@@ -145,6 +145,22 @@ export const MatchSchema = z
     }
   });
 
+/**
+ * Official exam layout: one stem, then two or three statements each answered Oui / Non
+ * (on the exam: A/B for the first line, C/D for the second). Right only if every line is right.
+ */
+export const SplitSchema = z
+  .object({
+    ...base,
+    type: z.literal('split'),
+    parts: z.array(z.object({ text: nonEmpty, answer: z.boolean() })).min(2).max(3),
+  })
+  .superRefine((q, ctx) => {
+    if (hasDuplicates(q.parts.map((p) => p.text))) {
+      ctx.addIssue({ code: 'custom', path: ['parts'], message: 'affirmations en double' });
+    }
+  });
+
 export const QuestionSchema = z.discriminatedUnion('type', [
   McqSchema,
   MultiSchema,
@@ -152,6 +168,7 @@ export const QuestionSchema = z.discriminatedUnion('type', [
   BlankSchema,
   OrderSchema,
   MatchSchema,
+  SplitSchema,
 ]);
 
 export const LessonSchema = z.object({
@@ -182,6 +199,7 @@ export type TrueFalse = z.infer<typeof TrueFalseSchema>;
 export type Blank = z.infer<typeof BlankSchema>;
 export type Order = z.infer<typeof OrderSchema>;
 export type Match = z.infer<typeof MatchSchema>;
+export type Split = z.infer<typeof SplitSchema>;
 export type Question = z.infer<typeof QuestionSchema>;
 export type Lesson = z.infer<typeof LessonSchema>;
 export type Course = z.infer<typeof CourseSchema>;

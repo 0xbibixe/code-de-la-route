@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import type { Source } from '../../content/schema';
 import { Mascot } from '../components/Mascot';
+import type { AnswerRecap } from './answerRecap';
 import { COMBO_MIN } from './combo';
 import { frenchDate } from './examFormat';
 import styles from './player.module.css';
@@ -11,6 +12,8 @@ export interface FeedbackBarProps {
   verdict: Verdict;
   explanation: string;
   correctText: string;
+  /** What was answered, in exam letters, plus the wrong lines of a split question. */
+  recap?: AnswerRecap | null;
   /** Where the rule was read (shown under the explanation). */
   source?: Source;
   /** Consecutive right answers including this one (a flame chip shows from 3). */
@@ -23,7 +26,7 @@ export interface FeedbackBarProps {
   onContinue: () => void;
 }
 
-const TITLES = { correct: 'Bravo !', wrong: 'Pas tout à fait' } as const;
+const TITLES = { correct: 'Bonne réponse !', wrong: 'Mauvaise réponse' } as const;
 
 /** A "Continuer" tap this soon after the verdict is the second half of a double tap on "Valider". */
 export const CONTINUE_GUARD_MS = 300;
@@ -126,7 +129,19 @@ export function FeedbackBar(p: FeedbackBarProps) {
               </span>
               <div className={styles.verdictText} id={textId}>
                 <p className={styles.verdictTitle}>{TITLES[p.verdict as 'correct' | 'wrong']}</p>
-                {p.verdict === 'wrong' ? (
+                {p.recap ? (
+                  <p className={styles.recap} data-testid="answer-recap">
+                    Tes réponses : <strong>{p.recap.letters}</strong>
+                  </p>
+                ) : null}
+                {p.recap && p.recap.wrongLines.length > 0 ? (
+                  <ul className={styles.wrongLines} data-testid="wrong-lines">
+                    {p.recap.wrongLines.map((line) => (
+                      <li key={line}>{line}</li>
+                    ))}
+                  </ul>
+                ) : null}
+                {p.verdict === 'wrong' && !(p.recap && p.recap.wrongLines.length > 0) ? (
                   <p className={styles.solution}>
                     Bonne réponse : <strong>{p.correctText}</strong>
                   </p>
@@ -169,7 +184,7 @@ export function FeedbackBar(p: FeedbackBarProps) {
           </button>
         ) : (
           <button type="button" className={styles.primary} disabled={!p.canCheck} onClick={p.onCheck}>
-            Vérifier
+            Valider
           </button>
         )}
       </div>

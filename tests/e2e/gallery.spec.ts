@@ -28,7 +28,7 @@ for (const scheme of ['light', 'dark'] as const) {
     await page.getByRole('button', { name: 'Vrai ou faux' }).click();
     const demo = page.getByTestId('gallery-demo');
     await demo.getByRole('radio').first().click();
-    await demo.getByRole('button', { name: 'Vérifier' }).click();
+    await demo.getByRole('button', { name: 'Valider' }).click();
     await expect(demo.getByTestId('feedback-bar')).toHaveAttribute('data-state', /correct|wrong/);
 
     // Sign filter.

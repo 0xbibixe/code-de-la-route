@@ -6,9 +6,14 @@ import { MatchExercise } from './exercises/MatchExercise';
 import { McqExercise } from './exercises/McqExercise';
 import { MultiExercise } from './exercises/MultiExercise';
 import { OrderExercise } from './exercises/OrderExercise';
+import { SplitExercise } from './exercises/SplitExercise';
 import { TrueFalseExercise } from './exercises/TrueFalseExercise';
 import styles from './player.module.css';
 import { QuestionMedia } from './QuestionMedia';
+import { RATE_DEFAULT, clampRate } from './speak';
+import { useLearner } from '../../store/useLearner';
+import { Icon } from '../components/Icon';
+import { useQuestionSpeech } from './useQuestionSpeech';
 
 export interface ExerciseFrameProps {
   question: Question;
@@ -32,6 +37,8 @@ function renderExercise({ question, onAnswer, disabled }: ExerciseFrameProps) {
       return <OrderExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
     case 'match':
       return <MatchExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
+    case 'split':
+      return <SplitExercise question={question} onAnswer={onAnswer} disabled={disabled} />;
   }
 }
 
@@ -42,18 +49,48 @@ const KIND_LABEL: Record<Question['type'], string> = {
   blank: 'Complétez la phrase',
   order: 'Remettez dans l’ordre',
   match: 'Associez les paires',
+  split: 'Oui ou non, pour chaque affirmation',
 };
 
-/** Wraps one exercise: kind label, entrance focus for screen readers. Re-mount (key) per question. */
+/** Speaker button of the question header: reads the question, becomes "stop" while reading. */
+function ListenButton({ question, autoRead }: { question: Question; autoRead: boolean }) {
+  const rate = useLearner((s) => clampRate(s.settings.speechRate ?? RATE_DEFAULT));
+  const autoOn = useLearner((s) => s.settings.autoRead ?? false) && autoRead;
+  const { supported, speaking, toggle } = useQuestionSpeech(question, rate, autoOn);
+  const label = speaking ? 'Arrêter la lecture' : 'Écouter la question';
+  const title = supported ? label : 'Lecture audio indisponible sur cet appareil';
+  return (
+    <button
+      type="button"
+      className={styles.listen}
+      aria-label={supported ? label : 'Écouter la question (indisponible sur cet appareil)'}
+      aria-pressed={supported ? speaking : undefined}
+      aria-disabled={!supported || undefined}
+      title={title}
+      data-testid="listen-button"
+      data-speaking={speaking || undefined}
+      onClick={supported ? toggle : undefined}
+    >
+      <Icon name={speaking ? 'stop' : 'speaker'} size={22} />
+    </button>
+  );
+}
+
+/** Wraps one exercise: kind label, audio button, media, entrance focus for screen readers. Re-mount (key) per question. */
 export function ExerciseFrame(props: ExerciseFrameProps) {
   const ref = useRef<HTMLElement>(null);
+  const isGallery = props.autoFocus === false;
   useEffect(() => {
-    if (props.autoFocus !== false) ref.current?.focus({ preventScroll: true });
+    if (!isGallery) ref.current?.focus({ preventScroll: true });
     // Mount-only: the focus jump belongs to the entrance of a question.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   return (
     <section ref={ref} tabIndex={-1} className={styles.frame} aria-label={KIND_LABEL[props.question.type]}>
-      <p className={styles.kind}>{KIND_LABEL[props.question.type]}</p>
+      <div className={styles.kindRow}>
+        <p className={styles.kind}>{KIND_LABEL[props.question.type]}</p>
+        <ListenButton question={props.question} autoRead={!isGallery} />
+      </div>
       {props.question.media ? <QuestionMedia media={props.question.media} /> : null}
       {renderExercise(props)}
     </section>
@@ -75,5 +112,12 @@ export function correctAnswerText(q: Question): string {
       return q.items.map((item, i) => `${i + 1}. ${item}`).join('  ');
     case 'match':
       return q.pairs.map((p) => `${p.left} = ${p.right}`).join(' ; ');
+    case 'split':
+      return splitAnswerText(q.parts.map((p) => p.text), q.parts.map((p) => p.answer));
   }
+}
+
+/** "statement : Oui ; statement : Non" for a split question (solution or given answer). */
+export function splitAnswerText(texts: readonly string[], answers: readonly boolean[]): string {
+  return texts.map((t, i) => `${t} : ${answers[i] ? 'Oui' : 'Non'}`).join(' ; ');
 }

@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { Multi } from '../../../content/schema';
 import styles from './exercises.module.css';
-import { OptionMark, useDigitKeys, type ExerciseProps, type OptionState } from './shared';
+import { HINT_MULTI } from '../questionToSpeech';
+import { Hint, OptionMark, useDigitKeys, type ExerciseProps, type OptionState } from './shared';
 
 /** Graded look of one box: ticked right = correct, ticked wrong = wrong, missed right = correct. */
 export function multiOptionState(
@@ -32,7 +33,7 @@ export function MultiExercise({ question, onAnswer, disabled }: ExerciseProps<Mu
   return (
     <div>
       <h2 className={styles.prompt}>{question.prompt}</h2>
-      <p className={styles.hint}>Plusieurs réponses possibles : cochez toutes les bonnes réponses.</p>
+      <Hint text={HINT_MULTI} />
       <div className={styles.options} role="group" aria-label="Réponses possibles">
         {question.choices.map((choice, i) => {
           const state = multiOptionState(i, ticked, question.answerIndexes, disabled);

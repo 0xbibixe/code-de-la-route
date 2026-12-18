@@ -10,6 +10,10 @@ export interface LearnerSettings {
   reducedMotion: boolean;
   /** Seconds per question in a mock exam, 0 = no timer; absent = EXAM_SECONDS_PER_QUESTION. */
   examSeconds?: ExamSeconds;
+  /** Reading speed of the question voice (0.9 to 1.1); absent = 1. */
+  speechRate?: number;
+  /** Read each new question aloud as it appears; absent = off. */
+  autoRead?: boolean;
 }
 
 /** `score` is the ratio correct/total in 0..1 (1 = perfect lesson). */

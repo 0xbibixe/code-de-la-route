@@ -28,7 +28,7 @@ describe('gallery page', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Vrai ou faux' }));
     const demo = screen.getByTestId('gallery-demo');
     fireEvent.click(within(demo).getAllByRole('radio')[0] as HTMLElement);
-    fireEvent.click(within(demo).getByRole('button', { name: 'Vérifier' }));
+    fireEvent.click(within(demo).getByRole('button', { name: 'Valider' }));
     expect(within(demo).getByTestId('feedback-bar').getAttribute('data-state')).toMatch(/correct|wrong/);
     expect(within(demo).getByRole('button', { name: 'Continuer' })).toBeInTheDocument();
     expect(snapshot()).toBe(before);

@@ -32,6 +32,7 @@ const KIND_TYPE: Record<string, Question['type']> = {
   'Complétez la phrase': 'blank',
   'Remettez dans l’ordre': 'order',
   'Associez les paires': 'match',
+  'Oui ou non, pour chaque affirmation': 'split',
 };
 export const EXERCISE_FRAME = Object.keys(KIND_TYPE)
   .map((label) => `section[aria-label="${label}"]`)
@@ -52,6 +53,8 @@ const textsOf = (q: Question): string[] => {
       return [...prompt, ...q.pairs.flatMap((p) => [p.left, p.right])];
     case 'truefalse':
       return prompt;
+    case 'split':
+      return [...prompt, ...q.parts.map((p) => p.text)];
   }
 };
 
@@ -94,6 +97,13 @@ export async function answer(frame: Locator, q: Question, right: boolean): Promi
         await frame.getByRole('button', { name: `Définition : ${p.right}`, exact: true }).click();
       }
       return;
+    case 'split':
+      for (const [i, p] of q.parts.entries()) {
+        // Wrong: flip only the first statement.
+        const say = right || i > 0 ? p.answer : !p.answer;
+        await frame.getByRole('radiogroup', { name: p.text, exact: true }).getByRole('radio', { name: say ? /Oui/ : /Non/ }).click();
+      }
+      return;
   }
 }
 
@@ -129,7 +139,7 @@ export async function playSession(page: Page, pool: readonly Question[], opts: P
     const right = opts.decide?.(q, step) ?? true;
     await answer(frame, q, right);
     played.push({ question: q, right });
-    await feedback.getByRole('button', { name: 'Vérifier', exact: true }).click();
+    await feedback.getByRole('button', { name: 'Valider', exact: true }).click();
     await opts.inspect?.(q, 'feedback');
     if (await heartsSheet.isVisible()) {
       await (opts.onHeartsSheet ?? ((p) => p.getByRole('button', { name: 'Continuer quand même' }).click()))(page);

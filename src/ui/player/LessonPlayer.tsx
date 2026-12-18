@@ -8,6 +8,7 @@ import { useLearner } from '../../store/useLearner';
 import { coursePath, HOME } from './routes';
 import { COMBO_MIN, isComboMilestone, nextCombo } from './combo';
 import { StateCard } from './StateCard';
+import { answerRecap } from './answerRecap';
 import { correctAnswerText, ExerciseFrame } from './ExerciseFrame';
 import { FeedbackBar } from './FeedbackBar';
 import { useReducedMotion } from './motion';
@@ -180,6 +181,7 @@ function Session(props: LessonPlayerProps & { onRetry: () => void }) {
         verdict={verdict}
         explanation={s.item.question.explanation}
         correctText={correctAnswerText(s.item.question)}
+        recap={checked ? answerRecap(s.item.question, s.pending) : null}
         source={s.item.question.source}
         combo={combo}
         milestone={milestone}

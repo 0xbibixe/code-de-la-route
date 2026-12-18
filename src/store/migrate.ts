@@ -107,6 +107,17 @@ function fieldParser(onLoss: () => void) {
     if (found === undefined) onLoss();
     return found === undefined ? {} : { examSeconds: found };
   };
+  const speechRate = (v: unknown): Pick<LearnerState['settings'], 'speechRate'> => {
+    if (v === undefined) return {};
+    const ok = typeof v === 'number' && v >= 0.9 && v <= 1.1;
+    if (!ok) onLoss();
+    return ok ? { speechRate: v } : {};
+  };
+  const autoRead = (v: unknown): Pick<LearnerState['settings'], 'autoRead'> => {
+    if (v === undefined) return {};
+    if (typeof v !== 'boolean') onLoss();
+    return typeof v === 'boolean' ? { autoRead: v } : {};
+  };
   const settings = z.unknown().transform((v): LearnerState['settings'] => {
     const raw = isRecord(v) ? v : {};
     if (!isRecord(v)) onLoss();
@@ -115,6 +126,8 @@ function fieldParser(onLoss: () => void) {
       sound: field(z.boolean(), fresh.settings.sound).parse(raw.sound),
       reducedMotion: field(z.boolean(), fresh.settings.reducedMotion).parse(raw.reducedMotion),
       ...examSeconds(raw.examSeconds),
+      ...speechRate(raw.speechRate),
+      ...autoRead(raw.autoRead),
     };
   });
   /** Additive onboarding profile: absent is not a loss, an unusable value is dropped. */

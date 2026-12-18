@@ -52,6 +52,15 @@ export function arrowFocus(e: ReactKeyEvent<HTMLElement>): void {
   items[(at + (forward ? 1 : -1) + items.length) % items.length]?.focus();
 }
 
+/** Exam-style instruction under the prompt, in parentheses ("(Une réponse possible)"). */
+export function Hint({ text }: { text: string }) {
+  return (
+    <p className={styles.hint} data-testid="question-hint">
+      {`(${text})`}
+    </p>
+  );
+}
+
 export function Keycap({ n }: { n: number }) {
   return (
     <span className={styles.keycap} aria-hidden="true">

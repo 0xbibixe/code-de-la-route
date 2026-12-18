@@ -74,3 +74,49 @@
   font-weight: 800;
 }
 .placeholderText { font-size: 0.9375rem; }
+
+/* Zoom to full screen (magnifier button, like exam apps) */
+.mediaBox { position: relative; width: 100%; display: grid; justify-items: center; }
+.zoomButton {
+  position: absolute;
+  top: var(--space-2, 8px);
+  right: var(--space-2, 8px);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: 999px;
+  background: var(--color-surface, #fff);
+  color: var(--color-text, #1c1b22);
+  cursor: pointer;
+  opacity: 0.94;
+}
+.zoomButton:focus-visible, .zoomClose:focus-visible { outline: 3px solid var(--color-focus, #1cb0f6); outline-offset: 2px; }
+.zoomScrim {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4, 16px);
+  background: color-mix(in srgb, #000 88%, transparent);
+}
+.zoomClose {
+  position: absolute;
+  top: max(var(--space-3, 12px), env(safe-area-inset-top));
+  right: var(--space-3, 12px);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--color-border, #d9d5cb);
+  border-radius: 999px;
+  background: var(--color-surface, #fff);
+  color: var(--color-text, #1c1b22);
+  cursor: pointer;
+}
+.zoomBody { width: min(100%, 720px); max-height: 100%; display: grid; justify-items: center; }
+.zoomBody .sign { width: min(90vw, 480px); max-height: 80vh; background: #fff; border-radius: var(--radius-md, 16px); }
+.zoomBody .scene, .zoomBody .clip { max-height: 80vh; }
+@media (prefers-reduced-motion: reduce) { .zoomButton { transition: none; } }

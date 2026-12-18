@@ -24,6 +24,9 @@ export function givenAnswerText(q: Question, a: Answer | null): string {
     const picked = (a as number[]).map((i) => q.choices[i] ?? '').filter(Boolean);
     return picked.length > 0 ? picked.join(' ; ') : 'Aucune case cochée';
   }
+  if (q.type === 'split' && Array.isArray(a)) {
+    return q.parts.map((p, i) => `${p.text} : ${a[i] === true ? 'Oui' : a[i] === false ? 'Non' : '?'}`).join(' ; ');
+  }
   if (q.type === 'order' && Array.isArray(a)) return (a as string[]).map((t, i) => `${i + 1}. ${t}`).join('  ');
   if (q.type === 'match' && typeof a === 'object' && !Array.isArray(a)) {
     return Object.entries(a as Record<string, string>).map(([l, r]) => `${l} = ${r}`).join(' ; ');

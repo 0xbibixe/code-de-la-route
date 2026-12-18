@@ -18,6 +18,12 @@ const EXAM_TIMERS: readonly ChoiceOption<ExamSeconds>[] = EXAM_SECONDS_CHOICES.m
   label: v === 0 ? 'Illimité' : `${v} s`,
 }));
 
+const SPEECH_RATES: readonly ChoiceOption<number>[] = [
+  { value: 0.9, label: 'Lente' },
+  { value: 1, label: 'Normale' },
+  { value: 1.1, label: 'Rapide' },
+];
+
 const THEMES: readonly ChoiceOption<ThemeChoice>[] = [
   { value: 'auto', label: 'Auto' },
   { value: 'clair', label: 'Clair' },
@@ -104,6 +110,27 @@ export default function Settings() {
           onChange={(v) => updateSettings({ reducedMotion: v })}
         />
         <ChoiceGroup legend="Thème" options={THEMES} value={theme} onChange={chooseTheme} />
+      </Card>
+
+      <Card aria-labelledby="set-audio">
+        <h2 id="set-audio" className="section-title">
+          Lecture audio
+        </h2>
+        <p className="muted small">
+          La voix française de ton appareil lit la question, ses affirmations et ses réponses. Fonctionne hors ligne.
+        </p>
+        <Switch
+          label="Lecture audio automatique des questions"
+          description="Lit chaque nouvelle question dès qu’elle s’affiche."
+          checked={settings.autoRead ?? false}
+          onChange={(v) => updateSettings({ autoRead: v })}
+        />
+        <ChoiceGroup
+          legend="Vitesse de lecture"
+          options={SPEECH_RATES}
+          value={settings.speechRate ?? 1}
+          onChange={(v) => updateSettings({ speechRate: v })}
+        />
       </Card>
 
       <Card tone="sunk" aria-labelledby="set-data">
