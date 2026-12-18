@@ -52,8 +52,8 @@
         },
         {
           "id": "environnement.0.3",
-          "type": "multi",
-          "prompt": "Parmi ces véhicules, lesquels peuvent recevoir une vignette Crit'Air ?",
+          "type": "split",
+          "prompt": "Cette rue compte une voiture, un scooter, un camion et un vélo sans moteur. Chacun peut-il recevoir une vignette Crit'Air ?",
           "explanation": "Le certificat qualité de l'air concerne les véhicules à moteur des catégories M, N et L : voitures, utilitaires, motos, scooters, poids lourds (R318-2, Service-Public F33371). Un vélo sans moteur n'est pas concerné.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621562",
@@ -61,22 +61,25 @@
             "ref": "Code de la route R318-2",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Une voiture particulière",
-            "Un scooter",
-            "Un poids lourd",
-            "Un vélo sans moteur"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
-          ],
           "media": {
             "kind": "scene",
             "ref": "environnement-vehicules-critair",
             "alt": "Vue de dessus : une voiture, un scooter, un camion et un vélo stationnés en file au bord d'une rue."
-          }
+          },
+          "parts": [
+            {
+              "text": "Le scooter",
+              "answer": true
+            },
+            {
+              "text": "Le camion",
+              "answer": true
+            },
+            {
+              "text": "Le vélo sans moteur",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "environnement.0.4",
@@ -125,8 +128,8 @@
         },
         {
           "id": "environnement.0.6",
-          "type": "multi",
-          "prompt": "Sur quels éléments repose le classement d'un véhicule pour la vignette Crit'Air ?",
+          "type": "split",
+          "prompt": "Pour classer un véhicule au Crit'Air, on tient compte :",
           "explanation": "Le classement tient compte notamment de la catégorie, de la motorisation et des normes applicables à la date de réception ou de première immatriculation (R318-2).",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621562",
@@ -134,16 +137,19 @@
             "ref": "Code de la route R318-2",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Sa motorisation (essence, diesel, électrique...)",
-            "Sa catégorie (voiture, utilitaire, deux-roues...)",
-            "La norme technique applicable ou sa date de première immatriculation",
-            "La couleur de sa carrosserie"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
+          "parts": [
+            {
+              "text": "de sa motorisation (essence, diesel, électrique...)",
+              "answer": true
+            },
+            {
+              "text": "de la couleur de sa carrosserie",
+              "answer": false
+            },
+            {
+              "text": "de la norme technique applicable ou de sa date de première immatriculation",
+              "answer": true
+            }
           ]
         },
         {
@@ -177,6 +183,59 @@
             "payée chaque année"
           ],
           "answerIndex": 0
+        },
+        {
+          "id": "environnement.0.9",
+          "type": "split",
+          "prompt": "Je dois coller les vignettes Crit'Air de ma voiture, de mon scooter et d'un vélo sans moteur. Qu'est-ce qui est exact ?",
+          "explanation": "Voiture, utilitaire ou poids lourd : vignette en bas à droite du pare-brise, côté lisible de l'extérieur ; deux ou trois roues : sur la fourche. Elle ne se transfère pas d'un pare-brise à un autre : chaque véhicule a la sienne.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+            "date": "2026-12-04",
+            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "environnement-vehicules-critair",
+            "alt": "Vue de dessus : une voiture, un scooter, un camion et un vélo stationnés en file au bord d'une rue."
+          },
+          "parts": [
+            {
+              "text": "Sur ma voiture, la vignette se colle à l'intérieur, en bas à droite du pare-brise",
+              "answer": true
+            },
+            {
+              "text": "Sur mon scooter, la vignette se fixe sur la fourche",
+              "answer": true
+            },
+            {
+              "text": "Je peux décoller la vignette de ma voiture pour la recoller sur le pare-brise de la suivante",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.0.10",
+          "type": "split",
+          "prompt": "À propos du classement d'un véhicule au Crit'Air :",
+          "explanation": "Les véhicules électriques et à hydrogène reçoivent la vignette verte : ce sont les moins polluants à l'usage. « Non classé » désigne au contraire les véhicules les plus anciens et polluants.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+            "date": "2026-12-04",
+            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Un véhicule électrique ou à hydrogène reçoit la vignette verte",
+              "answer": true
+            },
+            {
+              "text": "Un véhicule électrique doit tout de même acheter une vignette « non classé »",
+              "answer": false
+            }
+          ]
         }
       ]
     },
@@ -251,8 +310,8 @@
         },
         {
           "id": "environnement.1.3",
-          "type": "multi",
-          "prompt": "Quels véhicules reçoivent la vignette Crit'Air 1 violette ?",
+          "type": "split",
+          "prompt": "À propos de la vignette Crit'Air 1 (violette) :",
           "explanation": "La classe 1 (violette) regroupe les véhicules au gaz, les hybrides rechargeables et certaines essences Euro 5, 6 ou 7 immatriculées à partir de 2011. L'électrique reçoit la vignette verte (Service-Public F33371).",
           "source": {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
@@ -260,16 +319,19 @@
             "ref": "Service-Public F33371 (vignette Crit'Air)",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Un véhicule fonctionnant au gaz",
-            "Un hybride rechargeable",
-            "Une voiture essence Euro 5 ou 6 immatriculée à partir de 2011",
-            "Une voiture électrique"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
+          "parts": [
+            {
+              "text": "Un véhicule fonctionnant au gaz la reçoit",
+              "answer": true
+            },
+            {
+              "text": "Un hybride rechargeable la reçoit",
+              "answer": true
+            },
+            {
+              "text": "Une voiture électrique la reçoit",
+              "answer": false
+            }
           ]
         },
         {
@@ -365,6 +427,50 @@
             "verified": "2026-12-17"
           },
           "answer": false
+        },
+        {
+          "id": "environnement.1.9",
+          "type": "split",
+          "prompt": "Ma voiture diesel de norme Euro 6 a été immatriculée en 2016. Pour le Crit'Air :",
+          "explanation": "Un diesel Euro 5, 6 ou 7 immatriculé à partir de 2011 relève de la classe 2 (jaune). La violette (classe 1) est réservée notamment au gaz, aux hybrides rechargeables et à certaines essences récentes.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+            "date": "2026-12-04",
+            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Elle reçoit la vignette 2 (jaune)",
+              "answer": true
+            },
+            {
+              "text": "Elle reçoit la vignette 1 (violette), comme une essence récente",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.1.10",
+          "type": "split",
+          "prompt": "Je viens d'acheter une moto Euro 4 immatriculée en 2018. Qu'est-ce qui est exact ?",
+          "explanation": "Pour les motos, la vignette violette concerne les modèles récents (2017 et après, Euro 4 ou 5A). Comme pour les voitures, le classement des deux-roues à moteur thermique dépend de la norme et de la date.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+            "date": "2026-12-04",
+            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Elle peut recevoir la vignette violette (classe 1)",
+              "answer": true
+            },
+            {
+              "text": "Pour les deux-roues, le classement ne dépend jamais de la date d'immatriculation",
+              "answer": false
+            }
+          ]
         }
       ]
     },
@@ -424,8 +530,8 @@
         },
         {
           "id": "environnement.2.3",
-          "type": "mcq",
-          "prompt": "Un arrêté préfectoral de pic de pollution abaisse de 20 km/h la vitesse maximale. Sur une route normalement limitée à 110 km/h, quelle est la vitesse maximale autorisée ?",
+          "type": "split",
+          "prompt": "Un arrêté préfectoral de pic de pollution abaisse de 20 km/h la vitesse maximale. Sur une route normalement limitée à 110 km/h :",
           "explanation": "L'arrêté du 7 avril 2016 prévoit d'abaisser de 20 km/h les vitesses maximales dans la zone concernée, sans descendre sous 70 km/h : 110 devient 90.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032376671/",
@@ -433,18 +539,25 @@
             "ref": "Arrêté du 7 avril 2016, annexe ; Code de la route R411-19",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "100 km/h",
-            "90 km/h",
-            "80 km/h",
-            "70 km/h"
-          ],
-          "answerIndex": 1,
           "media": {
             "kind": "scene",
             "ref": "environnement-pic-vitesse",
             "alt": "Vue de dessus d'une route avec panneau à message variable indiquant pic de pollution et vitesse 90 ; des voitures roulent en file."
-          }
+          },
+          "parts": [
+            {
+              "text": "La vitesse maximale devient 90 km/h",
+              "answer": true
+            },
+            {
+              "text": "La vitesse maximale devient 100 km/h",
+              "answer": false
+            },
+            {
+              "text": "La limite peut descendre sous 70 km/h",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "environnement.2.4",
@@ -461,8 +574,8 @@
         },
         {
           "id": "environnement.2.5",
-          "type": "multi",
-          "prompt": "Un conducteur de voiture particulière ne respecte pas les restrictions décidées lors d'un pic de pollution. Quelles affirmations sont exactes ?",
+          "type": "split",
+          "prompt": "Un automobiliste ne respecte pas les restrictions décidées lors d'un pic de pollution.",
           "explanation": "R411-19 : contravention de 4e classe pour les catégories M2, M3, N2, N3 et de 3e classe pour M1, N1 ou L ; l'immobilisation peut être prescrite.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621583",
@@ -470,16 +583,19 @@
             "ref": "Code de la route R411-19",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Il est puni de l'amende de 3e classe",
-            "Son véhicule peut être immobilisé",
-            "Un camion ou un autocar encourt l'amende de 4e classe",
-            "Il ne risque rien s'il n'a pas vu l'annonce"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
+          "parts": [
+            {
+              "text": "Il encourt l'amende de 3e classe",
+              "answer": true
+            },
+            {
+              "text": "Son véhicule peut être immobilisé",
+              "answer": true
+            },
+            {
+              "text": "Un camion encourt la même amende de 3e classe",
+              "answer": false
+            }
           ]
         },
         {
@@ -516,8 +632,8 @@
         },
         {
           "id": "environnement.2.8",
-          "type": "multi",
-          "prompt": "Sur l'autoroute, un panneau lumineux indique une réduction de vitesse liée à un pic de pollution. Que devez-vous faire ?",
+          "type": "split",
+          "prompt": "Sur l'autoroute, un portique affiche une réduction de vitesse liée à un pic de pollution.",
           "explanation": "Une réduction de vitesse décidée par le préfet et signalée est une mesure obligatoire (R411-19) : l'ignorer expose à une sanction.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621583",
@@ -525,21 +641,114 @@
             "ref": "Code de la route R411-19",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Respecter la vitesse indiquée",
-            "Considérer que c'est une simple recommandation",
-            "Je risque une sanction si je dépasse la vitesse indiquée",
-            "Penser que seuls les poids lourds sont concernés"
-          ],
-          "answerIndexes": [
-            0,
-            2
-          ],
           "media": {
             "kind": "scene",
             "ref": "environnement-pic-panneau",
             "alt": "Vue de dessus d'une autoroute avec portique affichant 90 et mention Pollution ; les véhicules ralentissent."
-          }
+          },
+          "parts": [
+            {
+              "text": "Je dois respecter la vitesse indiquée",
+              "answer": true
+            },
+            {
+              "text": "C'est une simple recommandation",
+              "answer": false
+            },
+            {
+              "text": "Seuls les poids lourds sont concernés",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.2.9",
+          "type": "split",
+          "prompt": "Le préfet décide une circulation différenciée lors d'un épisode de pollution. Qu'est-ce qui est exact ?",
+          "explanation": "La vignette est obligatoire pour circuler en ZFE-m, mais aussi pendant une circulation différenciée décidée par le préfet lors d'un épisode de pollution.",
+          "source": {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371",
+            "date": "2026-12-04",
+            "ref": "Service-Public F33371 (vignette Crit'Air)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Ma vignette Crit'Air devient obligatoire pour circuler dans le périmètre",
+              "answer": true
+            },
+            {
+              "text": "La vignette Crit'Air ne sert que dans les zones à faibles émissions",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.2.10",
+          "type": "split",
+          "prompt": "Lors d'un pic de pollution, le préfet réduit de 20 km/h les vitesses maximales autorisées.",
+          "explanation": "L'abaissement est de 20 km/h sans descendre sous 70 km/h : 130 devient 110, mais 80 devient 70 et non 60 (arrêté du 7 avril 2016).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000032376671/",
+            "date": "2016-04-07",
+            "ref": "Arrêté du 7 avril 2016, annexe ; Code de la route R411-19",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Sur une autoroute limitée à 130 km/h, je dois rouler à 110 km/h au plus",
+              "answer": true
+            },
+            {
+              "text": "Sur une route limitée à 80 km/h, je dois rouler à 60 km/h au plus",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.2.11",
+          "type": "split",
+          "prompt": "Un pic de pollution fait l'objet de restrictions de circulation dans mon secteur.",
+          "explanation": "R411-19 punit aussi le fait de circuler dans le périmètre sans véhicule identifié. Scooter (catégorie L) : 3e classe ; autocar ou camion : 4e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621583",
+            "date": "2017-05-07",
+            "ref": "Code de la route R411-19",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Circuler dans le périmètre avec un véhicule non identifié par sa vignette peut être sanctionné",
+              "answer": true
+            },
+            {
+              "text": "Je ne suis sanctionné que si je roule dans le périmètre un jour interdit à mon numéro d'immatriculation",
+              "answer": false
+            },
+            {
+              "text": "Un scooter est puni de la même classe d'amende qu'un autocar",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.2.12",
+          "type": "mcq",
+          "prompt": "Avant de mettre en oeuvre des mesures de restriction de circulation pour une pointe de pollution, qui doit au minimum être informé ?",
+          "explanation": "R411-19 impose au minimum l'information des maires intéressés et, sauf réduction de vitesse signalée, un communiqué à la presse et aux radios ou télévisions au plus tard à 19 h la veille.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034621583",
+            "date": "2017-05-07",
+            "ref": "Code de la route R411-19",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Les maires intéressés",
+            "Les seuls conducteurs concernés par courrier",
+            "Les propriétaires de véhicules diesel",
+            "Aucune information préalable n'est exigée"
+          ],
+          "answerIndex": 0
         }
       ]
     },
@@ -612,8 +821,8 @@
         },
         {
           "id": "environnement.3.4",
-          "type": "multi",
-          "prompt": "Que prévoit le Code de la route à propos de l'échappement d'un véhicule à moteur ?",
+          "type": "split",
+          "prompt": "À propos de l'échappement d'un véhicule à moteur :",
           "explanation": "R318-3 : silencieux en bon état sans possibilité d'interruption par le conducteur, toute opération réduisant son efficacité interdite, pas de bruits gênants.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
@@ -621,22 +830,25 @@
             "ref": "Code de la route R318-3",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Il doit être muni d'un dispositif d'échappement silencieux en bon état",
-            "Toute opération supprimant ou réduisant l'efficacité du silencieux est interdite",
-            "Le véhicule ne doit pas émettre de bruits gênants pour les usagers ou les riverains",
-            "Le conducteur peut interrompre le silencieux pour plus de sportivité"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            2
+          "parts": [
+            {
+              "text": "Il doit être muni d'un dispositif d'échappement silencieux en bon état de fonctionnement",
+              "answer": true
+            },
+            {
+              "text": "Je peux rendre le silencieux interruptible pour un son plus sportif",
+              "answer": false
+            },
+            {
+              "text": "Il ne doit pas émettre de bruits gênants pour les usagers ou les riverains",
+              "answer": true
+            }
           ]
         },
         {
           "id": "environnement.3.5",
-          "type": "multi",
-          "prompt": "Lesquelles de ces infractions sont punies de l'amende de 4e classe ?",
+          "type": "split",
+          "prompt": "Quelles infractions sont punies de l'amende de 4e classe ?",
           "explanation": "R318-3 et R318-1 : 4e classe ; R318-2 III : 4e classe ; l'usage abusif de l'avertisseur (R416-1) relève de la 2e classe.",
           "source": {
             "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
@@ -644,16 +856,19 @@
             "ref": "Code de la route R318-3",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Supprimer l'efficacité du silencieux d'échappement",
-            "Émettre des fumées ou gaz odorants qui incommodent la population",
-            "Utiliser le klaxon sans nécessité",
-            "Apposer une vignette Crit'Air ne correspondant pas à son véhicule"
-          ],
-          "answerIndexes": [
-            0,
-            1,
-            3
+          "parts": [
+            {
+              "text": "Supprimer l'efficacité du silencieux d'échappement",
+              "answer": true
+            },
+            {
+              "text": "Utiliser le klaxon sans nécessité",
+              "answer": false
+            },
+            {
+              "text": "Apposer sur son véhicule une vignette Crit'Air qui ne lui correspond pas",
+              "answer": true
+            }
           ]
         },
         {
@@ -721,6 +936,229 @@
             "vente"
           ],
           "answerIndex": 0
+        },
+        {
+          "id": "environnement.3.9",
+          "type": "split",
+          "prompt": "Je circule en agglomération sur une voie limitée à 50 km/h. Qu'est-ce qui est exact ?",
+          "explanation": "R318-3 limite le bruit des véhicules sur les voies urbaines où la vitesse n'excède pas 50 km/h. Le contrevenant risque la 4e classe, et l'immobilisation peut être prescrite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
+            "date": "2022-01-04",
+            "ref": "Code de la route R318-3",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Le niveau sonore de mon véhicule est plafonné par un arrêté du ministre de l'Environnement",
+              "answer": true
+            },
+            {
+              "text": "Un bruit excessif de mon véhicule est puni de l'amende de 4e classe",
+              "answer": true
+            },
+            {
+              "text": "Mon véhicule ne peut jamais être immobilisé pour ce motif",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.3.10",
+          "type": "split",
+          "prompt": "Mon véhicule dégage des fumées épaisses et des gaz odorants qui incommodent les riverains.",
+          "explanation": "R318-1 interdit les fumées et les gaz toxiques, corrosifs ou odorants qui incommodent la population ou compromettent la santé publique : 4e classe, avec immobilisation possible.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023821569",
+            "date": "2011-04-06",
+            "ref": "Code de la route R318-1",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "C'est une infraction punie de l'amende de 4e classe",
+              "answer": true
+            },
+            {
+              "text": "Seules les fumées toxiques sont interdites, pas les gaz seulement odorants",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.3.11",
+          "type": "split",
+          "prompt": "Je roule hors agglomération et je dois avertir un autre usager.",
+          "explanation": "R416-1 : hors agglomération, l'avertisseur ne sert qu'aux avertissements nécessaires, le signal ne doit pas se prolonger plus qu'il n'est utile, et l'usage abusif relève de la 2e classe.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006842256",
+            "date": "2001-03-25",
+            "ref": "Code de la route R416-1",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "J'utilise l'avertisseur sonore seulement pour donner un avertissement nécessaire",
+              "answer": true
+            },
+            {
+              "text": "Je laisse le signal sonore durer aussi longtemps que je le souhaite",
+              "answer": false
+            },
+            {
+              "text": "L'usage abusif de l'avertisseur est puni de l'amende de 2e classe",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "environnement.3.12",
+          "type": "split",
+          "prompt": "Un garage me propose de supprimer le filtre à particules de ma voiture pour éviter une réparation.",
+          "explanation": "L318-3 vise celui qui réalise ou fait réaliser la suppression d'un dispositif antipollution, mais aussi celui qui en fait la propagande ou la publicité. Je ne peux donc pas me défausser sur le garagiste.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053619",
+            "date": "2023-01-25",
+            "ref": "Code de la route L318-3",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "environnement-fap-garage",
+            "alt": "Vue de dessus d'un atelier : un mécanicien propose de supprimer le dispositif antipollution d'une voiture."
+          },
+          "parts": [
+            {
+              "text": "Si je fais réaliser cette transformation, je suis moi aussi en infraction",
+              "answer": true
+            },
+            {
+              "text": "Seul le garagiste est puni",
+              "answer": false
+            },
+            {
+              "text": "Faire de la publicité pour de telles transformations est aussi puni",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "environnement.3.13",
+          "type": "split",
+          "prompt": "À propos des équipements d'un véhicule à moteur :",
+          "explanation": "R318-4 impose les dispositifs antiparasites radioélectriques ; le manquement est puni de la 4e classe, non de la 2e.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023821577",
+            "date": "2011-04-06",
+            "ref": "Code de la route R318-4",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Il doit être muni de dispositifs antiparasites radioélectriques",
+              "answer": true
+            },
+            {
+              "text": "Leur absence est punie de l'amende de 2e classe",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.3.14",
+          "type": "mcq",
+          "prompt": "Quel est le montant de l'amende forfaitaire pour avoir supprimé le dispositif antipollution d'un véhicule ?",
+          "explanation": "L318-3 prévoit 7 500 € d'amende, avec une amende forfaitaire de 200 € (150 € minorée, 450 € majorée).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053619",
+            "date": "2023-01-25",
+            "ref": "Code de la route L318-3",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "75 €",
+            "135 €",
+            "200 €",
+            "450 €"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "environnement.3.15",
+          "type": "truefalse",
+          "prompt": "Supprimer le dispositif antipollution d'un véhicule est un délit, et pas seulement une contravention.",
+          "explanation": "L318-3 parle expressément du délit de suppression d'un dispositif de maîtrise de la pollution : 7 500 € d'amende, avec possibilité d'une amende forfaitaire de 200 €.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053619",
+            "date": "2023-01-25",
+            "ref": "Code de la route L318-3",
+            "verified": "2026-12-17"
+          },
+          "answer": true
+        },
+        {
+          "id": "environnement.3.16",
+          "type": "truefalse",
+          "prompt": "Les constructeurs et vendeurs de véhicules doivent afficher, sur le lieu de vente, la consommation d'énergie et la classification du véhicule au regard de la pollution de l'air.",
+          "explanation": "L318-1 impose cet affichage pour que l'acheteur compare la consommation énergétique et la contribution du véhicule à la pollution atmosphérique.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785112",
+            "date": "2019-12-26",
+            "ref": "Code de la route L318-1",
+            "verified": "2026-12-17"
+          },
+          "answer": true
+        },
+        {
+          "id": "environnement.3.17",
+          "type": "mcq",
+          "prompt": "Sur une voie en agglomération limitée à 50 km/h, qui fixe le niveau d'émissions sonores maximal des véhicules à moteur ?",
+          "explanation": "R318-3 renvoie à un arrêté du ministre chargé de l'environnement, qui tient compte de la catégorie du véhicule, de sa date de mise en circulation et des vitesses autorisées.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
+            "date": "2022-01-04",
+            "ref": "Code de la route R318-3",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Le maire de la commune",
+            "Un arrêté du ministre chargé de l'environnement",
+            "Le préfet par arrêté local",
+            "Le constructeur du véhicule"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "environnement.3.18",
+          "type": "mcq",
+          "prompt": "Un véhicule émet des fumées ou des gaz odorants qui incommodent la population. Quelle amende encourt son conducteur ?",
+          "explanation": "R318-1 punit ces émissions de l'amende de 4e classe, et l'immobilisation du véhicule peut être prescrite.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023821569",
+            "date": "2011-04-06",
+            "ref": "Code de la route R318-1",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "1re classe",
+            "2e classe",
+            "3e classe",
+            "4e classe"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "id": "environnement.3.19",
+          "type": "truefalse",
+          "prompt": "Les véhicules à très faibles émissions peuvent bénéficier de conditions de circulation et de stationnement privilégiées.",
+          "explanation": "L318-1 le permet : l'autorité de police peut favoriser les véhicules à très faibles émissions, selon des critères fixés par décret.",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039785112",
+            "date": "2019-12-26",
+            "ref": "Code de la route L318-1",
+            "verified": "2026-12-17"
+          },
+          "answer": true
         }
       ]
     },
@@ -738,8 +1176,8 @@
       "questions": [
         {
           "id": "environnement.4.1",
-          "type": "mcq",
-          "prompt": "Vous approchez d'un feu rouge éloigné. Quelle conduite réduit le plus la consommation ?",
+          "type": "split",
+          "prompt": "Je m'approche d'un feu rouge encore éloigné. Quelle conduite réduit ma consommation ?",
           "explanation": "Anticiper pour une conduite sans à-coups : une conduite saccadée peut entraîner jusqu'à 20 % de surconsommation (ADEME).",
           "source": {
             "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
@@ -747,18 +1185,25 @@
             "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Accélérer puis freiner fort au dernier moment",
-            "Anticiper : lever le pied et ralentir progressivement, sans à-coups",
-            "Passer au point mort",
-            "Couper le moteur en roulant"
-          ],
-          "answerIndex": 1,
           "media": {
             "kind": "scene",
             "ref": "environnement-frein-moteur",
             "alt": "Vue de dessus : une voiture ralentit en douceur vers un feu rouge, sans feux de stop."
-          }
+          },
+          "parts": [
+            {
+              "text": "Je lève le pied et ralentis progressivement, sans à-coups",
+              "answer": true
+            },
+            {
+              "text": "J'accélère puis je freine fort au dernier moment",
+              "answer": false
+            },
+            {
+              "text": "Je passe au point mort pour économiser",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "environnement.4.2",
@@ -842,8 +1287,8 @@
         },
         {
           "id": "environnement.4.6",
-          "type": "multi",
-          "prompt": "Vous avez un coffre de toit vide sur votre voiture. Quelles affirmations sont exactes ?",
+          "type": "split",
+          "prompt": "Mon coffre de toit est resté monté sur ma voiture, mais il est vide.",
           "explanation": "Même vide, un coffre de toit ou un porte-vélo augmente la consommation de 10 à 20 % : il faut le retirer dès qu'il ne sert plus (ADEME).",
           "source": {
             "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
@@ -851,20 +1296,25 @@
             "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
             "verified": "2026-12-17"
           },
-          "choices": [
-            "Il augmente la consommation de carburant",
-            "Il faut le retirer quand il ne sert plus",
-            "Il n'a aucune incidence tant qu'il est vide"
-          ],
-          "answerIndexes": [
-            0,
-            1
-          ],
           "media": {
             "kind": "scene",
             "ref": "environnement-coffre-toit",
             "alt": "Vue de dessus : une voiture avec coffre de toit vide roule ; la consommation baisse quand le coffre est retiré."
-          }
+          },
+          "parts": [
+            {
+              "text": "Il augmente quand même ma consommation de carburant",
+              "answer": true
+            },
+            {
+              "text": "Je dois le retirer quand il ne sert plus",
+              "answer": true
+            },
+            {
+              "text": "Il n'a aucune incidence tant qu'il est vide",
+              "answer": false
+            }
+          ]
         },
         {
           "id": "environnement.4.7",
@@ -912,6 +1362,237 @@
             "N'a d'effet qu'en hiver"
           ],
           "answerIndex": 1
+        },
+        {
+          "id": "environnement.4.9",
+          "type": "split",
+          "prompt": "Je prévois un trajet de 500 km sur autoroute.",
+          "explanation": "Diminuer sa vitesse de 10 km/h sur autoroute permet d'économiser 1 à 3 litres sur 500 km (ADEME). La résistance de l'air augmente fortement avec la vitesse.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Rouler 10 km/h moins vite me fait économiser entre 1 et 3 litres de carburant",
+              "answer": true
+            },
+            {
+              "text": "Rouler plus vite fait baisser ma consommation car le trajet est plus court",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.10",
+          "type": "split",
+          "prompt": "J'attends devant un passage à niveau fermé, ou je suis arrêté pour plus de dix secondes.",
+          "explanation": "L'ADEME conseille de couper le moteur pour les arrêts supérieurs à 10 secondes : le redémarrage consomme moins que dix secondes de ralenti.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Je coupe le moteur pour économiser du carburant",
+              "answer": true
+            },
+            {
+              "text": "Je laisse tourner le moteur, car le redémarrage consomme toujours plus",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.11",
+          "type": "split",
+          "prompt": "À propos de l'entretien de mon véhicule :",
+          "explanation": "Un véhicule bien entretenu consomme moins : un filtre à air encrassé entraîne environ 3 % de consommation en plus (ADEME).",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Un filtre à air encrassé augmente la consommation d'environ 3 %",
+              "answer": true
+            },
+            {
+              "text": "L'état des filtres et de l'huile n'a aucune influence sur la consommation",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.12",
+          "type": "split",
+          "prompt": "Je dois changer les pneus de ma voiture.",
+          "explanation": "L'étiquette énergie des pneus renseigne notamment sur la résistance au roulement ; un pneu basse consommation fait économiser environ 5 % de carburant (ADEME).",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "L'étiquette énergie des pneus m'aide à choisir un modèle à basse consommation",
+              "answer": true
+            },
+            {
+              "text": "Des pneus à basse consommation permettent environ 5 % d'économies",
+              "answer": true
+            },
+            {
+              "text": "L'étiquette énergie ne concerne que le bruit de roulement",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.13",
+          "type": "split",
+          "prompt": "Je compare les consommations de deux voitures neuves.",
+          "explanation": "D'après l'ADEME, les SUV consomment en moyenne 11,5 % de plus que les berlines : masse et prise au vent plus élevées.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Les SUV consomment en moyenne plus que les berlines",
+              "answer": true
+            },
+            {
+              "text": "Le type de carrosserie n'a aucune influence sur la consommation",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.14",
+          "type": "split",
+          "prompt": "Pour un trajet de quelques kilomètres en ville :",
+          "explanation": "En ville, le vélo ou la marche peuvent rivaliser avec la voiture sur les petits trajets (ADEME), sans carburant ni émissions locales.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Le vélo peut être aussi rapide que la voiture",
+              "answer": true
+            },
+            {
+              "text": "La voiture est toujours la solution la plus économique",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.15",
+          "type": "split",
+          "prompt": "Pour mieux suivre ma consommation de carburant, je peux m'aider :",
+          "explanation": "Indicateur de consommation, régulateur, limiteur de vitesse et navigation sont des outils de suivi recommandés ; le coffre de toit, lui, augmente la consommation de 10 à 20 %.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "de l'indicateur de consommation du tableau de bord",
+              "answer": true
+            },
+            {
+              "text": "du régulateur ou du limiteur de vitesse",
+              "answer": true
+            },
+            {
+              "text": "d'un coffre de toit, qui améliore l'aérodynamisme",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.16",
+          "type": "split",
+          "prompt": "Avant de partir en vacances, je contrôle mes pneus. L'un d'eux est sous-gonflé de 0,5 bar.",
+          "explanation": "Un sous-gonflage de 0,3 bar augmente la consommation d'environ 1,2 % et de 0,5 bar d'environ 2,4 % (ADEME) : plus d'émissions de CO2 aussi.",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "environnement-depart-vacances",
+            "alt": "Vue de dessus : une famille prépare sa voiture, mesure les pneus et retire le coffre de toit avant de partir."
+          },
+          "parts": [
+            {
+              "text": "La consommation de carburant augmente d'environ 2,4 %",
+              "answer": true
+            },
+            {
+              "text": "Seule l'usure du pneu en souffre, pas la consommation",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.4.17",
+          "type": "mcq",
+          "prompt": "À partir de quelle durée d'arrêt l'ADEME conseille-t-elle de couper le moteur ?",
+          "explanation": "Au-delà de 10 secondes d'arrêt, couper le moteur consomme moins que de le laisser tourner (ADEME).",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Dès 2 secondes",
+            "Plus de 10 secondes",
+            "Plus de 2 minutes",
+            "Plus de 10 minutes"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "environnement.4.18",
+          "type": "multi",
+          "prompt": "Quels gestes d'entretien ou de choix de matériel réduisent la consommation ?",
+          "explanation": "Pneus bien gonflés, filtre à air propre et pneus basse consommation réduisent la consommation ; un coffre de toit, même vide, l'augmente de 10 à 20 % (ADEME).",
+          "source": {
+            "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=11504&preview=1",
+            "date": "2026-04-17",
+            "ref": "ADEME, Clés pour agir « Comment consommer moins de carburant ? » (avril 2026)",
+            "verified": "2026-12-17"
+          },
+          "choices": [
+            "Gonfler correctement les pneus",
+            "Remplacer un filtre à air encrassé",
+            "Choisir des pneus basse consommation",
+            "Laisser un coffre de toit monté toute l'année"
+          ],
+          "answerIndexes": [
+            0,
+            1,
+            2
+          ]
         }
       ]
     },
@@ -1089,6 +1770,63 @@
             "probable"
           ],
           "answerIndex": 0
+        },
+        {
+          "id": "environnement.5.9",
+          "type": "split",
+          "prompt": "Je vais déposer mon huile de vidange à la déchèterie.",
+          "explanation": "La collecte est assurée sans frais pour les détenteurs et financée par la filière des producteurs ; mélanger les huiles à d'autres déchets est interdit.",
+          "source": {
+            "url": "https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques",
+            "date": "2025-11-28",
+            "ref": "Ministère de la Transition écologique, huiles usagées",
+            "verified": "2026-12-17"
+          },
+          "media": {
+            "kind": "scene",
+            "ref": "environnement-vidange",
+            "alt": "Vue de dessus : un particulier range son huile de vidange dans un bidon et l'emmène en déchèterie."
+          },
+          "parts": [
+            {
+              "text": "La collecte des huiles usagées est gratuite pour moi, détenteur",
+              "answer": true
+            },
+            {
+              "text": "Le coût de la collecte est financé par les producteurs d'huiles, via des éco-organismes",
+              "answer": true
+            },
+            {
+              "text": "Je peux y mélanger l'huile à d'autres déchets pour gagner du temps",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "id": "environnement.5.10",
+          "type": "split",
+          "prompt": "À propos des sanctions liées à l'environnement :",
+          "explanation": "Klaxon abusif : 2e classe (R416-1) ; silencieux inefficace : 4e classe (R318-3) ; dispositif antipollution supprimé : 7 500 € (L318-3).",
+          "source": {
+            "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044944995",
+            "date": "2022-01-04",
+            "ref": "Code de la route R318-3",
+            "verified": "2026-12-17"
+          },
+          "parts": [
+            {
+              "text": "Klaxonner sans nécessité est puni de l'amende de 2e classe",
+              "answer": true
+            },
+            {
+              "text": "Rendre le silencieux inefficace est puni de la même classe d'amende que le klaxon abusif",
+              "answer": false
+            },
+            {
+              "text": "Supprimer le dispositif antipollution d'une voiture est puni d'une amende de 7 500 €",
+              "answer": true
+            }
+          ]
         }
       ]
     }
