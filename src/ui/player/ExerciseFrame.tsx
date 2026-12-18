@@ -49,7 +49,7 @@ const KIND_LABEL: Record<Question['type'], string> = {
   blank: 'Complétez la phrase',
   order: 'Remettez dans l’ordre',
   match: 'Associez les paires',
-  split: 'Oui ou non, pour chaque affirmation',
+  split: 'Questions du code',
 };
 
 /** Speaker button of the question header: reads the question, becomes "stop" while reading. */
